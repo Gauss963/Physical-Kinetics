@@ -1,0 +1,54 @@
+<div data-bbox="25 27 67 45" data-label="Page-Header">§25</div>
+<div data-bbox="354 25 576 43" data-label="Page-Header">Ambipolar Diffusion</div>
+<div data-bbox="866 25 908 41" data-label="Page-Header">107</div>
+<div data-bbox="25 56 912 128" data-label="Text">
+<p>The equations (25.4)–(25.6) are considerably simplified if the densities <math>N_e</math> and <math>N_i</math> have almost homogeneous distributions. We can then put <math>N_e \approx N_i \approx \text{constant} \equiv N_0</math> in the coefficients of <math>\nabla\varphi</math> in (25.4) and (25.5), and eliminate <math>\varphi</math> by means of (25.6). The result is</p>
+</div>
+<div data-bbox="323 140 912 174" data-label="Equation-Block">
+<math display="block">\frac{\partial N_e}{\partial t} = D_e \left[ \Delta N_e - \frac{N_e - N_i}{a^2} \right], \quad (25.7)</math>
+</div>
+<div data-bbox="326 193 912 228" data-label="Equation-Block">
+<math display="block">\frac{\partial N_i}{\partial t} = D_i \left[ \Delta N_i + \frac{N_e - N_i}{a^2} \right], \quad (25.8)</math>
+</div>
+<div data-bbox="25 244 910 281" data-label="Text">
+<p>where <math>a^{-2} = 4\pi e^2 N_0/T</math>, and <math>a</math> is the Debye length for electrons or ions; see §31 below.</p>
+</div>
+<div data-bbox="25 282 912 336" data-label="Text">
+<p>Although the electron and ion scattering cross-sections are in general of the same order of magnitude, their diffusion coefficients are quite different, because of the difference in their mean thermal speeds <math>v_T</math>:</p>
+</div>
+<div data-bbox="328 353 912 374" data-label="Equation-Block">
+<math display="block">D_e/D_i \sim v_{Te}/v_{Ti} \sim \sqrt{(M/m)}, \quad (25.9)</math>
+</div>
+<div data-bbox="25 390 864 410" data-label="Text">
+<p>so that <math>D_e \gg D_i</math>. This results in some unusual features of the diffusion process.</p>
+</div>
+<div data-bbox="25 408 912 497" data-label="Text">
+<p>Let us consider the variation with time of a slight perturbation of the electron and ion densities, whose characteristic dimensions <math>L \gg a</math>. In the initial stage of the process, when the variable parts of the densities are <math>|\delta N_e| \sim |\delta N_i| \sim |\delta N_e - \delta N_i|</math>, the first terms on the right of equations (25.7) and (25.8) are small in comparison with the second terms:</p>
+</div>
+<div data-bbox="298 514 912 534" data-label="Equation-Block">
+<math display="block">\Delta N_e \sim \delta N_e/L^2 \ll (\delta N_e - \delta N_i)/a^2. \quad (25.10)</math>
+</div>
+<div data-bbox="25 550 619 570" data-label="Text">
+<p>Noting also that from (25.9) <math>|\partial N_i/\partial t| \ll |\partial N_e/\partial t|</math>, we have</p>
+</div>
+<div data-bbox="271 588 664 620" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t}(\delta N_e - \delta N_i) = -(D_e/a^2)(\delta N_e - \delta N_i),</math>
+</div>
+<div data-bbox="25 628 110 645" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="265 647 912 666" data-label="Equation-Block">
+<math display="block">\delta N_e - \delta N_i = (\delta N_e - \delta N_i)_0 \exp(-D_e t/a^2). \quad (25.11)</math>
+</div>
+<div data-bbox="25 683 912 737" data-label="Text">
+<p>From this, we see that in a time <math>\tau_{e1} \sim a^2/D_e</math> the difference <math>|\delta N_e - \delta N_i|</math> becomes small in comparison with <math>\delta N_e</math> and <math>\delta N_i</math> themselves, i.e. the gas becomes quasi-neutral.</p>
+</div>
+<div data-bbox="25 738 912 793" data-label="Text">
+<p>The next stage of the process consists in the development of the electron distribution to reach the equilibrium form (for a given ion distribution), determined by the condition for the right-hand side of (25.7) to be zero:</p>
+</div>
+<div data-bbox="245 809 912 829" data-label="Equation-Block">
+<math display="block">\delta N_e - \delta N_i = a^2 \Delta N_e \approx a^2 \Delta N_i \sim (a^2/L^2) \delta N_e. \quad (25.12)</math>
+</div>
+<div data-bbox="25 846 914 901" data-label="Text">
+<p>This stage follows the diffusion equation (25.7), with the characteristic time <math>\tau_{e2} \sim L^2/D_e</math>, which is small compared with the characteristic ion diffusion time <math>\tau_i \sim L^2/D_i</math>; the ion distribution may therefore still be regarded as unaltered.</p>
+</div>

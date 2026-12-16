@@ -1,0 +1,53 @@
+<div data-bbox="88 12 119 29" data-label="Page-Header">96</div>
+<div data-bbox="374 11 694 29" data-label="Page-Header">The Diffusion Approximation</div>
+<div data-bbox="86 42 984 133" data-label="Text">
+<p>So far we have made no assumptions as to the form of the function <math>l(p)</math>, and the integral of the first-order equation (22.11) can be written for any <math>l(p)</math>. In order to obtain more specific results, we shall assume that <math>l = \text{constant}</math>, which is equivalent to assuming that the cross-section <math>\sigma_l</math> is independent of the momentum.<sup>†</sup> The integration of (22.11) gives</p>
+</div>
+<div data-bbox="343 148 984 185" data-label="Equation-Block">
+<math display="block">f_0(p) = \text{constant} \times \left( \frac{\epsilon}{T} + \frac{\gamma^2}{6} \right)^{\gamma^2/6} e^{-\epsilon T}, \quad (22.12)</math>
+</div>
+<div data-bbox="85 194 155 210" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="419 222 984 242" data-label="Equation-Block">
+<math display="block">\gamma = (eEl/T) \sqrt{M/m}. \quad (22.13)</math>
+</div>
+<div data-bbox="88 259 694 278" data-label="Text">
+<p>For the function <math>f_1(p)</math>, we have from (22.10) and (22.12)</p>
+</div>
+<div data-bbox="388 294 984 330" data-label="Equation-Block">
+<math display="block">f_1 = -f_0 \sqrt{\left( \frac{m}{M} \right)} \frac{\gamma \epsilon / T}{\epsilon / T + \gamma^2 / 6}. \quad (22.14)</math>
+</div>
+<div data-bbox="86 348 984 423" data-label="Text">
+<p>The quantity <math>\gamma</math> is the parameter that describes the extent to which the field affects the electron distribution. The limiting case of weak fields corresponds to <math>\gamma \ll 1</math>. In the first approximation, <math>f_0(p)</math> then reduces to the unperturbed Maxwellian distribution: <math>f_0 \propto e^{-\epsilon T}</math>, <math>\bar{\epsilon} = 3T/2</math>, and</p>
+</div>
+<div data-bbox="400 439 984 459" data-label="Equation-Block">
+<math display="block">f_1 = -(eEl/T)f_0, \quad \gamma \ll 1. \quad (22.15)</math>
+</div>
+<div data-bbox="85 476 949 495" data-label="Text">
+<p>The electric current generated in the gas is determined by the electron mobility</p>
+</div>
+<div data-bbox="240 509 984 547" data-label="Equation-Block">
+<math display="block">b = \frac{\bar{v}_z}{-eE} = \frac{1}{-eEN_e} \int v \cos \theta \cdot f d^3p = -\frac{1}{3eEN_e} \int v f_1 d^3p, \quad (22.16)</math>
+</div>
+<div data-bbox="85 565 981 603" data-label="Text">
+<p>where <math>N_e</math> is the electron number density.<sup>‡</sup> A simple calculation with <math>f_1</math> from (22.15) gives for the mobility in a weak field</p>
+</div>
+<div data-bbox="416 618 984 639" data-label="Equation-Block">
+<math display="block">b_0 = 2^{3/2} l / 3 \pi^{1/2} (mT)^{1/2}. \quad (22.17)</math>
+</div>
+<div data-bbox="85 657 981 693" data-label="Text">
+<p>This expression satisfies, as it should, the Einstein relation <math>D = bT</math>, where <math>D</math> is the diffusion coefficient (11.10).</p>
+</div>
+<div data-bbox="85 693 984 784" data-label="Text">
+<p>The significance of the inequality <math>\gamma \ll 1</math> as the criterion of a weak field can be understood from the following simple arguments. It is evident that the influence of the field on the electron distribution will be weak so long as the energy acquired by an electron in its mean free time is small compared with that which it loses to an atom in a collision. The former energy is <math>eEl</math>, and the latter is</p>
+</div>
+<div data-bbox="347 800 723 820" data-label="Equation-Block">
+<math display="block">\delta\epsilon \sim V\delta P \sim V_p \sim \sqrt{(T/M)} \sqrt{(Tm)},</math>
+</div>
+<div data-bbox="90 835 984 866" data-label="Footnote">
+<p><sup>†</sup>This is always true at sufficiently low electron temperatures, since for slow particles the cross-section tends to a limit independent of the energy (see QM, §132).</p>
+</div>
+<div data-bbox="90 861 984 893" data-label="Footnote">
+<p><sup>‡</sup>Because of the orthogonality of different Legendre polynomials, only the term <math>f_0</math> out of all those in the expansion (22.7) contributes to the normalization integral, and only <math>f_1 \cos \theta</math> contributes to <math>\bar{v}_z</math>.</p>
+</div>

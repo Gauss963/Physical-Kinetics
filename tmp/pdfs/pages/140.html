@@ -1,0 +1,61 @@
+<div data-bbox="42 33 83 52" data-label="Page-Header">§31</div>
+<div data-bbox="288 30 684 48" data-label="Page-Header">Permittivity of a Maxwellian Plasma</div>
+<div data-bbox="893 30 933 46" data-label="Page-Header">131</div>
+<div data-bbox="41 61 936 207" data-label="Text">
+<p>the permittivity. The calculation of the transverse permittivity is of less interest, because the transverse field usually reduces to ordinary electromagnetic waves for which the frequency and the wave number are related by <math>\omega/k = c/\sqrt{\epsilon_i}</math>; then <math>\omega/k &gt; c \gg v_{Te}</math>, i.e. <math>\omega \gg kv_{Te}</math>, so that the spatial dispersion is small and the permittivity is given by (31.9). For these waves there is also no Landau damping; since the phase velocity of the wave exceeds the speed of light, the plasma contains no particles capable of moving in phase with the wave. (The proof of this statement requires, strictly speaking, a relativistic treatment; see Problem 4.)</p>
+</div>
+<div data-bbox="416 259 561 275" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="41 288 936 346" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the potential of the electric field due to a small test charge <math>e_1</math> at rest in the plasma.<br/>
+<b>SOLUTION.</b> When the plasma polarization is taken into account, the field is determined by the equation <math>\text{div } \mathbf{D} = 4\pi\epsilon_1\delta(\mathbf{r})</math>. For a constant field, the Fourier components of the induction and the potential are related by <math>\mathbf{D}_k = \epsilon_1(0, k)\mathbf{E}_k = -i\mathbf{k}\epsilon_1(0, k)\phi_k</math>. Hence we have for <math>\phi_k</math> the equation</p>
+</div>
+<div data-bbox="366 361 603 378" data-label="Equation-Block">
+<math display="block">i\mathbf{k} \cdot \mathbf{D}_k = k^2\epsilon_1(0, k)\phi_k = 4\pi\epsilon_1.</math>
+</div>
+<div data-bbox="41 390 364 406" data-label="Text">
+<p>Taking <math>\epsilon_1(0, k)</math> from (31.13), we have</p>
+</div>
+<div data-bbox="340 417 639 444" data-label="Equation-Block">
+<math display="block">\phi_k = \frac{4\pi\epsilon_1}{k^2 + 1/a^2}, \quad t/a^2 = 1/a_e^2 + 1/a_i^2.</math>
+</div>
+<div data-bbox="41 466 467 481" data-label="Text">
+<p>The corresponding function of the coordinates is</p>
+</div>
+<div data-bbox="424 496 554 513" data-label="Equation-Block">
+<math display="block">\phi = (e_1/r)e^{-\eta a};</math>
+</div>
+<div data-bbox="41 526 936 569" data-label="Text">
+<p>thus the permittivity (31.13) describes the screening of a static charge in accordance with SP 1, § 78. The condition for the charge to be small is <math>e_1 \ll Na^3 e</math>, i.e. <math>e_1</math> must be small in comparison with the charge on the plasma particles in a volume <math>\sim a^3</math>.</p>
+</div>
+<div data-bbox="61 567 610 584" data-label="Text">
+<p><b>PROBLEM 2.</b> Calculate the transverse permittivity of a plasma.</p>
+</div>
+<div data-bbox="41 581 936 609" data-label="Text">
+<p><b>SOLUTION.</b> With the electron polarization <math>P = -j/i\omega</math> calculated by using <math>\mathbf{j}</math> from (29.3), we obtain for the permittivity tensor†</p>
+</div>
+<div data-bbox="317 620 936 652" data-label="Equation-Block">
+<math display="block">\epsilon_{\alpha\beta} = \delta_{\alpha\beta} - \frac{4\pi e^2}{\omega} \int \frac{v_\alpha}{\mathbf{k} \cdot \mathbf{v} - \omega - i0} \frac{\partial f}{\partial p_\beta} d^3p. \quad (1)</math>
+</div>
+<div data-bbox="41 668 406 684" data-label="Text">
+<p>The transverse part of <math>\epsilon_{\alpha\beta}</math> is separated as</p>
+</div>
+<div data-bbox="395 697 587 716" data-label="Equation-Block">
+<math display="block">\epsilon_t = \frac{1}{2}[\epsilon_{\alpha\alpha} - \epsilon_{\alpha\beta}k_\alpha k_\beta/k^2],</math>
+</div>
+<div data-bbox="41 726 284 742" data-label="Text">
+<p>and is given by the integral</p>
+</div>
+<div data-bbox="333 753 936 784" data-label="Equation-Block">
+<math display="block">\epsilon_t = 1 - \frac{2\pi e^2}{\omega} \int \mathbf{v}_\perp \cdot \frac{\partial f}{\partial p_\perp} \frac{d^3p}{\mathbf{k} \cdot \mathbf{v} - \omega - i0} \quad (2)</math>
+</div>
+<div data-bbox="41 800 936 830" data-label="Text">
+<p>where <math>p_\perp = m\mathbf{v}_\perp</math> is the momentum component transverse to <math>\mathbf{k}</math>. For a Maxwellian distribution <math>f</math>, integration over <math>d^2p_\perp</math> gives finally</p>
+</div>
+<div data-bbox="382 840 936 870" data-label="Equation-Block">
+<math display="block">\epsilon_t - 1 = \frac{\Omega_e^2}{\omega^2} F\left(\frac{\omega}{\sqrt{2kv_{Te}}}\right) \quad (3)</math>
+</div>
+<div data-bbox="63 893 606 909" data-label="Footnote">
+<p>†This expression does not assume that the plasma is isotropic.</p>
+</div>

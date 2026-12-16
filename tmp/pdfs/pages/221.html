@@ -1,0 +1,54 @@
+<div data-bbox="48 24 90 40" data-label="Page-Header">
+<p>212</p>
+</div>
+<div data-bbox="381 24 614 40" data-label="Page-Header">
+<p>Collisions in Plasmas</p>
+</div>
+<div data-bbox="48 56 938 91" data-label="Text">
+<p>Similar equations have already been encountered several times (cf. (34.10), (34.11)); they lead to the result</p>
+</div>
+<div data-bbox="270 109 938 144" data-label="Equation-Block">
+<math display="block">\delta\varphi_{\omega\mathbf{k}}^{(+)} = -\frac{4\pi}{k^2\epsilon_i(\omega, \mathbf{k})} \sum_a e_a \int \frac{\delta f_{a\mathbf{k}}(0, \mathbf{p})}{i(\mathbf{k} \cdot \mathbf{v} - \omega)} d^3p, \quad (51.12)</math>
+</div>
+<div data-bbox="48 162 938 199" data-label="Text">
+<p>where <math>\epsilon_i</math> is the permittivity of a plasma with distribution <math>\bar{f}(p)</math>.† Multiplication of two such expressions, followed by statistical averaging, gives</p>
+</div>
+<div data-bbox="192 210 938 288" data-label="Equation-Block">
+<math display="block">\langle\delta\varphi_{\omega\mathbf{k}}^{(+)}\delta\varphi_{\omega\mathbf{k}'}^{(+)}\rangle = \frac{16\pi^2}{k^4\epsilon_i(\omega, \mathbf{k})\epsilon_i(\omega', \mathbf{k}')} \times \sum_{a,b} e_a e_b \int \frac{\langle\delta f_{a\mathbf{k}}(0, \mathbf{p})\delta f_{b\mathbf{k}}(0, \mathbf{p}')\rangle}{i(\mathbf{k} \cdot \mathbf{v} - \omega)i(\mathbf{k}' \cdot \mathbf{v}' - \omega')} d^3p d^3p'. \quad (51.13)</math>
+</div>
+<div data-bbox="48 308 938 345" data-label="Text">
+<p>The mean value in the numerator of the integrand is related to the Fourier component <math>g_{ab\mathbf{k}}(\mathbf{p}_1, \mathbf{p}_2)</math> of the ‘‘initial’’ correlation function <math>g_{ab}(\mathbf{r}_1 - \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2)</math> by</p>
+</div>
+<div data-bbox="243 362 738 381" data-label="Equation-Block">
+<math display="block">\langle\delta f_{a\mathbf{k}}(0, \mathbf{p})\delta f_{b\mathbf{k}}(0, \mathbf{p}')\rangle = (2\pi)^3\delta(\mathbf{k} + \mathbf{k}')g_{ab\mathbf{k}}(\mathbf{p}_1, \mathbf{p}_2);</math>
+</div>
+<div data-bbox="48 399 938 453" data-label="Text">
+<p>cf. (19.13). Like any single-time correlation function, the initial correlation function must contain a delta-function term expressing the cases where there is only one particle in coinciding elements of phase space:</p>
+</div>
+<div data-bbox="357 470 626 489" data-label="Equation-Block">
+<math display="block">\delta_{ab}\bar{f}(p)\delta(\mathbf{r}_1 - \mathbf{r}_2)\delta(\mathbf{p}_1 - \mathbf{p}_2);</math>
+</div>
+<div data-bbox="48 506 938 543" data-label="Text">
+<p>see (19.6). The Fourier transform of this term is <math>\delta_{ab}\bar{f}(p)\delta(\mathbf{p}_1 - \mathbf{p}_2)</math>. Thus we must put in (51.13)</p>
+</div>
+<div data-bbox="265 561 938 609" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp;\langle\delta f_{a\mathbf{k}}(0, \mathbf{p})\delta f_{b\mathbf{k}}(0, \mathbf{p}')\rangle \\ &amp;= (2\pi)^3\delta(\mathbf{k} + \mathbf{k}')[\delta_{ab}f_a(p)\delta(\mathbf{p} - \mathbf{p}') + \mu_{\mathbf{k}}(\mathbf{p}, \mathbf{p}')], \end{aligned} \quad (51.14)</math>
+</div>
+<div data-bbox="48 627 938 683" data-label="Text">
+<p>where <math>\mu_{\mathbf{k}}(\mathbf{p}, \mathbf{p}')</math> is an arbitrary smooth (non-singular for real <math>\mathbf{p}</math> and <math>\mathbf{p}'</math>) function, the Fourier transform of some function <math>\mu(\mathbf{r}_1 - \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2)</math> which tends to zero as <math>|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty</math>.</p>
+</div>
+<div data-bbox="48 682 938 718" data-label="Text">
+<p>On substitution in (51.13), the term containing this arbitrary function in (51.14) gives</p>
+</div>
+<div data-bbox="252 735 938 772" data-label="Equation-Block">
+<math display="block">\frac{4(2\pi)^5\delta(\mathbf{k} + \mathbf{k}')}{k^4\epsilon_i(\omega, \mathbf{k})\epsilon_i(\omega', \mathbf{k}')} \sum_{a,b} \int \frac{\mu_{\mathbf{k}}(\mathbf{p}, \mathbf{p}') d^3p d^3p'}{i(\mathbf{k} \cdot \mathbf{v} - \omega)i(\mathbf{k} \cdot \mathbf{v}' - \omega')}. \quad (51.15)</math>
+</div>
+<div data-bbox="48 796 938 832" data-label="Text">
+<p>We shall show that this expression corresponds to a function in the time representation that decreases rapidly with increasing <math>t</math> or <math>t'</math>.</p>
+</div>
+<div data-bbox="74 831 938 850" data-label="Text">
+<p>The change from the Laplace transform <math>\langle\delta\varphi_{\omega\mathbf{k}}^{(+)}\delta\varphi_{\omega\mathbf{k}'}^{(+)}\rangle</math> (see the first footnote to</p>
+</div>
+<div data-bbox="48 874 938 905" data-label="Footnote">
+<p><sup>†</sup>We shall assume, merely to simplify the subsequent formulae, that the function <math>\bar{f}(p)</math> is istropic, so that the corresponding permittivity tensor <math>\epsilon_{ab}</math> reduces to scalars <math>\epsilon_i</math> and <math>\epsilon_i</math>.</p>
+</div>

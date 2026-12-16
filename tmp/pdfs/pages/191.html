@@ -1,0 +1,47 @@
+<div data-bbox="51 28 93 45" data-label="Page-Header">182</div>
+<div data-bbox="379 28 614 45" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="51 61 956 99" data-label="Text">
+<p>where <math>\mathbf{s}</math> is the collisional flux in momentum space. In spherical polar coordinates <math>p, \theta, \varphi</math> in momentum space, with the polar axis along the force <math>-\mathbf{e}\mathbf{E}</math>, we have</p>
+</div>
+<div data-bbox="194 115 789 181" data-label="Equation-Block">
+<math display="block">\begin{aligned} -\mathbf{e}\mathbf{E} \cdot \partial f / \partial \mathbf{p} &amp;= \mathbf{e}E[\cos \theta \partial f / \partial p - (\sin \theta / p) \partial f / \partial \theta] \\ &amp;= \mathbf{e}E \left[ \frac{\cos \theta}{p^2} \frac{\partial}{\partial p} (p^2 f) - \frac{1}{p \sin \theta} \frac{\partial}{\partial \theta} (f \sin^2 \theta) \right]. \end{aligned}</math>
+</div>
+<div data-bbox="51 199 369 218" data-label="Text">
+<p>The divergence of the flux is</p>
+</div>
+<div data-bbox="279 238 721 272" data-label="Equation-Block">
+<math display="block">\text{div}_{\mathbf{p}} \mathbf{s} = \frac{1}{p^2} \frac{\partial}{\partial p} (p^2 s_p) + \frac{1}{p \sin \theta} \frac{\partial}{\partial \theta} (s_\theta \sin \theta).</math>
+</div>
+<div data-bbox="51 292 956 349" data-label="Text">
+<p>We average (45.3) over angles, i.e. multiply by <math>2\pi \sin \theta d\theta/4\pi</math> and integrate. All terms containing <math>\partial/\partial \theta</math> disappear, and the factor <math>\cos \theta</math> may in the first approximation be replaced by unity. We thus obtain for the averaged function <math>\bar{f}</math> the equation</p>
+</div>
+<div data-bbox="314 364 956 402" data-label="Equation-Block">
+<math display="block">\frac{\partial \bar{f}}{\partial t} + \frac{\mathbf{e}E}{p^2} \frac{\partial}{\partial p} (p^2 \bar{f}) + \frac{1}{p^2} \frac{\partial}{\partial p} (p^2 \overline{s_p}) = 0. \quad (45.4)</math>
+</div>
+<div data-bbox="51 422 956 478" data-label="Text">
+<p>This contains only the radial component of the flux in momentum space, which is related to the energy transfer in collisions. The contribution to it from <math>ei</math> collisions is evidently small in comparison with that from <math>ee</math> collisions.</p>
+</div>
+<div data-bbox="51 478 956 571" data-label="Text">
+<p>Since the runaway electrons are only a very small fraction of the total, in calculating the flux <math>s_p</math> we need consider only their collisions with the main mass of Maxwellian electrons (not with one another), whose speeds are much less than those of the runaway electrons. Under these conditions there is no need to calculate <math>s_p</math> afresh; we can write by direct analogy with (22.5)</p>
+</div>
+<div data-bbox="339 591 956 626" data-label="Equation-Block">
+<math display="block">s_p = -T_e \nu_{ee}(v) m \left[ \frac{\partial f}{\partial p} + \frac{p}{m T_e} f \right], \quad (45.5)</math>
+</div>
+<div data-bbox="51 644 956 702" data-label="Text">
+<p>where <math>\nu_{ee}(v) = 4\pi e^4 N_e L / m^2 v^3</math> is the frequency of Coulomb collisions between fast and slow electrons (cf. (44.3)). † Since the expression (45.5) refers to electrons with speeds <math>v \sim v_c</math>, we have for the Coulomb logarithm</p>
+</div>
+<div data-bbox="408 720 956 739" data-label="Equation-Block">
+<math display="block">L = \log(m v_c^2 a / e^2). \quad (45.6)</math>
+</div>
+<div data-bbox="51 746 198 764" data-label="Text">
+<p>The quantity</p>
+</div>
+<div data-bbox="431 769 956 792" data-label="Equation-Block">
+<math display="block">\overline{S_p} = \overline{s_p} + \mathbf{e}E \bar{f} \quad (45.7)</math>
+</div>
+<div data-bbox="51 809 956 866" data-label="Text">
+<p>is seen from the form of (45.4) to be the total radial flux (from collisions and from the action of the field) in momentum space. According to the foregoing discussion, the distribution of runaway electrons may be sought in a stationary form, i.e. the time</p>
+</div>
+<div data-bbox="51 890 960 935" data-label="Footnote">
+<p>†In deriving (22.5), we used only the smallness of the energy transfer in collisions, and that of the target particle speed relative to the incident electron speed. To change to the present case, we need only replace <math>M</math> in (22.5) by <math>m</math> and take as the mean free path <math>l</math> that for <math>ee</math> collisions.</p>
+</div>

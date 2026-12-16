@@ -1,0 +1,44 @@
+<div data-bbox="56 23 96 40" data-label="Page-Header">190</div>
+<div data-bbox="392 23 630 40" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="55 55 957 92" data-label="Text">
+<p>Using the familiar integral representation of the Bessel functions, and the equation <math>J_0(x) = -J_1(x)</math>, we can rewrite this integral as</p>
+</div>
+<div data-bbox="347 106 667 189" data-label="Equation-Block">
+<math display="block">\begin{aligned} L &amp;= \int_0^{\rho_1} \rho \, d\rho \left[ \int_0^{q_1 l^h} J_1(k\rho) \, dk \right]^2 \\ &amp;= \int_0^{\rho_1 q_1 l^h} [J_0(x) - 1]^2 \frac{dx}{x}, \end{aligned}</math>
+</div>
+<div data-bbox="57 199 319 217" data-label="Text">
+<p>or, integrating by parts,</p>
+</div>
+<div data-bbox="266 234 753 269" data-label="Equation-Block">
+<math display="block">L = \log(q_1 \rho_1 / \hbar) + 2 \int_0^\infty J_1(x) [J_0(x) - 1] \log x \, dx.</math>
+</div>
+<div data-bbox="57 288 960 343" data-label="Text">
+<p>Here we have used the fact that the parameter <math>\rho_1 q_1 / \hbar</math> (which does not involve the auxiliary quantity <math>\chi_1</math>) is large; accordingly, the upper limit is replaced by infinity in the remaining integral, and in the first term we put <math>J_0(q_1 \rho_1 / \hbar) \approx 0</math>. With the values</p>
+</div>
+<div data-bbox="319 360 701 440" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^\infty J_1(x) \log x \, dx &amp;= -C + \log 2, \\ \int_0^\infty J_0(x) J_1(x) \log x \, dx &amp;= \frac{1}{2}(\log 2 - C), \end{aligned}</math>
+</div>
+<div data-bbox="57 459 960 496" data-label="Text">
+<p>where <math>C = 0.577\dots</math> is Euler's constant (<math>\gamma = e^C = 1.78\dots</math>), and with (46.20), we have finally</p>
+</div>
+<div data-bbox="418 505 957 541" data-label="Equation-Block">
+<math display="block">L = \log \frac{\gamma |ee'|}{\hbar |v - v'|} \quad (46.22)</math>
+</div>
+<div data-bbox="55 559 957 596" data-label="Text">
+<p>The total result of these calculations is that in the quasi-classical case the collision integral without divergence may be expressed as</p>
+</div>
+<div data-bbox="391 613 957 632" data-label="Equation-Block">
+<math display="block">C_d(f) = C_B(f) - C_L(f), \quad (46.23)</math>
+</div>
+<div data-bbox="55 649 960 705" data-label="Text">
+<p>where <math>C_B</math> is given by (46.7), and <math>C_L</math> is the Landau collision integral with the Coulomb logarithm (46.22). It must be emphasized that, in the latter, <math>|v - v'|</math> is the exact variable, not the mean value <math>\bar{v}_{rel}</math>.</p>
+</div>
+<div data-bbox="55 705 960 814" data-label="Text">
+<p>Because of the approximations made in the derivation, this result is of course valid only with "improved logarithmic" accuracy: the transport equation with the collision integral (46.23) enables us to improve the accuracy of the calculations only as regards determining the exact coefficient in the argument of the large logarithm. To this accuracy, the quantity <math>\hbar</math> naturally drops out of all the results; in (46.23) it acts only as an auxiliary parameter.</p>
+</div>
+<div data-bbox="438 851 587 867" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="59 876 962 906" data-label="Text">
+<p>PROBLEM 1. In the Born case with improved logarithmic accuracy, calculate the imaginary part of the permittivity of a singly charged (<math>z = 1</math>) equilibrium (<math>T_i = T_e</math>) plasma for frequencies <math>\omega \gg \nu_a</math>.</p>
+</div>

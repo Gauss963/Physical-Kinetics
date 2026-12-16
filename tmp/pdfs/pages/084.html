@@ -1,0 +1,57 @@
+<div data-bbox="35 31 79 52" data-label="Page-Header">§ 17</div>
+<div data-bbox="155 29 786 49" data-label="Page-Header">The 1 sport Equation Including Three-particle Collisions</div>
+<div data-bbox="882 29 914 46" data-label="Page-Header">75</div>
+<div data-bbox="35 60 911 101" data-label="Text">
+<p>Next, substituting (17.10) in (16.7) and changing everywhere from the functions <math>f^{(i)}</math> to <math>f = \mathcal{N}f^{(i)}</math>, we have the transport equation in the form†</p>
+</div>
+<div data-bbox="270 103 912 139" data-label="Equation-Block">
+<math display="block">\frac{\partial f(t, \tau_1)}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f(t, \tau_1)}{\partial \mathbf{r}_1} = C^{(2)}(f) + C^{(3)}(f), \quad (17.12)</math>
+</div>
+<div data-bbox="37 140 106 156" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="227 159 912 194" data-label="Equation-Block">
+<math display="block">C^{(2)}(f(t, \tau_1)) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{\hat{S}_{12}f(t, \tau_1)f(t, \tau_2)\} d\tau_2, \quad (17.13)</math>
+</div>
+<div data-bbox="106 203 915 238" data-label="Equation-Block">
+<math display="block">C^{(3)}(f(t, \tau_1)) = \frac{1}{\mathcal{N}} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{\hat{R}_{123}f(t, \tau_1)f(t, \tau_2)f(t, \tau_3)\} d\tau_2 d\tau_3. \quad (17.14)</math>
+</div>
+<div data-bbox="37 247 913 285" data-label="Text">
+<p>The first of these is the pair collision integral, and the second is the three-body collision integral. Let us consider their structure in more detail.</p>
+</div>
+<div data-bbox="37 283 914 357" data-label="Text">
+<p>In both integrals, the integrands involve functions <math>f</math> taken at different points in space. In the pair collision integral, the effect of this "non-localness" is to be separated as a correction to the ordinary (Boltzmann) integral. To do so, we expand the functions <math>f</math>, which vary only slowly (over distances <math>\sim d</math>), in powers of <math>\mathbf{r}_2 - \mathbf{r}_1</math>.</p>
+</div>
+<div data-bbox="37 354 915 446" data-label="Text">
+<p>Since these functions in the integrand are preceded by the operator <math>\hat{S}_{12}</math>, let us first consider the quantities <math>\hat{S}_{12}\mathbf{r}_1</math> and <math>\hat{S}_{12}\mathbf{r}_2</math> into which that operator transforms the variables <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math>. The centre of mass <math>\frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2)</math> of the two particles moves uniformly in the two-body problem; the operator <math>\hat{S}_{12}</math> therefore leaves this sum unchanged. We can thus write</p>
+</div>
+<div data-bbox="296 459 641 535" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{S}_{12}\mathbf{r}_1 &amp;= \hat{S}_{12}\left(\frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2) + \frac{1}{2}(\mathbf{r}_1 - \mathbf{r}_2)\right) \\ &amp;= \mathbf{r}_1 + \frac{1}{2}(\mathbf{r}_2 - \mathbf{r}_1) - \frac{1}{2}\hat{S}_{12}(\mathbf{r}_2 - \mathbf{r}_1), \\ \hat{S}_{12}\mathbf{r}_2 &amp;= \mathbf{r}_1 + \frac{1}{2}(\mathbf{r}_2 - \mathbf{r}_1) + \frac{1}{2}\hat{S}_{12}(\mathbf{r}_2 - \mathbf{r}_1). \end{aligned}</math>
+</div>
+<div data-bbox="41 548 361 566" data-label="Text">
+<p>Now, expanding the functions</p>
+</div>
+<div data-bbox="327 573 621 622" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{S}_{12}f(t, \mathbf{r}_1, \mathbf{p}_1) &amp;= f(t, \hat{S}_{12}\mathbf{r}_1, \mathbf{p}_{10}), \\ \hat{S}_{12}f(t, \mathbf{r}_2, \mathbf{p}_2) &amp;= f(t, \hat{S}_{12}\mathbf{r}_2, \mathbf{p}_{20}) \end{aligned}</math>
+</div>
+<div data-bbox="41 640 674 659" data-label="Text">
+<p>in powers of <math>\mathbf{r}_2 - \mathbf{r}_1</math> as far as the first-order terms, we obtain</p>
+</div>
+<div data-bbox="344 673 917 694" data-label="Equation-Block">
+<math display="block">C^{(2)}(f) = C_0^{(2)}(f) + C_1^{(2)}(f), \quad (17.15)</math>
+</div>
+<div data-bbox="41 698 110 715" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="191 715 917 750" data-label="Equation-Block">
+<math display="block">C_0^{(2)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{f(t, \mathbf{r}_1, \mathbf{p}_{10})f(t, \mathbf{r}_2, \mathbf{p}_{20})\} d\tau_2, \quad (17.16)</math>
+</div>
+<div data-bbox="39 759 919 855" data-label="Equation-Block">
+<math display="block">\begin{aligned} C_1^{(2)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) &amp;= \frac{1}{2} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \left\{ (\mathbf{r}_2 - \mathbf{r}_1) \cdot \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{10}) f(t, \mathbf{r}_2, \mathbf{p}_{20}) \right. \\ &amp;\quad \left. + \left[ f(t, \mathbf{r}_1, \mathbf{p}_{10}) \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{20}) - f(t, \mathbf{r}_1, \mathbf{p}_{20}) \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{10}) \right] \cdot \hat{S}_{12}(\mathbf{r}_2 - \mathbf{r}_1) \right\} d\tau_2; \end{aligned} \quad (17.17)</math>
+</div>
+<div data-bbox="44 853 741 873" data-label="Text">
+<p>the differentiation with respect to <math>\mathbf{r}_1</math> is taken at constant <math>\mathbf{p}_{10}</math> or <math>\mathbf{p}_{20}</math>.</p>
+</div>
+<div data-bbox="44 877 919 909" data-label="Footnote">
+<p>†The way to derive the correction terms to the Boltzmann equation was pointed out by N. N. Bogolyubov (1946). These terms were first brought to their final form by M. S. Green (1956).</p>
+</div>

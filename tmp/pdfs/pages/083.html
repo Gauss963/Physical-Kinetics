@@ -1,0 +1,38 @@
+<div data-bbox="112 38 142 54" data-label="Page-Header">74</div>
+<div data-bbox="412 38 666 56" data-label="Page-Header">Kinetic Theory of Gase.</div>
+<div data-bbox="112 66 974 140" data-label="Text">
+<p>The object of the subsequent calculation is to eliminate <math>\tilde{f}^{(1)}</math> from these two equations, with <math>f^{(3)}</math> from (17.5), and so express <math>f^{(2)}</math> with the necessary accuracy in terms of <math>f^{(1)}</math>. Then, substituting this expression in (16.7), which is itself exact, we arrive at the transport equation sought.</p>
+</div>
+<div data-bbox="112 139 974 176" data-label="Text">
+<p>To carry out this programme, we first of all transform the integral (17.8), expressing the operator <math>\hat{S}_{123}</math> in (17.5) in terms of <math>\hat{G}_{123}</math> by (17.4). With the equations</p>
+</div>
+<div data-bbox="346 193 738 271" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \tilde{f}^{(1)}(t, t_0, \tau) d\tau &amp;= \int f^{(1)}(t_0, \tau) d\tau = 1, \\ \int \hat{S}_{12} \tilde{f}^{(1)}(t, t_0, \tau_1) \tilde{f}^{(1)}(t, t_0, \tau_2) d\tau_1 d\tau_2 &amp;= 1, \end{aligned}</math>
+</div>
+<div data-bbox="112 291 974 326" data-label="Text">
+<p>which are obvious from the conservation of the total number of molecules, we obtain</p>
+</div>
+<div data-bbox="189 339 974 416" data-label="Equation-Block">
+<math display="block">\begin{aligned} f^{(1)}(t, \tau_1) &amp;= \tilde{f}^{(1)}(t, t_0, \tau_1) + 2 \int \{(\hat{S}_{12} - 1) \tilde{f}^{(1)}(t, t_0, \tau_1) \tilde{f}^{(1)}(t, t_0, \tau_2)\} d\tau_2 \\ &amp;\quad + \int \{\hat{G}_{123} \tilde{f}^{(1)}(t, t_0, \tau_1) \tilde{f}^{(1)}(t, t_0, \tau_2) \tilde{f}^{(1)}(t, t_0, \tau_3)\} d\tau_2 d\tau_3. \end{aligned} \quad (17.9)</math>
+</div>
+<div data-bbox="112 435 974 510" data-label="Text">
+<p>This equation can be solved for <math>\tilde{f}^{(1)}</math> by successive approximation, bearing in mind that <math>\hat{S}_{12} \sim 1</math> is of the first order of smallness, and <math>\hat{G}_{123}</math> of the second order; compare the estimate of the right-hand side of (16.9). In the zero-order approximation, <math>\tilde{f}^{(1)}(t, t_0, \tau_1) = f^{(1)}(t, \tau_1)</math>. In the next two approximations,</p>
+</div>
+<div data-bbox="144 517 954 597" data-label="Equation-Block">
+<math display="block">\begin{aligned} \tilde{f}^{(1)}(t, t_0, \tau_1) &amp;= f^{(1)}(t, \tau_1) - 2 \int \{(\hat{S}_{12} - 1) f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2)\} d\tau_2 \\ &amp;\quad - \int \{\hat{G}_{123} - 4(\hat{S}_{12} - 1)(\hat{S}_{13} + \hat{S}_{23} - 2) f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) f^{(1)}(t, \tau_3)\} d\tau_2 d\tau_3. \end{aligned}</math>
+</div>
+<div data-bbox="112 605 974 660" data-label="Text">
+<p>It now remains to substitute this expression in (17.5) and then in (17.7), retaining only the terms that are not above the second order of smallness, <math>\sim (\hat{S}_{12} - 1)^2</math> or <math>\sim \hat{G}_{123}</math>. The final result is</p>
+</div>
+<div data-bbox="159 673 978 705" data-label="Equation-Block">
+<math display="block">f^{(2)}(t, \tau_1, \tau_2) = \hat{S}_{12} f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) + \int \{\hat{R}_{123} f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) f^{(1)}(t, \tau_3)\} d\tau_3, \quad (17.10)</math>
+</div>
+<div data-bbox="116 717 185 733" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="378 749 976 769" data-label="Equation-Block">
+<math display="block">\hat{R}_{123} = \hat{S}_{123} - \hat{S}_{12} \hat{S}_{13} - \hat{S}_{12} \hat{S}_{23} + \hat{S}_{12}. \quad (17.11)</math>
+</div>
+<div data-bbox="114 786 978 913" data-label="Text">
+<p>It should be emphasized that the order of the <math>S</math> operators in their products is significant. The operator <math>\hat{S}_{12} \hat{S}_{23}</math>, for example, first changes the variables <math>\tau_1, \tau_2, \tau_3 \rightarrow \tau_1, \tilde{\tau}_2(\tau_2, \tau_3), \tilde{\tau}_3(\tau_2, \tau_3)</math>, the functions <math>\tilde{\tau}_{2,3}(\tau_2, \tau_3)</math> being determined from the equations of motion of the interacting particles 2 and 3; the variables <math>\tau_1, \tau_2, \tau_3</math> are then subjected to the transformation <math>\tau_1, \tau_2, \tau_3 \rightarrow \tilde{\tau}_1(\tau_1, \tau_2), \tilde{\tau}_2(\tau_1, \tau_2), \tau_3</math>, where now the functions <math>\tilde{\tau}_{1,2}(\tau_1, \tau_2)</math> are determined by the problem of the motion of a pair of interacting particles 1 and 2.</p>
+</div>

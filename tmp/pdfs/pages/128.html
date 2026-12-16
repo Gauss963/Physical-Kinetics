@@ -1,0 +1,45 @@
+<div data-bbox="31 47 73 65" data-label="Page-Header">§28</div>
+<div data-bbox="304 43 624 61" data-label="Page-Header">Spatial Dispersion in Plasmas</div>
+<div data-bbox="864 43 910 59" data-label="Page-Header">119</div>
+<div data-bbox="31 73 910 184" data-label="Text">
+<p>time <math>t</math> depends in general on the values of <math>\mathbf{E}(t, \mathbf{r})</math> not only at that instant but also at all previous instants (see ECM, §58). In a plasma, it is additionally a non-local relation: the value of <math>\mathbf{D}(t, \mathbf{r})</math> at a point <math>\mathbf{r}</math> depends on the values of <math>\mathbf{E}(t, \mathbf{r})</math> not only at that point but in general also throughout the plasma. This is because a "free" (i.e. collisionless) movement of particles in the plasma is governed by the field values all along their trajectories.</p>
+</div>
+<div data-bbox="31 181 908 220" data-label="Text">
+<p>The general linear relation between the functions <math>\mathbf{D}(t, \mathbf{r})</math> and <math>\mathbf{E}(t, \mathbf{r})</math> may be written (on the assumption that the unperturbed plasma is in a steady state)</p>
+</div>
+<div data-bbox="188 234 772 269" data-label="Equation-Block">
+<math display="block">D_\alpha(t, \mathbf{r}) = E_\alpha(t, \mathbf{r}) + \int_{-\infty}^t \int K_{\alpha\beta}(t-t', \mathbf{r}, \mathbf{r}') E_\beta(t', \mathbf{r}') d^3x' dt'</math>
+</div>
+<div data-bbox="31 288 910 344" data-label="Text">
+<p>For a spatially homogeneous plasma, the kernel <math>K_{\alpha\beta}</math> of the integral operator depends only on the difference <math>\mathbf{r} - \mathbf{r}'</math> of the arguments. Writing <math>\mathbf{r} - \mathbf{r}' = \boldsymbol{\rho}</math>, <math>t - t' = \tau</math>, we can rewrite the above relation as</p>
+</div>
+<div data-bbox="183 360 910 395" data-label="Equation-Block">
+<math display="block">D_\alpha(t, \mathbf{r}) = E_\alpha(t, \mathbf{r}) + \int_0^\infty \int K_{\alpha\beta}(\tau, \boldsymbol{\rho}) E_\beta(t - \tau, \mathbf{r} - \boldsymbol{\rho}) d^3\rho d\tau. \quad (28.3)</math>
+</div>
+<div data-bbox="31 415 912 470" data-label="Text">
+<p>In the usual way, an expansion as a Fourier series or integral allows the field to be represented as a set of plane waves in which <math>\mathbf{E}</math> and <math>\mathbf{D}</math> are proportional to <math>e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}</math>. For such waves, the relation between <math>\mathbf{D}</math> and <math>\mathbf{E}</math> becomes</p>
+</div>
+<div data-bbox="379 488 912 507" data-label="Equation-Block">
+<math display="block">D_\alpha = \epsilon_{\alpha\beta}(\omega, \mathbf{k}) E_\beta, \quad (28.4)</math>
+</div>
+<div data-bbox="31 524 370 543" data-label="Text">
+<p>where the permittivity tensor is</p>
+</div>
+<div data-bbox="233 560 912 595" data-label="Equation-Block">
+<math display="block">\epsilon_{\alpha\beta}(\omega, \mathbf{k}) = \delta_{n\beta} + \int_0^\infty \int K_{\alpha\beta}(\tau, \boldsymbol{\rho}) e^{i(\omega\tau - \mathbf{k} \cdot \boldsymbol{\rho})} d^3\rho d\tau. \quad (28.5)</math>
+</div>
+<div data-bbox="31 614 486 632" data-label="Text">
+<p>From this definition it follows at once that</p>
+</div>
+<div data-bbox="347 650 912 670" data-label="Equation-Block">
+<math display="block">\epsilon_{\alpha\beta}(-\omega, -\mathbf{k}) = \epsilon_{\alpha\beta}^*(\omega, \mathbf{k}). \quad (28.6)</math>
+</div>
+<div data-bbox="31 687 914 760" data-label="Text">
+<p>Thus the non-localness of the relation between <math>\mathbf{E}</math> and <math>\mathbf{D}</math> has the result that the permittivity of the plasma depends on the wave vector as well as on the frequency. This is referred to as <i>spatial dispersion</i>, in the same way as the frequency dependence is called <i>time dispersion</i> or <i>frequency dispersion</i>.</p>
+</div>
+<div data-bbox="31 759 915 885" data-label="Text">
+<p>Returning to equations (28.1) and (28.2), we may recall that in the formulation of Maxwell's equations for variable fields in ordinary media the introduction of the dielectric polarization <math>\mathbf{P}</math> is accompanied by that of the magnetization <math>\mathbf{M}</math>, the mean microscopic current being divided into two parts <math>\partial\mathbf{P}/\partial t</math> and <math>\mathbf{c}</math> curl <math>\mathbf{M}</math>; in a plane wave, these become <math>-i\omega\mathbf{P}</math> and <math>i\mathbf{c}\mathbf{k} \times \mathbf{M}</math>. In the presence of spatial dispersion, however, when all quantities depend on <math>\mathbf{k}</math> in any event, this division is inappropriate.</p>
+</div>
+<div data-bbox="31 885 916 922" data-label="Text">
+<p>If the current <math>\mathbf{j}</math> and the charge density <math>\rho</math> are fully included in the definition of the polarization <math>\mathbf{P}</math>, as in (28.1), the latter in general depends on both the electric field <math>\mathbf{E}</math></p>
+</div>

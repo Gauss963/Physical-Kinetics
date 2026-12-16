@@ -1,0 +1,57 @@
+<div data-bbox="49 37 90 55" data-label="Page-Header">§35</div>
+<div data-bbox="398 35 566 52" data-label="Page-Header">Plasma Echoes</div>
+<div data-bbox="875 35 919 52" data-label="Page-Header">143</div>
+<div data-bbox="49 65 917 103" data-label="Text">
+<p>since the second modulation creates in the distribution function for <math>t = \tau</math> a second-order term of the form</p>
+</div>
+<div data-bbox="268 109 920 129" data-label="Equation-Block">
+<math display="block">\delta f^{(2)} = A_1 A_2 \cos(k_1 x - k_1 v \tau) \cos k_2 x \cdot f_0(p), \quad (35.5)</math>
+</div>
+<div data-bbox="49 143 587 161" data-label="Text">
+<p>whose further development at <math>t &gt; \tau</math> changes it into</p>
+</div>
+<div data-bbox="210 170 753 235" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta f^{(2)} &amp;= A_1 A_2 f_0(p) \cos[k_1 x - k_1 v t] \cos[k_2 x - k_2 v(t - \tau)] \\ &amp;= \frac{1}{2} A_1 A_2 f_0(p) \{ \cos[(k_2 - k_1)x - (k_2 - k_1)v t + k_2 v \tau] \\ &amp;\quad + \cos[(k_2 + k_1)x - (k_2 + k_1)v t + k_2 v \tau] \}. \end{aligned}</math>
+</div>
+<div data-bbox="49 244 919 317" data-label="Text">
+<p>We now see that at <math>t = \tau'</math> the oscillatory dependence of the first term on <math>v</math> disappears, so that this term makes a finite contribution to the perturbation of the gas density with wave number <math>k_2 - k_1</math>. The resulting <i>echo</i> is then damped in a time <math>\sim 1/v_T(k_2 - k_1)</math>, and the final stage of this damping follows a law similar to (35.3).</p>
+</div>
+<div data-bbox="49 316 919 371" data-label="Text">
+<p>Let us now consider this effect in an electron plasma (R. W. Gould, T. M. O'Neil and J. H. Malmberg 1967). The mechanism is as before, but the particular law of damping is altered by the influence of the self-consistent field.</p>
+</div>
+<div data-bbox="49 371 919 409" data-label="Text">
+<p>We shall suppose that the perturbations are created by pulses from an external potential <math>\varphi^{ex}</math>, due to "extrinsic" charges, applied to the plasma at times <math>t = 0</math> and <math>\tau</math>:</p>
+</div>
+<div data-bbox="275 421 919 441" data-label="Equation-Block">
+<math display="block">\varphi^{ex} = \varphi_1 \delta(t) \cos k_1 x + \varphi_2 \delta(t - \tau) \cos k_2 x; \quad (35.6)</math>
+</div>
+<div data-bbox="49 456 919 493" data-label="Text">
+<p>here it is assumed that <math>k_2 &gt; k_1</math> and <math>\tau \gg 1/k_1 v_T</math>, <math>1/\gamma(k_1)</math>, with <math>\gamma(k)</math> the Landau damping rate.</p>
+</div>
+<div data-bbox="49 493 919 530" data-label="Text">
+<p>The perturbation of the distribution function (<math>f = f_0 + \delta f</math>) satisfies the collisionless transport equation, which with the second-order term is</p>
+</div>
+<div data-bbox="294 540 920 575" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta f}{\partial t} + v \frac{\partial \delta f}{\partial x} + e \frac{\partial \varphi}{\partial x} \frac{df_0}{dp} = -e \frac{\partial \varphi}{\partial x} \frac{\partial \delta f}{\partial p}. \quad (35.7)</math>
+</div>
+<div data-bbox="49 591 919 628" data-label="Text">
+<p>The potential <math>\varphi</math> of the field created in the plasma, including the "extrinsic" part <math>\varphi^{ex}</math>, satisfies the equation</p>
+</div>
+<div data-bbox="349 632 920 665" data-label="Equation-Block">
+<math display="block">\Delta(\varphi - \varphi^{ex}) = 4\pi e \int \delta f dp. \quad (35.8)</math>
+</div>
+<div data-bbox="71 678 767 697" data-label="Text">
+<p>We shall seek the solution of these equations as Fourier integrals:</p>
+</div>
+<div data-bbox="347 708 634 789" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta f &amp;= \int f_{\omega k} e^{i(kx - \omega t)} \frac{d\omega' dk'}{(2\pi)^2}, \\ \varphi &amp;= \int \varphi_{\omega k} e^{i(kx - \omega t)} \frac{d\omega'' dk''}{(2\pi)^2}. \end{aligned}</math>
+</div>
+<div data-bbox="49 802 920 840" data-label="Text">
+<p>Substituting these expressions, multiplying the equations by <math>e^{-i(kx - \omega t)}</math>, and integrating over <math>dx dt</math>, we obtain</p>
+</div>
+<div data-bbox="162 845 920 881" data-label="Equation-Block">
+<math display="block">(kv - \omega)f_{\omega k} + ek\varphi_{\omega k} df_0/dp = -e \int (k - k') \varphi_{\omega - \omega', k - k'} \frac{df_{\omega k}}{dp} \frac{d\omega' dk'}{(2\pi)^2}, \quad (35.9)</math>
+</div>
+<div data-bbox="322 895 920 928" data-label="Equation-Block">
+<math display="block">-k^2 \varphi_{\omega k} = 4\pi e \int f_{\omega k} dp - k^2 \varphi_{\omega k}^{ex}, \quad (35.10)</math>
+</div>

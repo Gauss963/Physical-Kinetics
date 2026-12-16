@@ -1,0 +1,50 @@
+<div data-bbox="74 30 116 47" data-label="Page-Header">110</div>
+<div data-bbox="357 28 643 47" data-label="Page-Header">The Diffusion Approximat</div>
+<div data-bbox="72 61 962 81" data-label="Text">
+<p>point <math>\mathbf{r}_b</math>. The potential <math>\varphi_b = \varphi_b(\mathbf{r}_a, \mathbf{r}_b)</math> of the latter field satisfies Poisson's equation:</p>
+</div>
+<div data-bbox="209 99 962 133" data-label="Equation-Block">
+<math display="block">\Delta_a \varphi_b(\mathbf{r}_a, \mathbf{r}_b) = -(4\pi/\epsilon) \left[ \sum_c ez_c N_c w_{cb}(\mathbf{r}_a, \mathbf{r}_b) + ez_b \delta(\mathbf{r}_a - \mathbf{r}_b) \right]. \quad (26.6)</math>
+</div>
+<div data-bbox="74 152 964 226" data-label="Text">
+<p>The first term in the square brackets is the mean charge density of ions of all types in the cloud, the second term is the charge density localized (by the condition imposed) at the point <math>\mathbf{r}_b</math>. The factor <math>1/\epsilon</math> gives the reduction of the field in the dielectric solvent.</p>
+</div>
+<div data-bbox="74 226 964 282" data-label="Text">
+<p>Assuming the solution to be sufficiently dilute, we neglect triple correlations between the positions of the ions. In that approximation, the pair correlation functions <math>w_{ab}</math> are almost unity, and the quantities</p>
+</div>
+<div data-bbox="443 302 964 320" data-label="Equation-Block">
+<math display="block">\omega_{ab} = w_{ab} - 1 \quad (26.7)</math>
+</div>
+<div data-bbox="74 341 964 378" data-label="Text">
+<p>are small. The potentials <math>\varphi_a</math> are of the same order of smallness. Neglecting second-order terms, we can rewrite (26.5) as</p>
+</div>
+<div data-bbox="280 397 964 418" data-label="Equation-Block">
+<math display="block">\mathbf{j}_a = b_a^{(0)} [-T \nabla_a \omega_{ab} + ez_a (1 + \omega_{ab}) \mathbf{E} - ez_a \nabla_a \varphi_b]. \quad (26.8)</math>
+</div>
+<div data-bbox="74 438 964 476" data-label="Text">
+<p>In equation (26.6), we can simply replace <math>w_{ab}</math> by <math>\omega_{ab}</math>, since the solution is electrically neutral on average (<math>\sum ez_c N_c = 0</math>):</p>
+</div>
+<div data-bbox="204 500 964 532" data-label="Equation-Block">
+<math display="block">\Delta_a \varphi_b(\mathbf{r}_a, \mathbf{r}_b) = -(4\pi/\epsilon) \left[ \sum_c ez_c N_c \omega_{cb}(\mathbf{r}_a, \mathbf{r}_b) + ez_b \delta(\mathbf{r}_a - \mathbf{r}_b) \right]. \quad (26.9)</math>
+</div>
+<div data-bbox="77 556 969 630" data-label="Text">
+<p>In a uniform constant field <math>\mathbf{E}</math>, the functions <math>w_{ab}</math> are independent of time, and they involve the coordinates of the two points only in the form <math>\mathbf{r} = \mathbf{r}_a - \mathbf{r}_b</math>, with <math>\nabla_a w_{ab} = -\nabla_b w_{ab}</math>. Substitution of <math>\mathbf{j}_a</math> from (26.8) and <math>\mathbf{j}_b</math> from the analogous expression in (26.4) now gives</p>
+</div>
+<div data-bbox="78 647 964 701" data-label="Equation-Block">
+<math display="block">\begin{aligned} T(b_a^{(0)} + b_b^{(0)}) \Delta \omega_{ab}(\mathbf{r}) + ez_a b_a^{(0)} \Delta \varphi_b(\mathbf{r}) + ez_b b_b^{(0)} \Delta \varphi_a(-\mathbf{r}) \\ = (z_a b_a^{(0)} - z_b b_b^{(0)}) e \mathbf{E} \cdot \nabla \omega_{ab}(\mathbf{r}), \end{aligned} \quad (26.10)</math>
+</div>
+<div data-bbox="77 719 596 737" data-label="Text">
+<p>where all derivatives are taken with respect to <math>\mathbf{r}</math>.</p>
+</div>
+<div data-bbox="77 737 968 811" data-label="Text">
+<p>Assuming the external field weak, we can solve the problem by successive approximation with respect to <math>\mathbf{E}</math>. In the zero-order approximation, when <math>\mathbf{E} = 0</math>, the potentials <math>\varphi_a^{(0)}(\mathbf{r})</math> are even functions of <math>\mathbf{r}</math>. Since all the functions <math>\omega_{ab}</math> and <math>\varphi_a</math> must tend to zero as <math>\mathbf{r} \rightarrow \infty</math>, we then find from (26.10)</p>
+</div>
+<div data-bbox="286 826 966 848" data-label="Equation-Block">
+<math display="block">T(b_a^{(0)} + b_b^{(0)}) \omega_{ab}^{(0)} + e(b_a^{(0)} z_a \varphi_b^{(0)} + b_b^{(0)} z_b \varphi_a^{(0)}) = 0. \quad (26.11)</math>
+</div>
+<div data-bbox="77 865 430 883" data-label="Text">
+<p>We seek the solution in the form</p>
+</div>
+<div data-bbox="295 898 966 920" data-label="Equation-Block">
+<math display="block">\omega_{ab}^{(0)}(\mathbf{r}) = z_a z_b \omega^{(0)}(\mathbf{r}), \quad e \varphi_a^{(0)}(\mathbf{r}) = -T z_a \omega^{(0)}(\mathbf{r}). \quad (26.12)</math>
+</div>

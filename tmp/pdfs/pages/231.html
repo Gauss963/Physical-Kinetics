@@ -1,0 +1,51 @@
+<div data-bbox="65 27 109 44" data-label="Page-Header">
+<p>222</p>
+</div>
+<div data-bbox="362 27 661 45" data-label="Page-Header">
+<p>Plasmas in Magnetic Fields</p>
+</div>
+<div data-bbox="91 59 463 77" data-label="Text">
+<p>With this notation, (53.6) becomes</p>
+</div>
+<div data-bbox="331 94 957 113" data-label="Equation-Block">
+<math display="block">\partial\delta f / \partial \varphi + i(\alpha + \beta \cos \varphi)\delta f = Q(\varphi); \quad (53.11)</math>
+</div>
+<div data-bbox="65 130 692 148" data-label="Text">
+<p>the arguments <math>v_z</math> and <math>v_\perp</math> of <math>Q</math> are omitted. The solution is</p>
+</div>
+<div data-bbox="298 166 727 200" data-label="Equation-Block">
+<math display="block">\delta f = e^{-i(\alpha\varphi + \beta \sin \varphi)} \int_C^\varphi e^{i(\alpha\varphi' + \beta \sin \varphi')} Q(\varphi') d\varphi',</math>
+</div>
+<div data-bbox="65 219 670 238" data-label="Text">
+<p>or, with the change of variable of integration <math>\varphi' = \varphi - \tau</math>,</p>
+</div>
+<div data-bbox="293 253 730 289" data-label="Equation-Block">
+<math display="block">\delta f = e^{-i\beta \sin \varphi} \int_0^{C-\varphi} e^{i\beta \sin(\varphi-\tau)-i\alpha\tau} Q(\varphi-\tau) d\tau.</math>
+</div>
+<div data-bbox="65 308 959 434" data-label="Text">
+<p>The constant <math>C</math> is determined by the condition that the function <math>\delta f</math> be periodic in <math>\varphi</math> with the period <math>2\pi</math>. Since the integrand and the coefficient of the integral are periodic in <math>\varphi</math>, this condition is satisfied if the limits of integration are independent of <math>\varphi</math>, for which we must take <math>C = \infty</math> or <math>C = -\infty</math>. The choice between these two possibilities is decided by the Landau contour rule (29.6): the integration is to be taken with <math>\omega \rightarrow \omega + i0</math>, i.e. <math>\alpha \rightarrow \alpha - i0</math>. Such an integral is convergent only with <math>C = \infty</math>. The final result is</p>
+</div>
+<div data-bbox="230 444 959 526" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta f &amp;= e^{-i\beta \sin \varphi} \int_0^\infty e^{i\beta \sin(\varphi-\tau)-i\alpha\tau} Q(\varphi-\tau) d\tau \\ &amp;= \int_0^\infty \exp\{-i\alpha\tau - 2i\beta \cos(\varphi - \frac{1}{2}\tau) \sin \frac{1}{2}\tau\} Q(\varphi-\tau) d\tau. \end{aligned} \quad (53.12)</math>
+</div>
+<div data-bbox="71 544 962 599" data-label="Text">
+<p>In the limit <math>B_0 \rightarrow 0</math>, this should become (29.2). To take the limit, we note that for <math>\alpha \gg 1</math> the important range in the integral is <math>\tau \ll 1</math>. Then <math>\sin(\varphi - \tau) \approx \sin \varphi - \tau \cos \varphi</math>, and the integral becomes</p>
+</div>
+<div data-bbox="327 616 704 697" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta f &amp;= Q(\varphi) \int_0^\infty e^{-i(\alpha+\beta)\tau} d\tau \\ &amp;= Q(\varphi) \int_0^\infty \exp\left\{-i\tau \frac{\mathbf{k} \cdot \mathbf{v} - \omega}{\omega_{Be}}\right\} d\tau. \end{aligned}</math>
+</div>
+<div data-bbox="73 716 572 735" data-label="Text">
+<p>Taking the integral with <math>\omega \rightarrow \omega + i0</math>, we obtain</p>
+</div>
+<div data-bbox="401 752 963 770" data-label="Equation-Block">
+<math display="block">\delta f = Q\omega_{Be}/i(\mathbf{k} \cdot \mathbf{v} - \omega), \quad (53.13)</math>
+</div>
+<div data-bbox="73 789 286 807" data-label="Text">
+<p>the required result.</p>
+</div>
+<div data-bbox="73 807 964 861" data-label="Text">
+<p>If the field frequency is equal to the Larmor frequency <math>\omega_{Be}</math> or a multiple of it, we have <i>simple</i> or <i>multiple cyclotron resonance</i> (of the electrons). To study the dielectric properties of the plasma near such resonances, a different method of</p>
+</div>
+<div data-bbox="77 875 967 905" data-label="Footnote">
+<p>†This conclusion depends on the sign of <math>\omega</math> in the exponent. For ions, the charge <math>-e</math> is replaced by <math>ze</math>, so that <math>\omega_{Be} \rightarrow -\omega_{Be}</math>. Then <math>\alpha \rightarrow \alpha + i0</math> when <math>\omega \rightarrow \omega + i0</math>, and <math>C</math> would have to be taken as <math>-\infty</math>.</p>
+</div>

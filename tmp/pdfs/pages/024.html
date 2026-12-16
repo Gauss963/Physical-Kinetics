@@ -1,0 +1,39 @@
+<div data-bbox="25 6 58 25" data-label="Page-Header">§ 5</div>
+<div data-bbox="261 3 693 22" data-label="Page-Header">The Change to Macroscopic Equations</div>
+<div data-bbox="903 4 933 20" data-label="Page-Header">15</div>
+<div data-bbox="27 33 933 271" data-label="Text">
+<p>To reduce (5.6) and (5.7) to the usual equations of fluid mechanics, however, we have still to express <math>\Pi_{\alpha\beta}</math> and <math>\mathbf{q}</math> in terms of macroscopic quantities. It has already been mentioned that the macroscopic description of the gas presupposes sufficiently small gradients of its macroscopic properties. We can then suppose, as a first approximation, that in each separate region of the gas thermal equilibrium is reached, whereas the gas as a whole is not in equilibrium. Thus the distribution function <math>f</math> in each volume element is assumed to be a local equilibrium function, equal to the equilibrium function <math>f_0</math> for the density, temperature and macroscopic velocity that prevail in that volume element. This approximation implies the neglect of all dissipative processes (viscosity and thermal conduction) in the gas. Equations (5.6) and (5.7) then naturally reduce to those for an ideal fluid; this may be proved as follows.</p>
+</div>
+<div data-bbox="31 268 931 367" data-label="Text">
+<p>The equilibrium distribution in a region of the gas moving as a whole with velocity <math>\mathbf{V}</math> differs from that in a gas at rest only by a Galilean transformation; on changing to a frame of reference <math>K'</math> that moves with the gas, we obtain the ordinary Boltzmann distribution. The velocities <math>\mathbf{v}'</math> of the molecules in this frame are related to those in the original frame <math>K</math> by <math>\mathbf{v} = \mathbf{v}' + \mathbf{V}</math>. We write</p>
+</div>
+<div data-bbox="311 387 638 466" data-label="Equation-Block">
+<math display="block">\begin{aligned}\Pi_{\alpha\beta} &amp;= mN\langle v_\alpha v_\beta \rangle \\ &amp;= mN\langle (V_\alpha + v'_\alpha)(V_\beta + v'_\beta) \rangle \\ &amp;= mN(V_\alpha V_\beta + \langle v'_\alpha v'_\beta \rangle);\end{aligned}</math>
+</div>
+<div data-bbox="31 488 931 547" data-label="Text">
+<p>the terms <math>V_\alpha v'_\beta</math> and <math>V_\beta v'_\alpha</math> give zero on averaging over the directions of <math>\mathbf{v}'</math>, since all directions of the velocity of a molecule in the frame <math>K'</math> are equally probable. For the same reason,</p>
+</div>
+<div data-bbox="379 566 931 589" data-label="Equation-Block">
+<math display="block">\langle v'_\alpha v'_\beta \rangle = \frac{1}{3} \langle v'^2 \rangle \delta_{\alpha\beta}; \quad (5.10)</math>
+</div>
+<div data-bbox="31 605 930 652" data-label="Text">
+<p>the mean square of the thermal velocity is <math>\langle v'^2 \rangle = 3T/m</math>, where <math>T</math> is the temperature of the gas. Finally, since <math>NT</math> is equal to the gas pressure <math>P</math>, we find</p>
+</div>
+<div data-bbox="364 676 931 697" data-label="Equation-Block">
+<math display="block">\Pi_{\alpha\beta} = \rho V_\alpha V_\beta + \delta_{\alpha\beta} P, \quad (5.11)</math>
+</div>
+<div data-bbox="31 708 931 760" data-label="Text">
+<p>the familiar expression for the momentum flux tensor in an ideal fluid; with this tensor, equation (5.6) is equivalent to Euler's equation in fluid mechanics (FM, § 7).</p>
+</div>
+<div data-bbox="31 747 931 798" data-label="Text">
+<p>In order to transform the integral (5.9), we note that the energy <math>\epsilon</math> of a molecule in the frame <math>K</math> is related to its energy <math>\epsilon'</math> in the frame <math>K'</math> by</p>
+</div>
+<div data-bbox="348 814 602 836" data-label="Equation-Block">
+<math display="block">\epsilon = \epsilon' + m \mathbf{V} \cdot \mathbf{v}' + \frac{1}{2} m V^2.</math>
+</div>
+<div data-bbox="31 843 588 879" data-label="Text">
+<p>Substituting this and <math>\mathbf{v} = \mathbf{v}' + \mathbf{V}</math> in <math>\mathbf{q} = \overline{N\epsilon} \mathbf{v}</math>, we have</p>
+</div>
+<div data-bbox="328 895 614 945" data-label="Equation-Block">
+<math display="block">\begin{aligned}\mathbf{q} &amp;= N \mathbf{V} [\frac{1}{2} m V^2 + \frac{1}{3} m \overline{\mathbf{v}'^2} + \overline{\epsilon'}] \\ &amp;= \mathbf{V} (\frac{1}{2} \rho V^2 + P + N \overline{\epsilon'}),\end{aligned}</math>
+</div>

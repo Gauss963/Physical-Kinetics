@@ -1,0 +1,44 @@
+<div data-bbox="81 19 122 36" data-label="Page-Header">104</div>
+<div data-bbox="375 19 697 38" data-label="Page-Header">The Diffusion Approximation</div>
+<div data-bbox="81 51 987 124" data-label="Text">
+<p>where <math>\Delta\epsilon</math> is the change in the excitation energy of the atom in a collision with an unexcited atom; the calculation of <math>B(\epsilon)</math> from this formula involves solving the mechanical problem of the collision and then averaging with respect to the velocity of the unexcited atom (see Problem 2).</p>
+</div>
+<div data-bbox="81 124 987 178" data-label="Text">
+<p>To find the function <math>f_0(\epsilon)</math>, we note that the equilibrium distribution with respect to momenta and coordinates for an electron in the Coulomb field of a charge <math>ze</math> (the ion charge) is given by Boltzmann's formula:</p>
+</div>
+<div data-bbox="294 195 987 216" data-label="Equation-Block">
+<math display="block">f_0(\mathbf{p}, \mathbf{r}) = (2\pi mT)^{-3/2} e^{-\epsilon/T}, \quad \epsilon = p^2/2m - ze^2/r \quad (24.7)</math>
+</div>
+<div data-bbox="81 232 984 288" data-label="Text">
+<p>(see below concerning its normalization); the motion of the electron with <math>|\epsilon| \sim T \ll I</math> is quasi-classical, and this allows us to use the classical expression for the energy <math>\epsilon</math>. The distribution function with respect to <math>\epsilon</math> is therefore</p>
+</div>
+<div data-bbox="357 306 987 326" data-label="Equation-Block">
+<math display="block">f_0(\epsilon) d\epsilon = (2\pi mT)^{-3/2} e^{\epsilon/T} \tau(\epsilon) d\epsilon, \quad (24.8)</math>
+</div>
+<div data-bbox="81 344 869 363" data-label="Text">
+<p>where <math>\tau(\epsilon)</math> is the volume in phase space corresponding to the range <math>d\epsilon</math>:</p>
+</div>
+<div data-bbox="353 380 987 415" data-label="Equation-Block">
+<math display="block">\tau(\epsilon) = \int \delta\left(|\epsilon| + \frac{p^2}{2m} - \frac{ze^2}{r}\right) d^3x d^3p. \quad (24.9)</math>
+</div>
+<div data-bbox="83 435 953 455" data-label="Text">
+<p>Replacing <math>d^3x d^3p</math> by <math>4\pi r^2 dr \cdot 4\pi p^2 dp</math> and carrying out the integration, we find</p>
+</div>
+<div data-bbox="389 471 987 491" data-label="Equation-Block">
+<math display="block">\tau(\epsilon) = \sqrt{2\pi^3(ze^2)^3 m^{3/2}/|\epsilon|^{5/2}}. \quad (24.10)</math>
+</div>
+<div data-bbox="83 509 987 657" data-label="Text">
+<p>To formulate the conditions which determine the appropriate solution of equations (24.4) and (24.5), it is convenient to suppose that the electron density present in the gas is <math>N_e \gg N_{0e}</math>; then we can neglect the rate of ionization <math>\beta</math> in (24.1), so that the decrease of <math>N_e</math> is due only to recombination. Under these conditions, the constant value of the flux <math>s</math> in the stationary solution of (24.4) gives directly the value of the recombination coefficient (<math>s = \text{constant} = -\alpha</math>) if <math>f(\epsilon)</math> is suitably normalized: at the highest levels (<math>|\epsilon| \ll T</math>) the electrons are in equilibrium with free electrons, and this means that we must have</p>
+</div>
+<div data-bbox="394 675 984 694" data-label="Equation-Block">
+<math display="block">f(\epsilon)/f_0(\epsilon) \rightarrow 1 \quad \text{as} \quad |\epsilon| \rightarrow 0, \quad (24.11)</math>
+</div>
+<div data-bbox="83 712 984 749" data-label="Text">
+<p>and the normalization of <math>f_0(\epsilon)</math> must correspond to one free electron per unit volume, as has been ensured in (24.7).</p>
+</div>
+<div data-bbox="83 749 984 840" data-label="Text">
+<p>To find the second boundary condition (as <math>\epsilon \rightarrow -\infty</math>), we note that the distribution at deep levels of the excited atom is not perturbed by the presence of free electrons, and is independent of their number; it is proportional to the equilibrium number <math>N_{0e}</math>, not to the actual number <math>N_e</math>. When <math>N_e \gg N_{0e}</math>, this situation is expressed by the boundary condition</p>
+</div>
+<div data-bbox="394 857 984 877" data-label="Equation-Block">
+<math display="block">f(\epsilon)/f_0(\epsilon) \rightarrow 0 \quad \text{as} \quad |\epsilon| \rightarrow \infty. \quad (24.12)</math>
+</div>

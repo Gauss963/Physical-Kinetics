@@ -1,0 +1,48 @@
+<div data-bbox="39 28 80 45" data-label="Page-Header">§41</div>
+<div data-bbox="311 28 633 46" data-label="Page-Header">The Landau Collision Integral</div>
+<div data-bbox="868 28 910 45" data-label="Page-Header">169</div>
+<div data-bbox="39 59 910 95" data-label="Text">
+<p>principle of detailed balancing (2.8), the function <math>w</math> is symmetrical with regard to the interchange of the initial and final particles:</p>
+</div>
+<div data-bbox="248 106 910 128" data-label="Equation-Block">
+<math display="block">w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; \mathbf{q}) = w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; -\mathbf{q}). \quad (41.1)</math>
+</div>
+<div data-bbox="39 142 912 194" data-label="Text">
+<p>The function <math>w</math> contains a delta-function factor which expresses the conservation of energy in collisions (the conservation of momentum has already been taken into account).</p>
+</div>
+<div data-bbox="39 195 914 356" data-label="Text">
+<p>Let us consider a unit area at some point <math>\mathbf{p}</math> in momentum space (of particles of a given kind), perpendicular to the <math>p_\alpha</math>-axis. By definition, the flux component <math>s_\alpha</math> is the excess of particles (of that kind) crossing this area from left to right per unit time over those crossing it from right to left. The movement in momentum space is due to collisions. If a particle receives in a collision an <math>\alpha</math>-component of momentum equal to <math>q_\alpha</math> (<math>&gt; 0</math>), the result of such collisions will be for those particles to cross the area from left to right whose values of this component before the collision were from <math>p_\alpha - q_\alpha</math> to <math>p_\alpha</math>. Hence the total number of particles crossing the area from left to right is</p>
+</div>
+<div data-bbox="179 362 770 399" data-label="Equation-Block">
+<math display="block">\sum \int_{q_\alpha &gt; 0} d^3q \int d^3p' \int_{p_\alpha - q_\alpha}^{p_\alpha} w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; \mathbf{q}) f(\mathbf{p}) f'(\mathbf{p}') dp_\alpha.</math>
+</div>
+<div data-bbox="42 410 914 481" data-label="Text">
+<p>The summation is taken over all types of particle to which the primed quantities refer (including, of course, the given type to which the unprimed quantities refer). Similarly, the number of particles crossing that area from right to left may be written</p>
+</div>
+<div data-bbox="122 487 806 524" data-label="Equation-Block">
+<math display="block">\sum \int_{q_\alpha &gt; 0} d^3q \int d^3p' \int_{p_\alpha - q_\alpha}^{p_\alpha} w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; -\mathbf{q}) f(\mathbf{p} + \mathbf{q}) f'(\mathbf{p}' - \mathbf{q}) dp_\alpha.</math>
+</div>
+<div data-bbox="44 535 914 571" data-label="Text">
+<p>Because of (41.1), the functions <math>w</math> in the two integrals are the same. The difference of these integrals therefore has in the integrand the difference</p>
+</div>
+<div data-bbox="326 582 624 601" data-label="Equation-Block">
+<math display="block">f(\mathbf{p}) f'(\mathbf{p}') - f(\mathbf{p} + \mathbf{q}) f'(\mathbf{p}' - \mathbf{q}').</math>
+</div>
+<div data-bbox="46 616 917 687" data-label="Text">
+<p>We now use the fact that the momentum transfer <math>\mathbf{q}</math> is small (more precisely, that the values of <math>\mathbf{q}</math> important in the integrals are small in comparison with <math>\mathbf{p}</math> and <math>\mathbf{p}'</math>). Expanding the above difference in powers of <math>\mathbf{q}</math>, we find as far as the first-order terms</p>
+</div>
+<div data-bbox="318 694 642 730" data-label="Equation-Block">
+<math display="block">\left[ -\frac{\partial f(\mathbf{p})}{\partial p_\beta} f'(\mathbf{p}') + f(\mathbf{p}) \frac{\partial f'(\mathbf{p}')}{\partial p_\beta'} \right] q_\beta.</math>
+</div>
+<div data-bbox="49 743 648 763" data-label="Text">
+<p>We can then, to the same accuracy, put in the integrands</p>
+</div>
+<div data-bbox="310 774 646 796" data-label="Equation-Block">
+<math display="block">w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; \mathbf{q}) \approx w(\mathbf{p}, \mathbf{p}'; \mathbf{q}).</math>
+</div>
+<div data-bbox="49 807 920 847" data-label="Text">
+<p>The integration over <math>dp_\alpha</math>, which covers the short range from <math>p_\alpha - q_\alpha</math> to <math>p_\alpha</math>, may be replaced by a simple multiplication by the length <math>q_\alpha</math> of this range. The result is</p>
+</div>
+<div data-bbox="150 862 920 898" data-label="Equation-Block">
+<math display="block">s_\alpha = \sum \int_{q_\alpha &gt; 0} d^3q \int w(\mathbf{p}, \mathbf{p}'; \mathbf{q}) \left[ f(\mathbf{p}) \frac{\partial f'(\mathbf{p}')}{\partial p_\beta} - f'(\mathbf{p}') \frac{\partial f(\mathbf{p})}{\partial p_\beta} \right] q_\alpha q_\beta d^3p'. \quad (41.2)</math>
+</div>

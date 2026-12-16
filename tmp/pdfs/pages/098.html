@@ -1,0 +1,39 @@
+<div data-bbox="402 115 548 132" data-label="Section-Header">
+<h2 style="text-align: center;">CHAPTER II</h2>
+</div>
+<div data-bbox="201 156 773 177" data-label="Section-Header">
+<h1 style="text-align: center;">THE DIFFUSION APPROXIMATION</h1>
+</div>
+<div data-bbox="46 223 386 240" data-label="Section-Header">
+<h3>§21. The Fokker-Planck equation</h3>
+</div>
+<div data-bbox="46 259 894 367" data-label="Text">
+<p>A CONSIDERABLE class of transport phenomena is constituted by processes in which the mean changes of quantities (on which the distribution function depends) in each event are small in comparison with their characteristic values. The relaxation times for such processes are long in comparison with the times of the individual events which constitute their microscopic mechanism; in this sense, they may be called slow processes.</p>
+</div>
+<div data-bbox="46 367 894 476" data-label="Text">
+<p>A typical instance is the problem of momentum relaxation of a small admixture of a heavy gas in a light one, the latter being regarded as itself in equilibrium. Because of the low concentration of heavy particles, their collisions with one another may be neglected, and only those with the particles of the light gas considered. When a heavy particle collides with light ones, however, its momentum undergoes only a relatively small change.</p>
+</div>
+<div data-bbox="46 476 894 530" data-label="Text">
+<p>We shall refer to this specific example, and derive the transport equation satisfied in such cases by the momentum distribution function <math>f(t, \mathbf{p})</math> of the impurity particles.</p>
+</div>
+<div data-bbox="50 530 895 586" data-label="Text">
+<p>Let <math>w(\mathbf{p}, \mathbf{q})d^3q</math> denote the probability per unit time of a change <math>\mathbf{p} \rightarrow \mathbf{p} - \mathbf{q}</math> in the momentum of a heavy particle in an individual collision with a light particle. Then the transport equation for the function <math>f(t, \mathbf{p})</math> is</p>
+</div>
+<div data-bbox="193 596 895 628" data-label="Equation-Block">
+<math display="block">\partial f(t, \mathbf{p})/\partial t = \int \{w(\mathbf{p} + \mathbf{q}, \mathbf{q})f(t, \mathbf{p} + \mathbf{q}) - w(\mathbf{p}, \mathbf{q})f(t, \mathbf{p})\}d^3q, \quad (21.1)</math>
+</div>
+<div data-bbox="50 630 898 740" data-label="Text">
+<p>where the right-hand side is the difference between the numbers of particles per unit time that enter and leave a given momentum space element <math>d^3p</math>. According to the hypotheses used, the function <math>w(\mathbf{p}, \mathbf{q})</math> decreases rapidly with increasing <math>\mathbf{q}</math>, and so the most important values of <math>\mathbf{q}</math> in the integral are those which are small compared with the mean momentum of the particles. This allows the following expansion to be used in the integrand:</p>
+</div>
+<div data-bbox="189 748 754 821" data-label="Equation-Block">
+<math display="block">w(\mathbf{p} + \mathbf{q}, \mathbf{q})f(t, \mathbf{p} + \mathbf{q}) \approx w(\mathbf{p}, \mathbf{q})f(t, \mathbf{p}) + \mathbf{q} \cdot \frac{\partial}{\partial \mathbf{p}} w(\mathbf{p}, \mathbf{q})f(t, \mathbf{p}) + \frac{1}{2} q_\alpha q_\beta \frac{\partial^2}{\partial p_\alpha \partial p_\beta} w(\mathbf{p}, \mathbf{q})f(t, \mathbf{p}).</math>
+</div>
+<div data-bbox="85 824 466 847" data-label="Text">
+<p>The transport equation then becomes</p>
+</div>
+<div data-bbox="329 857 897 894" data-label="Equation-Block">
+<math display="block">\frac{\partial f}{\partial t} = \frac{\partial}{\partial p_\alpha} \left\{ \tilde{A}_\alpha f + \frac{\partial}{\partial p_\beta} (B_{\alpha\beta} f) \right\}, \quad (21.2)</math>
+</div>
+<div data-bbox="456 902 485 919" data-label="Page-Footer">
+<p style="text-align: center;">89</p>
+</div>

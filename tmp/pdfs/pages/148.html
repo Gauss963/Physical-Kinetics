@@ -1,0 +1,57 @@
+<div data-bbox="29 34 72 52" data-label="Page-Header">§34</div>
+<div data-bbox="274 31 678 50" data-label="Page-Header">Relaxation of the Initial Perturbation</div>
+<div data-bbox="886 32 928 49" data-label="Page-Header">139</div>
+<div data-bbox="29 63 453 82" data-label="Text">
+<p>The inverse transformation is given by</p>
+</div>
+<div data-bbox="319 98 926 134" data-label="Equation-Block">
+<math display="block">f_k(t, \mathbf{p}) = \int_{-\infty+i\sigma}^{\infty+i\sigma} e^{-i\omega t} f_{\omega k}^{(+)}(\mathbf{p}) \frac{d\omega}{2\pi}, \quad (34.9)</math>
+</div>
+<div data-bbox="29 153 926 192" data-label="Text">
+<p>where the integral is taken along a straight line in the complex <math>\omega</math>-plane, parallel to and above the real axis (<math>\sigma &gt; 0</math>), and also passing above all singularities of <math>f_{\omega k}</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="29 189 926 228" data-label="Text">
+<p>We multiply both sides of (34.6) by <math>e^{-i\omega t}</math> and integrate with respect to <math>t</math>. Noting that</p>
+</div>
+<div data-bbox="272 244 691 304" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^\infty \frac{\partial f_k}{\partial t} e^{i\omega t} dt &amp;= [f_k e^{i\omega t}]_0^\infty - i\omega \int_0^\infty f_k e^{i\omega t} dt \\ &amp;= -g_k - i\omega f_{\omega k}^{(+)}, \end{aligned}</math>
+</div>
+<div data-bbox="29 321 926 359" data-label="Text">
+<p>where <math>g_k(p) \equiv f_k(0, p)</math>, and dividing both sides of the equation by <math>i(\mathbf{k} \cdot \mathbf{v} - \omega)</math>, we find</p>
+</div>
+<div data-bbox="287 377 926 413" data-label="Equation-Block">
+<math display="block">f_{\omega k}^{(+)} = \frac{1}{i(\mathbf{k} \cdot \mathbf{v} - \omega)} \left( g_k - ie\varphi_{\omega k}^{(+)} \mathbf{k} \cdot \frac{\partial f_0}{\partial \mathbf{p}} \right). \quad (34.10)</math>
+</div>
+<div data-bbox="29 432 272 451" data-label="Text">
+<p>Similarly, from (34.7),</p>
+</div>
+<div data-bbox="333 470 926 503" data-label="Equation-Block">
+<math display="block">k^2 \varphi_{\omega k}^{(+)} = -4\pi e \int f_{\omega k}^{(+)}(p) d^3p. \quad (34.11)</math>
+</div>
+<div data-bbox="29 522 926 561" data-label="Text">
+<p>Substitution of <math>f_{\omega k}^{(+)}</math> from (34.10) in (34.11) gives an equation for <math>\varphi_{\omega k}^{(+)}</math> alone, which yields the result</p>
+</div>
+<div data-bbox="309 579 926 615" data-label="Equation-Block">
+<math display="block">\varphi_{\omega k}^{(+)} = -\frac{4\pi e}{k^2 \epsilon_l(\omega, k)} \int \frac{g_k(\mathbf{p}) d^3p}{i(\mathbf{k} \cdot \mathbf{v} - \omega)}, \quad (34.12)</math>
+</div>
+<div data-bbox="29 634 926 672" data-label="Text">
+<p>with the longitudinal permittivity <math>\epsilon_l</math> from (29.9). Again using the momentum component <math>p_x = mv_x</math> along <math>\mathbf{k}</math>, as in § 29, we can rewrite this formula as</p>
+</div>
+<div data-bbox="306 690 926 727" data-label="Equation-Block">
+<math display="block">\varphi_{\omega k}^{(+)} = -\frac{4\pi e}{k^2 \epsilon_l(\omega, k)} \int_{-x}^{\infty} \frac{g_k(p_x) dp_x}{i(kv_x - \omega)}, \quad (34.13)</math>
+</div>
+<div data-bbox="29 733 100 750" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="354 758 605 791" data-label="Equation-Block">
+<math display="block">g_k(p_x) = \int g_k(\mathbf{p}) dp_y dp_z.</math>
+</div>
+<div data-bbox="49 822 714 841" data-label="Footnote">
+<p><sup>†</sup>The transformation (34.8), (34.9) is just the familiar Laplace transformation</p>
+</div>
+<div data-bbox="288 851 669 882" data-label="Equation-Block">
+<math display="block">f_p = \int_0^p f(t) e^{-pt} dt, \quad f(t) = \frac{1}{2\pi i} \int_{-i\infty+o}^{i\infty+o} f_p e^{pt} dp,</math>
+</div>
+<div data-bbox="29 892 926 925" data-label="Footnote">
+<p>in which <math>p</math> has been replaced by <math>-i\omega</math> and the contour of integration correspondingly changed in the expression giving the function <math>f(t)</math> in terms of its transform <math>f_p</math>.</p>
+</div>

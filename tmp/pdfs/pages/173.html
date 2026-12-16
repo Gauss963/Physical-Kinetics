@@ -1,0 +1,56 @@
+<div data-bbox="55 15 97 31" data-label="Page-Header">164</div>
+<div data-bbox="387 15 620 32" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="57 46 957 102" data-label="Text">
+<p>The value of the density matrix at <math>\mathbf{r}_1 = \mathbf{r}_2 \equiv \mathbf{r}</math> determines the number density of particles in the system: <math>N = 2\mathcal{N}\rho(t, \mathbf{r}, \mathbf{r})</math>; see SP 2 (7.19). Hence the change in the electron density due to the field is</p>
+</div>
+<div data-bbox="276 117 740 137" data-label="Equation-Block">
+<math display="block">\delta N_e = 2\mathcal{N}_e \delta \rho(t, \mathbf{r}, \mathbf{r}) = 2\mathcal{N}_e e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)} g_{\omega \mathbf{k}}(\mathbf{R} = 0),</math>
+</div>
+<div data-bbox="57 149 584 168" data-label="Text">
+<p>or, expressing <math>g_{\omega \mathbf{k}}(\mathbf{R} = 0)</math> in Fourier components,</p>
+</div>
+<div data-bbox="301 179 953 212" data-label="Equation-Block">
+<math display="block">\delta N_e = 2\mathcal{N}_e e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)} \int g_{\omega \mathbf{k}}(\mathbf{p}) d^3p / (2\pi\hbar)^3. \quad (40.14)</math>
+</div>
+<div data-bbox="57 226 686 244" data-label="Text">
+<p>The corresponding change in the charge density is <math>-e\delta N_e</math>.</p>
+</div>
+<div data-bbox="57 244 954 300" data-label="Text">
+<p>The permittivity is now calculated as in §29; starting from the relation between the charge density and the dielectric polarization vector (<math>-e\delta N_e = -\operatorname{div} \mathbf{P} = -i\mathbf{k} \cdot \mathbf{P}</math>), we write</p>
+</div>
+<div data-bbox="382 303 631 347" data-label="Equation-Block">
+<math display="block">\begin{aligned} e\delta N_e &amp;= i(\epsilon_l - 1)\mathbf{E} \cdot \mathbf{k}/4\pi \\ &amp;= k^2(\epsilon_l - 1)\varphi_{\omega \mathbf{k}}/4\pi. \end{aligned}</math>
+</div>
+<div data-bbox="57 360 957 416" data-label="Text">
+<p>We thus arrive at the following formula for the electronic part of the longitudinal permittivity of a plasma having an electron distribution function <math>n(\mathbf{p})</math> (the suffix 0 being now omitted);</p>
+</div>
+<div data-bbox="230 429 956 467" data-label="Equation-Block">
+<math display="block">\epsilon_l(\omega, k) - 1 = -\frac{4\pi e^2}{\hbar k^2} \int \frac{n(\mathbf{p} + \frac{1}{2}\hbar\mathbf{k}) - n(\mathbf{p} - \frac{1}{2}\hbar\mathbf{k})}{\mathbf{k} \cdot \mathbf{v} - \omega - i0} \frac{2d^3p}{(2\pi\hbar)^3} \quad (40.15)</math>
+</div>
+<div data-bbox="57 486 954 523" data-label="Text">
+<p>(Yu. L. Klimontovich and V. P. Silin, 1952); the pole in the integral is, as usual, avoided in the manner specified by the Landau rule.</p>
+</div>
+<div data-bbox="57 523 956 561" data-label="Text">
+<p>In the quasi-classical case, when the conditions (40.2) and (40.3) are satisfied, the functions <math>n(\mathbf{p} \pm \frac{1}{2}\hbar\mathbf{k})</math> can be expanded in powers of <math>\mathbf{k}</math>. Then</p>
+</div>
+<div data-bbox="297 573 713 594" data-label="Equation-Block">
+<math display="block">n(\mathbf{p} + \frac{1}{2}\hbar\mathbf{k}) - n(\mathbf{p} - \frac{1}{2}\hbar\mathbf{k}) \approx \hbar\mathbf{k} \cdot \partial n(\mathbf{p})/\partial \mathbf{p},</math>
+</div>
+<div data-bbox="57 610 956 666" data-label="Text">
+<p>and (40.15) becomes the previous formula (29.9) when the relation (40.9) is taken into account. It must be emphasized, however, that the distribution <math>n(\mathbf{p})</math> in (40.15) may relate to a degenerate plasma.</p>
+</div>
+<div data-bbox="57 667 956 724" data-label="Text">
+<p>Let us apply this formula to a completely degenerate electron plasma at <math>T = 0</math>, with <math>n(\mathbf{p}) = 1</math> for <math>p &lt; p_F</math> and <math>n(\mathbf{p}) = 0</math> for <math>p &gt; p_F</math>. Changing the variable of integration in each term in (40.15) by <math>\mathbf{p} \pm \frac{1}{2}\hbar\mathbf{k} \rightarrow \mathbf{p}</math>, we obtain</p>
+</div>
+<div data-bbox="202 740 816 779" data-label="Equation-Block">
+<math display="block">\epsilon_l - 1 = \frac{4\pi e^2}{\hbar k^2} \int_{p &lt; p_F} \left\{ \frac{1}{\omega_+ - \mathbf{k} \cdot \mathbf{v} + i0} - \frac{1}{\omega_- - \mathbf{k} \cdot \mathbf{v} + i0} \right\} \frac{2d^3p}{(2\pi\hbar)^3},</math>
+</div>
+<div data-bbox="60 792 957 828" data-label="Text">
+<p>where <math>\omega_{\pm} = \omega \pm \hbar k^2/2m</math>. An elementary though fairly laborious integration leads to the result</p>
+</div>
+<div data-bbox="300 838 957 875" data-label="Equation-Block">
+<math display="block">\epsilon_l(\omega, k) - 1 = \frac{3\Omega_e^2}{2k^2 v_F^2} \{1 - g(\omega_+) + g(\omega_-)\}, \quad (40.16)</math>
+</div>
+<div data-bbox="329 884 686 920" data-label="Equation-Block">
+<math display="block">g(\omega) = \frac{m(\omega^2 - k^2 v_F^2)}{2\hbar k^3 v_F} \log \frac{\omega + kv_F}{\omega - kv_F},</math>
+</div>

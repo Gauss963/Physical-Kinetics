@@ -1,0 +1,60 @@
+<div data-bbox="38 35 80 53" data-label="Page-Header">
+<p>§30</p>
+</div>
+<div data-bbox="388 32 581 50" data-label="Page-Header">
+<p>Landau Damping</p>
+</div>
+<div data-bbox="895 34 938 50" data-label="Page-Header">
+<p>127</p>
+</div>
+<div data-bbox="38 63 936 83" data-label="Text">
+<p>Substitution of <math>E</math>, <math>\delta x</math> and <math>\delta w</math> from (30.7) and (30.8) gives, after a simple reduction,</p>
+</div>
+<div data-bbox="301 99 667 135" data-label="Equation-Block">
+<math display="block">q = \frac{e^2}{2m} |E|^2 \frac{d}{dw_0} \frac{w_0 \delta}{\delta^2 + k^2(w_0 - \omega/k)^2}</math>
+</div>
+<div data-bbox="40 153 846 172" data-label="Text">
+<p>It now remains to sum <math>q</math> over electrons with all initial momenta <math>p_x = mw_0</math>:</p>
+</div>
+<div data-bbox="256 190 710 267" data-label="Equation-Block">
+<math display="block">\begin{aligned} Q &amp;= \int_{-\infty}^{\infty} qf(p_x) dp_x \\ &amp;= -\frac{1}{2} e^2 |E|^2 \int_{-\infty}^{\infty} \frac{w_0 \delta}{\delta^2 + k^2(w_0 - \omega/k)^2} \frac{df}{dp_x} dp_x \end{aligned}</math>
+</div>
+<div data-bbox="40 286 938 322" data-label="Text">
+<p>(with integration by parts). The passage to the limit is made by means of the formula</p>
+</div>
+<div data-bbox="387 331 938 365" data-label="Equation-Block">
+<math display="block">\lim_{\delta \rightarrow 0} \frac{\delta}{\delta^2 + z^2} = \pi \delta(z) \quad (30.9)</math>
+</div>
+<div data-bbox="40 381 338 399" data-label="Text">
+<p>and leads directly to (30.6).</p>
+</div>
+<div data-bbox="40 399 940 547" data-label="Text">
+<p>In accordance with the reversibility of the collisionless dissipation, the thermodynamic conditions do not require <math>Q</math> to be positive as they do for true dissipation. The expression (30.6) is always positive when the distribution <math>f(p)</math> is isotropic (see Problem). For anisotropic distributions, however, <math>Q</math> may be negative: the electrons then transfer energy to the wave on average, not from it.<sup>†</sup> Such cases are closely associated with the possible instability of the plasma (see §61); the condition <math>Q &gt; 0</math> (and hence <math>\epsilon'' &gt; 0</math>) is thus the result of the stability of the plasma state only.</p>
+</div>
+<div data-bbox="40 547 940 655" data-label="Text">
+<p>From the standpoint of the above-mentioned physical picture of Landau damping, the presence of the derivative <math>df/dp_x</math> in (30.6) may be intuitively interpreted as follows. The energy exchange with the field involves particles with speeds <math>v_x</math> close to <math>\omega/k</math>; those with <math>v_x &lt; \omega/k</math> gain energy from the wave, while those with <math>v_x &gt; \omega/k</math> lose energy to it. The wave loses energy if the former are rather more numerous than the latter.</p>
+</div>
+<div data-bbox="437 673 568 688" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="60 698 776 715" data-label="Text">
+<p>Show that the collisionless dissipation <math>Q</math> is always positive in an isotropic plasma.</p>
+</div>
+<div data-bbox="40 712 940 742" data-label="Text">
+<p>SOLUTION. In an isotropic plasma, <math>f</math> is a function only of <math>p_x^2 = p_x^2 + p_x^2</math>, where <math>p_x</math> and <math>p_x</math> are the longitudinal and transverse (with respect to <math>\mathbf{k}</math>) components of <math>p</math>. We write</p>
+</div>
+<div data-bbox="347 753 658 817" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{df(p_x)}{dp_x} &amp;= \frac{d}{dp_x} \int_0^\infty f(p_x^2 + p_x^2) \pi d(p_x^2) \\ &amp;= 2\pi p_x \int_0^\infty f'(p_x^2 + p_x^2) d(p_x^2), \end{aligned}</math>
+</div>
+<div data-bbox="40 814 364 833" data-label="Text">
+<p>and, since <math>f(p^2) \rightarrow 0</math> as <math>p^2 \rightarrow \infty</math>, obtain</p>
+</div>
+<div data-bbox="384 843 602 860" data-label="Equation-Block">
+<math display="block">df(p_x)/dp_x = -2\pi p_x f(p_x^2),</math>
+</div>
+<div data-bbox="40 871 369 887" data-label="Text">
+<p>so that <math>df/dp_x &lt; 0</math> when <math>p_x = \omega/k &gt; 0</math>.</p>
+</div>
+<div data-bbox="40 894 943 925" data-label="Footnote">
+<p><sup>†</sup>The intuitive derivation of (30.6) given above does not depend on the isotropy of the distribution, nor does the expression (30.2) (see §32).</p>
+</div>

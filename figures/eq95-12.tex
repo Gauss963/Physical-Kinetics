@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\node at (-1.5,1.29) {$-\ii\Sigma^{-+}={}$};
+\foreach \x/\i in {0/a,6.22/b}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0)node[left,vertex]{$-$}--(0,2.58)node[left,vertex]{$-$}
+ (2.58,0)node[right,vertex]{$+$}--(2.58,2.58)node[right,vertex]{$+$};
+ \draw[exactgreen] (2.58,0)--(0,0) node[below,midway,black]{$P'_1$};
+ \node at (1.29,-1.15) {(\i)};
+ \end{scope}}
+\draw[exactgreen] (0,2.58)to[bend left=36]node[midway,above,black]{$P'$}(2.58,2.58);
+\draw[exactgreen] (2.58,2.58)to[bend left=36]node[midway,below,black]{$P_1$}(0,2.58);
+\node at (4.4,1.29) {$+$};
+\draw[exactgreen] (8.8,2.58)--(6.22,2.58)node[above,midway,black]{$P'$};
+\draw[exactgreen] (6.22,2.58)--(8.8,0)node[above right,midway,black]{$P_1$};
+\end{tikzpicture}

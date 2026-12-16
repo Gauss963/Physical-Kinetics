@@ -1,0 +1,59 @@
+<div data-bbox="87 16 126 33" data-label="Page-Header">180</div>
+<div data-bbox="406 16 637 34" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="87 48 515 67" data-label="Text">
+<p><math>\mathbf{j} = -\alpha\sigma\nabla T</math> with <math>\mathbf{E} + \nabla\mu/e = 0</math>. We write</p>
+</div>
+<div data-bbox="346 87 685 161" data-label="Equation-Block">
+<math display="block">\begin{aligned}\mathbf{j} &amp;= -e \int \mathbf{v} \delta f d^3p \\ &amp;= -\frac{e}{T^2} \int f_0 \frac{\mu - \epsilon}{\nu(v)} \mathbf{v}(\mathbf{v} \cdot \nabla T) d^3p,\end{aligned}</math>
+</div>
+<div data-bbox="87 181 545 199" data-label="Text">
+<p>and find after the averaging over directions</p>
+</div>
+<div data-bbox="291 216 964 253" data-label="Equation-Block">
+<math display="block">\alpha = \frac{N_e e}{3\sigma T^2} \left\langle \frac{v^2(\mu - \epsilon)}{\nu(v)} \right\rangle = \frac{1}{eT} \left\{ \mu - \frac{\langle v^2 \epsilon / \nu(v) \rangle}{\langle v^2 / \nu(v) \rangle} \right\}. \quad (44.17)</math>
+</div>
+<div data-bbox="87 270 508 290" data-label="Text">
+<p>Calculation with <math>\nu(v)</math> from (44.3) gives†</p>
+</div>
+<div data-bbox="443 309 964 343" data-label="Equation-Block">
+<math display="block">\alpha = \frac{1}{e} \left( \frac{\mu}{T} - 4 \right). \quad (44.18)</math>
+</div>
+<div data-bbox="87 362 966 400" data-label="Text">
+<p>To calculate the thermal conductivity we note that for <math>\mathbf{j} = 0</math> we must have <math>\mathbf{E} + \nabla\mu/e = \alpha\nabla T</math>. Substituting this value in (44.16), with <math>\alpha</math> from (44.18), gives</p>
+</div>
+<div data-bbox="386 418 656 453" data-label="Equation-Block">
+<math display="block">\delta f = \frac{f}{T\nu(v)} \left( 4 - \frac{\epsilon}{T} \right) \mathbf{v} \cdot \nabla T.</math>
+</div>
+<div data-bbox="87 473 641 492" data-label="Text">
+<p>With this function, the calculation of the energy flux</p>
+</div>
+<div data-bbox="444 511 596 545" data-label="Equation-Block">
+<math display="block">\mathbf{q} = \int \mathbf{v} \epsilon \delta f d^3p</math>
+</div>
+<div data-bbox="87 547 174 563" data-label="Text">
+<p>leads to</p>
+</div>
+<div data-bbox="402 564 964 600" data-label="Equation-Block">
+<math display="block">\kappa = \frac{N_e}{3T^2} \left\langle \frac{v^2 \epsilon (4T - \epsilon)}{\nu(v)} \right\rangle \quad (44.19)</math>
+</div>
+<div data-bbox="87 601 202 619" data-label="Text">
+<p>and finally</p>
+</div>
+<div data-bbox="417 618 964 654" data-label="Equation-Block">
+<math display="block">\kappa = \frac{16\sqrt{2}}{\pi^{3/2}} \frac{T^{5/2}}{ze^4 L m^{1/2}}. \quad (44.20)</math>
+</div>
+<div data-bbox="454 692 583 709" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="106 721 666 737" data-label="Text">
+<p>Find the collisional part of the damping of electron plasma waves.</p>
+</div>
+<div data-bbox="87 734 964 777" data-label="Text">
+<p><b>SOLUTION.</b> If the imaginary part of the permittivity is small, the contributions to it from Landau damping and from collisions are additive. Then <math>\epsilon</math> is given by (44.9), and equating it to zero gives <math>\omega = \Omega_e - i\gamma</math>, where the damping ratio is</p>
+</div>
+<div data-bbox="388 789 654 819" data-label="Equation-Block">
+<math display="block">\gamma = \frac{\nu_e}{3\sqrt{(2\pi)}} = \frac{2\sqrt{(2\pi)}}{3} \frac{ze^4 L N_e}{m^{1/2} T_e^{3/2}}.</math>
+</div>
+<div data-bbox="87 837 966 908" data-label="Footnote">
+<p><sup>†</sup>In classical statistical physics, the chemical potential contains a term of the form <math>\xi T</math> with an indefinite constant <math>\xi</math> (corresponding to the indefinite additive constant in the entropy). This in turn gives an indefinite constant <math>\xi/e</math> in <math>\alpha</math>. The indefiniteness does not, however, influence any observable effects, since such terms <math>(\xi/e)\nabla T</math> cancel on the two sides of (44.12). If <math>f_0</math> is written in the form (44.15), this fixes the choice of the constant <math>\xi</math>; <math>\mu = T \log[N_d/(2\pi m T)^{3/2}]</math>.</p>
+</div>

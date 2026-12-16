@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(-3.65,-2.19)node[below] {$x$};
+\draw[axisline] (0,0)--(4,0) node[below] {$y$};
+\draw[axisline] (0,0)--(0,5.07)node[left] {$z$};
+\draw[track,->] (0,0)--(0,4.81) node[right] {$\mathbf B_0$};
+\draw[track,->] (0,0)--(3.74,0) node[above] {$\mathbf B_0\times\mathbf k_\perp$};
+\draw[guide] (-1.6,-.96)--(-1.6,2.72);
+\draw[alt] (0,0)--(-1.6,-.96) node[pos=.65,below right,black] {$\mathbf k_\perp$};
+\draw[vec] (0,0)--(-1.6,2.72) node[above,black] {$\mathbf k$};
+\draw[angle arc] (0,1.06) arc(90:{90+atan(1/1.7)}:1.06);
+\node[AngleInk] at (105.23:1.38) {$\theta$};
+\end{tikzpicture}

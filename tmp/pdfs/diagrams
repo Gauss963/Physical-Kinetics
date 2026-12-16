@@ -1,0 +1,144 @@
+\begin{tikzpicture}[mechanics,baseline=(m.base)]
+\node[inner sep=0] (m) at (0,0) {$\mathrm T\,\hat\Psi_1\,\hat\Psi_2^\dagger(-\ii\,\hat\Psi_3^\dagger U_3\hat\Psi_3)$};
+\draw[contraction] ([xshift=-10pt]m.north west) ++(1.33,0) -- ++(0,.21) -| ([xshift=-.31cm]m.north east);
+\draw[contraction] ([xshift=.53cm]m.south west) -- ++(0,-.21) -| ([xshift=-1.23cm]m.south east);
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics,baseline=(m.base)]
+\node[inner sep=0] (m) at (0,0) {$\widetilde{\mathrm T}(\hat\Psi_3^\dagger U_3\hat\Psi_3)\,\mathrm T(\hat\Psi_1\,\hat\Psi_2^\dagger);$};
+\draw[contraction] ([xshift=1.38cm]m.north west) -- ++(0,.20) -| ([xshift=-.41cm]m.north east);
+\draw[contraction] ([xshift=.59cm]m.south west) -- ++(0,-.20) -| ([xshift=-.84cm]m.south east);
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \a/\s in {0/+ ,5/-}{
+ \draw[pair] (\a,0)--++(1.65,0)node[below,vertex]{$\s$}node[right=2pt,black]{$=\s\ii U(X)$};
+}
+\node at (3.80,0) {$,$};
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \x/\y/\a/\b in {0/0/-/-,0/-1/+/+,5/0/+/-,5/-1/-/+}{
+ \draw[green] (\x+2,\y)node[above left,vertex,yshift=1.5pt]{$2^{\b}$}--(\x,\y)node[above right,vertex,yshift=1.5pt]{$1^{\a}$};
+ \node[right] at (\x+2,\y) {$=\ii G_{12}^{(0)\a\b}$};
+}
+\node at (4.18,0) {$,$};
+\node at (4.18,-1) {$,$};
+\node at (9.53,-.37) {$\left.\vphantom{\begin{matrix}G\\G\\G\end{matrix}}\right\}$};
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s in {0/-,6/+}{
+ \draw[pair] (\x,0)node[left,vertex]{$3^{\s}$}--++(0,1.66);
+ \draw[green] (\x,0)--++(-1.29,-1.29)node[below left,vertex]{$1^-$};
+ \draw[green] (\x+1.29,-1.29)node[below right,vertex]{$2^-$}--(\x,0);
+}
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s/\t in {0/-/-,3.45/+/+,6.9/+/- ,10.35/-/+}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0)--(0,1) (1.39,0)--(1.39,1);
+ \draw[green] (1.39,0)node[right,vertex]{$\t$}--(0,0)node[left,vertex]{$\s$};
+ \draw[green] (0,0)--(-.62,-1.22)node[below,vertex]{$-$};
+ \draw[green] (2.01,-1.22)node[below,vertex]{$-$}--(1.39,0);
+ \end{scope}}
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s in {0/-,6/+}{
+ \draw[pair] (\x,0)node[left,vertex]{$\s$}--++(0,1.66);
+ \draw[green] (\x,0)--++(-1.29,-1.29)node[below left,vertex]{$-$};
+ \draw[green] (\x+1.29,-1.29)node[below right,vertex]{$+$}--(\x,0);
+}
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \a/\s in {0/+,1/-}{
+ \draw[pair] (0,-\a)node[above,vertex]{$1\s$}--++(1.72,0)node[above,vertex]{$2\s$};
+}
+\node[right] at (2,0) {$=\ii U(X_1-X_2)\equiv\ii\delta(t_1-t_2)U(\mathbf r_1-\mathbf r_2),$};
+\node[right] at (2,-1) {$=-\ii U(X_1-X_2).$};
+\node at (8.57,-.45) {$\left.\vphantom{\begin{matrix}G\\G\\G\end{matrix}}\right\}$};
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s in {0/-,3.6/+}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0) arc(180:0:.63);
+ \draw[green] (0,0)--(-.72,0)node[below,vertex]{$-$};
+ \draw[green] (1.26,0)node[below,vertex]{$\s$}--(0,0)node[below,vertex]{$\s$};
+ \draw[green] (1.98,0)node[below,vertex]{$-$}--(1.26,0);
+ \end{scope}}
+\foreach \x/\s in {7.73/-,10.79/+}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0)node[below,vertex]{$\s$}--(0,.92)node[left,vertex]{$\s$};
+ \draw[green] (0,.92)..controls (-1,2.21) and (1,2.21)..(0,.92);
+ \draw[green] (0,0)--(-1,0)node[below,vertex]{$-$};
+ \draw[green] (1,0)node[below,vertex]{$-$}--(0,0);
+ \end{scope}}
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics,x=.91cm]
+\draw[exactgreen] (1,0)node[below,vertex]{$-$}--(0,0)node[below,vertex]{$-$};
+\node at (1.42,0) {$=$};
+\draw[green] (2.85,0)node[below,vertex]{$-$}--(1.85,0)node[below,vertex]{$-$};
+\foreach \x/\a/\b in {3.85/-/-,6.64/+/+,9.43/+/- ,12.22/-/+}{
+ \begin{scope}[xshift=\x cm]
+ \node at (-.53,0) {$+$};
+ \draw[green] (.62,0)node[below,vertex]{$\a$}--(0,0)node[below,vertex]{$-$};
+ \draw[FieldTeal] (1.07,0)ellipse(.45 and .35);
+ \node at (1.07,0) {$\a\b$};
+ \draw[exactgreen] (2.14,0)node[below,vertex]{$-$}--(1.52,0)node[below,vertex]{$\b$};
+ \end{scope}}
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\node at (0,0) {$-\ii\Sigma={}$};
+\draw[pair] (1.37,-.72)node[below,vertex]{$-$}--(1.37,.56)node[left,vertex]{$-$};
+\draw[exactgreen] (1.37,.56)..controls +(-.86,1.04) and +(.86,1.04)..(1.37,.56);
+\node at (2.36,0) {$+$};
+\draw[pair] (3,-.26) arc (180:0:.56);
+\draw[exactgreen] (4.12,-.26)node[below,vertex]{$-$}--(3,-.26)node[below,vertex]{$-$};
+\node at (4.83,0) {$+$};
+\draw[pair] (5.56,-.64)node[left,vertex]{$-$}--(5.56,.64)node[left,vertex]{$-$}
+ (6.94,-.64)node[right,vertex]{$-$}--(6.94,.64)node[right,vertex]{$-$};
+\draw[exactgreen] (6.94,-.64)--(5.56,-.64);
+\draw[exactgreen] (6.94,.64) to[bend right=47] (5.56,.64);
+\draw[exactgreen] (5.56,.64) to[bend right=47] (6.94,.64);
+\node at (7.84,0) {$+$};
+\foreach \x in {8.52,9.58,10.64} \draw[exactgreen] (\x+1.06,-.2)--(\x,-.2);
+\draw[pair] (8.52,-.2) node[below,vertex]{$-$} to[bend left=55] (10.64,-.2)node[above right,vertex,yshift=1.5pt]{$-$}
+ (9.58,-.2)node[above,vertex]{$-$} to[bend right=55] (11.7,-.2)node[above,vertex]{$-$};
+\node at (12.58,0) {$+\cdots,$};
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\node at (-1.42,0) {$-\ii\Sigma^{-+}={}$};
+\draw[pair] (0,-.64)node[left,vertex]{$-$}--(0,.64)node[left,vertex]{$-$}
+ (1.38,-.64)node[right,vertex]{$+$}--(1.38,.64)node[right,vertex]{$+$};
+\draw[exactgreen] (1.38,-.64)--(0,-.64);
+\draw[exactgreen] (1.38,.64) to[bend right=47] (0,.64);
+\draw[exactgreen] (0,.64) to[bend right=47] (1.38,.64);
+\node at (2.5,0) {$+$};
+\foreach \x in {3.45,4.65,5.85} \draw[exactgreen] (\x+1.20,0)--(\x,0);
+\draw[pair] (3.45,0)node[below,vertex]{$-$} to[bend left=55] (5.85,0)node[above right,vertex,yshift=1.5pt]{$-$}
+ (4.65,0)node[above,vertex]{$+$} to[bend right=55] (7.05,0)node[above,vertex]{$+$};
+\node at (7.93,0) {$+\cdots$};
+\end{tikzpicture}
+---
+\begin{tikzpicture}[mechanics]
+\node at (-1.5,1.29) {$-\ii\Sigma^{-+}={}$};
+\foreach \x/\i in {0/a,6.22/b}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0)node[left,vertex]{$-$}--(0,2.58)node[left,vertex]{$-$}
+ (2.58,0)node[right,vertex]{$+$}--(2.58,2.58)node[right,vertex]{$+$};
+ \draw[exactgreen] (2.58,0)--(0,0) node[below,midway,black]{$P'_1$};
+ \node at (1.29,-1.15) {(\i)};
+ \end{scope}}
+\draw[exactgreen] (0,2.58)to[bend left=36]node[midway,above,black]{$P'$}(2.58,2.58);
+\draw[exactgreen] (2.58,2.58)to[bend left=36]node[midway,below,black]{$P_1$}(0,2.58);
+\node at (4.4,1.29) {$+$};
+\draw[exactgreen] (8.8,2.58)--(6.22,2.58)node[above,midway,black]{$P'$};
+\draw[exactgreen] (6.22,2.58)--(8.8,0)node[above right,midway,black]{$P_1$};
+\end{tikzpicture}

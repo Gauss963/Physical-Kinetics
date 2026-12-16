@@ -1,0 +1,41 @@
+<div data-bbox="57 34 98 51" data-label="Page-Header">194</div>
+<div data-bbox="386 31 618 49" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="57 63 949 140" data-label="Text">
+<p>where the integration is now over three-dimensional (instead of two-dimensional) vectors <math>\mathbf{k}</math>. The two delta functions in the integrand ensure the equality <math>\mathbf{k} \cdot \mathbf{v} = \mathbf{k} \cdot \mathbf{v}'</math>, i.e. that <math>\mathbf{k}</math> is transverse to <math>\mathbf{v} - \mathbf{v}'</math>. The integration over <math>\omega</math> replaces the argument <math>\omega</math> in <math>\epsilon(\omega, k)</math> by the necessary value <math>\omega = \mathbf{k} \cdot \mathbf{v} = \mathbf{k} \cdot \mathbf{v}' = \mathbf{k} \cdot \mathbf{V}</math>.</p>
+</div>
+<div data-bbox="57 139 952 311" data-label="Text">
+<p>Note that the factor <math>|\epsilon(\omega, k)|^{-2}</math> in the integrand in (47.4) becomes infinite for values of <math>\omega = \mathbf{k} \cdot \mathbf{V}</math> and <math>\mathbf{k}</math> such that <math>\epsilon(\omega, k) = 0</math>, i.e. for values corresponding to the dispersion relation for longitudinal plasma waves. These values of <math>\mathbf{k}</math> may make a large contribution to the collision integral. This contribution may be physically described as the result of interaction between particles by their emission and absorption of plasma waves. The effect will be considerable, however, only if the plasma contains sufficiently many particles whose speeds are comparable with or greater than the phase velocity <math>v_{ph} = \omega/k</math> of the waves, since only such particles can satisfy the necessary relation <math>\omega = \mathbf{k} \cdot \mathbf{V}</math>.</p>
+</div>
+<div data-bbox="57 310 952 405" data-label="Text">
+<p>Let us consider a plasma in which the electrons and ions have different temperatures <math>T_e</math> and <math>T_i</math>. When <math>T_e \approx T_i</math>, only electron plasma waves with phase velocity <math>v_{ph} \gg v_{Te}</math> can propagate in the plasma without appreciable damping; the number of electrons that can "exchange" waves in this case is therefore exponentially small.</p>
+</div>
+<div data-bbox="57 405 950 443" data-label="Text">
+<p>If <math>T_e \gg T_i</math>, however, ion-sound waves also are able to propagate in the plasma; their phase velocity satisfies the inequalities</p>
+</div>
+<div data-bbox="422 463 950 481" data-label="Equation-Block">
+<math display="block">v_{Ti} \ll \omega/k \ll v_{Te}. \quad (47.5)</math>
+</div>
+<div data-bbox="57 500 952 538" data-label="Text">
+<p>These waves can make an important contribution to the collision integral between electrons (V. P. Silin 1962).</p>
+</div>
+<div data-bbox="57 537 952 673" data-label="Text">
+<p>Let <math>B_{\alpha\beta}^{(pl)}</math> denote the part due to this effect in the electron-electron quantities <math>B_{\alpha\beta}^{(ee)}</math>. It arises from the range of integration in (47.4) that lies near the root of <math>\epsilon(\omega, k) = 0</math> corresponding to the dispersion relation for ion-sound waves. This root <math>\omega(k)</math> has a small imaginary part (the damping ratio of the wave); when <math>\omega</math> has real values in the range of integration, the real part of the function <math>\epsilon = \epsilon' + i\epsilon''</math> passes through zero, while the imaginary part remains small. Using formula (30.9), we write the factor <math>|\epsilon|^{-2}</math> in the integrand in (47.4) as</p>
+</div>
+<div data-bbox="371 691 634 729" data-label="Equation-Block">
+<math display="block">\frac{1}{|\epsilon|^2} = \frac{1}{\epsilon^{n2} + \epsilon^{n2}} = \frac{\pi}{|\epsilon^n|} \delta(\epsilon').</math>
+</div>
+<div data-bbox="60 748 953 807" data-label="Text">
+<p>For the electron-electron collision integral, the velocities <math>\mathbf{v}</math> and <math>\mathbf{v}'</math> in (47.4) relate to electrons, and because of the inequality <math>\omega \ll kv_{Te}</math> the terms <math>\omega</math> may be omitted from the arguments of the two delta functions. Thus the relevant part of <math>B_{\alpha\beta}^{(ee)}</math> is</p>
+</div>
+<div data-bbox="249 824 953 863" data-label="Equation-Block">
+<math display="block">B_{\alpha\beta}^{(pl)} = 2\pi e^4 \int_{-\infty}^{\infty} \int \delta(\mathbf{k} \cdot \mathbf{v}) \delta(\mathbf{k} \cdot \mathbf{v}') \delta(\epsilon') \frac{k_\alpha k_\beta d^3 k d\omega}{k^4 |\epsilon''(\omega, k)|}, \quad (47.6)</math>
+</div>
+<div data-bbox="60 881 768 902" data-label="Text">
+<p>the integration over <math>d^3 k</math> being over the range (47.5) for a given <math>\omega</math>.</p>
+</div>
+<div data-bbox="87 900 694 920" data-label="Text">
+<p>We can transform the integral over <math>d^3 k</math> to new variables</p>
+</div>
+<div data-bbox="331 938 674 957" data-label="Equation-Block">
+<math display="block">\kappa = \mathbf{k} \cdot \mathbf{n}, \quad k_1 = \mathbf{k} \cdot \mathbf{v}, \quad k_2 = \mathbf{k} \cdot \mathbf{v}',</math>
+</div>

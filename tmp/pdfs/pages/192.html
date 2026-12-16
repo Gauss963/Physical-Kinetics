@@ -1,0 +1,63 @@
+<div data-bbox="31 24 73 43" data-label="Page-Header">§45</div>
+<div data-bbox="369 23 588 42" data-label="Page-Header">Runaway Electrons</div>
+<div data-bbox="894 24 939 42" data-label="Page-Header">183</div>
+<div data-bbox="31 57 750 77" data-label="Text">
+<p>derivative in the transport equation (45.4) may be neglected. Then</p>
+</div>
+<div data-bbox="341 93 939 115" data-label="Equation-Block">
+<math display="block">4\pi p^2 \bar{S}_p = \text{constant} \equiv n_{\text{run}}. \quad (45.8)</math>
+</div>
+<div data-bbox="31 129 939 190" data-label="Text">
+<p>This equation, with <math>\bar{s}_p</math> given by (45.5), is a differential equation determining the distribution function <math>\bar{f}</math>. The constant <math>n_{\text{run}}</math> gives the required total number of runaway electrons per unit time and volume.</p>
+</div>
+<div data-bbox="54 190 747 210" data-label="Text">
+<p>We use the dimensionless variable <math>u</math> and constant <math>b</math> defined by</p>
+</div>
+<div data-bbox="274 227 939 249" data-label="Equation-Block">
+<math display="block">u = p/p_c, \quad b = E/E_c, \quad p_c = (mT_e/b)^{1/2}. \quad (45.9)</math>
+</div>
+<div data-bbox="31 267 357 286" data-label="Text">
+<p>Then equation (45.8) becomes</p>
+</div>
+<div data-bbox="356 302 939 340" data-label="Equation-Block">
+<math display="block">-\frac{b}{u} \frac{d\bar{f}}{du} - (1-u^2)\bar{f} = C, \quad (45.10)</math>
+</div>
+<div data-bbox="31 361 939 420" data-label="Text">
+<p>where the constant <math>C</math> differs from <math>n_{\text{run}}</math> by a constant factor. Since we assume the field <math>E \ll E_c</math>, the parameter <math>b \ll 1</math>; in the present problem, this is the small parameter which gives the order of the approximation.†</p>
+</div>
+<div data-bbox="54 420 327 439" data-label="Text">
+<p>The solution of (45.10) is</p>
+</div>
+<div data-bbox="344 451 939 487" data-label="Equation-Block">
+<math display="block">\bar{f} = F - CF \int_0^u (u/F) du, \quad (45.11)</math>
+</div>
+<div data-bbox="31 490 100 507" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="298 509 939 545" data-label="Equation-Block">
+<math display="block">F = \frac{N_e}{(2\pi m T_e)^{3/2}} \exp \left\{ \frac{1}{2b} (\frac{1}{2}u^4 - u^2) \right\} \quad (45.12)</math>
+</div>
+<div data-bbox="31 565 939 622" data-label="Text">
+<p>is the solution of the homogeneous equation. The normalization factor in <math>F</math> is determined from the condition that as <math>u \rightarrow 0</math> the function <math>\bar{f}</math> should become the Maxwellian distribution</p>
+</div>
+<div data-bbox="319 633 636 669" data-label="Equation-Block">
+<math display="block">f_0 = \frac{N_e}{(2\pi m T_e)^{3/2}} \exp(-u^2/2b).</math>
+</div>
+<div data-bbox="31 688 939 729" data-label="Text">
+<p>As <math>u \rightarrow \infty</math>, the function <math>F</math> increases without limit, whereas <math>\bar{f}(u)</math> must remain finite. Hence we have the condition <math>\bar{f}/F \rightarrow 0</math> as <math>u \rightarrow \infty</math>, from which the constant <math>C</math> is found:‡</p>
+</div>
+<div data-bbox="218 747 939 785" data-label="Equation-Block">
+<math display="block">C = \frac{N_e}{(2\pi m T_e)^{3/2}} \left[ \int_0^\infty \exp \left\{ -\frac{1}{2b} (\frac{1}{2}u^4 - u^2) \right\} u du \right]^{-1}. \quad (45.13)</math>
+</div>
+<div data-bbox="31 805 939 863" data-label="Text">
+<p>The integral is calculated by the saddle-point method, the exponent being expanded near its maximum at <math>u = 1</math>. This yields the following dependence of the number of runaway electrons per unit time and volume on the field <math>E</math>:</p>
+</div>
+<div data-bbox="314 882 939 902" data-label="Equation-Block">
+<math display="block">n_{\text{run}} \sim N_e \nu_{ee} (\nu_{Te}) \exp(-E_c/4E). \quad (45.14)</math>
+</div>
+<div data-bbox="31 910 939 943" data-label="Footnote">
+<p>†In particular, analysis of the angular part of the transport equation shows that the directions of motion of the runaway electrons lie in the range of angles <math>\theta \sim b^{1/4}</math>.</p>
+</div>
+<div data-bbox="50 939 733 958" data-label="Footnote">
+<p>‡The formulation of the boundary conditions here is analogous to that in § 24.</p>
+</div>

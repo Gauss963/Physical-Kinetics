@@ -1,0 +1,54 @@
+<div data-bbox="38 20 80 38" data-label="Page-Header">§31</div>
+<div data-bbox="282 20 673 38" data-label="Page-Header">Permittivity of a Maxwellian Plasma</div>
+<div data-bbox="880 20 923 37" data-label="Page-Header">129</div>
+<div data-bbox="38 52 290 70" data-label="Text">
+<p>expand in powers of <math>x</math>:</p>
+</div>
+<div data-bbox="265 85 743 164" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{x}{\sqrt{\pi}} P \int_{-x}^x \frac{e^{-x^2} dz}{z-x} &amp;= \frac{xe^{-x^2}}{\sqrt{\pi}} P \int_{-x}^x e^{-u^2-2ux} \frac{du}{u} \\ &amp;\approx \frac{x}{\sqrt{\pi}} P \int_{-x}^x e^{-u^2} \left(\frac{1}{u} - 2x\right) du. \end{aligned}</math>
+</div>
+<div data-bbox="38 185 923 222" data-label="Text">
+<p>The principal value of the integral of the first term (odd in <math>u</math>) is zero, and the second term gives</p>
+</div>
+<div data-bbox="327 233 923 253" data-label="Equation-Block">
+<math display="block">F(x) \approx -2x^2 + i\sqrt{\pi x}, \quad x \ll 1. \quad (31.6)</math>
+</div>
+<div data-bbox="40 271 923 310" data-label="Text">
+<p>These formulae can be used to write down limiting expressions for the permittivity. At high frequencies, we have</p>
+</div>
+<div data-bbox="208 326 926 415" data-label="Equation-Block">
+<math display="block">\begin{aligned} \epsilon_i &amp;= 1 - \frac{\Omega_e^2}{\omega^2} \left(1 + \frac{3k^2 v_{Te}^2}{\omega^2}\right) \\ &amp;+ i\sqrt{\frac{\pi}{2}} \frac{\omega \Omega_e^2}{(kv_{Te})^2} \exp\left(-\frac{\omega^2}{2k^2 v_{Te}^2}\right) \quad \text{for } \omega/kv_{Te} \gg 1. \end{aligned} \quad (31.7)</math>
+</div>
+<div data-bbox="40 429 201 447" data-label="Text">
+<p>The parameter</p>
+</div>
+<div data-bbox="339 456 926 476" data-label="Equation-Block">
+<math display="block">\Omega_e = v_{Te}/a_e = \sqrt{4\pi N_e e^2/m} \quad (31.8)</math>
+</div>
+<div data-bbox="42 494 928 588" data-label="Text">
+<p>is the <i>plasma frequency</i> or <i>Langmuir frequency</i> for electrons. In the case <math>\omega/kv_{Te} \gg 1</math>, spatial dispersion leads, as it should, to only small corrections in the permittivity, and the imaginary part of <math>\epsilon_i</math> is exponentially small, since in a Maxwellian distribution only an exponentially small fraction of the electrons have speeds <math>v_x = \omega/k \gg v_{Te}</math>. The limiting value of the permittivity, which is independent of <math>k</math>, is</p>
+</div>
+<div data-bbox="387 604 928 624" data-label="Equation-Block">
+<math display="block">\epsilon(\omega) = 1 - (\Omega_e/\omega)^2. \quad (31.9)</math>
+</div>
+<div data-bbox="42 642 929 735" data-label="Text">
+<p>This expression applies to both the longitudinal and the transverse permittivity; see (28.8). It is easily derived by straightforward arguments without the use of the transport equation. As <math>k \rightarrow 0</math>, the wave field may be regarded as uniform, and the electron equation of motion <math>m\dot{\mathbf{v}} = -e\mathbf{E}</math> then gives <math>\mathbf{v} = e\mathbf{E}/im\omega</math>, so that the current density due to the electrons is</p>
+</div>
+<div data-bbox="399 741 595 760" data-label="Equation-Block">
+<math display="block">\mathbf{j} = -(e^2 N_e/im\omega)\mathbf{E}.</math>
+</div>
+<div data-bbox="46 759 192 777" data-label="Text">
+<p>We also have</p>
+</div>
+<div data-bbox="347 775 632 809" data-label="Equation-Block">
+<math display="block">\mathbf{j} = -i\omega\mathbf{P} = -i\omega \frac{\epsilon(\omega) - 1}{4\pi} \mathbf{E}.</math>
+</div>
+<div data-bbox="49 826 670 847" data-label="Text">
+<p>A comparison of the two expressions gives formula (31.9).</p>
+</div>
+<div data-bbox="72 846 587 865" data-label="Text">
+<p>In the opposite limiting case of low frequencies,</p>
+</div>
+<div data-bbox="181 881 933 918" data-label="Equation-Block">
+<math display="block">\epsilon_i = 1 + \left(\frac{\Omega_e}{kv_{Te}}\right)^2 \left[1 - \left(\frac{\omega}{kv_{Te}}\right)^2 + i\sqrt{\frac{\pi}{2}} \frac{\omega}{kv_{Te}}\right] \quad \text{for } \omega/kv_{Te} \ll 1. \quad (31.10)</math>
+</div>

@@ -1,0 +1,35 @@
+<div data-bbox="68 17 110 33" data-label="Page-Header">140</div>
+<div data-bbox="403 17 642 35" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="68 50 973 87" data-label="Text">
+<p>In order to determine the time dependence of the potential by means of the inversion formula</p>
+</div>
+<div data-bbox="373 97 973 133" data-label="Equation-Block">
+<math display="block">\varphi_k(t) = \frac{1}{2\pi} \int_{-x+ir}^{x+ir} e^{i\omega t} \varphi_{\omega k}^{(+)} d\omega, \quad (34.14)</math>
+</div>
+<div data-bbox="68 153 973 192" data-label="Text">
+<p>it is necessary first to establish the analytical properties of <math>\varphi_{\omega k}</math> as a function of the complex variable <math>\omega</math>.</p>
+</div>
+<div data-bbox="95 192 392 210" data-label="Text">
+<p>An expression of the form</p>
+</div>
+<div data-bbox="418 217 632 252" data-label="Equation-Block">
+<math display="block">\varphi_{\omega k}^{(+)} = \int_0^\infty \varphi_k(t) e^{i\omega t} dt</math>
+</div>
+<div data-bbox="68 272 973 423" data-label="Text">
+<p>as a function of the complex variable <math>\omega</math> is meaningful only in the upper half-plane. The same applies correspondingly to the expression (34.13), where the integration is along a contour (the real <math>p_x</math>-axis) which passes below the pole <math>p_x = m\omega/k</math>. We have seen in §29 that the function of the variable <math>\omega</math> defined by such an integral, when analytically continued into the lower half-plane, has singularities only at singularities of <math>g_k(p_x)</math>. We shall assume that <math>g_k(p_x)</math> as a function of the complex variable <math>p_x</math> is an entire function (i.e. has no singularity at finite <math>p_x</math>); then the integral under consideration also defines an entire function of <math>\omega</math>.</p>
+</div>
+<div data-bbox="68 423 973 500" data-label="Text">
+<p>It has been noted in §31 that the permittivity <math>\epsilon_1</math> of a Maxwellian plasma is again an entire function of <math>\omega</math>. Thus the function <math>\varphi_{\omega k}</math>, analytic throughout the <math>\omega</math>-plane, is the quotient of two entire functions. Hence it follows that the only singularities (poles) of <math>\varphi_{\omega k}</math> are the zeros of its denominator, i.e. of <math>\epsilon_1(\omega, k)</math>.</p>
+</div>
+<div data-bbox="68 500 973 762" data-label="Text">
+<p>These arguments lead to the asymptotic form in which the potential <math>\varphi_k(t)</math> decreases for large values of the time <math>t</math>. In the inversion formula (34.14), the integration is taken along a horizontal line in the <math>\omega</math>-plane. However, if <math>\varphi_{\omega k}</math> is taken to be the analytic function thus defined in the whole plane, we can move the contour of integration into the lower half-plane in such a way as not to cross any of the poles of the function. Let <math>\omega_k = \omega_k' + i\omega_k''</math> be the root of <math>\epsilon_1(\omega, k) = 0</math> that has the smallest (in magnitude) imaginary part, i.e. that lies nearest the real axis. The integration in (34.14) is taken along a contour moved sufficiently far beneath the point <math>\omega = \omega_k</math> and passing round this point (and round other poles lying above it) in the manner shown in Fig. 9. Then only the residue at the pole <math>\omega_k</math> is important in the integral (when <math>t</math> is large); the remaining parts of the integral, including that along the horizontal part of the contour, are exponentially small in comparison with that residue, since the integrand contains a factor <math>e^{-i\omega t}</math> which decreases rapidly with increasing <math>|\text{im } \omega|</math>. Thus the asymptotic law of decrease of the potential is given by</p>
+</div>
+<div data-bbox="421 778 973 799" data-label="Equation-Block">
+<math display="block">\varphi_k(t) \propto e^{-i\omega it} e^{-|\omega|^2 t}, \quad (34.15)</math>
+</div>
+<div data-bbox="68 815 973 855" data-label="Text">
+<p>i.e. the field perturbation is exponentially damped in the course of time, with damping rate <math>\gamma_k = |\omega_k''| \dagger</math></p>
+</div>
+<div data-bbox="68 868 973 930" data-label="Footnote">
+<p>†If the initial function <math>g_k(p_x)</math> has a singularity, the competing values of <math>\omega</math> include not only the zeros of <math>\epsilon_1(\omega, k)</math> but also the singularities of <math>\varphi_{\omega k}</math> that result from the singularity of the integral in (34.13). In particular, if <math>g_k(p_x)</math> has a singularity, for instance a break, on the real axis, then <math>\varphi_{\omega k}</math> will have a singularity at a real value of <math>\omega = kv_x</math>. Such a perturbation is not damped at all in a collisionless plasma.</p>
+</div>

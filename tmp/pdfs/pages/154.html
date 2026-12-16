@@ -1,0 +1,43 @@
+<div data-bbox="61 20 102 38" data-label="Page-Header">§35</div>
+<div data-bbox="395 20 554 38" data-label="Page-Header">Plasma Echoes</div>
+<div data-bbox="862 20 906 38" data-label="Page-Header">145</div>
+<div data-bbox="61 52 906 160" data-label="Text">
+<p>half of the complex <math>\omega'</math>-plane; the contour must still pass above the poles and thus becomes "looped round" them. These are at the zeros of the functions <math>\epsilon_1</math> and at the point <math>\omega' = -k_1 v - i0</math>. The former have a non-zero negative imaginary part <math>-\gamma(k_1)</math> or <math>-\gamma(k_2)</math>, and their contributions to the integral (the residues at the poles) are damped as <math>e^{-\gamma\tau}</math> with increasing <math>\tau</math>. An undamped contribution comes only from the real pole <math>\omega' = -k_1 v - i0</math>. We thus have</p>
+</div>
+<div data-bbox="231 174 906 212" data-label="Equation-Block">
+<math display="block">I_\omega(k_1, k_2) = -e^2 \cdot \frac{1}{2} i\pi \frac{df_0}{dp} \frac{\varphi_1 \varphi_2 k_1 k_2 e^{i(\omega+k_1 v)\tau}}{\epsilon_1(-k_1 v, k_1) \epsilon_1(\omega+k_1 v, k_2)}. \quad (35.17)</math>
+</div>
+<div data-bbox="61 228 906 265" data-label="Text">
+<p>Returning to the equations (35.12) and (35.13), and substituting <math>f_{\omega k}^{(2)}</math> from the former in the latter, we find</p>
+</div>
+<div data-bbox="290 279 906 315" data-label="Equation-Block">
+<math display="block">\varphi_{\omega k}^{(2)} = -\frac{4\pi e}{k^2 \epsilon_1(\omega, k)} \int_{-\infty}^{\infty} \frac{dI_{\omega k}}{dp} \frac{dp}{kv - \omega - i0}. \quad (35.18)</math>
+</div>
+<div data-bbox="61 333 906 370" data-label="Text">
+<p>In calculating the derivative <math>dI_{\omega k}/dp</math>, only the exponential factor in (35.17) is to be differentiated, since <math>k_1 v_T \gg 1</math>.</p>
+</div>
+<div data-bbox="61 370 906 424" data-label="Text">
+<p>Now collecting the expressions (35.15)–(35.18) and applying an inverse Fourier transformation, we obtain the required echo potential with wave number <math>k_3 = k_2 - k_1</math>:</p>
+</div>
+<div data-bbox="364 435 908 455" data-label="Equation-Block">
+<math display="block">\varphi^{(2)}(t, x) = \text{re}\{A(t) e^{ik_3 x}\}. \quad (35.19)</math>
+</div>
+<div data-bbox="61 473 909 527" data-label="Text">
+<p>The amplitude <math>A(t)</math> will be written in the asymptotic limit as <math>t - \tau \rightarrow \infty</math>. In that limit, the integral with respect to <math>\omega</math> is determined by the residue of the integrand at the pole <math>\omega = k_1 v - i0</math> only. The final result is</p>
+</div>
+<div data-bbox="172 543 910 581" data-label="Equation-Block">
+<math display="block">A(t) = -i\pi e^3 \varphi_1 \varphi_2 \tau \frac{k_1^2 k_2}{k_3^2} \int_{-\infty}^{\infty} \frac{df_0}{dp} \frac{e^{-ivk_3(t-\tau')} dp}{\epsilon_1(k_3 v, k_3) \epsilon_1(-k_1 v, k_1) \epsilon_1(k_2 v, k_2)}, \quad (35.20)</math>
+</div>
+<div data-bbox="61 599 245 617" data-label="Text">
+<p>where <math>\tau' = k_2 \tau / k_3</math>.</p>
+</div>
+<div data-bbox="61 617 913 781" data-label="Text">
+<p>This expression, the echo amplitude, is greatest at <math>t = \tau'</math>, and its maximum value is proportional to <math>\tau</math>, the time interval between the two pulses. On either side of the maximum, <math>A(t)</math> decreases, but in different ways. In the limit as <math>t - \tau' \rightarrow \infty</math>, the integral (35.20) is determined by the residue of the integrand at the pole with the negative imaginary part of least magnitude, which is at <math>\epsilon_1(k_3 v, k_3) = 0</math>, the imaginary part being <math>\text{im } v = -\gamma(k_3)/k_3</math>.<sup>†</sup> On the other side of the maximum, with <math>t - \tau' \rightarrow -\infty</math>, the integral is determined by the residue at the pole at <math>\epsilon_1(-k_1 v, k_1) = 0</math>, for which <math>\text{im } v = \gamma(k_1)/k_1</math>; the contour of integration must then be moved into the upper half of the complex <math>v</math>-plane. The result is</p>
+</div>
+<div data-bbox="231 798 910 845" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} A(t) &amp;\propto \exp[-\gamma(k_3)(t - \tau')] &amp; \text{as } t - \tau' \rightarrow \infty, \\ A(t) &amp;\propto \exp[-(k_3/k_1)\gamma(k_1)(\tau' - t)] &amp; \text{as } t - \tau' \rightarrow -\infty. \end{aligned} \right\} \quad (35.21)</math>
+</div>
+<div data-bbox="71 858 916 902" data-label="Footnote">
+<p><sup>†</sup>It is assumed that all wave numbers <math>k \ll 1/a_c</math>. Then <math>\gamma(k)</math> is exponentially small, and decreases with increasing <math>k</math>. Since <math>k_3 &lt; k_2</math>, the pole at <math>\epsilon_1(k_2 v, k_2) = 0</math> then certainly lies further from the real <math>v</math>-axis than that at <math>\epsilon_1(k_3 v, k_3) = 0</math>.</p>
+</div>
+<div data-bbox="306 940 317 953" data-label="Page-Footer">1</div>

@@ -1,0 +1,63 @@
+<div data-bbox="35 36 77 55" data-label="Page-Header">
+<p>§29</p>
+</div>
+<div data-bbox="250 32 697 52" data-label="Page-Header">
+<p>The Permittivity of a Collisionless Plasma</p>
+</div>
+<div data-bbox="878 32 920 50" data-label="Page-Header">
+<p>123</p>
+</div>
+<div data-bbox="35 64 916 105" data-label="Text">
+<p>of such a term on the right of (29.1) is equivalent to the change <math>\omega \rightarrow \omega + i\nu</math> in the term <math>\partial\delta f / \partial t = -i\omega\delta f</math>; then, as <math>\nu \rightarrow 0</math>, we again have the rule (29.6).†</p>
+</div>
+<div data-bbox="58 102 760 121" data-label="Text">
+<p>The integrations using the rule (29.6) involve integrals of the form</p>
+</div>
+<div data-bbox="375 138 572 174" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \frac{f(z) dz}{z - i\delta}, \quad \delta &gt; 0.</math>
+</div>
+<div data-bbox="35 190 920 284" data-label="Text">
+<p>In such an integral, the path of integration in the complex <math>z</math>-plane passes below the point <math>z = i\delta</math>; as <math>\delta \rightarrow 0</math>, this is equivalent to an integration along the real axis but passing along an infinitesimal semicircle below the pole <math>z = 0</math>. The contribution to the integral from this semicircle is given by half the residue of the integrand, and the result is</p>
+</div>
+<div data-bbox="287 294 919 330" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \frac{f(z)}{z - i0} dz = P \int_{-\infty}^{\infty} \frac{f(z)}{z} dz + i\pi f(0), \quad (29.7)</math>
+</div>
+<div data-bbox="35 346 920 386" data-label="Text">
+<p>where <math>P</math> denotes the principal value of the integral. This may also be written symbolically</p>
+</div>
+<div data-bbox="367 387 922 421" data-label="Equation-Block">
+<math display="block">\frac{1}{z - i0} = P \frac{1}{z} + i\pi\delta(z), \quad (29.8)</math>
+</div>
+<div data-bbox="40 442 922 462" data-label="Text">
+<p>where <math>P</math> now denotes that the principal values are taken in subsequent integrations.</p>
+</div>
+<div data-bbox="38 461 922 500" data-label="Text">
+<p>Let us calculate the longitudinal part of the plasma permittivity, using the first relation (29.4), in which we substitute <math>\delta\rho</math> from (29.3) and (29.2):</p>
+</div>
+<div data-bbox="296 512 671 549" data-label="Equation-Block">
+<math display="block">i\mathbf{k} \cdot \mathbf{P} = -e^2 \mathbf{E} \cdot \int \frac{\partial f_0}{\partial \mathbf{p}} \frac{d^3p}{i(\mathbf{k} \cdot \mathbf{v} - \omega - i0)}.</math>
+</div>
+<div data-bbox="38 567 924 625" data-label="Text">
+<p>Let the field <math>\mathbf{E}</math>, and therefore <math>\mathbf{P}</math>, be parallel to <math>\mathbf{k}</math>. Then <math>4\pi\mathbf{P} = (\epsilon_l - 1)\mathbf{E}</math>. We thus arrive at the following formula for the longitudinal permittivity of a plasma having any stationary distribution function <math>f(p)</math> (the suffix 0 to <math>f</math> will be omitted):</p>
+</div>
+<div data-bbox="300 637 925 674" data-label="Equation-Block">
+<math display="block">\epsilon_l = 1 - \frac{4\pi e^2}{k^2} \int \mathbf{k} \cdot \frac{\partial f}{\partial \mathbf{p}} \frac{d^3p}{\mathbf{k} \cdot \mathbf{v} - \omega - i0}. \quad (29.9)</math>
+</div>
+<div data-bbox="38 688 924 745" data-label="Text">
+<p>We take the <math>x</math>-axis along <math>\mathbf{k}</math>. Only <math>f</math> in the integrand in (29.9) depends on <math>p_y</math> and <math>p_z</math>. The formula may therefore be written differently by using the distribution function only with respect to <math>p_x = mv_x</math>:</p>
+</div>
+<div data-bbox="368 750 598 783" data-label="Equation-Block">
+<math display="block">f(p_x) = \int f(p) dp_y dp_z.</math>
+</div>
+<div data-bbox="38 784 100 802" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="292 800 920 838" data-label="Equation-Block">
+<math display="block">\epsilon_l = 1 - \frac{4\pi e^2}{k} \int_{\infty}^{\infty} \frac{df(p_x)}{dp_x} \frac{dp_x}{kv_x - \omega - i0}. \quad (29.10)</math>
+</div>
+<div data-bbox="38 851 564 871" data-label="Text">
+<p>In an isotropic plasma, <math>f(p_x)</math> is an even function.</p>
+</div>
+<div data-bbox="38 877 924 936" data-label="Footnote">
+<p><sup>†</sup>In this analysis, there are essentially two limits taken: those of small fields (linearization of the equation) and of <math>\nu \rightarrow 0</math>. It should be noted that the former limit is taken first. The necessity of this sequence arises from that of fulfilling the condition <math>\delta f \ll f_0</math> in linearization; when <math>\nu = 0</math>, the increment <math>\delta f</math> tends to infinity at <math>\mathbf{k} \cdot \mathbf{v} = \omega</math>.</p>
+</div>

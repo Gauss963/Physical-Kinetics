@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\foreach \a/\s in {0/+,1/-}{
+ \draw[pair] (0,-\a)node[above,vertex]{$1\s$}--++(1.72,0)node[above,vertex]{$2\s$};
+}
+\node[right] at (2,0) {$=\ii U(X_1-X_2)\equiv\ii\delta(t_1-t_2)U(\mathbf r_1-\mathbf r_2),$};
+\node[right] at (2,-1) {$=-\ii U(X_1-X_2).$};
+\node at (8.57,-.45) {$\left.\vphantom{\begin{matrix}G\\G\\G\end{matrix}}\right\}$};
+\end{tikzpicture}

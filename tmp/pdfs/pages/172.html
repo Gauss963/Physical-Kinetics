@@ -1,0 +1,60 @@
+<div data-bbox="39 36 83 54" data-label="Page-Header">
+<p>§40</p>
+</div>
+<div data-bbox="254 35 767 54" data-label="Page-Header">
+<p><i>rmittivity of a Degenerate Collisionless Plasma</i></p>
+</div>
+<div data-bbox="910 36 952 53" data-label="Page-Header">
+<p>163</p>
+</div>
+<div data-bbox="39 66 748 86" data-label="Text">
+<p>(unperturbed) electron momentum distribution function <math>n_0(\mathbf{p})</math> by</p>
+</div>
+<div data-bbox="339 104 952 138" data-label="Equation-Block">
+<math display="block">n_0(\mathbf{p}) = \mathcal{N}_e \int \rho_0(\mathbf{R}) e^{-i\mathbf{p} \cdot \mathbf{R}/\hbar} d^3x, \quad (40.8)</math>
+</div>
+<div data-bbox="39 159 952 272" data-label="Text">
+<p>where <math>\mathcal{N}_e</math> is the total number of electrons; see SP 2 (7.20). The function <math>n(\mathbf{p})</math> is defined as the occupation numbers of quantum states of electrons with definite values of the momentum and the spin component. The number of states in an element <math>d^3p</math> of momentum space and with either value of the spin component is <math>2 d^3p/(2\pi\hbar)^3</math>. Hence <math>n(\mathbf{p})</math> is related to the distribution function <math>f(\mathbf{p})</math> used previously by</p>
+</div>
+<div data-bbox="392 288 952 308" data-label="Equation-Block">
+<math display="block">f(\mathbf{p}) = 2n(\mathbf{p})/(2\pi\hbar)^3. \quad (40.9)</math>
+</div>
+<div data-bbox="39 326 952 364" data-label="Text">
+<p>Substituting (40.7) in (40.8) and omitting terms of the second order of smallness, we obtain a linear equation for the small correction to the density matrix:</p>
+</div>
+<div data-bbox="138 382 952 418" data-label="Equation-Block">
+<math display="block">\left[ i\hbar \frac{\partial}{\partial t} + \frac{\hbar^2}{2m} (\Delta_1 - \Delta_2) \right] \delta\rho(t, \mathbf{r}_1, \mathbf{r}_2) = -e[\varphi(t, \mathbf{r}_1) - \varphi(t, \mathbf{r}_2)]\rho_0(\mathbf{r}_1 - \mathbf{r}_2). \quad (40.10)</math>
+</div>
+<div data-bbox="63 439 119 457" data-label="Text">
+<p>Let†</p>
+</div>
+<div data-bbox="386 474 952 495" data-label="Equation-Block">
+<math display="block">\varphi(t, \mathbf{r}) = \varphi_{\omega\mathbf{k}} e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}. \quad (40.11)</math>
+</div>
+<div data-bbox="39 514 952 552" data-label="Text">
+<p>Then the dependence of the solution of (40.10) on the sum <math>\mathbf{r}_1 + \mathbf{r}_2</math> (and on the time) can be separated by putting</p>
+</div>
+<div data-bbox="291 568 952 589" data-label="Equation-Block">
+<math display="block">\delta\rho = \exp[i\mathbf{k} \cdot \frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2) - i\omega t]g_{\omega\mathbf{k}}(\mathbf{r}_1 - \mathbf{r}_2). \quad (40.12)</math>
+</div>
+<div data-bbox="39 607 835 627" data-label="Text">
+<p>Substituting this expression in (40.10), we obtain an equation for <math>g_{\omega\mathbf{k}}(\mathbf{R})</math>:</p>
+</div>
+<div data-bbox="113 644 877 680" data-label="Equation-Block">
+<math display="block">\left[ \hbar\omega + \frac{\hbar^2}{2m} (\nabla + \frac{1}{2}i\mathbf{k})^2 - \frac{\hbar^2}{2m} (\nabla - \frac{1}{2}i\mathbf{k})^2 \right] g_{\omega\mathbf{k}}(\mathbf{R}) = -e\varphi_{\omega\mathbf{k}}(e^{i\mathbf{k} \cdot \mathbf{R}^2} - e^{i\mathbf{k} \cdot \mathbf{R}^2})\rho_0(\mathbf{R}).</math>
+</div>
+<div data-bbox="39 702 952 740" data-label="Text">
+<p>We can now apply a Fourier expansion with respect to <math>\mathbf{R}</math>. Multiplying both sides by <math>\exp(-i\mathbf{p} \cdot \mathbf{R}/\hbar)</math> and integrating over <math>d^3x</math>, and using (40.8), we obtain</p>
+</div>
+<div data-bbox="97 757 895 778" data-label="Equation-Block">
+<math display="block">[\hbar\omega - \epsilon(\mathbf{p} + \frac{1}{2}\hbar\mathbf{k}) + \epsilon(\mathbf{p} - \frac{1}{2}\hbar\mathbf{k})]g_{\omega\mathbf{k}}(\mathbf{p}) = -(e\varphi_{\omega\mathbf{k}}/\mathcal{N}_e)[n_0(\mathbf{p} - \frac{1}{2}\hbar\mathbf{k}) - n_0(\mathbf{p} + \frac{1}{2}\hbar\mathbf{k})],</math>
+</div>
+<div data-bbox="39 795 438 815" data-label="Text">
+<p>where <math>\epsilon(\mathbf{p}) = \mathbf{p}^2/2m</math>, or equivalently</p>
+</div>
+<div data-bbox="198 831 952 853" data-label="Equation-Block">
+<math display="block">g_{\omega\mathbf{k}}(\mathbf{p}) = (e\varphi_{\omega\mathbf{k}}/\hbar\mathcal{N}_e)[n_0(\mathbf{p} + \frac{1}{2}\hbar\mathbf{k}) - n_0(\mathbf{p} - \frac{1}{2}\hbar\mathbf{k})]/(\omega - \mathbf{k} \cdot \mathbf{v}). \quad (40.13)</math>
+</div>
+<div data-bbox="39 882 952 926" data-label="Footnote">
+<p>†The Hamiltonian (40.6) must be Hermitian, and so the function <math>\varphi</math> in it (and consequently in (40.10) also) is real. But, having written down equation (40.10), which is linear, we can solve it for each of the complex monochromatic field components separately.</p>
+</div>

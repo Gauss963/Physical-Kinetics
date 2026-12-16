@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\y/\a/\b in {0/0/-/-,0/-1/+/+,5/0/+/-,5/-1/-/+}{
+ \draw[green] (\x+2,\y)node[above left,vertex,yshift=1.5pt]{$2^{\b}$}--(\x,\y)node[above right,vertex,yshift=1.5pt]{$1^{\a}$};
+ \node[right] at (\x+2,\y) {$=\ii G_{12}^{(0)\a\b}$};
+}
+\node at (4.18,0) {$,$};
+\node at (4.18,-1) {$,$};
+\node at (9.53,-.37) {$\left.\vphantom{\begin{matrix}G\\G\\G\end{matrix}}\right\}$};
+\end{tikzpicture}

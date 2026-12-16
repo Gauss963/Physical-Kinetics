@@ -1,0 +1,53 @@
+<div data-bbox="79 20 120 36" data-label="Page-Header">144</div>
+<div data-bbox="401 20 634 38" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="79 53 150 69" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="196 86 833 107" data-label="Equation-Block">
+<math display="block">\varphi_{\omega k}^{\alpha} = \pi \varphi_1 [\delta(k + k_1) + \delta(k - k_1)] + \pi \varphi_2 [\delta(k + k_2) + \delta(k - k_2)] e^{i\omega\tau}</math>
+</div>
+<div data-bbox="79 125 956 161" data-label="Text">
+<p>In the linear approximation, i.e. when the right-hand side of (35.9) is neglected, the solution of these equations is</p>
+</div>
+<div data-bbox="287 181 956 215" data-label="Equation-Block">
+<math display="block">f_{\omega k}^{(1)} = -e \frac{df_0}{dp} \frac{k}{kv - \omega} \varphi_{\omega k}^{(1)}, \quad \varphi_{\omega k}^{(1)} = \varphi_{\omega k}^{\alpha} / \epsilon_1(\omega, k), \quad (35.11)</math>
+</div>
+<div data-bbox="79 234 956 272" data-label="Text">
+<p>where <math>\epsilon_1</math> is the permittivity (29.10). This solution corresponds to perturbations damped from <math>t = 0</math> and <math>t = \tau</math>, with respective damping rates <math>\gamma(k_1)</math> and <math>\gamma(k_2)</math>.</p>
+</div>
+<div data-bbox="79 271 956 327" data-label="Text">
+<p>In the second approximation, we have to substitute (35.11) on the right of (35.9), obtaining for the second-order terms in the perturbations of the distribution function and the potential the equations</p>
+</div>
+<div data-bbox="328 343 956 364" data-label="Equation-Block">
+<math display="block">(kv - \omega)f_{\omega k}^{(2)} + ek\varphi_{\omega k}^{(2)} df_0/dp = dI_{\omega k}/dp, \quad (35.12)</math>
+</div>
+<div data-bbox="397 383 956 416" data-label="Equation-Block">
+<math display="block">k^2 \varphi_{\omega k}^{(2)} = -4\pi e \int f_{\omega k}^{(2)} dp, \quad (35.13)</math>
+</div>
+<div data-bbox="79 437 150 454" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="285 475 956 508" data-label="Equation-Block">
+<math display="block">I_{\omega k} = -e \int (k - k') \varphi_{\omega - \omega', k - k'}^{(1)} d\omega' dk' / (2\pi)^2. \quad (35.14)</math>
+</div>
+<div data-bbox="79 528 956 639" data-label="Text">
+<p>The effect under consideration, namely the echo with wave number <math>k_2 - k_1</math>, will be contained in the terms on the right of (35.12) which involve <math>\delta[k \pm (k_2 - k_1)]</math>. Let us collect together the terms of this kind in <math>I_{\omega k}</math>. At <math>t = \tau</math>, the perturbation <math>\varphi^{(1)}</math> due to the pulse <math>\varphi_1</math> applied at <math>t = 0</math> is already damped. It is therefore evident that, on substituting (35.11) in (35.14), we have to take into account only the <math>\varphi_2</math> term in <math>\varphi_{\omega k}^{(1)}</math>; the relevant terms, of the form</p>
+</div>
+<div data-bbox="234 657 956 677" data-label="Equation-Block">
+<math display="block">I_{\omega k} = I_{\omega}(k_1, k_2) \delta(k - k_2 + k_1) + I_{\omega}(-k_1, -k_2) \delta(k + k_2 - k_1), \quad (35.15)</math>
+</div>
+<div data-bbox="79 694 956 733" data-label="Text">
+<p>are then obtained from the terms in <math>f_{\omega k}^{(1)}</math> that contain <math>\varphi_1</math>. After carrying out the integration over <math>dk'</math> in (35.14), we find as the result</p>
+</div>
+<div data-bbox="203 750 956 787" data-label="Equation-Block">
+<math display="block">I_{\omega}(k_1, k_2) = \frac{1}{4} e^2 \varphi_1 \varphi_2 k_1 k_2 \frac{df_0}{dp} \int_{-\infty}^{\infty} \frac{e^{i(\omega - \omega')\tau} d\omega'}{(k_1 v + \omega') \epsilon_1(\omega', k_1) \epsilon_1(\omega - \omega', k_2)}, \quad (35.16)</math>
+</div>
+<div data-bbox="82 805 858 825" data-label="Text">
+<p>where the integration variable <math>\omega'</math> is as usual to be understood as <math>\omega' + i0</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="82 824 956 862" data-label="Text">
+<p>The integral (35.16) can be calculated on the basis of the assumption that <math>\tau</math> is large (<math>\tau \gg 1/kv_T, 1/\gamma</math>). To do this we move the contour of integration into the lower</p>
+</div>
+<div data-bbox="82 885 956 916" data-label="Footnote">
+<p><sup>†</sup>In the calculation, it must be remembered that <math>\epsilon_1</math> depends only on <math>|k|</math>, and so, in the notation of this section (where <math>k \equiv k_x</math>), we have <math>\epsilon_1(\omega, -k) = \epsilon_1(\omega, k)</math>.</p>
+</div>

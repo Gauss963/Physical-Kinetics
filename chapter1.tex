@@ -1,0 +1,1089 @@
+% Source PDF 10
+\chapter{Kinetic Theory of Gases}
+\origpage{1}%
+\section{The distribution function}
+
+\lead{This} chapter deals with the kinetic theory of ordinary gases consisting of electrically neutral atoms or molecules. The theory is concerned with non-equilibrium states and processes in an ideal gas. An ideal gas, it will be recalled, is one so rarefied that each molecule in it moves freely at almost all times, interacting with other molecules only during close encounters with them. That is to say, the mean distance between molecules, $\bar{r} \sim N^{-1/3}$ (where $N$ is the number of molecules per unit volume), is assumed large in comparison with their size, or rather in comparison with the range $d$ of the intermolecular forces; the small quantity $Nd^3 \sim (d/\bar{r})^3$ is sometimes called the \emph{gaseousness parameter}.
+
+The statistical description of the gas is given by the \emph{distribution function} $f(t, q, p)$ of the gas molecules in their phase space. It is, in general, a function of the generalized coordinates (chosen in some manner, and denoted jointly by $q$) and the corresponding generalized momenta (denoted jointly by $p$), and in a non-steady state also of the time $t$. Let $\dd \tau = \dd q \dd p$ denote a volume element in the phase space of the molecule; $\dd q$ and $\dd p$ conventionally denote the products of the differentials of all the coordinates and all the momenta respectively. The product $f \dd \tau$ is the mean number of molecules in a given element $\dd \tau$ which have values of $q$ and $p$ in given ranges $\dd q$ and $\dd p$. We shall return later to this definition of the mean.
+
+Although the function $f$ will be everywhere understood as the distribution density in phase space, there is advantage in expressing it in terms of suitably chosen variables, which need not be canonically conjugate coordinates and momenta. Let us first of all decide on the choice to be made.
+
+The translational motion of a molecule is always classical, and is described by the coordinates $\mathbf{r} = (x, y, z)$ of its centre of mass and by the components of the momentum $\mathbf{p}$ (or the velocity $\mathbf{v} = \mathbf{p}/m$) of its motion as a whole. In a monatomic gas, the motion of the particles, which are atoms, is purely translational. In polyatomic gases, the molecules also have rotational and vibrational degrees of freedom.
+
+The rotational motion of a molecule in a gas is almost always classical too.\fn{The condition for the rotation to be classical is $\hbar^2/2I \ll T$, where $I$ is the moment of inertia of the molecule and $T$ the temperature of the gas. This condition can be violated in ordinary gases only for hydrogen and deuterium at low temperatures.} It is described in the first place by the angular momentum vector $\mathbf{M}$ of the molecule. For a diatomic molecule, this is sufficient. Such a molecule is a rotator turning in a plane perpendicular to $\mathbf{M}$. In actual physical problems, the distribution function
+% Source PDF 11
+\origpage{2}%
+may be regarded as independent of the angle $\varphi$ of rotation of the axis of the molecule in this plane, all orientations of the molecule in the plane being equally probable. This is because the angle $\varphi$ changes rapidly as the molecule rotates, and the result may be understood as follows.
+
+The rate of change of $\varphi$ (the angular velocity of rotation of the molecule) is $\dot{\varphi} \equiv \Omega = M/I$. Its mean value $\bar{\Omega} \sim \bar{v}/d$, where $d$ is the molecular dimension and $\bar{v}$ the mean linear speed. Different molecules have various values of $\Omega$, distributed in some way about $\bar{\Omega}$. Thus molecules which initially had the same $\varphi$ very soon acquire different values; there is a rapid ``mixing'' with regard to angles. Let the distribution of molecules in angle $\varphi = \varphi_0$ (in the range from 0 to $2\pi$) and in $\Omega$ at the initial instant $t = 0$ be given by a function $f(\varphi_0, \Omega)$. We separate from it the mean value independent of $\varphi$:
+\[f = \bar{f}(\Omega) + f'(\varphi_0, \Omega),\]
+\[\bar{f}(\Omega) = \frac{1}{2\pi} \int_0^{2\pi} f(\varphi_0, \Omega) \dd \varphi_0,\]
+so that $f'(\varphi_0, \Omega)$ is a function periodic in $\varphi_0$ with period $2\pi$ and zero mean. In the course of time, the free rotation of the molecules ($\varphi = \Omega t + \varphi_0$) changes the distribution function:
+\[f(\varphi, \Omega, t) = \bar{f}(\Omega) + f'(\varphi - \Omega t, \Omega);\]
+In the course of time, $f'$ becomes a more and more rapidly oscillating function of $\Omega$: the characteristic period of oscillation $\Delta\Omega \sim 2\pi/t$, and becomes small in comparison with $\bar{\Omega}$ even during the mean free time of the molecules between collisions. All observable physical quantities, however, involve some averaging of the distribution function with respect to $\Omega$; the contribution of the rapidly oscillating function $f'$ to such mean values is negligible. This enables us to replace the distribution $f(\varphi, \Omega)$ by the angle-averaged function $\bar{f}(\Omega)$.
+
+The above arguments are, of course, general ones, and apply to any rapidly varying quantities (phases) which take values in finite ranges.
+
+Returning to the rotational degrees of freedom of molecules, let us note that in polyatomic gases the distribution function may also depend on the angles which specify the fixed orientation of the axes of the molecules relative to the vector $\mathbf{M}$. For example, in molecules of the symmetrical-top type this is the precession angle between $\mathbf{M}$ and the axis of the top, whereas the distribution function may again be regarded as independent of the rapidly varying angles of rotation of the top about its own axis and precession of this axis about $\mathbf{M}$.\fn{In the rotation of a spherical-top molecule, such as $\text{CH}_4$, the two angles remain constant which define the orientation of the molecule relative to $\mathbf{M}$ (i.e.~the direction of the angular velocity $\bm{\Omega}$). In the rotation of an asymmetrical-top molecule, a combination of angles remains constant which represents the rotational energy $E_{\mathrm{rot}} = M_\xi^2/2I_1 + M_\eta^2/2I_2 + M_\zeta^2/2I_3$, where $M_\xi$, $M_\eta$, $M_\zeta$ are the components of the constant vector $\mathbf{M}$ along the rotating principal axes of inertia of the molecule.}
+
+The vibrational motion of the atoms within the molecule is practically always
+% Source PDF 12
+\origpage{3}%
+quantized, so that the vibrational state of the molecule is specified by the appropriate quantum numbers. Under ordinary conditions (at not too high temperatures), however, the vibrations are not excited at all, and the molecule is at its ground vibrational level.
+
+In this chapter we shall denote by $\Gamma$ the set of all variables on which the distribution function depends, other than the coordinates of the molecule as a whole (and the time $t$). We separate from the phase volume element $\dd \tau$ the factor $\dd V = \dd x \dd y \dd z$, and denote by $\dd \Gamma$ the remaining factor in terms of the variables used (and integrated over the angles on which $f$ does not depend). The quantities $\Gamma$ have an important common property: they are integrals of the motion, and remain constant for each molecule during its free motion (in the absence of an external field) between successive collisions; but they are in general altered by each collision. The coordinates $x, y, z$ of the molecule as a whole vary, of course, during its free motion.
+
+For a monatomic gas, the quantities $\Gamma$ are the three components of the momentum $\mathbf{p} = m\mathbf{v}$ of the atom, so that $\dd \Gamma = \dd^3p$. For a diatomic molecule, $\Gamma$ includes not only the momentum $\mathbf{p}$ but also the angular momentum $\mathbf{M}$; accordingly, $\dd \Gamma$ may be expressed as
+\[\dd \Gamma = 2\pi \dd^3p M \dd M \dd o_M,\tag{1.1}\]
+where $\dd o_M$ is a solid-angle element for the direction of the vector $\mathbf{M}$.\fn{This expression can be derived by first writing
+\[\begin{aligned} \dd \Gamma &= \dd^3p \delta(\mathbf{M} \cdot \mathbf{n}) \dd^3M \dd o_n \\ &= \dd^3p \delta(M \cos \theta) M^2 \dd M \dd o_M \dd \cos \theta \dd \varphi, \end{aligned}\]
+where $\dd o_n = \dd \cos \theta \dd \varphi$ is a solid-angle element for the direction of the molecule axis ($\theta$ being the angle between this axis and $\mathbf{M}$). The delta function expresses the fact that $\mathbf{M}$ has only two independent components (corresponding to the number of rotational degrees of freedom of a diatomic molecule): $\mathbf{M}$ is perpendicular to the molecule axis. Integration of this formula over $\dd \cos \theta \dd \varphi$ gives (1.1).} For a symmetrical-top molecule, the quantities $\Gamma$ include also the angle $\theta$ between $\mathbf{M}$ and the axis of the top; then
+\[\dd \Gamma = 4\pi^2 \dd^3p M^2 \dd M \dd o_M \dd \cos \theta\]
+(one factor of $2\pi$ comes from integration over the angle of rotation of the top about its axis, and another from integration over the angle of precessional rotation).
+
+The integral
+\[\int f(t, \mathbf{r}, \Gamma) \dd \Gamma = N(t, \mathbf{r})\]
+is the spatial distribution density of gas particles; $N \dd V$ is the mean number of molecules in the volume element $\dd V$. Here the following comments are needed.
+
+An infinitesimal volume element $\dd V$ really means one that is not mathematically but physically small, i.e.~a region of space which is very small in comparison with the characteristic dimensions $L$ of the problem, but still large in comparison with molecular dimensions. The statement that a molecule is in a given volume element
+
+% Source PDF 13
+\origpage{4}%
+$\dd V$ therefore defines its position, at best, only to within distances of the order of its dimensions. This is a very important point. If the coordinates of the gas particles were specified exactly, then the result of a collision between, say, two atoms of a monatomic gas moving in definite classical paths would also be entirely definite. If, however, the collision is between atoms in a given physically small volume (as always in the kinetic theory of gases), the uncertainty in the relative position of the atoms means that the result of the collision also is uncertain, and only the probability of one or another outcome can be considered.
+
+We can now specify that the mean number density of particles refers to averaging over the volumes of physically infinitesimal elements thus defined, and correspondingly over times of the order of that taken by the particles to traverse such elements.
+
+Since the dimensions of the volume elements used in defining the distribution function are large in comparison with the molecular dimensions $d$, the distances $L$ over which this function varies considerably must always be large also, in comparison with $d$. The ratio between the size of the physically infinitesimal volume elements and the mean intermolecular distance $\bar{r}$ may in general have any value. There is, however, a difference in the nature of the density $N$ determined by the distribution function, according to the value of that ratio. If the element $\dd V$ is not large compared with $\bar{r}$, the density $N$ is not a macroscopic quantity: the fluctuations of the number of particles present in $\dd V$ are comparable with its mean value. The density $N$ becomes a macroscopic quantity only if it is defined with respect to volumes $\dd V$ containing many particles; the fluctuations in the number of particles in these volumes are then relatively small. It is, however, clear that such a definition is possible only if also the characteristic dimensions of the problem $L \gg \bar{r}$.
+
+\section{The principle of detailed balancing}
+
+Let us consider collisions between two molecules, one of which has values of $\Gamma$ in a given range $\dd \Gamma$, and the other in a range $\dd \Gamma_1$, and which acquire in the collision values in the ranges $\dd \Gamma'$ and $\dd \Gamma'_1$ respectively; for brevity, we shall refer simply to a collision of molecules with $\Gamma$ and $\Gamma_1$, resulting in $\Gamma'$ and $\Gamma'_1$. The total number of such collisions per unit time and unit volume of the gas may be written as a product of the number of molecules per unit volume, $f(t, \mathbf{r}, \Gamma)\dd \Gamma$, and the probability that any of them has a collision of the type concerned. This probability is always proportional to the number of molecules $\Gamma_1$ per unit volume, $f(t, \mathbf{r}, \Gamma_1)\dd \Gamma_1$, and to the ranges $\dd \Gamma'$ and $\dd \Gamma'_1$ of the values of $\Gamma$ for the two molecules after the collision. Thus the number of collisions $\Gamma, \Gamma_1 \rightarrow \Gamma', \Gamma'_1$ per unit time and volume may be written as
+\[w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1)ff_1 \dd \Gamma \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1;\tag{2.1}\]
+here and henceforward, the affixes to $f$ correspond to those of their arguments $\Gamma$: $f_1 \equiv f(t, \mathbf{r}, \Gamma_1)$, $f' \equiv f(t, \mathbf{r}, \Gamma')$, and so on. The coefficient $w$ is a function of all its
+% Source PDF 14
+\origpage{5}%
+arguments $\Gamma$.\fn{The characteristics of the initial (i) and final (f) states in $w$ are written from right to left, $w(f, i)$ as is customary in quantum mechanics.} The ratio of $w \dd \Gamma' \dd \Gamma_1'$ to the absolute value of the relative velocity $\mathbf{v} - \mathbf{v}_1$ of the colliding molecules has the dimensions of area, and is the effective collision cross-section:
+\[\dd \sigma = \frac{w(\Gamma', \Gamma_1'; \Gamma, \Gamma_1)}{|\mathbf{v} - \mathbf{v}_1|} \dd \Gamma' \dd \Gamma_1'.\tag{2.2}\]
+The function $w$ can in principle be determined only by solving the mechanical problem of collision of particles interacting according to some given law. However, certain properties of this function can be elucidated from general arguments.\fn{It should be emphasized immediately that, although the free motion of molecules is assumed classical, this does not at all mean that their collision cross-section need not be determined quantum-mechanically; in fact, it usually must be so determined. The whole of the derivation of the transport equation given here is independent of the classical or quantum nature of the function $w$.}
+
+The collision probability is known to have an important property which follows from the symmetry of the laws of mechanics (classical or quantum) under time reversal; see QM, \S{}144. Let $\Gamma^T$ denote the values of the quantities obtained from $\Gamma$ by time reversal. This operation changes the signs of all linear and angular momenta; hence, if $\Gamma = (\mathbf{p}, \mathbf{M})$, then $\Gamma^T = (-\mathbf{p}, -\mathbf{M})$. Since time reversal interchanges the states that are ``before'' and ``after'' the collision we have
+\[w(\Gamma', \Gamma_1'; \Gamma, \Gamma_1) = w(\Gamma^T, \Gamma_1^T; \Gamma^{\prime T}, \Gamma_1^{\prime T}).\tag{2.3}\]
+This relation implies, in a state of statistical equilibrium, the \emph{principle of detailed balancing}, according to which the number of collisions $\Gamma, \Gamma_1 \rightarrow \Gamma', \Gamma_1'$ is equal, in equilibrium, to the number $\Gamma^{\prime T}, \Gamma_1^{\prime T} \rightarrow \Gamma^T, \Gamma_1^T$. For, expressing these numbers in the form (2.1), we have
+\[w(\Gamma', \Gamma_1'; \Gamma, \Gamma_1)f_0f_{01} \dd \Gamma \dd \Gamma_1 \dd \Gamma' \dd \Gamma_1' = w(\Gamma^T, \Gamma_1^T; \Gamma^{\prime T}, \Gamma_1^{\prime T})f_0'f_{01}' \dd \Gamma^T \dd \Gamma_1^T \dd \Gamma^{\prime T} \dd \Gamma_1^{\prime T},\]
+where $f_0$ is the equilibrium (Boltzmann) distribution function. The product of phase volume elements $\dd \Gamma \dd \Gamma_1 \dd \Gamma' \dd \Gamma_1'$ is unaltered by time reversal; the differentials on the two sides of the above equation may therefore be omitted. Next, when $t$ is replaced by $-t$, the energy is unchanged: $\epsilon(\Gamma) = \epsilon(\Gamma^T)$, where $\epsilon(\Gamma)$ is the energy of the molecule as a function of the quantities $\Gamma$. Since the equilibrium distribution function (in a gas at rest as a whole) depends only on the energy,
+\[f_0(\Gamma) = \text{constant} \times \e^{-\epsilon(\Gamma)/T},\tag{2.4}\]
+where $T$ is the gas temperature, we have $f_0(\Gamma) = f_0(\Gamma^T)$. Lastly, by the law of conservation of energy in the collision of two molecules $\epsilon + \epsilon_1 = \epsilon' + \epsilon'_1$. Hence
+\[f_0f_{01} = f_0'f_{01}',\tag{2.5}\]
+and the above equation reduces to (2.3).
+
+This assertion remains valid, of course, for a gas moving with a macroscopic
+% Source PDF 15
+\origpage{6}%
+velocity $\mathbf{V}$. The equilibrium distribution function is then
+\[f_0(\Gamma) = \text{constant} \times \exp\left(-\frac{\epsilon(\Gamma) - \mathbf{p} \cdot \mathbf{V}}{T}\right),\tag{2.6}\]
+and equation (2.5) continues to be valid because of the conservation of momentum in collisions: $\mathbf{p} + \mathbf{p}_1 = \mathbf{p}' + \mathbf{p}'_1$.\fn{Equation (2.6) is obtained from (2.4) by transforming the energy of the molecule from the frame of reference $K_0$ in which the gas is at rest to the frame $K$ in which it moves with velocity $\mathbf{V}$: $\epsilon_0(\Gamma) = \epsilon(\Gamma) - \mathbf{p} \cdot \mathbf{V} + \frac{1}{2}mV^2$; see \emph{Mechanics} (3.5).}
+
+Note that (2.5) depends only on the form of the distribution (2.4) or (2.6) as a function of $\Gamma$; the parameters $T$ and $\mathbf{V}$ may vary through the gas volume.
+
+The principle of detailed balancing may also be expressed in a somewhat different form. To do so, we apply not only time reversal but spatial inversion, changing the sign of all coordinates. If the molecules are not sufficiently symmetrical, they become their stereoisomers on inversion, and they cannot be made to coincide with these by any rotation of the molecule as a whole.\fn{Stereoisomers exist for molecules that have no centre of symmetry and no plane of symmetry.} In such cases, inversion would mean replacing the gas by an essentially different substance, and no new conclusions would be available as to its properties. If, however, the symmetry of the molecule does not allow stereoisomerism, the gas remains the same on inversion, and the quantities which describe the properties of a macroscopically homogeneous gas must remain unaltered.
+
+Let $\Gamma^{TP}$ denote the set of quantities obtained from $\Gamma$ by simultaneous time reversal and inversion. Inversion changes the sign of all ordinary (polar) vectors, including the momentum $\mathbf{p}$, but leaves unchanged the axial vectors, including the angular momentum $\mathbf{M}$. Hence, if $\Gamma = (\mathbf{p}, \mathbf{M})$, then $\Gamma^{TP} = (\mathbf{p}, -\mathbf{M})$. As well as (2.3), we have the equation\fn{If the quantities $\Gamma$ include also variables specifying the rotational orientation of the molecule, they too must be transformed in a certain way in going to $\Gamma^T$ or $\Gamma^{TP}$. For instance, the precession angle of a symmetrical top is given by the product $\mathbf M \cdot \mathbf n$, where $\mathbf n$ is the direction of the axis of the molecule; this quantity changes sign both under time reversal and under inversion.}
+\[w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1) = w(\Gamma^{TP}, \Gamma_1^{TP}; \Gamma^{\prime TP}, \Gamma_1^{\prime TP}).\tag{2.7}\]
+Transitions corresponding to the functions $w$ on the two sides of (2.3) are said to be mutually \emph{time-reversed}. They are not strictly \emph{direct} and \emph{reverse} transitions, since $\Gamma$ and $\Gamma^T$ are not the same. For a monatomic gas, however, the principle of detailed balancing can also be expressed in relation to direct and reverse transitions. Since the quantities $\Gamma$ are here just the three momentum components of the atom, $\Gamma = \Gamma^{TP} = \mathbf{p}$, and from (2.7)
+\[w(\mathbf{p}', \mathbf{p}'_1; \mathbf{p}, \mathbf{p}_1) = w(\mathbf{p}, \mathbf{p}_1; \mathbf{p}', \mathbf{p}'_1).\tag{2.8}\]
+This is detailed balancing in the literal sense: each microscopic collision process is balanced by the reverse process.
+
+The function $w$ satisfies one further general relation which does not depend on the symmetry under time reversal, and which can be most clearly derived in
+% Source PDF 16
+\origpage{7}%
+quantum-mechanical terms, the transitions considered being between states forming a discrete series. These are states of a pair of molecules moving in a given finite volume. The probability amplitudes of various collision processes form a unitary matrix $\hat{S}$, the \emph{scattering matrix} or \emph{S-matrix}. The unitarity condition is $\hat{S}^\dagger \hat{S} = 1$, or, in explicit form with the matrix suffixes which label the various states,
+\[\sum_n S_{in}^\dagger S_{nk} = \sum_n S_{ni}^* S_{nk} = \delta_{ik}.\]
+In particular, when $i = k$,
+\[\sum_n |S_{ni}|^2 = 1.\]
+The square $|S_{ni}|^2$ gives the probability of a collision with the transition $i \rightarrow n$,\fn{For large values of the time $t$, $|S_{ni}|^2$ is proportional to $t$, and division by $t$ gives the transition probability per unit time; cf.~RQT, \S{}64. If the wave functions of the initial and final particles are normalized to one particle per unit volume, this ``probability'' has the same dimensions (volume/time) as the quantity $w \dd \Gamma \dd \Gamma_1$ defined by (2.1).} and the above equation is simply the normalization condition for probabilities: the sum of the probabilities for all possible transitions from a given initial state is unity. The unitarity condition may also be written as $\hat{S} \hat{S}^\dagger = 1$, with the opposite order of the factors $\hat{S}$ and $\hat{S}^\dagger$. We then have $\sum_n S_{in} S_{kn}^* = \delta_{ik}$, and when $i = k$
+\[\sum_n |S_{in}|^2 = 1,\]
+so that the sum of the probabilities for all possible transitions to a given final state is unity. Subtracting from each sum the one term with $n = i$ (transition without change of state), we can write
+\[\sum_n' |S_{ni}|^2 = \sum_n' |S_{in}|^2.\]
+This is the required equation. In terms of the functions $w$, it becomes
+\[\int w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1) \dd \Gamma' \dd \Gamma'_1 = \int w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) \dd \Gamma' \dd \Gamma'_1.\tag{2.9}\]
+\section{The Boltzmann transport equation}
+
+Let us now go on to derive the basic equation in the kinetic theory of gases, which is satisfied by the distribution function $f(t, \mathbf{r}, \Gamma)$.
+
+If collisions between molecules were entirely negligible, each gas molecule would constitute a closed subsystem, and the distribution function of the molecules would obey Liouville's theorem, according to which
+\[\dd f/\dd t = 0;\tag{3.1}\]
+% Source PDF 17
+\origpage{8}%
+see SP 1, \S{}3. The total derivative here corresponds to differentiation along the phase path of the molecule, which is determined by its equations of motion. Liouville's theorem applies to a distribution function defined as the density in phase space (i.e.~in the space of variables that are canonically conjugate generalized coordinates and momenta). This of course does not prevent $f$ itself from being subsequently expressed in terms of any other variables.
+
+In the absence of an external field, the quantities $\Gamma$ for a freely moving molecule remain constant, and only its coordinates $\mathbf{r}$ vary; then
+\[\dd f/\dd t = \partial f / \partial t + \mathbf{v} \cdot \nabla f.\tag{3.2}\]
+If, on the other hand, the gas is in, for example, an external field $U(\mathbf{r})$ acting on the coordinates of the centre of mass of the molecule (a gravitational field, say), then
+\[\dd f/\dd t = \partial f / \partial t + \mathbf{v} \cdot \nabla f + \mathbf{F} \cdot \partial f / \partial \mathbf{p},\tag{3.3}\]
+where $\mathbf{F} = -\nabla U$ is the force exerted on the molecule by the field.
+
+When collisions are taken into account, (3.1) is no longer valid, and the distribution function is no longer constant along the phase paths. Instead of (3.1), we have
+\[\dd f/\dd t = C(f),\tag{3.4}\]
+where $C(f)$ denotes the rate of change of the distribution function by virtue of collisions: $\dd V \dd \Gamma C(f)$ is the change due to collisions, per unit time, in the number of molecules in the phase volume $\dd V \dd \Gamma$. Equation (3.4), in the form
+\[\partial f / \partial t = -\mathbf{v} \cdot \nabla f + C(f),\]
+with $\dd f/\dd t$ taken from (3.2), gives the total change in the distribution function at a given point in phase space; the term $\dd V \dd \Gamma \mathbf{v} \cdot \nabla f$ is the decrease per unit time in the number of molecules in this phase space element because of their free motion.
+
+The quantity $C(f)$ is called the \emph{collision integral}, and equations of the form (3.4) go by the general name of \emph{transport equations}. Of course, the transport equation becomes meaningful only when the form of the collision integral has been established. We shall now discuss this topic.
+
+When two molecules collide, their values of $\Gamma$ are changed. Hence every collision undergone by a molecule transfers it out of a particular range $\dd \Gamma$; such collisions are referred to as ``losses''. The total number of collisions $\Gamma, \Gamma_1 \rightarrow \Gamma', \Gamma'_1$ with all possible values of $\Gamma_1, \Gamma', \Gamma'_1$ and given $\Gamma$, occurring in a volume $\dd V$ per unit time, is equal to the integral
+\[\dd V \dd \Gamma \int w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1) ff_1 \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1.\]
+There are also collisions (``gains'') which bring into the range $\dd \Gamma$ molecules which originally had values outside that range. These are collisions $\Gamma', \Gamma'_1 \rightarrow \Gamma, \Gamma_1$, again with
+% Source PDF 18
+\origpage{9}%
+all possible $\Gamma_1, \Gamma', \Gamma'_1$ and given $\Gamma$. The total number of such collisions in the volume $\dd V$ per unit time is
+\[\dd V \dd \Gamma \int w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) f' f'_1 \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1.\]
+Subtracting the losses from the gains, we thus find that as a result of all collisions the relevant number of molecules is increased, per unit time, by
+\[\dd V \dd \Gamma \int (w' f' f'_1 - w f f_1) \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1,\]
+where for brevity
+\[w \equiv w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1), \quad w' \equiv w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1).\tag{3.5}\]
+We therefore have the following expression for the collision integral:
+\[C(f) = \int (w' f' f'_1 - w f f_1) \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1.\tag{3.6}\]
+In the second term in the integrand, the integration over $\dd \Gamma' \dd \Gamma'_1$ relates only to $w$, since $f$ and $f_1$ do not depend on these variables. This part of the integral can therefore be transformed by means of the unitarity relation (2.9). The collision integral then becomes
+\[C(f) = \int w' (f' f'_1 - f f_1) \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1,\tag{3.7}\]
+in which both terms have the factor $w'$.\fn{The possibility of transforming the collision integral by means of (2.9) was noted by E. C. G. Stueckelberg (1952).}
+
+Having established the form of the collision integral, we can write the transport equation as
+\[\partial f / \partial t + \mathbf{v} \cdot \nabla f = \int w' (f' f'_1 - f f_1) \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1.\tag{3.8}\]
+This integro-differential equation is also called the \emph{Boltzmann equation}; it was first derived by Ludwig Boltzmann, the founder of the kinetic theory, in 1872.
+
+The equilibrium statistical distribution must satisfy the transport equation identically. This condition is in fact fulfilled. The equilibrium distribution is stationary and (in the absence of an external field) uniform; the left-hand side of (3.8) is therefore identically zero. The collision integral also is zero, since the integrand vanishes by virtue of (2.5). The equilibrium distribution for a gas in an external field also satisfies the transport equation, of course. We need only recall that the left-hand side of the transport equation is the total derivative $\dd f/\dd t$, which is
+% Source PDF 19
+\origpage{10}%
+identically zero for any function $f$ that depends only on integrals of the motion; and the equilibrium distribution is expressed solely in terms of the total energy $\epsilon(\Gamma)$ of the molecule, which is an integral of the motion.
+
+In the above derivation of the transport equation, collisions were regarded as essentially instantaneous and occurring at a particular point in space. It is therefore clear that the equation allows us in principle to follow the variation of the distribution function only over times long compared with the duration of collisions, and over distances large compared with the size of the region in which a collision takes place. These distances are of the order of the range of action $d$ of the molecular forces (and for neutral molecules, this is equal to their dimensions); the collision time is of the order of $d/\bar{v}$. Such values give the lower limit of distances and times that can be dealt with by means of the transport equation; the origin of these limitations will be considered in \S{}16. In practice, however, there is usually no need (and no possibility) for such a detailed account of the behaviour of the system, which would require, in particular, the specification of the initial conditions (coordinates and velocities of the gas molecules) with the same accuracy, which is impracticable. In actual physical problems, there are characteristic lengths $L$ and times $T$ imposed on the system by the conditions of the problem (characteristic gradient lengths for the macroscopic properties of the gas, wavelengths and periods of sound waves propagated in it, and so on). It is then sufficient to follow the behaviour of the system over distances and times small compared with these $L$ and $T$. That is, the physically infinitesimal volume and time elements need be small only in comparison with $L$ and $T$. The initial conditions of the problem are also averaged over such elements.
+
+For a monatomic gas, the quantities $\Gamma$ reduce to the three components of the momentum $\mathbf{p}$, and from (2.8) the functions $w'$ in the collision integral can be replaced by $w = w'(\mathbf{p}', \mathbf{p}'_1; \mathbf{p}, \mathbf{p}_1)$. Then, expressing this function in terms of the differential collision cross-section $\dd \sigma$ by $w \dd^3p' \dd^3p'_1 = v_{\text{rel}} \dd \sigma$ (where $v_{\text{rel}} = |\mathbf{v} - \mathbf{v}_1|$; see (2.2)), we find
+\[C(f) = \int v_{\text{rel}}(f'f'_1 - ff_1) \dd \sigma \dd^3p_1.\tag{3.9}\]
+The function $w$, and therefore the cross-section $\dd \sigma$ defined by (2.2), contain delta-function factors which express the conservation laws for momentum and energy, as a result of which the variables $\mathbf{p}_1$, $\mathbf{p}'$ and $\mathbf{p}'_1$ (for a given $\mathbf{p}$) are not in fact independent. However, when the collision integral is expressed in the form (3.9), we can suppose that these delta functions have been removed by appropriate integrations; then $\dd \sigma$ will be the ordinary scattering cross-section, depending (for a given $v_{\text{rel}}$) only on the scattering angle.
+
+For a qualitative treatment of transport phenomena in gases, the collision integral is roughly estimated by means of the \emph{mean free path $l$}, an average distance traversed by a molecule between two successive collisions.\fn{This concept is due to R. Clausius (1858).} It has, of course, only qualitative significance; even its definition varies according to which transport phenomenon is under consideration.
+
+% Source PDF 20
+\origpage{11}%
+The mean free path can be expressed in terms of the collision cross-section $\sigma$ and the number density $N$ of molecules in the gas. If a molecule travels a unit distance in its path, it collides with the molecules present in a volume $\sigma$ (that of a cylinder with cross-sectional area $\sigma$ and unit length), the number of which is $\sigma N$. Hence
+\[l \sim 1/N\sigma.\tag{3.10}\]
+The collision cross-section $\sigma \sim \dd^2$, where $d$ is the dimension of the molecule. With $N \sim 1/\bar{r}^3$, $\bar{r}$ being the mean distance between molecules, we find
+\[l \sim \bar{r}(\bar{r}/d)^2 = \dd (\bar{r}/d)^3.\tag{3.11}\]
+Since in a gas $\bar{r} \gg d$, the mean free path $l \gg \bar{r}$.
+
+The ratio $\tau \sim l/\bar{v}$ is called the \emph{mean free time}. For a rough estimate of the collision integral, we can put
+\[C(f) \sim -(f - f_0)/\tau \sim -(\bar{v}/l)(f - f_0).\tag{3.12}\]
+By writing the difference $f - f_0$ in the numerator we have taken account of the fact that the collision integral is zero for the equilibrium distribution function. The minus sign in (3.12) expresses the fact that collisions are the mechanism for reaching statistical equilibrium, i.e.~they tend to reduce the deviation of the distribution function from its equilibrium form. In this sense, $\tau$ acts as a relaxation time for the establishment of equilibrium in each volume element of the gas.
+
+\section{The \texorpdfstring{$H$}{H} theorem}
+
+A gas left to itself, like any closed macroscopic system, will tend to reach a state of equilibrium. Accordingly, the time variation of a non-equilibrium distribution function in accordance with the transport equation must be accompanied by an increase in the entropy of the gas. We shall show that this is in fact so.
+
+The entropy of an ideal gas in a non-equilibrium macroscopic state described by a distribution function $f$ is
+\[S = \int f \log(\e/f) \dd V \dd \Gamma;\tag{4.1}\]
+see SP 1, \S{}40. Differentiating this expression with respect to time, we have
+\[\begin{aligned} \frac{\dd S}{\dd t} &= \int \frac{\partial}{\partial t} \left( f \log \frac{\e}{f} \right) \dd V \dd \Gamma \\ &= - \int \log f \frac{\partial f}{\partial t} \dd V \dd \Gamma. \end{aligned}\tag{4.2}\]
+Since the establishment of statistical equilibrium in the gas is brought about by collisions of molecules, the increase in the entropy must arise from the collisional
+% Source PDF 21
+\origpage{12}%
+part of the change in the distribution function. The change in this function due to the free motion of the molecules, on the other hand, cannot alter the entropy of the gas, since this part of the change in the distribution function is given (for a gas in an external field $U(\mathbf{r})$) by the first two terms on the right-hand side of the equation
+\[\partial f / \partial t = - \mathbf{v} \cdot \nabla f - \mathbf{F} \cdot \partial f / \partial \mathbf{p} + C(f).\]
+Their contribution to the derivative $\dd S/\dd t$ is
+\[- \int \log f [- \mathbf{v} \cdot \partial f / \partial \mathbf{r} - \mathbf{F} \cdot \partial f / \partial \mathbf{p}] \dd V \dd \Gamma = \int [\mathbf{v} \cdot \partial / \partial \mathbf{r} + \mathbf{F} \cdot \partial / \partial \mathbf{p}] (f \log f / \e) \dd V \dd \Gamma.\]
+The integral over $\dd V$ of the term involving the derivative $\partial / \partial \mathbf{r}$ is transformed by Gauss's theorem into a surface integral; it gives zero on integration through the whole volume of the gas, since $f = 0$ outside the region occupied by the gas. Similarly, the term involving the derivative $\partial / \partial \mathbf{p}$, on integration over $\dd^3p$, becomes an integral over an infinitely distant surface in momentum space, and likewise gives zero.
+
+The change in the entropy is therefore expressed by
+\[\dd S/\dd t = - \int \log f \cdot C(f) \dd \Gamma \dd V.\tag{4.3}\]
+This integral can be transformed by a device which, with a view to later applications, we shall formulate for the general integral $\int \varphi(\Gamma) C(f) \dd \Gamma$, where $\varphi(\Gamma)$ is any function of the quantities $\Gamma$. With the collision integral in the form (3.6), we write
+\[\int \varphi(\Gamma) C(f) \dd \Gamma = \int \varphi w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) f' f'_1 \dd^4\Gamma - \int \varphi w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1) ff_1 \dd^4\Gamma,\]
+where for brevity $\dd^4\Gamma = \dd \Gamma \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1$. Since the integration here is over all the variables $\Gamma, \Gamma_1, \Gamma', \Gamma'_1$, we can, without altering the integral, rename the variables in any manner. Interchanging $\Gamma, \Gamma_1$ and $\Gamma', \Gamma'_1$ in the second integral, we find
+\[\int \varphi(\Gamma) C(f) \dd \Gamma = \int (\varphi - \varphi') w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) f' f'_1 \dd^4\Gamma\]
+Interchanging here $\Gamma, \Gamma'$ and $\Gamma_1, \Gamma'_1$, taking half the sum of the resulting integrals, and noting the obvious symmetry of $w$ with respect to the two colliding particles, we obtain the transformation rule
+\[\int \varphi(\Gamma) C(f) \dd \Gamma = \frac{1}{2} \int (\varphi + \varphi_1 - \varphi' - \varphi'_1)w' f' f'_1 \dd^4\Gamma.\tag{4.4}\]
+In particular, $\int C(f) \dd \Gamma = 0$: with $C(f)$ here in the form (3.7), we have
+\[\int C(f) \dd \Gamma = \int w'(f' f'_1 - ff_1) \dd^4\Gamma = 0.\tag{4.5}\]
+% Source PDF 22
+\origpage{13}%
+Applied to the integral (4.3), the rule (4.4) gives
+\[\begin{aligned} \dd S/\dd t &= \frac{1}{2} \int w' f' f'_1 \log (f' f'_1 / ff_1) \dd^4 \Gamma \dd V \\ &= \frac{1}{2} \int w' ff_1 x \log x \dd^4 \Gamma \dd V, \end{aligned}\]
+where $x = f' f'_1 / ff_1$. Subtracting from this equation half of the zero integral (4.5), we convert it to
+\[\dd S/\dd t = \frac{1}{2} \int w' ff_1 (x \log x - x + 1) \dd^4 \Gamma \dd V.\tag{4.6}\]
+The function in the parentheses in the integrand is non-negative for all $x > 0$; it is zero when $x = 1$, increasing on either side of that point. By definition, the factors $w', f$ and $f_1$ in the integrand are also positive. We thus obtain the required result,
+\[\dd S/\dd t \geq 0,\tag{4.7}\]
+expressing the law of increase of entropy; the equality occurs at equilibrium.\fn{The proof of the law of increase of entropy by means of the transport equation is due to Boltzmann, and was the first microscopic proof of that law. As applied to gases, the law is often called the \emph{$H$ theorem}, since Boltzmann used the symbol $H$ for the entropy.}
+
+Note that, since the integrand in (4.6) (and therefore in (4.3)) is non-negative, not only the whole integral (4.3) over $\dd \Gamma \dd V$ but also that over $\dd \Gamma$ alone is positive. Thus collisions increase the entropy in each volume element of the gas. This does not, of course, imply that the entropy itself increases in every volume element, since it can be transferred from one region to another by the free motion of the molecules.
+
+\section{The change to macroscopic equations}
+
+The Boltzmann transport equation gives a microscopic description of the way in which the state of the gas varies with time. We shall show how the transport equation can be converted into the usual equations of fluid mechanics, which give a less detailed, macroscopic description of this time variation. The description is valid when the macroscopic properties (temperature, density, velocity, etc.) of the gas vary sufficiently slowly through its volume: the distances $L$ over which they change appreciably must be much greater than the mean free path $l$ of the molecules.
+
+It has already been mentioned that the integral
+\[N(t, \mathbf{r}) = \int f(t, \mathbf{r}, \Gamma) \dd \Gamma\tag{5.1}\]
+is the spatial distribution density of gas molecules; the product $\rho = mN$ is correspondingly the mass density of the gas. The macroscopic velocity of the gas is
+% Source PDF 23
+\origpage{14}%
+denoted by $\mathbf{V}$ (in contrast to the microscopic velocities $\mathbf{v}$ of the molecules); it is defined as the mean
+\[\mathbf{V} = \bar{\mathbf{v}} = \frac{1}{N} \int \mathbf{v} f \dd \Gamma.\tag{5.2}\]
+Collisions do not alter either the number of colliding particles or their total energy and momentum. It is therefore clear that the collisional part of the change in the distribution function also cannot affect the macroscopic quantities in each volume element of the gas---its density, internal energy, and macroscopic velocity $\mathbf{V}$: the collisional parts of the change in the total number, energy and momentum of the molecules in unit volume of the gas are given by the zero integrals
+\[\int C(f) \dd \Gamma = 0, \quad \int \epsilon C(f) \dd \Gamma = 0, \quad \int \mathbf{p} C(f) \dd \Gamma = 0.\tag{5.3}\]
+These equations are easily derived by applying to the integrals the transformation (4.4) with $\varphi = 1$, $\epsilon$ and $\mathbf{p}$ respectively; the first integral is zero identically, the other two are zero by virtue of the conservation of energy and momentum in collisions.
+
+Let us now take the transport equation
+\[\frac{\partial f}{\partial t} + \frac{\partial}{\partial x_\alpha} (v_\alpha f) = C(f)\tag{5.4}\]
+and integrate over $\dd \Gamma$ after first multiplying by $m$, $p_\beta$ or $\epsilon$. In every case, the right-hand side is zero, and we have the equations
+\[\partial \rho / \partial t + \nabla\cdot(\rho \mathbf{V}) = 0,\tag{5.5}\]
+\[\partial (\rho V_\alpha) / \partial t + \partial \Pi_{\alpha\beta} / \partial x_\beta = 0,\tag{5.6}\]
+\[\partial (N\bar{\epsilon}) / \partial t + \nabla\cdot \mathbf{q} = 0.\tag{5.7}\]
+The first of these is the usual continuity equation of fluid mechanics, expressing the conservation of mass of the gas. The second equation expresses the conservation of momentum; the tensor $\Pi_{\alpha\beta}$ is defined as
+\[\Pi_{\alpha\beta} = \int m v_\alpha v_\beta f \dd \Gamma\tag{5.8}\]
+and is the momentum flux tensor; its component $\Pi_{\alpha\beta}$ is the $\alpha$-component of the momentum transferred in unit time by molecules across unit area perpendicular to the $x_\beta$-axis. Lastly, (5.7) is the equation of conservation of energy; the vector $\mathbf{q}$ is defined as
+\[\mathbf{q} = \int \epsilon \mathbf{v} f \dd \Gamma,\tag{5.9}\]
+and is the energy flux in the gas.
+
+% Source PDF 24
+\origpage{15}%
+To reduce (5.6) and (5.7) to the usual equations of fluid mechanics, however, we have still to express $\Pi_{\alpha\beta}$ and $\mathbf{q}$ in terms of macroscopic quantities. It has already been mentioned that the macroscopic description of the gas presupposes sufficiently small gradients of its macroscopic properties. We can then suppose, as a first approximation, that in each separate region of the gas thermal equilibrium is reached, whereas the gas as a whole is not in equilibrium. Thus the distribution function $f$ in each volume element is assumed to be a local equilibrium function, equal to the equilibrium function $f_0$ for the density, temperature and macroscopic velocity that prevail in that volume element. This approximation implies the neglect of all dissipative processes (viscosity and thermal conduction) in the gas. Equations (5.6) and (5.7) then naturally reduce to those for an ideal fluid; this may be proved as follows.
+
+The equilibrium distribution in a region of the gas moving as a whole with velocity $\mathbf{V}$ differs from that in a gas at rest only by a Galilean transformation; on changing to a frame of reference $K'$ that moves with the gas, we obtain the ordinary Boltzmann distribution. The velocities $\mathbf{v}'$ of the molecules in this frame are related to those in the original frame $K$ by $\mathbf{v} = \mathbf{v}' + \mathbf{V}$. We write
+\[\begin{aligned}\Pi_{\alpha\beta} &= mN\langle v_\alpha v_\beta \rangle \\ &= mN\langle (V_\alpha + v'_\alpha)(V_\beta + v'_\beta) \rangle \\ &= mN(V_\alpha V_\beta + \langle v'_\alpha v'_\beta \rangle);\end{aligned}\]
+the terms $V_\alpha v'_\beta$ and $V_\beta v'_\alpha$ give zero on averaging over the directions of $\mathbf{v}'$, since all directions of the velocity of a molecule in the frame $K'$ are equally probable. For the same reason,
+\[\langle v'_\alpha v'_\beta \rangle = \frac{1}{3} \langle v^{\prime 2} \rangle \delta_{\alpha\beta};\tag{5.10}\]
+the mean square of the thermal velocity is $\langle v^{\prime 2} \rangle = 3T/m$, where $T$ is the temperature of the gas. Finally, since $NT$ is equal to the gas pressure $P$, we find
+\[\Pi_{\alpha\beta} = \rho V_\alpha V_\beta + \delta_{\alpha\beta} P,\tag{5.11}\]
+the familiar expression for the momentum flux tensor in an ideal fluid; with this tensor, equation (5.6) is equivalent to Euler's equation in fluid mechanics (FM, \S{}7).
+
+In order to transform the integral (5.9), we note that the energy $\epsilon$ of a molecule in the frame $K$ is related to its energy $\epsilon'$ in the frame $K'$ by
+\[\epsilon = \epsilon' + m \mathbf{V} \cdot \mathbf{v}' + \frac{1}{2} m V^2.\]
+Substituting this and $\mathbf{v} = \mathbf{v}' + \mathbf{V}$ in $\mathbf{q} = N\overline{\epsilon\mathbf{v}}$, we have
+\[\begin{aligned}\mathbf{q} &= N \mathbf{V} [\frac{1}{2} m V^2 + \frac{1}{3} m \overline{v^{\prime 2}} + \overline{\epsilon'}] \\ &= \mathbf{V} (\frac{1}{2} \rho V^2 + P + N \overline{\epsilon'}),\end{aligned}\]
+% Source PDF 25
+\origpage{16}%
+using (5.10) in averaging the product $\mathbf v'(\mathbf V \cdot \mathbf v')$. But $N\overline{\epsilon'}$ is the thermodynamic internal energy of the gas per unit volume; the sum $N\overline{\epsilon'} + P$ is the heat function $W$ of the gas per unit volume. Thus
+\[\mathbf q = \mathbf V(\frac{1}{2}\rho V^2 + W),\tag{5.12}\]
+in agreement with the known expression for the energy flux in the dynamics of an ideal fluid (FM, \S{}6).
+
+Lastly, let us consider the law of conservation of angular momentum in the transport equation. This law should apply exactly only to the total angular momentum of the gas, made up of the orbital angular momentum of the molecules in their translational motion and their intrinsic rotational angular momenta $\mathbf M$; the total angular momentum density is given by the sum
+\[\int \mathbf{r} \times \mathbf{p} f \dd \Gamma + \int \mathbf{M} f \dd \Gamma.\tag{5.13}\]
+These two terms, however, have different orders of magnitude. The orbital angular momentum of the relative motion of two molecules at a mean distance $\bar{r}$ apart is of the order of $m\bar{v}\bar{r}$, but the intrinsic angular momentum $M \sim m\bar{v}d$, which is small in comparison, since we always have $d \ll \bar{r}$.
+
+Naturally, therefore, the Boltzmann transport equation, which corresponds to the first non-vanishing approximation with respect to the small quantity $d/\bar{r}$, cannot take account of the small changes in the orbital angular momentum due to the exchange between the two parts of the total angular momentum (5.13). This has the result that the Boltzmann equation conserves the total orbital angular momentum of the gas: the equation $\int \mathbf{p} C(f) \dd \Gamma = 0$ which expresses the conservation of momentum necessarily implies that
+\[\int \mathbf{r} \times \mathbf{p} C(f) \dd \Gamma = \mathbf{r} \times \int \mathbf{p} C(f) \dd \Gamma = 0.\tag{5.14}\]
+The reason for this property is evident: since, in the Boltzmann equation, collisions are regarded as taking place at a point, the sum of the orbital angular momenta of the colliding molecules is conserved, as well as the sum of their momenta. In order to derive an equation for the change in the orbital angular momentum, it would be necessary to take account of terms of the next higher order in $d/\bar{r}$, arising from the fact that the molecules are at a finite distance apart at the time of collision.
+
+However, the actual process of angular momentum exchange between the translational and rotational degrees of freedom can be described in terms of the Boltzmann equation by a relation of the form
+\[\dd \mathfrak{M}/\dd t = \int \mathbf{M} C(f) \dd \Gamma,\tag{5.15}\]
+where $\mathfrak{M}$ is the intrinsic angular momentum density of the molecules. Since the sum of the intrinsic angular momenta of two molecules need not be conserved in a
+% Source PDF 26
+\origpage{17}%
+collision, the integral on the right of (5.15) is in general not zero, and gives the rate of change of $\mathfrak{M}$. If a non-zero angular momentum density is created in the gas by some means, its subsequent relaxation is described by (5.15).
+
+\section{The transport equation for a slightly inhomogeneous gas}
+
+In order to take account of dissipative processes (thermal conduction and viscosity) in a slightly inhomogeneous gas, we must go to the next approximation beyond that treated in \S{}5. Instead of regarding the distribution function in each region of the gas as just the local-equilibrium function $f_0$, we shall now allow for a slight deviation of $f$ from $f_0$, putting
+\[f = f_0 + \delta f, \quad \delta f = -(\partial f_0 / \partial \epsilon) \chi(\Gamma) = f_0 \chi / T,\tag{6.1}\]
+where $\delta f$ is a small correction ($\ll f_0$). The latter is conveniently represented in the above form, with the factor $-\partial f_0 / \partial \epsilon$ separated; for the Boltzmann distribution, this derivative differs from $f_0$ itself only by a factor $1/T$. The correction $\delta f$ must in principle be determined by solving the transport equation linearized with respect to the correction.\fn{This method of solving the transport equation is due to D. Enskog (1917).}
+
+The function $\chi$ must satisfy not only the transport equation itself but also certain additional conditions. The reason is that $f_0$ is the equilibrium distribution function corresponding to given values (in the volume element concerned) of the gas particle number, energy and momentum densities, i.e.~to given values of the integrals
+\[\int f_0 \dd \Gamma, \quad \int \epsilon f_0 \dd \Gamma, \quad \int \mathbf{p} f_0 \dd \Gamma.\tag{6.2}\]
+The non-equilibrium distribution function (6.1) must yield the same values of these quantities, i.e.~the integrals with $f$ and $f_0$ must be the same. The function $\chi$ must therefore satisfy the conditions
+\[\int f_0 \chi \dd \Gamma = 0, \quad \int f_0 \chi \epsilon \dd \Gamma = 0, \quad \int f_0 \chi \mathbf{p} \dd \Gamma = 0.\tag{6.3}\]
+It must be emphasized that even the concept of the temperature in a non-equilibrium gas becomes determinate only when specific values are assigned to the integrals (6.2). The concept becomes entirely rigorous only when the gas as a whole is in complete equilibrium; to define the temperature in a non-equilibrium gas, a further condition is necessary, which may be the specification of these values.
+
+Let us first of all transform the collision integral in the transport equation (3.8). When the functions (6.1) are substituted, the terms not containing the small correction $\chi$ cancel, since the equilibrium distribution function makes the collision integral zero. The first-order terms give
+\[C(f) = f_0 I(\chi) / T,\tag{6.4}\]
+% Source PDF 27
+\origpage{18}%
+where $I(\chi)$ denotes the linear integral operator
+\[I(\chi) = \int w' f_{01}(\chi' + \chi'_1 - \chi - \chi_1) \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1.\tag{6.5}\]
+Here we have used the equation $f_0 f_{01} = f'_0 f'_{01}$; the factor $f_0$ can be taken outside the integral, since there is no integration over $\dd \Gamma$.
+
+The integral (6.5) is identically zero for the functions
+\[\chi = \text{constant}, \quad \chi = \text{constant} \times \epsilon, \quad \chi = \mathbf{p} \cdot \delta \mathbf{V},\tag{6.6}\]
+where $\delta \mathbf{V}$ is a constant vector; this result for the second and third functions follows from the conservation of energy and momentum in each collision. The functions (6.6), which are independent of time and coordinates, therefore satisfy the transport equation itself.
+
+The origin of these solutions is simple. The transport equation is identically satisfied by the equilibrium distribution function with any (constant) particle density and temperature. It is therefore necessarily satisfied also by the small correction
+\[\delta f = (\partial f_0 / \partial N) \delta N = f_0 \delta N / N,\]
+which arises when the density changes by $\delta N$; this gives the first solution (6.6). Similarly, the equation is satisfied by the increment
+\[\delta f = (\partial f_0 / \partial T) \delta T,\]
+which arises when $T$ changes by a small constant amount $\delta T$. The derivative $\partial f_0 / \partial T$ is made up of a term $\text{constant} \times f_0$ (arising from differentiation of the normalization factor in $f_0$) and a term proportional to $\epsilon f_0$; this gives the second solution (6.6). The third solution expresses Galileo's relativity principle: the equilibrium distribution function must satisfy the transport equation in any other inertial frame. When we change to a frame moving relative to the original one with a small constant velocity $\delta \mathbf{V}$, the velocities $\mathbf{v}$ of the molecules become $\mathbf{v} + \delta \mathbf{V}$, and the distribution function therefore receives the increment
+\[\delta F = (\partial f_0 / \partial \mathbf{v}) \cdot \delta \mathbf{V} = -(f_0 / T) \mathbf{p} \cdot \delta \mathbf{V},\]
+corresponding to the third solution (6.6). The ``extra'' solutions (6.6) are excluded by applying the three conditions (6.3).
+
+We shall transform the left-hand side of the transport equation in a general manner, which covers both thermal conduction and viscosity. That is, we allow the presence of gradients of all macroscopic properties of the gas, including the macroscopic velocity $\mathbf{V}$.
+
+The equilibrium distribution function in a gas at rest ($\mathbf{V} = 0$) is the Boltzmann distribution, which we write as
+\[f_0 = \exp\left(\frac{\mu - \epsilon(\Gamma)}{T}\right),\tag{6.7}\]
+% Source PDF 28
+\origpage{19}%
+where $\mu$ is the chemical potential of the gas. The distribution in a moving gas differs from (6.7) only by a Galilean transformation of the velocity, as already noted in \S{}5. In order to write this function explicitly, we separate from the total energy $\epsilon(\Gamma)$ of the molecule the kinetic energy of its translational motion:
+\[\epsilon(\Gamma) = \frac{1}{2}mv^2 + \epsilon_{\text{int}};\tag{6.8}\]
+the internal energy $\epsilon_{\text{int}}$ includes the energy of rotation of the molecule and the vibrational energy. Replacing $\mathbf{v}$ by $\mathbf{v} - \mathbf{V}$, we find the Boltzmann distribution in a moving gas:
+\[f_0 = \exp\left(\frac{\mu - \epsilon_{\text{int}}}{T}\right) \exp\left(\frac{m(\mathbf{v} - \mathbf{V})^2}{2T}\right).\tag{6.9}\]
+In a slightly inhomogeneous gas, $f_0$ depends on the coordinates and the time, as a result of the variation through the gas (and in the course of time) of its macroscopic properties: the velocity $\mathbf{V}$, the temperature $T$ and the pressure $P$ (and therefore $\mu$). Since the gradients of these quantities are assumed small, it is sufficient (in this approximation) to replace $f$ by $f_0$ on the left of the transport equation.
+
+The calculations can be somewhat simplified by noting the obvious fact that the kinetic coefficients, our real subject of interest, do not depend on the velocity $\mathbf{V}$. It is therefore sufficient to consider any one point in the gas, and to choose the point where $\mathbf{V}$ (but not, of course, its derivatives) is zero.
+
+Differentiating the expression (6.9) with respect to time and then putting $\mathbf{V} = 0$, we obtain
+\[\frac{T}{f_0} \frac{\partial f_0}{\partial t} = \left[ \left( \frac{\partial \mu}{\partial T} \right)_P - \frac{\mu - \epsilon(\Gamma)}{T} \right] \frac{\partial T}{\partial t} + \left( \frac{\partial \mu}{\partial P} \right)_T \frac{\partial P}{\partial t} + m\mathbf{v} \cdot \frac{\partial \mathbf{V}}{\partial t}.\]
+By the familiar formulae of thermodynamics,
+\[(\partial \mu / \partial T)_P = -s, \quad (\partial \mu / \partial P)_T = 1/N, \quad \mu = w - Ts,\]
+where $w$, $s$ and $1/N$ are the heat function, entropy and volume per gas particle. Hence
+\[\frac{T}{f_0} \frac{\partial f_0}{\partial t} = \frac{\epsilon(\Gamma) - w}{T} \frac{\partial T}{\partial t} + \frac{1}{N} \frac{\partial P}{\partial t} + m\mathbf{v} \cdot \frac{\partial \mathbf{V}}{\partial t}.\tag{6.10}\]
+Similarly,
+\[\frac{T}{f_0} \mathbf{v} \cdot \nabla f_0 = \frac{\epsilon(\Gamma) - w}{T} \mathbf{v} \cdot \nabla T + \frac{1}{N} \mathbf{v} \cdot \nabla P + mv_\alpha v_\beta V_{\alpha\beta},\tag{6.11}\]
+where for brevity
+\[V_{\alpha\beta} = \frac{1}{2} \left( \frac{\partial V_\alpha}{\partial x_\beta} + \frac{\partial V_\beta}{\partial x_\alpha} \right), \quad V_{\alpha\alpha} = \nabla\cdot \mathbf{V};\tag{6.12}\]
+% Source PDF 29
+\origpage{20}%
+in the last term in (6.11), we have made the identical substitution
+\[v_\alpha v_\beta \partial V_\beta / \partial x_\alpha = v_\alpha v_\beta V_{\alpha\beta}.\]
+The left-hand side of the transport equation is found by adding the expressions (6.10) and (6.11). All derivatives of macroscopic quantities with respect to time can be expressed in terms of their spatial gradients by means of the equations of an ideal (non-viscous and thermally non-conducting) medium; the inclusion of dissipative terms here would lead to quantities of a higher order of smallness. At the point where $\mathbf{V} = 0$, Euler's equation gives
+\[\partial \mathbf{V} / \partial t = -(1/\rho) \nabla P = -(1/Nm) \nabla P.\tag{6.13}\]
+At this same point, the equation of continuity gives $\partial N / \partial t = -N \nabla\cdot \mathbf{V}$, or
+\[\frac{1}{N} \frac{\partial N}{\partial t} = \frac{1}{P} \frac{\partial P}{\partial t} - \frac{1}{T} \frac{\partial T}{\partial t} = -\nabla\cdot \mathbf{V},\tag{6.14}\]
+with the equation of state for an ideal gas, $N = P/T$. Lastly, the equation of conservation of entropy, $\partial s / \partial t + \mathbf{V} \cdot \nabla s = 0$, gives $\partial s / \partial t = 0$, or
+\[\frac{c_p}{T} \frac{\partial T}{\partial t} - \frac{1}{P} \frac{\partial P}{\partial t} = 0,\tag{6.15}\]
+with the use of the thermodynamic formulae
+\[(\partial s / \partial T)_P = c_p / T, \quad (\partial s / \partial P)_T = -1/P,\]
+$c_p$ being the specific heat, again per molecule; the second of these formulae relates to an ideal gas. Equations (6.14) and (6.15) give
+\[\frac{1}{T} \frac{\partial T}{\partial t} = -\frac{1}{c_v} \nabla\cdot \mathbf{V}, \quad \frac{1}{P} \frac{\partial P}{\partial t} = -\frac{c_p}{c_v} \nabla\cdot \mathbf{V}\tag{6.16}\]
+since for an ideal gas $c_p - c_v = 1$.
+
+A straightforward calculation leads to the result
+\[\frac{\partial f_0}{\partial t} + \mathbf{v} \cdot \nabla f_0 = \frac{f_0}{T} \left\{ \frac{\epsilon(\Gamma) - w}{T} \mathbf{v} \cdot \nabla T + m v_\alpha v_\beta V_{\alpha\beta} + \frac{w - T c_p - \epsilon(\Gamma)}{c_v} \nabla\cdot \mathbf{V} \right\}.\tag{6.17}\]
+It must be emphasized that no specific assumption has so far been made about the temperature dependence of the thermodynamic quantities; only the general equation of state of an ideal gas has been used. For a gas with a classical rotation of molecules, and vibrations not excited, the specific heat is independent of temperature, and the heat function is\fn{The energy $\epsilon(\Gamma)$ of the molecule is assumed to be measured from its lowest value; accordingly the temperature-independent additive constant in $w$ is omitted.}
+\[w = c_p T.\tag{6.18}\]
+% Source PDF 30
+\origpage{21}%
+The last term in (6.17) can then be simplified; equating (6.17) and (6.4), we write the transport equation in the final form
+\[\frac{\epsilon(\Gamma) - c_p T}{T} \mathbf{v} \cdot \nabla t + \left[ m v_\alpha v_\beta - \delta_{\alpha\beta} \frac{\epsilon(\Gamma)}{c_v} \right] V_{\alpha\beta} = I(\chi).\tag{6.19}\]
+In \S{}\S{}7 and 8, this equation will be further studied with reference to thermal conduction and viscosity.
+
+From the law of increase of entropy, it follows that a pressure gradient (in the absence of temperature and velocity gradients) does not bring about dissipative processes; cf.~FM, \S{}49. In the transport equation, this condition is necessarily satisfied, as is shown by the absence of the pressure gradient on the left of (6.19).
+
+\section{Thermal conduction in the gas}
+
+To calculate the thermal conductivity of the gas, we have to solve the transport equation with a temperature gradient. Retaining only the first term on the left of (6.19), we have
+\[\frac{\epsilon(\Gamma) - c_p T}{T} \mathbf{v} \cdot \nabla T = I(\chi).\tag{7.1}\]
+The solution is to be sought in the form
+\[\chi = \mathbf{g} \cdot \nabla T,\tag{7.2}\]
+where the vector $\mathbf{g}$ depends only on the quantities $\Gamma$, since a factor $\nabla T$ results on both sides of (7.1) when this substitution is made. Since the equation must be valid for any vector $\nabla T$, the coefficients of this on the two sides must be equal, and so we obtain for $\mathbf{g}$ the equation
+\[\mathbf{v} \frac{\epsilon(\Gamma) - c_p T}{T} = I(\mathbf{g}),\tag{7.3}\]
+which does not involve $\nabla T$ (nor therefore any explicit dependence on the coordinates).
+
+The function $\chi$ must also satisfy the conditions (6.3). With $\chi$ in the form (7.2), the first two of these are necessarily satisfied, as is evident from the fact that (7.3) contains no vector parameters which might give the direction of the constant vector integrals $\int f_0 \mathbf{g} \dd \Gamma$ and $\int f_0 \epsilon \mathbf{g} \dd \Gamma$. The third condition imposes on the solution of (7.3) the further condition
+\[\int f_0 \mathbf{v} \cdot \mathbf{g} \dd \Gamma = 0.\tag{7.4}\]
+If the transport equation has been solved and the function $\chi$ is known, the thermal conductivity can be determined by calculating the energy flux, or rather its
+% Source PDF 31
+\origpage{22}%
+dissipative part that is not due simply to convective energy transfer, which we shall denote by $\mathbf q'$. In the absence of macroscopic motion in the gas, $\mathbf q'$ is equal to the total energy flux $\mathbf q$ given by the integral (5.9). When $f = f_0$, this integral is zero identically, because of the integration over the directions of $\mathbf v$. On substitution of $f$ from (6.1), there thus remains
+\[\begin{aligned} \mathbf q &= \frac{1}{T} \int \mathbf v f_0 \chi \epsilon \, \dd \Gamma \\ &= \frac{1}{T} \int f_0 \epsilon \mathbf v (\mathbf g \cdot \nabla T) \, \dd \Gamma, \end{aligned}\]
+or in components
+\[q_\alpha = -\kappa_{\alpha\beta} \partial T / \partial x_\beta, \quad \kappa_{\alpha\beta} = -\frac{1}{T} \int f_0 \epsilon v_\alpha g_\beta \, \dd \Gamma.\tag{7.5}\]
+Since a gas in equilibrium is isotropic, there are no preferred directions in it, and the tensor $\kappa_{\alpha\beta}$ can only be expressible in terms of the unit tensor $\delta_{\alpha\beta}$, i.e.~it reduces to a scalar:
+\[\kappa_{\alpha\beta} = \kappa \delta_{\alpha\beta}, \quad \kappa = \frac{1}{3} \kappa_{\alpha\alpha}.\]
+Thus the energy flux is
+\[\mathbf q = -\kappa \nabla T,\tag{7.6}\]
+where the scalar \emph{thermal conductivity} is
+\[\kappa = -\frac{1}{3T} \int f_0 \epsilon \mathbf v \cdot \mathbf g \, \dd \Gamma.\tag{7.7}\]
+The transport equation necessarily makes this quantity positive (see \S{}9): the flux $\mathbf q$ must be in the opposite direction to the temperature gradient.
+
+In monatomic gases, the velocity $\mathbf v$ is the only vector on which the function $\mathbf g$ depends; it is therefore clear that this function must have the form
+\[\mathbf g = (\mathbf v/v)g(v).\tag{7.8}\]
+In polyatomic gases, $\mathbf g$ depends on two vectors: the velocity $\mathbf v$ and the angular momentum $\mathbf M$. If the symmetry of the molecules does not allow stereoisomerism, the collision integral, and therefore equation (7.3), are invariant under inversion; the solution $\chi$ must be similarly invariant. In other words, $\chi = \mathbf g \cdot \nabla T$ must be a true scalar, and, since the gradient $\nabla T$ is a true vector, so must be the function $\mathbf g$. For instance, in a diatomic gas, where the quantities $\Gamma$ are just the vectors $\mathbf v$ and $\mathbf M$, the function $\mathbf g(\Gamma)$ has the form
+\[\mathbf g = \mathbf v g_1 + \mathbf M(\mathbf v\cdot\mathbf M)g_2 + (\mathbf v\times\mathbf M)g_3,\tag{7.9}\]
+% Source PDF 32
+\origpage{23}%
+where $g_1, g_2, g_3$ are scalar functions of the scalar arguments $v^2, M^2, (\mathbf v\cdot\mathbf M)^2$; this is the most general form of a true vector that can be constructed from the true vector $\mathbf v$ and the pseudovector $\mathbf M$.\fn{The solution of the Boltzmann equation for a gas of rotating molecules was first discussed by Yu. M. Kagan and A. M. Afanas'ev (1961).}
+
+If, however, the substance is stereoisomeric, there is no invariance under inversion: as already mentioned in \S{}2, inversion then ``transforms'' the gas into what is essentially a different substance. Accordingly, the function $\chi$ may also contain pseudoscalar terms, and the function $\mathbf g$ may contain pseudovector terms, e.g.~one of the form $g_4\mathbf M$.
+
+The condition for the above method of solving the transport equation (based on the assumption that $f$ is close to $f_0$) to be valid can be ascertained by estimating the collision integral from (3.12). The mean energy of a molecule is $\bar{\epsilon} \sim T$, and so an estimate of the two sides of (7.3) gives $\bar{v} \sim g/\tau \sim g\bar{v}/l$, whence $g \sim l$. The condition $\chi/T \sim g|\nabla T|/T \ll 1$ (equivalent to $\delta f \ll f_0$) therefore signifies that the distances $L$ over which the temperature undergoes a considerable change ($|\nabla T| \sim T/L$) must be large in comparison with $l$. That is, a function having the form (6.1) constitutes the leading terms in an expansion of the solution of the transport equation in powers of the small ratio $l/L$.
+
+An estimate of (7.7) with $g \sim l$ gives
+\[\kappa \sim cNl\bar{v},\tag{7.10}\]
+where $c$ is the specific heat per molecule of the gas. This is a well-known elementary formula in the kinetic theory of gases (cf.~the last footnote to \S{}11). Putting $l \sim 1/N\sigma$, $c \sim 1$ and $\bar{v} \sim \sqrt{(T/m)}$, we have
+\[\kappa \sim (1/\sigma)\sqrt{(T/m)}.\tag{7.11}\]
+In this estimate, the cross-section $\sigma$ relates to the mean thermal speed of the molecules, and in that sense is to be regarded as a function of temperature. As the speed increases, the cross-section in general decreases; accordingly, $\sigma$ is a decreasing function of the temperature. When the temperature is not too low, the gas molecules behave qualitatively as hard elastic particles which interact only when they actually collide. This type of interaction corresponds to a collision cross-section varying only slightly with the speed (and therefore with the temperature). Under such conditions, $\kappa$ is approximately proportional to $\sqrt{T}$.
+
+At a given temperature, the thermal conductivity is seen from (7.11) to be independent of the gas density, i.e.~of the gas pressure. It must be emphasized that this important property is not related to the assumptions used in making the estimate, but is an exact consequence of the Boltzmann transport equation. It arises because this equation takes account only of collisions between pairs of molecules (for which reason the mean free path is inversely proportional to the gas density).
+
+% Source PDF 33
+\origpage{24}%
+\section{Viscosity in the gas}
+
+The viscosity of a gas is calculated by means of the transport equation in the same way as the thermal conductivity. The only difference is that the deviation from equilibrium is due not to the temperature gradient but to the non-uniformity of the gas flow as regards the macroscopic velocity $\mathbf V$. It is again assumed that the characteristic dimensions of the problem $L \gg l$.
+
+There are, as we know, two kinds of viscosity, the corresponding coefficients being usually denoted by $\eta$ and $\zeta$. They are defined as the coefficients in the viscous stress tensor $\sigma'_{\alpha\beta}$ which forms part of the momentum flux tensor:
+\[\Pi_{\alpha\beta} = P\delta_{\alpha\beta} + \rho V_\alpha V_\beta - \sigma'_{\alpha\beta},\tag{8.1}\]
+\[\sigma'_{\alpha\beta} = 2\eta(V_{\alpha\beta} - \frac{1}{3}\delta_{\alpha\beta} \nabla\cdot\mathbf V) + \zeta\delta_{\alpha\beta} \nabla\cdot\mathbf V,\tag{8.2}\]
+where $V_{\alpha\beta}$ is defined by (6.12); see FM, \S{}15. In an incompressible fluid, only the viscosity $\eta$ occurs. The ``second viscosity'' $\zeta$ appears in motion such that $\nabla\cdot\mathbf V \neq 0$. It is convenient to calculate the two coefficients separately.
+
+Omitting the temperature-gradient term from the general transport equation (6.19), we can write
+\[mv_\alpha v_\beta (V_{\alpha\beta} - \frac{1}{3}\delta_{\alpha\beta} \nabla\cdot\mathbf V) + [\frac{1}{3}mv^2 - \epsilon(\Gamma)/c_v] \nabla\cdot\mathbf V = I(\chi),\tag{8.3}\]
+where the terms containing the first and second viscosities have been separated on the left-hand side. In calculating the first viscosity, we have to assume that $\nabla\cdot\mathbf V = 0$. The resulting equation can be identically rewritten as
+\[m(v_\alpha v_\beta - \frac{1}{3}\delta_{\alpha\beta} v^2) V_{\alpha\beta} = I(\chi),\tag{8.4}\]
+where the two tensor factors on the left have zero trace.
+
+The solution of this equation is sought in the form
+\[\chi = g_{\alpha\beta} V_{\alpha\beta},\tag{8.5}\]
+where $g_{\alpha\beta}(\Gamma)$ is a symmetric tensor; since the trace $V_{\alpha\alpha} = 0$, by adding a term in $\delta_{\alpha\beta}$ to $g_{\alpha\beta}$ we can always ensure that $g_{\alpha\alpha} = 0$, without altering $\chi$. The equation for $g_{\alpha\beta}$ is
+\[m(v_\alpha v_\beta - \frac{1}{3}\delta_{\alpha\beta} v^2) = I(g_{\alpha\beta}).\tag{8.6}\]
+The extra conditions (6.3) are necessarily satisfied.
+
+The momentum flux is calculated from the distribution function as the integral (5.8). The required part of this, namely the viscous stress tensor, is
+\[\sigma'_{\alpha\beta} = -(m/T) \int v_\alpha v_\beta f_0 \chi \, \dd \Gamma = \eta_{\alpha\beta\gamma\delta} V_{\gamma\delta},\tag{8.7}\]
+\[\eta_{\alpha\beta\gamma\delta} = -(m/T) \int f_0 v_\alpha v_\beta g_{\gamma\delta} \, \dd \Gamma.\tag{8.8}\]
+% Source PDF 34
+\origpage{25}%
+The quantities $\eta_{\alpha\beta\gamma\delta}$ form a tensor of rank four, symmetric in the suffixes $\alpha, \beta$ and $\gamma, \delta$ and giving zero on contraction with respect to the pair $\gamma, \delta$. Because the gas is isotropic, this tensor can only be expressed in terms of the unit tensor $\delta_{\alpha\beta}$. An expression satisfying these conditions is
+\[\eta_{\alpha\beta\gamma\delta} = \eta[\delta_{\alpha\gamma}\delta_{\beta\delta} + \delta_{\alpha\delta}\delta_{\beta\gamma} - \frac{2}{3}\delta_{\alpha\beta}\delta_{\gamma\delta}].\]
+Then $\sigma'_{\alpha\beta} = 2\eta V_{\alpha\beta}$, so that $\eta$ is the required scalar viscosity coefficient. It is determined by contracting the tensor with respect to the pairs of suffixes $\alpha, \gamma$ and $\beta, \delta$:
+\[\eta = -(m/10T) \int v_{\alpha}v_{\beta}g_{\alpha\beta}f_0 \dd \Gamma.\tag{8.9}\]
+In a monatomic gas, $g_{\alpha\beta}$ is a function only of the vector $\mathbf v$. The general form of such a symmetric tensor with zero trace is
+\[g_{\alpha\beta} = (v_{\alpha}v_{\beta} - \frac{1}{3}\delta_{\alpha\beta}v^2)g(v),\tag{8.10}\]
+with a single scalar function $g(v)$. In polyatomic gases, the tensor $g_{\alpha\beta}$ is composed of a large number of variables, including the two vectors $\mathbf v$ and $\mathbf M$. In the absence of stereoisomerism, $g_{\alpha\beta}$ can include only true tensor terms; in a stereoisomeric gas, pseudotensor terms also are possible.
+
+An estimate of the viscosity coefficient, similar to (7.10) for the thermal conductivity, gives a well-known elementary formula in the kinetic theory of gases,
+\[\eta \sim m\bar{v}Nl;\tag{8.11}\]
+see the last footnote to \S{}11. The thermometric conductivity and the kinematic viscosity are found to be of the same order:
+\[\kappa/Nc_p \sim \eta/Nm \sim \bar{v}l.\tag{8.12}\]
+Putting in (8.11) $l \sim 1/N\sigma$ and $\bar{v} \sim (T/m)^{1/2}$, we obtain
+\[\eta \sim \sqrt{mT}/\sigma.\tag{8.13}\]
+The description of the pressure and temperature dependence of $\kappa$ in \S{}7 is entirely valid for the viscosity $\eta$ also.
+
+In order to calculate the second viscosity coefficient, we must take the second term on the left of the transport equation (8.3) to be non-zero:
+\[[\frac{1}{3}mv^2 - \epsilon(\Gamma)/c_v] \nabla\cdot\mathbf V = I(\chi).\tag{8.14}\]
+We shall seek the solution in the form
+\[\chi = g \nabla\cdot\mathbf V\tag{8.15}\]
+% Source PDF 35
+\origpage{26}%
+and obtain for $g$ the equation
+\[\frac{1}{3}mv^2 - \epsilon(\Gamma)/c_v = I(g).\tag{8.16}\]
+Calculation of the stress tensor and comparison with the expression $\zeta\delta_{\alpha\beta} \nabla\cdot \mathbf{V}$ gives the viscosity coefficient as
+\[\zeta = -(m/3T) \int v^2 g f_0 \, \dd \Gamma\tag{8.17}\]
+In monatomic gases $\epsilon(\Gamma) = \frac{1}{2}mv^2$, $c_v = 3/2$, and the left-hand side of (8.16) is zero. The equation $I(g) = 0$ then shows that $g = 0$, and therefore $\zeta = 0$. We reach, therefore, the interesting conclusion that the second viscosity of monatomic gases is zero.\fn{It must be emphasized that these gases are being treated in the approximation with respect to the gaseousness parameter $Nd^3$ which corresponds to the Boltzmann equation (and in which $\eta$ is independent of the density). In higher approximations (the subsequent terms in the ``virial expansion''; see \S{}18), a non-zero viscosity $\zeta$ does appear. Another important point is the quadratic dependence of the particle energy on the momentum; in a relativistic ``monatomic'' gas, the second viscosity is not zero (although it vanishes in another limiting case, the ultra-relativistic case; see the Problem).}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Show that a gas of ultra-relativistic particles has zero second viscosity (I. M. Khalatnikov, 1955).
+
+\solution The energy $\epsilon$ of a relativistic particle in a frame of reference $K$ in which the gas moves with a (non-relativistic) velocity $\mathbf{V}$ is related to its energy $\epsilon'$ in the frame $K'$ in which the gas is at rest by $\epsilon' = \epsilon - \mathbf{p} \cdot \mathbf{V}$, where $\mathbf{p}$ is the momentum of the particle in the frame $K$; this is the Lorentz transformation formula with the terms above the first order in $\mathbf{V}$ omitted. The distribution function in the frame $K$ is $f_0(\epsilon - \mathbf{p} \cdot \mathbf{V})$, where $f_0(\epsilon')$ is the Boltzmann distribution.
+
+Considering only the viscosity, we can immediately assume that the gradients of all macroscopic quantities are zero except that of the velocity $\mathbf{V}$; then $\partial \mathbf{V} / \partial t = 0$, and the last term in (6.10) vanishes.\fn{To avoid misunderstandings, it may be mentioned that in a relativistic gas the pressure gradient makes a contribution to the thermal-conduction energy flux; see FM, \S{}126.} In (6.11), the first two terms are also absent, and the third becomes
+\[\mathbf{v} \cdot \nabla(\mathbf{p} \cdot \mathbf{V}) = v_\alpha p_\beta \partial V_\beta / \partial x_\alpha = v_\alpha p_\beta V_{\alpha\beta};\]
+the directions of $\mathbf{v}$ and $\mathbf{p}$ are the same, and so $p_\alpha v_\beta = p_\beta v_\alpha$. The equations of continuity and entropy conservation in the form used in \S{}6 remain valid in the motion of a relativistic gas (with small velocities $\mathbf{V}$). The formulae (6.16) therefore remain valid also. The transport equation thus becomes
+\[(v_\alpha p_\beta - \delta_{\alpha\beta} \epsilon / c_v) V_{\alpha\beta} = I(\chi).\]
+In the second-viscosity problem, we must put $V_{\alpha\beta} = \frac{1}{3}\delta_{\alpha\beta} \nabla\cdot \mathbf{V}$, and then
+\[(\frac{1}{3}vp - \epsilon / c_v) \nabla\cdot \mathbf{V} = I(\chi).\]
+In an ultra-relativistic gas, $v \approx c$, $\epsilon = cp$, and the specific heat $c_v = 3$ (see SP 1, \S{}44, Problem); the left-hand side of the equation, and therefore $\chi$, are then zero.
+
+\section{Symmetry of the kinetic coefficients}
+
+The thermal conductivity and the viscosity are among the quantities which govern relaxation processes in systems slightly departing from equilibrium. These kinetic coefficients satisfy Onsager's symmetry principle, which may be established
+% Source PDF 36
+\origpage{27}%
+in a general form without discussing specific mechanisms of relaxation. However, in a specific calculation of kinetic coefficients from the transport equations, the symmetry principle does not yield any extra conditions to be imposed on the solution of the equations. In such a calculation the requirements of the principle are necessarily satisfied. It is useful to see how this occurs.
+
+In the general formulation of Onsager's principle (see SP 1, \S{}120), there appears a set of quantities $x_a$ which describe the deviation of the system from equilibrium, and a set of quantities ``thermodynamically conjugate'' to these, $X_a = -\partial S/\partial x_a$ (where $S$ is the entropy of the system). The relaxation process of a system slightly departing from equilibrium is described by equations which determine the rates of change of the $x_a$ as linear functions of the $X_a$:
+\[\dot{x}_a = - \sum_b \gamma_{ab} X_b,\tag{9.1}\]
+where the $\gamma_{ab}$ are the kinetic coefficients. According to Onsager's principle, if $x_a$ and $x_b$ behave in the same way under time reversal, then
+\[\gamma_{ab} = \gamma_{ba}.\tag{9.2}\]
+The rate of change of the entropy is given by the quadratic form
+\[\dot{S} = - \sum_a X_a \dot{x}_a = \sum_{a,b} \gamma_{ab} X_a X_b.\tag{9.3}\]
+The first of these expressions is often convenient for establishing the correspondence between the $\dot{x}_a$ and the $X_a$.
+
+For thermal conductivity, we take as the rates $\dot{x}_a$ the components $q'_\alpha$ of the dissipative heat flux vector (at any given point in the medium); the suffix $a$ is then the same as the vector suffix $\alpha$. The corresponding quantities $X_a$ are the derivatives $T^{-2} \partial T / \partial x_\alpha$; cf.~SP 2, \S{}88. Equations (9.1) correspond to $q'_\alpha = -\kappa_{\alpha\beta} \partial T / \partial x_\beta$, so that the kinetic coefficients $\gamma_{ab}$ are the quantities $T^2 \kappa_{\alpha\beta}$. According to Onsager's principle, we should have $\kappa_{\alpha\beta} = \kappa_{\beta\alpha}$.
+
+Similarly, for the viscosity, we take as the $\dot{x}_a$ the components $\sigma'_{\alpha\beta}$ of the viscous momentum flux tensor; the corresponding $X_a$ are $-V_{\alpha\beta}/T$ (the suffix $a$ here answering to the pair of tensor suffixes $\alpha\beta$). Equations (9.1) correspond to $\sigma'_{\alpha\beta} = \eta_{\alpha\beta\gamma\delta} V_{\gamma\delta}$, and the kinetic coefficients are $T \eta_{\alpha\beta\gamma\delta}$. According to Onsager's principle, we must have $\eta_{\alpha\beta\gamma\delta} = \eta_{\gamma\delta\alpha\beta}$.
+
+In the problems of thermal conduction and viscosity of gases, considered in \S{}\S{}7 and 8, the symmetry of the tensors $\kappa_{\alpha\beta}$ and $\eta_{\alpha\beta\gamma\delta}$ was a necessary consequence of the isotropy of the medium, independent of the solution of the transport equation. We shall show, however, that it would also follow from this solution, independently of the isotropy of the gas.
+
+The procedure for problems of thermal conduction and viscosity in a slightly inhomogeneous gas was to seek the correction to the equilibrium distribution function in the form
+\[\chi = \sum_a g_a(\Gamma) X_a,\tag{9.4}\]
+% Source PDF 37
+\origpage{28}%
+obtaining for the functions $g_a$ equations of the form
+\[L_a = I(g_a).\tag{9.5}\]
+The quantities $L_a$ are components of the vector
+\[T[\epsilon(\Gamma) - c_p T]v_\alpha\]
+for thermal conduction, or the tensor
+\[-T \left[ m v_\alpha v_\beta - \frac{\epsilon(\Gamma)}{c_v} \delta_{\alpha\beta} \right]\]
+for viscosity; cf.~(6.19). The solutions of equations (9.5) must satisfy the further conditions
+\[\int f_0 g_a \dd \Gamma = 0, \quad \int f_0 g_a \epsilon \dd \Gamma = 0, \quad \int f_0 g_a \mathbf{p} \dd \Gamma = 0.\]
+With these conditions, the kinetic coefficients $\gamma_{ab}$ can be written as the integrals
+\[T^2 \gamma_{ab} = - \int f_0 L_a g_b \dd \Gamma.\tag{9.6}\]
+The proof of the symmetry $\gamma_{ab} = \gamma_{ba}$ thus reduces to that of the equation
+\[\int f_0 L_a g_b \dd \Gamma = \int f_0 L_b g_a \dd \Gamma.\tag{9.7}\]
+It is based on the property that the linearized operator $I$ is ``self-conjugate'', which may be arrived at as follows.
+
+Let us consider the integral
+\[\int f_0 \varphi I(\psi) \dd \Gamma = \int f_0 f_{01} w' \varphi (\psi' + \psi'_1 - \psi - \psi_1) \dd^4 \Gamma,\]
+where $\psi(\Gamma)$ and $\varphi(\Gamma)$ are any two functions of the variables $\Gamma$. Since the integration is over all the variables $\Gamma, \Gamma_1, \Gamma', \Gamma'_1$, we can rename these in any way (as was done in \S{}4) without affecting the value of the integral. We make the change $\Gamma, \Gamma' \leftrightarrow \Gamma_1, \Gamma'_1$, and then in each of the two resulting forms the further change $\Gamma, \Gamma_1 \leftrightarrow \Gamma', \Gamma'_1$. The sum of all four expressions gives
+\[\int f_0 \varphi I(\psi) \dd \Gamma = \frac{1}{4} \int f_0 f_{01} [w'(\varphi + \varphi_1) - w(\varphi' + \varphi'_1)] [(\psi' + \psi'_1) - (\psi + \psi_1)] \dd^4 \Gamma;\tag{9.8}\]
+the notation $w$ and $w'$ is as in (3.5). Let us now consider a similar integral in which $\psi(\Gamma)$ and $\varphi(\Gamma)$ are replaced by $\varphi(\Gamma^T)$ and $\psi(\Gamma^T)$ respectively (without changing $w$
+% Source PDF 38
+\origpage{29}%
+and $w'$). With the change $\Gamma^T, \Gamma_1^T, \dots \rightarrow \Gamma, \Gamma_1, \dots$ in this integral, and the principle of detailed balancing (2.3), we have
+\[\begin{aligned} & \int f_0 \psi^T I(\varphi^T) \dd \Gamma \\ &= \frac{1}{4} \int f_0 f_{01} [w(\psi + \psi_1) - w'(\psi' + \psi_1')] [(\varphi' + \varphi_1') - (\varphi + \varphi_1)] \dd^4\Gamma, \end{aligned}\tag{9.9}\]
+where the equation $f_0(\Gamma^T) = f_0(\Gamma)$ has also been used. Expanding the square brackets in (9.8) and (9.9), and comparing corresponding terms, we see that the two integrals are equal. In making the comparison, it is necessary to take account of the unitarity relation (2.9), which gives, for example,
+\[\int f_0 f_{01} w(\psi + \psi_1)(\varphi + \varphi_1) \dd^4\Gamma = \int f_0 f_{01} w'(\psi + \psi_1)(\varphi + \varphi_1) \dd^4\Gamma;\]
+the relation (2.9) is applied here to the integration over the variables $\Gamma'$ and $\Gamma_1'$, on which only $w$ and $w'$ depend in the integrand.
+
+Thus we reach the equation
+\[\int f_0 \varphi I(\psi) \dd \Gamma = \int f_0 \psi^T I(\varphi^T) \dd \Gamma.\tag{9.10}\]
+If the principle of detailed balancing is valid in its simple form (2.8), $w = w'$, then (9.10) reduces to a literal self-conjugacy of the operator $I$:
+\[\int f_0 \varphi I(\psi) \dd \Gamma = \int f_0 \psi I(\varphi) \dd \Gamma,\tag{9.11}\]
+where both integrals contain functions $\varphi$ and $\psi$ of the same variables $\Gamma$; this is immediately evident when $w = w'$, from the expression (9.8).
+
+Returning to the kinetic coefficients, we make in the first integral (9.7) the change $\Gamma \rightarrow \Gamma^T$, and note that
+\[L_a(\Gamma^T) = \pm L_a(\Gamma),\tag{9.12}\]
+the upper and lower signs relating to viscosity and thermal conduction respectively. We now use the relations (9.5) and (9.10). In the latter, we can integrate over $\Gamma^T$ in place of $\Gamma$; this clearly does not affect the value of the integral. We have
+\[\begin{aligned} \int f_0 g_b L_a \dd \Gamma &= \pm \int f_0 g_b^T I(g_a) \dd \Gamma^T \\ &= \pm \int f_0 g_a^T I(g_b) \dd \Gamma^T \\ &= \pm \int f_0 g_a^T L_b(\Gamma) \dd \Gamma^T. \end{aligned}\]
+% Source PDF 39
+\origpage{30}%
+Now, changing $\Gamma^T \rightarrow \Gamma$ on the right-hand side, and using (9.12), we have the required result (9.7).
+
+The kinetic coefficients must also satisfy conditions which follow from the law of increase of entropy; in particular, the ``diagonal'' coefficients $\gamma_{aa}$ must be positive. Since the transport equation guarantees the increase of entropy, these conditions are of course necessarily satisfied when the kinetic coefficients are calculated from that equation.
+
+The increase of entropy is expressed by the inequality
+\[- \int \log f C(f) \dd \Gamma > 0;\]
+see \S{}4. Substituting
+\[f = f_0(1 + \chi/T), \quad C(f) = (f_0/T)I(\chi),\]
+we have
+\[- \int \log f_0 C(f) \dd \Gamma - \frac{1}{T} \int f_0 \log(1 + \chi/T)I(\chi) \dd \Gamma > 0.\]
+The first integral is identically zero; in the second integral, since $\chi$ is small, $\log(1 + \chi/T) \approx \chi/T$, and so we find
+\[- \int f_0 \chi I(\chi) \dd \Gamma > 0.\tag{9.13}\]
+This inequality ensures the necessary properties of the kinetic coefficients. In particular, when $\chi = g_a$ it expresses the fact that $\gamma_{aa}$ is positive.
+
+\section{Approximate solution of the transport equation}
+
+Because of the complexity of the law of interaction of molecules (especially polyatomic ones), which determines the function $w$ in the collision integral, the Boltzmann equation cannot really be even written down in an exact form for specific gases. However, even with linearization and some simple assumptions about the nature of the molecular interaction, the complexity of the mathematical structure of the transport equation makes it generally impossible to solve in an exact analytical form. Fairly efficient methods for the approximate solution of the Boltzmann equation are therefore of particular significance in the kinetic theory of gases. The principle as applied to a monatomic gas is as follows (S. Chapman 1916).
+
+Let us first take the problem of thermal conduction. For a monatomic gas, the specific heat $c_p = 5/2$, and the linearized equation (7.3) becomes
+\[-\mathbf v \left( \frac{5}{2} - \beta v^2 \right) = I(\mathbf g),\tag{10.1}\]
+% Source PDF 40
+\origpage{31}%
+where $\beta = m/2T$; the linear integral operator $I(\mathbf g)$ is defined by
+\[I(\mathbf g) = \iint v_{\mathrm{rel}} f_{01}(\mathbf g' + \mathbf g'_1 - \mathbf g - \mathbf g_1) \dd^3p_1 \dd \sigma,\tag{10.2}\]
+corresponding to the collision integral (3.9), and the equilibrium distribution function is\fn{The distribution function is everywhere taken to be defined in momentum space. This, however, does not prevent it from being expressed for convenience in terms of the velocity $\mathbf{v} = \mathbf{p}/m$.}
+\[f_0(v) = (N\beta^{3/2}/m^3\pi^{3/2})\e^{-\beta v^2}.\tag{10.3}\]
+An efficient method of approximately solving equation (10.1) is based on expanding the required functions in terms of a complete set of mutually orthogonal functions, which may with especial advantage be taken as the Sonine polynomials (D. Burnett 1935). These are defined by\fn{They differ only in normalization and affix numbering from the generalized Laguerre polynomials:
+\[S_r^s(x) = \frac{(-1)^r}{(r+s)!} L_{r+s}^r(x).\]}
+\[S_r^s(x) = \frac{1}{s!} \e^x x^{-r} \frac{\dd^s}{\dd x^s} (\e^{-x} x^{r+s}),\tag{10.4}\]
+where $r$ is any number and $s$ is a positive integer or zero. In particular,
+\[S_r^0 = 1, \quad S_r^1(x) = r + 1 - x.\tag{10.5}\]
+The orthogonality property of these polynomials for a given $r$ and different $s$ is
+\[\int_0^\infty \e^{-x} x^r S_r^s(x) S_r^{s'}(x) \dd x = \Gamma(r+s+1) \delta_{ss'}/s!.\tag{10.6}\]
+We shall seek the solution of (10.1) as the expansion
+\[\mathbf{g}(\mathbf{v}) = (\beta/N) \mathbf{v} \sum_{s=1}^{\infty} A_s S_{3/2}^s(\beta v^2).\tag{10.7}\]
+By omitting the term with $s=0$, we automatically satisfy the condition (7.4), the integral being zero because the polynomials with $s=0$ and $s \neq 0$ are orthogonal. The expression in parentheses on the left of (10.1) is the polynomial $S_{3/2}^1(\beta v^2)$, and this equation therefore becomes
+\[-\mathbf{v} S_{3/2}^1(\beta v^2) = (\beta/N) \sum_{s=1}^{\infty} A_s I(\mathbf{v} S_{3/2}^s).\tag{10.8}\]
+Multiplying both sides scalarly by $\mathbf{v} f_0(v) S_{3/2}^l(\beta v^2)$ and integrating over $\dd^3p$, we
+% Source PDF 41
+\origpage{32}%
+obtain a set of algebraic equations
+\[\sum_{s=1}^{\infty} a_{ls} A_s = \frac{15}{4} \delta_{l1}, \quad l = 1, 2, \dots,\tag{10.9}\]
+with
+\[\begin{aligned} a_{ls} &= -(\beta^2/N^2) \int f_0 \mathbf{v} \cdot S_{3/2}^l I(\mathbf{v} S_{3/2}^s) \dd^3p \\ &= (\beta^2/4N^2) \{ \mathbf{v} S_{3/2}^l, \mathbf{v} S_{3/2}^s \}, \end{aligned}\tag{10.10}\]
+the notation being
+\[\left. \begin{aligned} \{F, G\} &= \int f_0(v) f_0(v_1) |\mathbf{v} - \mathbf{v}_1| \Delta(F) \Delta(G) \dd^3p \dd^3p_1 \dd \sigma, \\ \Delta(F) &= F(\mathbf{v}') + F(\mathbf{v}'_1) - F(\mathbf{v}) - F(\mathbf{v}_1). \end{aligned} \right\}\tag{10.11}\]
+There is no equation with $l = 0$ in (10.9), since $a_{0s} = 0$ because of the conservation of momentum: $\Delta(\mathbf{v} S_{3/2}^0) = \Delta(\mathbf{v}) = 0$. The thermal conductivity is calculated by substituting (10.7) in the integral (7.7). The condition (7.4) shows that this integral (with $\epsilon = \frac{1}{2}mv^2$) can be put in the form
+\[\kappa = -\frac{1}{3} \int f_0 S_{3/2}^1 (\beta v^2) \mathbf{v} \cdot \mathbf{g} \dd^3p\]
+and the result is
+\[\kappa = 5A_1/4.\tag{10.12}\]
+The advantage of expanding in Sonine polynomials is shown by the simplicity of the right-hand side of equations (10.9) and the expression (10.12).
+
+The calculations are entirely similar for the viscosity. The solution of (8.6) is sought in the form
+\[g_{\alpha\beta} = -(\beta^2/N^2)(v_\alpha v_\beta - \frac{1}{3}v^2 \delta_{\alpha\beta}) \sum_{s=0}^{\infty} B_s S_{5/2}^s (\beta v^2).\tag{10.13}\]
+Substitution in (8.6), multiplication by
+\[f_0(v) S_{5/2}^l (\beta v^2) (v_\alpha v_\beta - \frac{1}{3}v^2 \delta_{\alpha\beta}),\]
+and integration over $\dd^3p$ leads to the set of equations
+\[\sum_{s=0}^{\infty} b_{ls} B_s = 5\delta_{l0}, \quad l = 0, 1, 2, \dots,\tag{10.14}\]
+where
+\[b_{ls} = (\beta^3/N^2) \{ (v_\alpha v_\beta - \frac{1}{3}v^2 \delta_{\alpha\beta}) S_{5/2}^l, (v_\alpha v_\beta - \frac{1}{3}v^2 \delta_{\alpha\beta}) S_{5/2}^s \}.\tag{10.15}\]
+% Source PDF 42
+\origpage{33}%
+The viscosity is found from (8.9) as
+\[\eta = \frac{1}{4} m B_0.\tag{10.16}\]
+The infinite set of equations (10.9) or (10.14) is approximately solved by retaining only the first few terms in the expansion (10.7) or (10.13), i.e.~by artificially terminating the set. The approximation converges extremely rapidly as the number of terms increases: in general, retaining just one term gives the value of $\kappa$ or $\eta$ with an accuracy of 1--2\%.\fn{The convergence is, however, somewhat less good in problems of diffusion, and especially of thermal diffusion.}
+
+We shall show that the approximate solution of the linearized transport equation for monatomic gases by the above method gives values of the kinetic coefficients that are certainly less than would follow from the exact solution of the equation.
+
+The transport equation may be written in the symbolic form
+\[I(g) = L,\tag{10.17}\]
+where the functions $g$ and $L$ are vectors in the thermal conduction problem, and tensors of rank two in the viscosity problem. The corresponding kinetic coefficient is determined from the function $g$ as a quantity proportional to the integral
+\[- \int f_0 g I(g) \dd^3p;\tag{10.18}\]
+see \S{}9. The approximate function $g$, however, satisfies not equation (10.17) itself but only the integral relation
+\[\int f_0 g I(g) \dd^3p = \int f_0 L g \dd^3p,\tag{10.19}\]
+as is evident from the way in which the coefficients in the expansions of $g$ are determined.
+
+The statement made above follows immediately from the ``variational principle'' whereby the solution of (10.17) gives a maximum of the functional (10.18) within the class of functions that satisfy the condition (10.19). The validity of this principle is easily shown by considering the integral
+\[- \int f_0(g - \varphi) I(g - \varphi) \dd^3p,\]
+where $g$ is the solution of (10.17), and $\varphi$ any trial function that satisfies the condition (10.19). This integral is positive, by the general property (9.13) of the operator $I$. Expanding the parentheses, we write
+\[- \int f_0 \{g I(g) + \varphi I(\varphi) - \varphi I(g) - g I(\varphi)\} \dd^3p.\]
+
+% Source PDF 43
+\origpage{34}%
+Since for a monatomic gas the principle of detailed balancing is valid in the form (2.8), the operator $I$ has the self-conjugacy property (9.11).\fn{It must be emphasized that the variational principle as stated above is dependent on this, and is not valid when the principle of detailed balancing has only its most general form (2.3).} Hence the integrals of the last two terms in the braces are equal. Then substitution of $I(g) = L$ gives
+\[- \int f_0 \{gI(g) + \varphi I(\varphi) - 2\varphi I(g)\} \dd^3p = - \int f_0 \{gI(g) + \varphi I(\varphi) - 2L\varphi\} \dd^3p > 0.\]
+Finally, transforming the integral of the last term by means of (10.19), we find
+\[- \int f_0 gI(g) \dd^3p > - \int f_0 \varphi I(\varphi) \dd^3p,\]
+as was to be proved.
+
+There is a case that is of formal interest though having no direct physical significance, namely a gas of particles interacting according to $U = \alpha/r^4$.\fn{The transport properties of this gas model were first discussed by J. C. Maxwell (1866).} This has the property that the collision cross-section for such particles (determined by classical mechanics) is inversely proportional to the relative speed $v_{\text{rel}}$, and so the product $v_{\text{rel}}\dd \sigma$ which appears in the collision integral depends only on the scattering angle $\theta$, not on $v_{\text{rel}}$. The property in question is easily proved by dimensional arguments: the cross-section depends only on three parameters, namely the constant $\alpha$, the particle mass $m$, and the velocity $v_{\text{rel}}$, and from these we can form no dimensionless combination, and only one combination $v_{\text{rel}}^{-1}(\alpha/m)^{1/2}$ having the dimensions of area, which must therefore be proportional to the cross-section. This property of the cross-section greatly simplifies the structure of the collision integral, and it becomes possible to find exact solutions of the linearized transport equations for the thermal conduction and viscosity problems. These solutions are found to be just the first terms in the expansions (10.7) and (10.13).\fn{A detailed account of the theory for this case is given in \S{}\S{}38--40 of L. Waldmann's article in \emph{Handbuch der Physik} 12, 295, 1958.}
+
+\problems\fn{Formulae (1)--(6) are due to Chapman and Enskog.}
+
+\problem Find the thermal conductivity of a monatomic gas, retaining only the first term in the expansion (10.7).
+
+\solution With one term of the expansion, equations (10.9) reduce to $A_1 = 15/4a_{11}$. To calculate the integral (10.10) with $l = s = 1$, we express $\mathbf v$, $\mathbf v_1$, $\mathbf v'$, $\mathbf v'_1$ in terms of the velocity of the centre of mass and the relative velocities of the two atoms:
+\[\begin{aligned}
+\mathbf V &= \tfrac12(\mathbf v+\mathbf v_1)=\tfrac12(\mathbf v'+\mathbf v'_1),\\
+\mathbf v_{\mathrm{rel}} &= \mathbf v-\mathbf v_1,\quad \mathbf v'_{\mathrm{rel}}=\mathbf v'-\mathbf v'_1,\\
+v^2+v_1^2 &= 2V^2+\tfrac12 v_{\mathrm{rel}}^2,\\
+\dd^3p\,\dd^3p_1 &= m^6\dd^3V\,\dd^3v_{\mathrm{rel}}.
+\end{aligned}\]
+% Source PDF 44
+\origpage{35}%
+A simple calculation gives
+\[\Delta(\mathbf v S_{3/2}^1)=\Delta(\beta v^2\mathbf v)=\beta[(\mathbf V\cdot\mathbf v'_{\mathrm{rel}})\mathbf v'_{\mathrm{rel}}-(\mathbf V\cdot\mathbf v_{\mathrm{rel}})\mathbf v_{\mathrm{rel}}].\]
+Squaring and averaging over the directions of $\mathbf V$, we obtain
+\[\tfrac23\beta^2[v_{\mathrm{rel}}^4-(\mathbf v_{\mathrm{rel}}\cdot\mathbf v'_{\mathrm{rel}})^2]V^2=\tfrac23\beta^2v_{\mathrm{rel}}^4V^2\sin^2\theta.\]
+Integration over $4\pi V^2 \dd V$ and over the directions of $\mathbf v_{\mathrm{rel}}$ (the latter reducing to a multiplication by $4\pi$) gives finally
+\[a_{11} = \frac{1}{4}\beta^4(\beta/2\pi)^{1/2} \int_0^\pi \int_0^\infty \exp(-\frac{1}{2}\beta v_{\mathrm{rel}}^2) v_{\mathrm{rel}}^7 \sin^2 \theta \frac{\dd \sigma}{\dd \theta} \dd v_{\mathrm{rel}} \dd \theta;\tag{1}\]
+the thermal conductivity is
+\[\kappa = 75/16a_{11}.\tag{2}\]
+\problem The same as Problem 1, but for the viscosity.
+
+\solution We find in a similar manner
+\[B_0 = 5/b_{00}, \quad \eta = 5m/4b_{00}.\]
+In the integral (10.15) with $l = s = 0$,
+\[\Delta(v_\alpha v_\beta-\tfrac13 v^2\delta_{\alpha\beta})=\tfrac12(v_{\mathrm{rel},\alpha}v_{\mathrm{rel},\beta}-v'_{\mathrm{rel},\alpha}v'_{\mathrm{rel},\beta}).\]
+The square of this is
+\[\frac{1}{2}v_{\mathrm{rel}}^4 \sin^2 \theta.\]
+Integration over $\dd^3V$ and over the directions of $\mathbf v_{\mathrm{rel}}$ shows that $b_{00} = a_{11}$, so that
+\[\eta = 4m\kappa/15.\tag{3}\]
+For a monatomic gas, the specific heat $c_p = 5/2$; hence the ratio of the kinematic viscosity $\nu = \eta/Nm$ to the thermometric conductivity $\chi = \kappa/Nc_p$, called the \emph{Prandtl number}, is, in this approximation
+\[\nu/\chi = 2/3\tag{4}\]
+whatever the law of interaction of the atoms.\fn{For a gas with the interaction law $U = \alpha/r^4$, formulae (1)--(4) become exact, and lead to the values
+\[\kappa = 3.04T(m\alpha)^{-1/2}, \quad \eta = 0.81T(m/\alpha)^{1/2}.\]}
+
+\problem In the same approximation, find the thermal conductivity and viscosity of a monatomic gas when the atoms are regarded as hard elastic spheres with diameter $d$.
+
+\solution The scattering of one sphere by another is equivalent to that of a point particle by an impenetrable sphere of radius $d$; the cross-section is therefore $\dd \sigma = (\frac{1}{2}d)^2 \dd o$. Calculation of the integral (1) gives the results\fn{To illustrate the rapidity with which successive approximations converge, it may be mentioned that the inclusion of the second and third terms in the expansions (10.7) and (10.13) multiplies the expressions (5) and (6) by $(1 + 0.015 + 0.001)$ and $(1 + 0.023 + 0.002)$ respectively.}
+\[\kappa = \frac{75}{64\sqrt{\pi}\,d^2} \sqrt{\frac{T}{m}} = \frac{0.66}{d^2} \sqrt{\frac{T}{m}},\tag{5}\]
+\[\eta = \frac{5}{16\sqrt{\pi}\,d^2} \sqrt{(mT)} = 0.18 \frac{\sqrt{(mT)}}{d^2}.\tag{6}\]
+% Source PDF 45
+\origpage{36}%
+\section{Diffusion of a light gas in a heavy gas}
+
+The phenomenon of diffusion in a mixture of two gases will be studied here for some particular cases which allow a fairly extensive theoretical analysis.
+
+Let $N_1$ and $N_2$ denote the particle number densities of the two components of the mixture, and let the concentration of the mixture be expressed by $c = N_1/N$, where $N = N_1 + N_2$. The total number density of particles is related to the pressure and temperature by $N = P/T$. The gas pressure is constant throughout the volume; let the concentration and the temperature vary along the $x$-axis (by allowing a temperature variation, we include thermal diffusion in the problem).
+
+Let us consider diffusion in a mixture of gases of which one (the ``heavy'' gas) consists of molecules whose mass is much larger than that of the particles of the other (the ``light'' gas). The latter will be assumed monatomic. Since the mean thermal energy of translational motion is the same for all particles (at a given temperature), the mean speed of the heavy molecules is much less than that of the light ones, and they can be approximately regarded as being at rest. When a light and a heavy particle collide, the latter may be assumed to remain fixed, while the velocity of the light particle changes direction but remains unaltered in magnitude.
+
+In this section we shall take the case where the concentration of the light gas (gas 1) in the mixture is small. Then collisions between its atoms are relatively rare and we may suppose that the light particles collide only with the heavy ones.\fn{The kinetic theory of this model was first developed by H. A. Lorentz (1905).}
+
+In the general case of an arbitrary gas mixture, a separate transport equation has to be set up for the distribution function of the particles of each component, the right-hand side containing the sum of the collision integrals between the particles of each component and those of that and every other component. In the particular case under discussion, however, it is convenient to derive the simplified transport equation \emph{ab initio}.
+
+The required equation is to determine the distribution function for the particles of the light gas, which we denote by $f(\mathbf p, x)$. With the assumptions made, collisions between light and heavy particles do not affect the distribution of the latter, and in the diffusion problem this distribution can be taken as given.
+
+Let $\theta$ be the angle between the direction of the momentum $\mathbf p = m_1\mathbf v$ of a light particle and the $x$-axis. It is evident from the symmetry of the conditions of the problem that the distribution function will depend only on $\theta$ (and on the variables $p$ and $x$). Let $\dd \sigma = F(p, \alpha) \dd o'$ denote the cross-section for collisions in which a light particle with momentum $\mathbf p$ acquires a momentum $\mathbf p' = m\mathbf v'$ directed into the solid-angle element $\dd o'$; $\alpha$ is the angle between the vectors $\mathbf p$ and $\mathbf p'$ (whose magnitudes are equal). The probability per unit path length that the particle undergoes such a collision is $N_2 \dd \sigma$, where $N_2$ is the number density of heavy particles; the probability per unit time is found by multiplying by the speed of the particle: $N_2 v \dd \sigma$.
+
+Let us consider particles in a given unit of volume having momenta in a given range $\dd p$ of magnitudes and directed into the solid-angle element $\dd o$. The number of such particles is $f \dd^3p = f(p, \theta, x)p^2 \dd p \dd o$. Of these,
+\[f(p, \theta, x)p^2 \dd p \dd o \cdot N_2 v F(p, \alpha) \dd o'\]
+% Source PDF 46
+\origpage{37}%
+particles per unit time acquire by collisions a momentum $p'$ directed into $\dd o'$. Thus the total number of particles whose momentum changes direction is
+\[\dd^3p \int N_2 v f(p, \theta, x) F(p, \alpha) \dd o'.\]
+Conversely, of the particles in $\dd^3p' = p^{\prime 2} \dd p' \dd o'$,
+\[f(p', \theta', x) p^{\prime 2} \dd p' \dd o' \cdot N_2 v' F(p', \alpha) \dd o\]
+acquire a velocity directed into $\dd o$. Since $p' = p$, the total number of particles that acquire a velocity in $\dd^3p$ as a result of collisions is
+\[\dd^3p \int N_2 v f(p, \theta', x) F(p, \alpha) \dd o'.\]
+Thus the change in the number of particles in $\dd^3p$ is the difference
+\[\dd^3p \cdot N_2 v \int F(p, \alpha) [f(p, \theta', x) - f(p, \theta, x)] \dd o'.\]
+This must equal the total time derivative
+\[\dd^3p (\dd f/\dd t) = \dd^3p \mathbf v \cdot \nabla f = \dd^3p (\partial f / \partial x) v \cos \theta.\]
+Equating the two expressions gives the required transport equation
+\[v \cos \theta \partial f / \partial x = N_2 v \int F(p, \alpha) [f(p, \theta', x) - f(p, \theta, x)] \dd o' \equiv C(f).\tag{11.1}\]
+The right-hand side is zero for any function $f$ that does not depend on the direction of $\mathbf p$, and not only for the Maxwellian function $f_0$ as in the case of the Boltzmann equation. This is because of the assumption that the magnitude of the momentum is unchanged in the scattering of light particles by heavy ones: such collisions evidently leave steady any energy distribution of light particles. In reality, equation (11.1) corresponds only to the zero-order approximation with respect to the small quantity $m_1/m_2$, and energy relaxation occurs in the next approximation.
+
+If the concentration and temperature gradients are not too large (these quantities varying only slightly over distances of the order of the mean free path), $f$ may be sought as the sum
+\[f = f_0(p, x) + \delta f(p, \theta, x),\]
+where $\delta f$ is a small correction to the local-equilibrium distribution function $f_0$ and is linear in the gradients of $c$ and $T$. In turn, we seek $\delta f$ in the form
+\[\delta f = \cos \theta \cdot g(p, x).\tag{11.2}\]
+% Source PDF 47
+\origpage{38}%
+where $g$ is a function of $p$ and $x$ only. In substituting in (11.1), it is sufficient to retain the $f_0$ term on the left-hand side; in the collision integral, the $f_0$ term disappears:
+\[C(f) = g N_2 v \int F(p, \alpha) (\cos \theta' - \cos \theta) \dd o';\]
+the function $g$, which is independent of the angles, has been taken outside the integral.
+
+This integral may be simplified as follows. We take the direction of the momentum $\mathbf p$ as the polar axis for the measurement of angles. Let $\varphi$ and $\varphi'$ be the azimuths of the $x$-axis and the momentum $\mathbf p'$ relative to this polar axis. Then
+\[\cos \theta' = \cos \theta \cos \alpha + \sin \theta \sin \alpha \cos(\varphi - \varphi').\]
+The solid-angle element $\dd o' = \sin \alpha \dd \alpha \dd \varphi'$, since $\alpha$ is the polar angle for the momentum $\mathbf p'$. The integral of the term in $\cos(\varphi - \varphi')$ gives zero from the integration over $\dd \varphi'$. The result is
+\[C(f) = - N_2 \sigma_t(p) v g \cos \theta = - N_2 \sigma_t(p) v \delta f,\tag{11.3}\]
+where
+\[\begin{aligned} \sigma_t(p) &= 2\pi \int F(p, \alpha) (1 - \cos \alpha) \sin \alpha \dd \alpha \\ &= \int (1 - \cos \alpha) \dd \sigma \end{aligned}\tag{11.4}\]
+is called the \emph{transport cross-section} for collisions.
+
+From (11.1), we now find
+\[g(p, x) = - \frac{1}{N_2 \sigma_t} \frac{\partial f_0}{\partial x}.\tag{11.5}\]
+The diffusion flux $\mathbf i$ is, by definition, the flux of molecules of one component of the mixture (in this case, the light component). It is calculated from the distribution function as the integral
+\[\mathbf i = \int f \mathbf v \dd^3p,\tag{11.6}\]
+or, since the vector $\mathbf i$ is along the $x$-axis,
+\[i = \int \cos \theta \cdot f v \dd^3p = \int \cos^2 \theta \cdot g v \dd^3p;\tag{11.7}\]
+% Source PDF 48
+\origpage{39}%
+the $f_0$ term disappears on integration over angles. Substitution of (11.5) gives
+\[\begin{aligned} i &= -\frac{1}{N_2} \frac{\partial}{\partial x} \int \frac{f_0 v \cos^2 \theta}{\sigma_t(p)} \dd^3p \\ &= -\frac{1}{3N_2} \frac{\partial}{\partial x} \int \frac{f_0 v}{\sigma_t} \dd^3p. \end{aligned}\]
+This expression may be written
+\[i = -\frac{1}{3N_2} \frac{\partial}{\partial x} \{N_1 \langle v/\sigma_t \rangle\},\]
+where the averaging is over the Maxwellian distribution. Lastly, we use the concentration $c = N_1/N \approx N_1/N_2$ (since by hypothesis $N_2 \gg N_1$), and replace $N_2$ approximately by $N = P/T$. The pressure being constant, we find the result
+\[\begin{aligned} i &= -\frac{1}{3} T \frac{\partial}{\partial x} \left\{ \frac{c}{T} \langle v/\sigma_t \rangle \right\} \\ &= -\frac{1}{3} \langle v/\sigma_t \rangle \frac{\partial c}{\partial x} - \frac{1}{3} c T \frac{\partial}{\partial T} \left[ \frac{1}{T} \langle v/\sigma_t \rangle \right] \frac{\partial T}{\partial x}. \end{aligned}\tag{11.8}\]
+This is to be compared with the phenomenological expression for the diffusion flux,
+\[\mathbf i = -ND \left( \nabla c + \frac{k_T}{T} \nabla T \right),\tag{11.9}\]
+which defines the \emph{diffusion coefficient} $D$ and the \emph{thermal diffusion ratio} $k_T$; the product $D_T = Dk_T$ is the \emph{thermal diffusion coefficient} (see FM, \S{}58).\fn{The phenomenon of thermal diffusion was predicted by Enskog (1911) for precisely this model of a gas mixture.} Thus we find
+\[D = (T/3P) \langle v/\sigma_t \rangle,\tag{11.10}\]
+\[k_T = c T \frac{\partial}{\partial T} \log \frac{\langle v/\sigma_t \rangle}{T}.\tag{11.11}\]
+In diffusion equilibrium in a non-uniformly heated gas, a concentration-distribution is set up in which the diffusion flux $\mathbf i = 0$. Equating to a constant the expression in the braces in (11.8), we obtain
+\[c = \text{constant} \times \frac{T}{\langle v/\sigma_t \rangle}.\tag{11.12}\]
+Assuming that the cross-section $\sigma_t$ is independent of the velocity, and noting that $\langle v \rangle \sim (T/m_1)^{1/2}$, we find that, in diffusion equilibrium of a mixture with a low
+% Source PDF 49
+\origpage{40}%
+concentration of the light gas, that concentration is proportional to $\sqrt{T}$, i.e.~the light gas is concentrated in the regions where the temperature is high.
+
+The diffusion coefficient is, in order of magnitude,
+\[D \sim \bar{v}l,\tag{11.13}\]
+where $\bar{v}$ is the mean thermal speed of the light-gas molecules and $l \sim 1/N\sigma$ the mean free path. There is a well-known elementary derivation of this formula. The number of molecules of gas 1 passing across unit area perpendicular to the $x$-axis from left to right per unit time is equal in order of magnitude to the product $N_1 \bar{v}$, where the density $N_1$ must be taken at a distance $l$ to the left of the area, i.e.~at the points from which the molecules reach that area without undergoing collisions. We similarly find the number of molecules crossing the same area from right to left, and the difference between the two numbers gives the diffusion flux:
+\[i \sim N_1(x - l)\bar{v} - N_1(x + l)\bar{v} \sim -l\bar{v} \dd N_1/\dd x,\]
+which gives (11.13).\fn{Diffusion, thermal conduction and viscosity are brought about by the same mechanism, namely direct molecular transport. The thermal conduction may be regarded as a ``diffusion of energy'' and the viscosity as a ``diffusion of momentum''. We may therefore assert that the diffusion coefficient $D$, the thermometric conductivity $\chi = \kappa/Nc_p$ and the kinematic viscosity $\nu = \eta/Nm$ are of the same order of magnitude; this leads to the formulae (7.10) for the thermal conductivity and (8.11) for the viscosity.}
+
+\section{Diffusion of a heavy gas in a light gas}
+
+Let us now consider the opposite limiting case, where the concentration of the heavy gas in the mixture is small. In this case, the diffusion coefficient may be calculated indirectly without using the transport equation, by finding the \emph{mobility} of the heavy-gas particles, regarding this gas as being in an external field. The mobility $b$ is related to the diffusion coefficient of the same particles by the familiar Einstein's relation
+\[D = bT;\tag{12.1}\]
+see FM, \S{}59. ,
+
+The mobility is, by definition, the proportionality coefficient between the mean velocity $\mathbf V$ acquired by a gas particle in the external field, and the force $\mathbf{f}$ exerted on the particle by the field:
+\[\mathbf V = b\mathbf{f}.\tag{12.2}\]
+The velocity $\mathbf V$ is determined from the condition that the force $\mathbf{f}$ balances the resistance $\mathbf{f}_r$ exerted on the moving heavy particle by the light particles; collisions between heavy particles may be neglected, because there are relatively few of
+% Source PDF 50
+\origpage{41}%
+them. The distribution function of the light particles is Maxwellian:
+\[f_0 = \frac{N_1}{(2\pi m_1 T)^{3/2}} \exp\left(-\frac{m_1 v^2}{2T}\right),\]
+where $m_1$ is the mass of a light particle.
+
+Let us consider one particular heavy particle with velocity $\mathbf{v}$, and take coordinates moving with that particle; let $\mathbf{v}$ denote the velocities of the light particles in these coordinates. The distribution function of the light particles in these coordinates is $f_0(\mathbf{v} + \mathbf{V})$; cf.~(6.9). Assuming that $\mathbf{V}$ is small, we can write
+\[f_0(\mathbf{v} + \mathbf{V}) \approx f_0(\mathbf{v})(1 - m_1 \mathbf{v} \cdot \mathbf{V}/T).\tag{12.3}\]
+The required resistance $\mathbf{f}_r$ can be calculated as the total momentum transferred to the heavy particle by light particles colliding with it per unit time. The frame of reference is unchanged in a collision. The light particle carries momentum $m_1 \mathbf{v}$; after the collision, in which its momentum is turned through an angle $\alpha$, it carries away an average momentum $m_1 \mathbf{v} \cos \alpha$. The average momentum transferred to the heavy particle in such a collision is therefore $m_1 \mathbf{v}(1 - \cos \alpha)$. Multiplying this by the flux of light particles with velocity $\mathbf{v}$ and by the cross-section $\dd \sigma$ for such a collision, and integrating, we obtain the total momentum transferred to the heavy particle:
+\[\mathbf{f}_r = m_1 \int f_0(\mathbf{v} + \mathbf{V}) \mathbf{v} v \sigma_t \dd^3 p,\]
+again with the notation (11.4). When $f_0(\mathbf{v} + \mathbf{V})$ is substituted in the form (12.3), the first term gives zero in the integration over directions of $\mathbf{v}$, leaving
+\[\mathbf{f}_r = -\frac{m_1^2}{T} \int f_0(\mathbf{v}) \mathbf{V} \cdot \mathbf{v} v \sigma_t \dd^3 p,\]
+or, averaging over directions of $\mathbf{v}$,
+\[\begin{aligned} \mathbf{f}_r &= -\frac{m_1^2}{3T} \mathbf{V} \int f_0(\mathbf{v}) \sigma_t v^3 \dd^3 p \\ &= -N_1 \frac{m_1^2}{3T} \mathbf{V} \langle \sigma_t v^3 \rangle, \end{aligned}\]
+where the angle brackets again denote averaging over the ordinary Maxwellian distribution. Lastly, since in this case $N_1 \gg N_2$, we write $N_1 \approx N = P/T$, so that
+\[\mathbf{f}_r = -\frac{m_1^2 P}{3T^2} \langle \sigma_t v^3 \rangle \mathbf{V}.\]
+Equating to zero the sum of the resistance $\mathbf{f}_r$ and the external force $\mathbf{f}$, we find from
+% Source PDF 51
+\origpage{42}%
+(12.2) the mobility $b$, and thence the diffusion coefficient
+\[D = bT = 3T^3/m_1^2 P \langle \sigma_t v^3 \rangle.\tag{12.4}\]
+To calculate the thermal diffusion in this case, it would be necessary to know the distribution function of the light-gas particles in the presence of a temperature gradient. The thermal diffusion coefficient therefore cannot be calculated in a general form here.
+
+In order of magnitude $D \sim \bar{v}/N\sigma$, where $\bar{v} \sim \sqrt{(T/m_1)}$ is, as in (11.13), the mean thermal speed of the light-gas molecules. Thus the order of magnitude of the diffusion coefficient is the same in each case:
+\[D \sim T^{3/2}/\sigma P m_1^{1/2}.\tag{12.5}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the diffusion coefficient in a mixture of two gases (one light and one heavy), regarding their particles as hard elastic spheres with diameters $d_1$ and $d_2$.
+
+\solution The collision cross-section $\dd \sigma = \pi(d_1 + d_2)^2 \dd o/16\pi$, and so the transport cross-section $\sigma_t = \frac{1}{4}\pi(d_1 + d_2)^2$, equal in this case to the total cross-section $\sigma$. The diffusion coefficient is
+\[D = AT^{3/2}/(d_1 + d_2)^2 P m_1^{1/2},\]
+where $m_1$ is the mass of a light particle and $A$ is a numerical factor. When the concentration of the light gas is small, a calculation from (11.10) gives
+\[A = \frac{4}{3}(2/\pi)^{3/2} = 0.68.\]
+When the concentration of the heavy gas is small, (12.4) gives
+\[A = 3/2\sqrt{2\pi} = 0.6.\]
+Note that the values of $A$ in the two limiting cases are almost equal.
+
+\section{Transport phenomena in a gas in an external field}
+
+The rotational degrees of freedom of molecules provide the mechanism whereby an external magnetic or electric field can affect transport phenomena in a gas.\fn{This mechanism was pointed out by Yu. M. Kagan and L. A. Maksimov (1961), who also derived the results given in this section.} The effect is of the same nature in the magnetic and electric cases; we shall first discuss a gas in a magnetic field.
+
+A rotating molecule has in general a magnetic moment, whose average value (in the quantum-mechanical sense) will be denoted by $\bm\mu$. The magnetic field will be assumed so weak that $\mu B$ is small in comparison with the intervals in the fine structure of molecular levels.\fn{In macroscopic electrodynamics, the mean value (over physically infinitesimal volumes) of the magnetic field is called the \emph{magnetic induction} and denoted by $\mathbf B$. When the density of the medium is low, as in a gas, the magnetization is negligible, and the vector $\mathbf B$ then coincides with the macroscopic field $\mathbf H$.} We can then neglect the influence of the field on the
+% Source PDF 52
+\origpage{43}%
+state of the molecule, so that the magnetic moment is calculated for the unperturbed state. For fairly high temperatures, the case we shall consider, $\mu B$ is small in comparison with $T$ also; this enables us to neglect the influence of the field on the equilibrium distribution function of the gas molecules.
+
+The magnetic moment is parallel to the rotational angular momentum $\mathbf M$ of the molecule, and may be written
+\[\bm\mu = \gamma\mathbf M.\tag{13.1}\]
+Classical rotation of the molecule corresponds to large rotational quantum numbers; we can then neglect in $M$ the difference between the total angular momentum (including spin) and the rotational angular momentum. The value of the constant coefficient $\gamma$ depends on the nature of the molecule and the nature of its magnetic moment. For example, with a diatomic molecule having non-zero spin $S$,
+\[\gamma \approx (2\sigma/M)\mu_B,\tag{13.2}\]
+where $\mu_B$ is the Bohr magneton, and the number $\sigma = J - K$ is the difference between the quantum numbers $J$ of the total angular momentum and $K$ of the rotational angular momentum ($\sigma$ takes the values $S, S-1, \dots, -S$); in the denominator, the difference between $J$ and $K$ is not significant: $M \approx \hbar J \approx \hbar K$. In (13.2) it is assumed that the spin-axis interaction in the molecule is small in comparison with the intervals in the rotational structure of the levels (Hund's case $b$).\fn{Formula (13.2) follows from the exact formula for case $b$, derived in QM, \S{}113, Problem 3, on taking the limit of large $J$ and $K$ with a fixed difference $J - K$. The contribution of the orbital angular momentum $\Lambda$ is then negligible, being of the next order of smallness in $1/J$.}
+
+In a magnetic field $\mathbf B$, the molecule is subjected to a torque $\bm\mu \times\mathbf B$. The vector $\mathbf M$ is then no longer constant during the ``free'' motion of the molecule, but varies according to
+\[\dd\mathbf M/\dd t = \bm\mu \times\mathbf B = -\gamma\mathbf B \times\mathbf M;\tag{13.3}\]
+the vector $\mathbf M$ precesses about the direction of the field with angular velocity $-\gamma\mathbf B$. The left-hand side of the transport equation thus has an added term $(\partial f/\partial\mathbf M) \cdot \dot{\mathbf M}$, and the equation becomes
+\[\frac{\partial f}{\partial t} + \mathbf{v} \cdot \frac{\partial f}{\partial \mathbf{r}} + \gamma\mathbf M \times\mathbf B \cdot \frac{\partial f}{\partial\mathbf M} = C(f).\tag{13.4}\]
+The variables $\Gamma$ on which the distribution function depends must also include the discrete variable $\sigma$, which determines the value of the magnetic moment, if there is such a variable, as in (13.2).
+
+In problems of thermal conduction and viscosity, we again take a distribution close to the equilibrium one, and express it as
+\[f = f_0(1 + \chi/T).\tag{13.5}\]
+% Source PDF 53
+\origpage{44}%
+We shall first show that a term in $\partial f_0/\partial \mathbf{M}$ does not occur in the transport equation. Since $f_0$ depends only on the energy $\epsilon(\Gamma)$ of the molecule, and $\partial \epsilon/\partial \mathbf{M}$ is equal to the angular velocity $\bm{\Omega}$, we have
+\[\gamma \mathbf{M} \times \mathbf{B} \cdot \partial f_0/\partial \mathbf{M} = \gamma \mathbf{M} \times \mathbf{B} \cdot \bm{\Omega} \partial f_0/\partial \epsilon.\tag{13.6}\]
+For molecules of the rotator and spherical-top types, $\mathbf{M}$ and $\bm{\Omega}$ are parallel, and the expression (13.6) is zero identically. In other cases, it becomes zero after averaging over the rapidly varying phases, the necessity for which has been explained in \S{}1. When molecules of the symmetrical-top or asymmetrical-top type rotate, there is a rapid variation both of the direction of the axes of the molecule itself and of that of its angular velocity $\bm{\Omega}$. After the averaging mentioned, $\bm{\Omega}$ can retain only the component $\bm{\Omega}_M$ along the constant vector $\mathbf{M}$, and for this component the product $\mathbf{M} \cdot \mathbf{B} \times \bm{\Omega}_M = 0$.
+
+The remaining terms in the transport equation are transformed in the same way as in \S{}7 or \S{}8. For instance, in the thermal conduction problem we find the equation
+\[\frac{\epsilon(\Gamma) - c_p T}{T} \mathbf{v} \cdot \nabla T = -\gamma \mathbf{M} \times \mathbf{B} \cdot \frac{\partial \chi}{\partial \mathbf{M}} + I(\chi).\tag{13.7}\]
+The solution of this equation is again to be sought in the form $\chi = \mathbf g \cdot \nabla T$, but there are now three vectors $\mathbf{v}$, $\mathbf{M}$, $\mathbf{B}$, not two, available to construct the vector function $\mathbf g(\Gamma)$. The external field creates a distinctive direction in the gas. The process of thermal conduction therefore becomes anisotropic, and the scalar coefficient $\kappa$ has to be replaced by a thermal conductivity tensor $\kappa_{\alpha\beta}$, which determines the heat flux by
+\[q_\alpha = -\kappa_{\alpha\beta} \partial T / \partial x_\beta.\tag{13.8}\]
+The tensor $\kappa_{\alpha\beta}$ is calculated from the distribution function as the integral
+\[\kappa_{\alpha\beta} = -\frac{1}{T} \int f_0 \epsilon v_\alpha g_\beta \dd \Gamma,\tag{13.9}\]
+cf.~(7.5).
+
+The general form of a tensor of rank two depending on the vector $\mathbf{B}$ is
+\[\kappa_{\alpha\beta} = \kappa \delta_{\alpha\beta} + \kappa_1 b_\alpha b_\beta + \kappa_2 e_{\alpha\beta\gamma} b_\gamma,\tag{13.10}\]
+where $\mathbf{b} = \mathbf{B}/B$, $e_{\alpha\beta\gamma}$ is the antisymmetric unit tensor, and $\kappa$, $\kappa_1$, $\kappa_2$ are scalars depending on the field strength $B$. The tensor (13.10) obviously has the property\fn{This property expresses the symmetry of the kinetic coefficients in the presence of a magnetic field. In the present case, it necessarily follows from the existence of only the one vector $\mathbf{b}$ from which the tensor $\kappa_{\alpha\beta}$ can be constructed.}
+\[\kappa_{\alpha\beta}(\mathbf{B}) = \kappa_{\beta\alpha}(-\mathbf{B}).\tag{13.11}\]
+% Source PDF 54
+\origpage{45}%
+The expression (13.10) corresponds to the heat flux
+\[\mathbf{q} = -\kappa \nabla T - \kappa_1 \mathbf{b}(\mathbf{b} \cdot \nabla T) - \kappa_2 \nabla T \times \mathbf{b}.\tag{13.12}\]
+The last term is what is called an odd effect, changing sign with the field.
+
+The integral term $I(\chi)$ on the right of (13.7) is given by (6.5). The integrand contains the function $f_0$, which is proportional to the gas density $N$. Separating this factor and dividing both sides of the equation by it, we find that $N$ appears only in the combinations $\mathbf{B}/N$ with the field and $\nabla T/N$ with the temperature gradient. It is therefore clear that the function $f_0 \chi = f_0 \mathbf{g} \cdot \nabla T$ will depend on the parameters $N$ and $B$ only through the ratio $B/N$; the integrals (13.9) will also depend only on this quantity, and therefore so will the coefficients $\kappa$, $\kappa_1$, $\kappa_2$ in (13.12). The density $N$ is proportional (at a given temperature) to the gas pressure $P$. Thus the thermal conductivity of a gas in a magnetic field depends on the field and the pressure only through the ratio $B/P$.\fn{The change in the thermal conductivity of a gas in a magnetic field is called the \emph{Senfileben effect}.}
+
+When $B$ increases, the first term on the right of (13.7) increases, but the second term is unchanged. It is therefore clear that as $B \rightarrow \infty$ the solution of the equation must be a function depending only on the direction (not the magnitude) of the field, and this function must make identically zero the term $\mathbf{M} \times \mathbf{B} \cdot \partial \chi / \partial \mathbf{M}$ in the equation; accordingly, the coefficients $\kappa$, $\kappa_1$, $\kappa_2$ tend to constant limits independent of $B$, as $B \rightarrow \infty$.
+
+The treatment of the viscosity of a gas in a magnetic field is similar. The corresponding transport equation is
+\[\left( m v_\alpha v_\beta - \frac{\epsilon(\Gamma)}{c_v} \delta_{\alpha\beta} \right) V_{\alpha\beta} = I(\chi) - \gamma \mathbf{M} \times \mathbf{B} \cdot \frac{\partial \chi}{\partial \mathbf{M}};\tag{13.13}\]
+cf.~(6.19). The solution is to be sought in the form $\chi = g_{\alpha\beta} V_{\alpha\beta}$. Instead of the two viscosity coefficients $\eta$ and $\zeta$, we must now use a tensor $\eta_{\alpha\beta\gamma\delta}$ of rank four which determines the viscous stress tensor
+\[\sigma'_{\alpha\beta} = \eta_{\alpha\beta\gamma\delta} V_{\gamma\delta};\tag{13.14}\]
+by definition, the tensor $\eta_{\alpha\beta\gamma\delta}$ is symmetric in the pairs of suffixes $\alpha, \beta$ and $\gamma, \delta$. With the known function $\chi$, its components are calculated as
+\[\eta_{\alpha\beta\gamma\delta} = - \int m v_\alpha v_\beta f_0 g_{\gamma\delta} \dd \Gamma.\tag{13.15}\]
+The viscosity tensor thus found will necessarily satisfy the condition
+\[\eta_{\alpha\beta\gamma\delta}(\mathbf{B}) = \eta_{\gamma\delta\alpha\beta}(-\mathbf{B}),\tag{13.16}\]
+which expresses the symmetry of the kinetic coefficients.
+
+With the vector $\mathbf{b} = \mathbf{B}/B$ (and the unit tensors $\delta_{\alpha\beta}$ and $e_{\alpha\beta\gamma}$), we can construct the
+% Source PDF 55
+\origpage{46}%
+following independent tensor combinations having the symmetry properties of $\eta_{\alpha\beta\gamma\delta}$:
+\[\left. \begin{array}{l} (1) \quad \delta_{\alpha\gamma}\delta_{\beta\delta} + \delta_{\alpha\delta}\delta_{\beta\gamma}, \\ (2) \quad \delta_{\alpha\beta}\delta_{\gamma\delta}, \\ (3) \quad \delta_{\alpha\gamma}b_{\beta}b_{\delta} + \delta_{\beta\gamma}b_{\alpha}b_{\delta} + \delta_{\alpha\delta}b_{\beta}b_{\gamma} + \delta_{\beta\delta}b_{\alpha}b_{\gamma}, \\ (4) \quad \delta_{\alpha\beta}b_{\gamma}b_{\delta} + \delta_{\gamma\delta}b_{\alpha}b_{\beta}, \\ (5) \quad b_{\alpha}b_{\beta}b_{\gamma}b_{\delta}, \\ (6) \quad b_{\alpha\gamma}\delta_{\beta\delta} + b_{\beta\gamma}\delta_{\alpha\delta} + b_{\alpha\delta}\delta_{\beta\gamma} + b_{\beta\delta}\delta_{\alpha\gamma}, \\ (7) \quad b_{\alpha\gamma}b_{\beta}b_{\delta} + b_{\beta\gamma}b_{\alpha}b_{\delta} + b_{\alpha\delta}b_{\beta}b_{\gamma} + b_{\beta\delta}b_{\alpha}b_{\gamma}, \end{array} \right\}\tag{13.17}\]
+where $b_{\alpha\beta} = -b_{\beta\alpha} = e_{\alpha\beta\gamma}b_{\gamma}$. In all these combinations except (4), the property (13.16) follows automatically from the symmetry with respect to the pairs of suffixes $\alpha, \beta$ and $\gamma, \delta$; in (4), the two terms are combined in order to satisfy the condition (13.16).\fn{It is unnecessary to write down combinations of terms with two factors $b_{\alpha\beta}$: since the product of two tensors $e_{\alpha\beta\gamma}$ reduces to products of tensors $\delta_{\alpha\beta}$, such combinations would reduce to those already included in (13.17).}
+
+In accordance with the number of tensors (13.17), a gas in a magnetic field in general has seven independent viscosity coefficients. These may be defined as the coefficients in the following expression for the viscous stress tensor:
+\[\begin{aligned} \sigma'_{\alpha\beta} = & 2\eta(V_{\alpha\beta} - \frac{1}{3}\delta_{\alpha\beta} \nabla\cdot \mathbf{V}) + \zeta\delta_{\alpha\beta} \nabla\cdot \mathbf{V} \\ & + \eta_1(2V_{\alpha\beta} - \delta_{\alpha\beta} \nabla\cdot \mathbf{V} + \delta_{\alpha\beta}V_{\gamma\delta}b_{\gamma}b_{\delta} - 2V_{\alpha\gamma}b_{\gamma}b_{\beta} \\ & - 2V_{\beta\gamma}b_{\gamma}b_{\alpha} + b_{\alpha}b_{\beta} \nabla\cdot \mathbf{V} + b_{\alpha}b_{\beta}V_{\gamma\delta}b_{\gamma}b_{\delta}) \\ & + 2\eta_2(V_{\alpha\gamma}b_{\gamma}b_{\beta} + V_{\beta\gamma}b_{\gamma}b_{\alpha} - 2b_{\alpha}b_{\beta}V_{\gamma\delta}b_{\gamma}b_{\delta}) \\ & + \eta_3(V_{\alpha\gamma}b_{\beta\gamma} + V_{\beta\gamma}b_{\alpha\gamma} - V_{\gamma\delta}b_{\alpha\gamma}b_{\beta}b_{\delta} - V_{\gamma\delta}b_{\beta\gamma}b_{\alpha}b_{\delta}) \\ & + 2\eta_4(V_{\gamma\delta}b_{\alpha\gamma}b_{\beta}b_{\delta} + V_{\gamma\delta}b_{\beta\gamma}b_{\alpha}b_{\delta}) + \zeta_1(\delta_{\alpha\beta} V_{\gamma\delta}b_{\gamma}b_{\delta} + b_{\alpha}b_{\beta} \nabla\cdot \mathbf{V}); \end{aligned}\tag{13.18}\]
+$V_{\alpha\beta}$ is defined in (6.12). This is so constructed that $\eta, \eta_1, \dots, \eta_4$ are coefficients of tensors which give zero on contraction with respect to the suffixes $\alpha, \beta$; $\zeta$ and $\zeta_1$ are coefficients of tensors with non-zero trace, and may be called second viscosity coefficients. Note that they contain not only the scalar $\nabla\cdot \mathbf{V}$ but also $V_{\gamma\delta}b_{\gamma}b_{\delta}$. The first two terms in (13.18) correspond to the usual expression for the stress tensor, so that $\eta$ and $\zeta$ are the ordinary viscosity coefficients.
+
+The tensors $\kappa_{\alpha\beta}$ and $\eta_{\alpha\beta\gamma\delta}$ must be true tensors, since they satisfy the condition of symmetry under inversion. The abandonment of this condition (for a gas of stereoisomeric material) would therefore not lead to the presence of any new terms.
+
+Such abandonment would, however, bring about new effects, with a heat flux $\mathbf q^{(V)}$ due to the velocity gradients and viscous stresses $\sigma^{(T)}$ due to the temperature gradient. These \emph{cross-effects} are described by the formulae
+\[q_{\gamma}^{(V)} = c_{\gamma,\alpha\beta}V_{\alpha\beta}, \quad \sigma_{\alpha\beta}^{\prime (T)} = -a_{\alpha\beta,\gamma}\partial T/\partial x_{\gamma},\tag{13.19}\]
+% Source PDF 56
+\origpage{47}%
+where $c_{\gamma,\alpha\beta}$ and $a_{\alpha\beta,\gamma}$ are tensors of rank three symmetric in the pair of suffixes separated by the comma. With $\dot{x}_a$ and $X_a$ chosen as in \S{}9, the kinetic coefficients $\gamma_{ab}$ and $\gamma_{ba}$ are $Tc_{\gamma,\alpha\beta}$ and $T^2a_{\alpha\beta,\gamma}$. Onsager's principle thus shows that in the presence of a magnetic field we must have
+\[Ta_{\alpha\beta,\gamma}(\mathbf{B}) = c_{\gamma,\alpha\beta}(-\mathbf{B}).\tag{13.20}\]
+The general form of such tensors is
+\[a_{\alpha\beta,\gamma} = a_1b_\alpha b_\beta b_\gamma + a_2b_\gamma\delta_{\alpha\beta} + a_3(b_\alpha\delta_{\beta\gamma} + b_\beta\delta_{\alpha\gamma}) + a_4(b_{\alpha\gamma}b_\beta + b_{\beta\gamma}b_\alpha).\tag{13.21}\]
+All the terms here are pseudotensors, and so the relations (13.19) with these coefficients are not invariant under inversion.
+
+Let us now briefly consider transport phenomena in a gas in an electric field. We take a gas consisting of polar molecules (i.e.~having a dipole moment $\mathbf{d}$) of the symmetrical-top type. In an electric field, a polar molecule is acted on by a torque $\mathbf{d} \times \mathbf{E}$, so that the transport equation contains a term
+\[\dot{\mathbf{M}} \cdot \partial f / \partial \mathbf{M} = \mathbf{d} \times \mathbf{E} \cdot \partial f / \partial \mathbf{M}.\]
+The direction of $\mathbf{d}$ is along the axis of the molecule and is unrelated to that of the rotational angular momentum $\mathbf{M}$. However, as a result of averaging with respect to the rapid precession of the top's axis about the direction of the constant vector $\mathbf{M}$, there remains in the above term only the component $d$ along $\mathbf{M}$, and it becomes
+\[\gamma \mathbf{M} \times \mathbf{E} \cdot \partial f / \partial \mathbf{M},\tag{13.22}\]
+where $\gamma = \sigma d / M$; the variable $\sigma$ (the cosine of the angle between $\mathbf{d}$ and $\mathbf{M}$) now takes a continuous series of values from $-1$ to $+1$. The expression (13.22) differs from the corresponding term in the magnetic case only in that $\mathbf{B}$ is replaced by $\mathbf{E}$. Thus all the above transport equations and the conclusions drawn from them remain valid.\fn{Diatomic molecules rotate in a plane perpendicular to $\mathbf{M}$: hence $\sigma = 0$ for a diatomic polar molecule. In such a case the effect of the electric field on the motion of the molecules appears in the transport equation only in the quadratic approximation with respect to the field.}
+
+There is, however, a difference arising from the fact that the electric field $\mathbf{E}$ is a true vector, not a pseudovector, and is unaffected by time reversal. For this reason, Onsager's principle for the thermal conductivity and viscosity tensors is here expressed by
+\[\kappa_{\alpha\beta}(\mathbf{E}) = \kappa_{\beta\alpha}(\mathbf{E}), \quad \eta_{\alpha\beta\gamma\delta}(\mathbf{E}) = \eta_{\gamma\delta\alpha\beta}(\mathbf{E}),\tag{13.23}\]
+instead of (13.11) and (13.16). Correspondingly, $\kappa_2 \equiv 0$ and $\eta_3 = \eta_4 \equiv 0$ in (13.10) and (13.18) (where now $\mathbf{b} = \mathbf{E}/E$).\fn{In a gas of non-stereoisomeric molecules, the absence of the terms in $\kappa_2$, $\eta_3$, $\eta_4$ in an electric field is also required by the condition of invariance under inversion.} On the other hand, cross-effects are possible not only in a stereoisomeric gas, for which (13.21) is fully valid, but also in a gas of non-stereoisomeric molecules: the expression (13.21) with $a_4 \equiv 0$ is then a true tensor.
+
+% Source PDF 57
+\origpage{48}%
+\section{Phenomena in slightly rarefied gases}
+
+The dynamical equations of motion of a gas, including thermal conduction and internal friction, contain the heat flux $\mathbf q'$ (the dissipative part of the energy flux $\mathbf q$) and the viscous stress tensor $\sigma'_{\alpha\beta}$ (the dissipative part of the momentum flux $\Pi_{\alpha\beta}$). These equations acquire real meaning when $\mathbf q'$ and $\sigma'_{\alpha\beta}$ have been expressed in terms of the temperature and velocity gradients in the gas. However, the usual expressions linear in these gradients are just the first terms of expansions in powers of the small ratio $l/L$ of the mean free path to the characteristic dimensions of the problem (called the \emph{Knudsen number} $K$). If this ratio is not very small, it may be reasonable to make corrections based on the terms of the next order of smallness in $l/L$. Such corrections arise both in the equations of motion themselves and in the boundary conditions on these equations at the surfaces of bodies in the gas flow.
+
+The successive terms in the expansions of the fluxes $\mathbf q'$ and $\sigma'_{\alpha\beta}$ are expressed by means of the spatial derivatives of temperature, pressure and velocity, of various orders and raised to various powers. These terms must in principle be calculated by going to further approximations in the solution of the transport equation. The zero-order approximation corresponds to the local-equilibrium distribution function $f_0$ and the dynamical equations of an ideal fluid. The first-order approximation corresponds to the distribution function $f = f_0(1 + \chi^{(1)}/T)$ considered in \S{}\S{}6--8, and the Navier--Stokes equations of fluid dynamics, and the equation of thermal conduction. In the second-order approximation, the distribution function is to be sought in the form
+\[f = f_0 \left[ 1 + \frac{1}{T} \chi^{(1)} + \frac{1}{T} \chi^{(2)} \right]\tag{14.1}\]
+and the transport equation is to be linearized with respect to the second-order correction $\chi^{(2)}$. The resulting equation is
+\[\begin{aligned} \frac{T}{f_0} \left( \frac{\partial_0}{\partial t} + \mathbf{v} \cdot \nabla \right) \frac{f_0 \chi^{(1)}}{T} + \frac{T}{f_0} \frac{\partial_1}{\partial t} f_0 \\ - \frac{1}{T^2} \int w' f_{01} [\chi^{(1)\prime}\chi_1^{(1)\prime} - \chi^{(1)}\chi_1^{(1)}] \dd \Gamma_1 \dd \Gamma' \dd \Gamma'_1 = \frac{1}{T} I(\chi^{(2)}), \end{aligned}\tag{14.2}\]
+where $I$ is again the linear integral operator (6.5). The symbol $\partial_0/\partial t$ signifies that the time derivatives of macroscopic quantities which appear as a result of differentiating $f_0 \chi^{(1)}/T$ are to be expressed in terms of spatial derivatives by means of the zero-order equations of fluid dynamics (Euler's equations). The symbol $\partial_1/\partial t$ signifies that the time derivatives are to be eliminated by means of the first-order terms in the Navier--Stokes equations and the equation of thermal conduction (the terms containing $\eta$, $\zeta$ and $\kappa$).
+
+We shall not write out all the numerous terms in $\mathbf q'$ and $\sigma'_{\alpha\beta}$ that arise in the second approximation and are called \emph{Burnett terms} (D. Burnett, 1935). In many cases these terms make a contribution to the solution that is small in comparison with the corrections in the boundary conditions, to be discussed below. In such
+% Source PDF 58
+\origpage{49}%
+cases, the inclusion of corrections in the equations themselves would be an unjustifiable exaggeration of the attainable accuracy. We shall merely consider some typical correction terms and make estimates of them for motions of various kinds.
+
+First of all, let us note that the small parameter $K = l/L$ is related in a certain way to two parameters which describe the fluid motion, namely the Reynolds number $R$ and the Mach number $M$. The Reynolds number is defined as $R \sim VL/\nu$, where $V$ is the characteristic scale of velocity of the flow and $\nu$ the kinematic viscosity; the Mach number $M \sim V/u$, where $u$ is the speed of sound. In a gas, the order of magnitude of the speed of sound is the same as the mean thermal speed $\bar{v}$ of the molecules, and the kinematic viscosity $\nu \sim l\bar{v}$. Hence $R \sim VL/l\bar{v}$, $M \sim V/\bar{v}$ and the Knudsen number
+\[K \sim M/R.\tag{14.3}\]
+Hence it is clear that the condition $K \ll 1$ for the flow to be governed by the linear equations of fluid dynamics imposes a limitation on the relative order of magnitude of $R$ and $M$. Let us first consider ``slow'' motions, with
+\[R \lesssim 1, \quad M \ll 1.\tag{14.4}\]
+Let us take any of the Burnett terms in the viscous stress tensor containing the product of two first derivatives of the velocity, for instance
+\[\rho l^2 \frac{\partial V_\alpha}{\partial x_\gamma} \frac{\partial V_\beta}{\partial x_\gamma},\tag{14.5}\]
+the coefficient $\rho l^2$ (where $\rho$ is the gas density) is an order-of-magnitude estimate. This term gives a contribution $\sigma^{(2)} \sim \rho l^2 V^2 / L^2$ to $\sigma'_{\alpha\beta}$. The order of magnitude of the principal (Navier-Stokes) terms in the viscous stresses is
+\[\sigma^{(1)} \sim \eta \partial V / \partial x \sim \rho l \bar{v} V / L,\]
+and the ratio
+\[\sigma^{(2)} / \sigma^{(1)} \sim l V / L \bar{v} \sim l^2 R / L^2.\]
+Since $R \lesssim 1$, we see that the terms (14.5) give a correction to the viscous stresses whose relative order is $\lesssim (l/L)^2$; the correction in the boundary conditions (see below) gives much larger corrections ($\sim l/L$) to the motion.
+
+The corrections are even smaller than arise from terms of the form\fn{Terms of this kind in the viscous stresses were first discussed by Maxwell (1879).}
+\[\frac{\rho l^2}{m^2 \bar{v}^2} \frac{\partial T}{\partial x_\alpha} \frac{\partial T}{\partial x_\beta},\tag{14.6}\]
+if the temperature gradients are those which result from the motion itself; this follows because the characteristic temperature differences $\Delta T \sim T V^2 / u^2$. If,
+% Source PDF 59
+\origpage{50}%
+however, temperature differences are imposed from outside (e.g.~by heated bodies immersed in the gas), the Burnett terms of the form (14.6) may cause a steady motion with characteristic velocities determined by the equilibrium equation
+\[\frac{\partial}{\partial x_\beta} (\sigma_{\alpha\beta}^{(1)} + \sigma_{\alpha\beta}^{(2)}) = \frac{\partial P}{\partial x_\alpha}.\]
+An estimate of the speed of this motion is
+\[V \sim l(\Delta T)^3 / L m \bar{v} T^2\tag{14.7}\]
+(M. N. Kogan, V. S. Galkin and O. G. Fridlender 1970). In making the estimate, it must be remembered that the Laplacian of the temperature can be expressed, by means of the thermal conduction equation $\nabla\cdot (\kappa \nabla T) = 0$, in terms of the square of the temperature gradient, and that the motion is caused only by the non-potential part $\partial \sigma_{\alpha\beta}^{(2)} / \partial x_\beta$ of the force; the potential part is balanced by the pressure.
+
+Similar considerations apply to the correction terms in the heat flux $\mathbf{q}'$. It is impossible to construct a second-order correction term from the derivatives of the temperature alone; the first such correction term (after $-\kappa \nabla T$) is constant $\times \nabla \Delta T$ (where $\Delta$ is the Laplacian operator), and thus is of the third order. The terms which include velocity derivatives as well as temperature derivatives, such as
+\[(\rho l^2 / m) (\nabla\cdot \mathbf V)\cdot\nabla T,\]
+again give corrections of relative order $l^2 / L^2$.
+
+Let us now go on to ``fast'' motions, with
+\[R \gg 1, \quad M \leq 1.\tag{14.8}\]
+In such cases, the gas motion takes place in two regions: the main volume, where the viscous terms in the equations of motion are unimportant, and a thin boundary layer, in which the gas velocity decreases rapidly.
+
+Let us consider, for example, the flow of gas past a flat plate, taking the direction of flow as the $x$-axis. The thickness $\delta$ of the boundary layer on the plate is
+\[\delta \sim (x\nu/V)^{1/2} \sim (xl\bar{v}/V)^{1/2},\]
+where $x$ is the distance from the leading edge; see FM, \S{}39. The characteristic dimension for the variation of the velocity in the $x$-direction is given by the coordinate $x$ itself, and that in the $y$-direction, perpendicular to the plate, is given by the thickness $\delta$ of the boundary layer. Here, by the equation of continuity, $V_y \sim V_x \delta/x$. The principal term in the Navier--Stokes viscous stress tensor is
+\[\sigma'_{xy} \sim \rho\nu \partial V_x / \partial y \sim \rho \bar{v} l V / \delta.\]
+Among the Burnett terms in $\sigma'_{xy}$, however, there is none containing $(\partial V_x / \partial y)^2$; it is easily seen that the derivatives $\partial V_x / \partial x_\beta$ do not yield a tensor of rank two quadratic
+% Source PDF 60
+\origpage{51}%
+in them whose $xy$-component contains that square. The largest terms in $\sigma_{xy}^{(2)}$ can only be those of the form
+\[\rho l^2 (\partial V_x / \partial y) \nabla\cdot \mathbf{V} \sim \rho l^2 V^2 / x \delta.\]
+Their ratio to $\sigma_{xy}^{(1)}$ is $\sigma^{(2)}/\sigma^{(1)} \sim lV/x\bar{v} \sim (l/\delta)^2$, which is again of the second order.
+
+We shall now show that the correction terms in the conditions at gas-solid boundaries yield effects of the first order in $l/L$. It follows that appreciable consequences of the rarefaction of the gas occur near solid surfaces.
+
+In non-rarefied gases, the boundary condition at the surface of a solid is that the temperatures of the gas and the solid are equal. In reality, however, this is an approximate condition, and applies only if the mean free path may be regarded as infinitesimal. When the finite mean free path at the surface of contact between a solid and a non-uniformly heated gas is taken into account, there is a difference of temperatures, which falls to zero, in general, only when there is complete thermal equilibrium and the gas temperature is constant.\fn{In referring to the temperature of a gas in regions whose size is of the order of the mean free path, it is necessary, strictly speaking, to define what is meant by temperature. In the present case it will be defined in terms of the mean energy of the molecules at a given point in the gas, the function which determines the temperature from that mean energy being taken as the same as for large volumes of gas.}
+
+Near a solid surface (at distances from it that are small, but not too small), the temperature gradient of the gas may be assumed constant, so that the temperature varies linearly with the distance. In the immediate neighbourhood of the wall, however, at distances $\sim l$, the temperature variation is in general more complex and its gradient is not constant. The continuous curve in Fig.~1 shows the approximate form of the gas temperature near the surface.
+
+However, this true form of the temperature in the vicinity of the wall, which relates to distances comparable with the mean free path, is not important when considering the temperature distribution throughout the gas. As regards the temperature distribution near a solid wall, we are mainly concerned with only the straight part of the curve in Fig.~1, which extends to distances large compared with
+\begin{figure}[htbp]
+  \centering\input{figures/fig001}
+  \caption{}\label{fig:1}
+\end{figure}
+
+% Source PDF 61
+\origpage{52}%
+the mean free path. The equation of this straight line is determined by its slope and by the intercept on the ordinate axis. We are thus concerned not with the actual discontinuity of temperature at the wall, but with the discontinuity that results when the temperature gradient is assumed constant near the wall at all distances down to zero, as shown by the broken line in Fig.~1. Let $\delta T$ denote this extrapolated temperature discontinuity, defined as the gas temperature minus the wall temperature (the latter being arbitrarily taken as zero in Fig.~1).
+
+When the temperature gradient is zero, so is the discontinuity $\delta T$. Hence, for fairly small temperature gradients,
+\[\delta T = g \partial T / \partial n;\tag{14.9}\]
+the derivative is taken along the normal to the surface into the gas. The coefficient $g$ may be called the \emph{temperature discontinuity coefficient}. If the gas temperature increases into the volume ($\partial T / \partial n > 0$), we must also have $\delta T > 0$, and so the coefficient $g$ is positive.
+
+Similar effects occur at the boundary between a solid wall and a moving gas. Instead of ``sticking'' completely to the surface, a rarefied gas maintains a small but finite velocity near it, and slips along the surface. As in (14.9), we have as the speed of slip
+\[v_0 = \xi \partial V_t / \partial n,\tag{14.10}\]
+where $V_t$ is the tangential component of the gas velocity near the wall. Like $g$, the \emph{slip coefficient} $\xi$ is positive. The same comments apply to $v_0$ as were made regarding the temperature discontinuity $\delta T$ given by (14.9). This speed is, strictly speaking, not the actual speed of the gas at the wall itself, but the speed extrapolated on the assumption of a constant gradient $\partial V_t / \partial n$ in the layer of gas along the wall.
+
+The coefficients $g$ and $\xi$ have the dimensions of length, and are of the same order of magnitude as the mean free path:
+\[g \sim l, \quad \xi \sim l.\tag{14.11}\]
+The temperature discontinuity and the slip speed themselves are consequently quantities of the first order in $l/L$. To calculate the coefficients $g$ and $\xi$, it would be necessary to solve the transport equation for the distribution function of the gas molecules near the surface. This equation would have to take account of collisions between the gas molecules and the wall, and it would therefore be necessary to know the law governing their scattering in such collisions.
+
+If the broken line in Fig.~1 is continued to intersect the abscissa axis, it makes an intercept of length $g$. Thus we can say that the temperature distribution in the presence of a temperature discontinuity is the same as if there were no discontinuity but the wall were moved back a distance $g$. The same applies to the slip, with the wall moved back a distance $\xi$. Of course, with these changes only the first-order terms in $g$ or $\xi$ should be retained in the solutions of problems in fluid mechanics. Since taking account of the temperature or velocity discontinuities is
+% Source PDF 62
+\origpage{53}%
+equivalent to moving the boundaries by distances of the order of $l$, the resulting corrections in the solutions are of the order of $l\partial/\partial x \sim l/L$, i.e.~of the first order in $l/L$.
+
+As well as the above corrections to the boundary conditions, there are other effects of the same order in $l/L$, which in many instances are more important, since some qualitatively new phenomena occur.
+
+One of these is a movement of gas near a non-uniformly heated solid surface, called \emph{thermal slip}. It bears some analogy to thermal diffusion in a mixture of gases. Just as, in the presence of a temperature gradient in a gas mixture, collisions with molecules of the other gas create a flux of particles, so in this case a flux results from collisions with the non-uniformly heated wall by molecules in a thin layer of gas at the wall, whose thickness $\sim l$.
+
+Let $\mathbf{V}_t$ denote the tangential velocity acquired by the gas near the wall as a result of thermal slip, and $\nabla_t T$ the tangential component of the temperature gradient. In the first approximation, we can suppose that $\mathbf{V}_t$ is proportional to $\nabla_t T$, i.e.~for an isotropic surface
+\[\mathbf{V}_t = \mu \nabla_t T.\tag{14.12}\]
+The coefficient $\mu$ must be proportional to the mean free path, since it is due to particles in a gas layer of that thickness. Then clearly, from dimensional arguments, $\mu \sim l/m\bar{v}$. Expressing the mean free path in terms of the collision cross-section and the gas density, we have $l \sim 1/N\sigma \sim T/\sigma P$, and, finally,
+\[\mu \sim \frac{1}{\sigma P} \sqrt{\frac{T}{m}}.\tag{14.13}\]
+The sign of $\mu$ is not determined by thermodynamic requirements; experimental results show that usually $\mu > 0$.
+
+One further first-order effect is the presence in a moving gas of an additional surface heat flux (i.e.~restricted to a layer at the wall with thickness $\sim l$) $\mathbf{q}'_{\text{surf}}$, proportional to the normal gradient of the tangential velocity:
+\[\mathbf{q}'_{\text{surf}} = \varphi \partial \mathbf{V}_t / \partial n,\tag{14.14}\]
+with the dimensions energy/length $\times$ time.
+
+The coefficients $\mu$ and $\varphi$ are connected by a relation which follows from Onsager's principle. To derive this, let us consider the ``surface'' part of the rate of increase of entropy $\dot{S}_{\text{surf}}$, due to the motion of the gas at the wall and taken per unit area of the wall surface. This quantity consists of two parts. The presence of the heat flux $\mathbf{q}'_{\text{surf}}$ contributes $-T^{-2} \mathbf{q}'_{\text{surf}} \cdot \nabla T$; cf.~the corresponding expression for the rate of increase of entropy due to a bulk heat flux (FM, \S{}49; SP 2, \S{}88). Secondly, the wall past which the gas is flowing is subject to a frictional force $-\eta \partial \mathbf{V}_t / \partial n$ per unit area. The energy dissipated per unit time is equal to the work done by this force, $-\eta \partial \mathbf{V}_t / \partial n$. $\mathbf{V}_t$, and division by $T$ gives the contribution to the rate of increase of entropy. Thus we have
+\[\dot{S}_{\text{surf}} = -\frac{1}{T^2} \mathbf{q}'_{\text{surf}} \cdot \nabla T - \frac{1}{T} \eta \mathbf{V}_t \cdot \frac{\partial \mathbf{V}_t}{\partial n}.\tag{14.15}\]
+% Source PDF 63
+\origpage{54}%
+We now take as the $X_a$, in the general statement of Onsager's principle (\S{}9), the vectors
+\[\mathbf{X}_1 = \frac{1}{T^2} \nabla_t T, \quad \mathbf{X}_2 = \frac{1}{T} \frac{\partial \mathbf{V}_t}{\partial n}.\]
+A comparison of (14.15) with the expressions (9.3) shows that the corresponding quantities $\dot{x}_a$ are the vectors
+\[\dot{\mathbf{x}}_1 = \mathbf{q}'_{\text{surf}}, \quad \dot{\mathbf{x}}_2 = \eta \mathbf{V}_t.\]
+The ``equations of motion'' (9.1) are the relations (14.12) and (14.14); writing these as
+\[\dot{\mathbf{x}}_1 = T \varphi \mathbf{X}_2, \quad \dot{\mathbf{x}}_2 = \eta \mu T^2 \mathbf{X}_1,\]
+we obtain the required relation
+\[\varphi = T \eta \mu\tag{14.16}\]
+(L. Waldmann 1967).
+
+\problems
+
+\problem Two vessels containing a gas at different temperatures $T_1$ and $T_2$ are connected by a long tube. As a result of thermal slip, a pressure difference is established between the gases in the two vessels (the \emph{thermo-mechanical effect}). Determine this difference.
+
+\solution The boundary condition at the surface of the tube for Poiseuille flow under the influence of the pressure and temperature gradients, with allowance for thermal slip, is $v = \mu \dd T/\dd x$ at $r = R$ (where $R$ is the tube radius and the $x$-axis is along the length of the tube). We find in the usual way (see FM, \S{}17) the velocity distribution over the tube cross-section:
+\[v = -\frac{1}{4\eta} \frac{\dd P}{\dd x} (R^2 - r^2) + \mu \frac{\dd T}{\dd x}.\]
+The mass of gas flowing through a cross-section of the tube per unit time is
+\[Q = -\frac{\rho \pi R^4}{8\eta} \frac{\dd P}{\dd x} + \rho \mu \pi R^2 \frac{\dd T}{\dd x},\tag{1}\]
+where $\rho$ is the gas density. In mechanical equilibrium $Q = 0$, whence
+\[\frac{\dd P}{\dd x} = \frac{8\eta\mu}{R^2} \frac{\dd T}{\dd x}.\]
+Integration over the whole length of the tube gives the pressure difference:
+\[P_2 - P_1 = (8\eta\mu/R^2)(T_2 - T_1)\]
+(if $T_2 - T_1$ is fairly small, $\eta$ and $\mu$ may be taken as constants). An estimate of the order of magnitude of the effect by means of (14.13) and (8.11) gives
+\[\delta P/P \sim (l^2/R^2)\delta T/T.\]
+
+% Source PDF 64
+\origpage{55}%
+The velocity distribution over the tube cross-section when $Q = 0$ is
+\[v = \mu \left( \frac{2r^2}{R^2} - 1 \right) \frac{\dd T}{\dd x}.\]
+The gas flows along the walls in the direction of the temperature gradient ($v > 0$), and near the axis of the tube it flows in the opposite direction ($v < 0$).
+
+\problem Two tubes of length $L$ and different radii ($R_1 < R_2$) are joined at their ends; the junctions are maintained at different temperatures ($T_2 > T_1$), the difference being small. As a result of thermal slip, a circulatory motion of gas is established in the tubes. Find the total gas flow through the tube cross-sections.
+
+\solution Dividing (1) in Problem 1 by $R^4$ and integrating along a closed contour formed by the two tubes, we have
+\[Q = \frac{\rho \mu \pi}{L} (T_2 - T_1) (R_2^2 - R_1^2) \frac{R_1^2 R_2^2}{R_2^4 + R_1^4}.\]
+The flow takes place in the direction shown in Fig.~2.
+\begin{figure}[htbp]
+  \centering\input{figures/fig002}
+  \caption{}\label{fig:2}
+\end{figure}
+\problem Determine the force $\mathbf F$ acting on a sphere of radius $R$ immersed in a gas where a constant temperature gradient $\nabla T = \mathbf A$ is maintained.
+
+\solution The temperature distribution within the sphere is given by
+\[T = \frac{3\kappa_2}{\kappa_1 + 2\kappa_2} Ar \cos \theta,\]
+where $\kappa_1$ and $\kappa_2$ are the thermal conductivities of the sphere and the gas; $r$ and $\theta$ are spherical polar coordinates with the origin at the centre of the sphere and the polar axis along $\mathbf A$ (see FM, \S{}50, Problem 2). Hence we find for the temperature gradient along the surface of the sphere
+\[\frac{1}{R} \frac{\partial T}{\partial \theta} = - \frac{3\kappa_2}{\kappa_1 + 2\kappa_2} A \sin \theta.\]
+The laminar flow of the gas resulting from the thermal slip is determined only by the one vector $\mathbf A$. The corresponding solution of the Navier-Stokes equation may therefore be sought in the same form as in the problem of liquid flow past a sphere moving in it (see FM, \S{}20):
+\[\mathbf v = -a\frac{\mathbf A+\mathbf n(\mathbf A\cdot\mathbf n)}{r}+b\frac{3\mathbf n(\mathbf A\cdot\mathbf n)-\mathbf A}{r^3},\]
+where $\mathbf n=\mathbf r/r$; the additive constant in $\mathbf v$ is omitted, since we must have $\mathbf v = 0$ as $r \rightarrow \infty$. The constants $a$ and $b$ are found from the conditions
+\[v_r = 0, \quad v_\theta = (\mu/R) \partial T / \partial \theta \quad \text{at} \quad r = R;\]
+% Source PDF 65
+\origpage{56}%
+their values are
+\[a = b/R^2 = -3\kappa_2 R\mu/2(\kappa_1 + 2\kappa_2).\]
+The force on the sphere is
+\[F = 8\pi a \eta A = -12\pi\eta\mu R\kappa_2 \nabla T / (\kappa_1 + 2\kappa_2).\]
+For the surface effects considered in these Problems to be in fact small compared with the volume effects, the temperature must vary only slightly over the radius of the tube in Problems 1 and 2, and over the radius of the sphere in Problem 3.
+
+\problem Two vessels joined by a long tube contain gas at the same temperature and at pressures $P_1$ and $P_2$. Determine the heat flux between the vessels which accompanies Poiseuille flow in the tube (the \emph{mechano-caloric effect}).
+
+\solution According to (14.14) and (14.16), the heat flux along the walls of the tube is
+\[q' = 2\pi R q'_{\text{wat}} = 2\pi R T \eta \mu \dd V/\dd r.\]
+From the condition of mechanical equilibrium of the liquid in a steady flow, we have
+\[2\pi R \eta \dd V/\dd r = \pi R^2 \dd P/\dd x = \pi R^2 (P_2 - P_1)/L.\]
+Hence, finally,
+\[q' = \pi R^2 T \mu (P_2 - P_1)/L.\]
+\section{Phenomena in highly rarefied gases}
+
+The phenomena discussed in \S{}14 are no more than correction effects associated with higher powers of the ratio of the mean free path $l$ to the characteristic dimensions $L$ of the problem; this ratio was supposed still small. If the gas is so rarefied, or the dimensions $L$ are so small, that $l/L \geq 1$, the equations of fluid dynamics become completely inapplicable, even with corrected boundary conditions.
+
+In the general case of any $l/L$, it is in principle necessary to solve the transport equation with specified boundary conditions on solid surfaces in contact with the gas. These conditions depend on the interaction between the gas molecules and the surface, and relate the distribution function for particles incident on the surface to that for particles leaving it. If this interaction amounts to scattering of molecules without chemical transformation, ionization, or absorption by the surface, it is described by the probability $w(\Gamma', \Gamma) \dd \Gamma'$ that a molecule with given values of $\Gamma$ strikes the surface and is reflected into a given range $\dd \Gamma'$; the function $w$ is normalized by the condition
+\[\int w(\Gamma', \Gamma) \dd \Gamma' = 1.\tag{15.1}\]
+With this function, the boundary condition for the distribution function $f(\Gamma)$ becomes
+\[\int_{n \cdot v < 0} w(\Gamma', \Gamma) n \cdot v f(\Gamma) \dd \Gamma = -n \cdot v' f(\Gamma') \quad \text{with} \quad n \cdot v' > 0.\tag{15.2}\]

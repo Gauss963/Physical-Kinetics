@@ -1,0 +1,59 @@
+<div data-bbox="65 14 108 30" data-label="Page-Header">228</div>
+<div data-bbox="356 14 657 31" data-label="Page-Header">Plasmas in Magnetic Fields</div>
+<div data-bbox="65 47 967 101" data-label="Text">
+<p>decreases, the poles come closer together, and in the limit <math>B_0 = 0</math> the pole values <math>v_z</math> depend not on a discrete number <math>n</math> but on the continuous parameter <math>k_1 \cdot v_1</math>, in accordance with the condition</p>
+</div>
+<div data-bbox="383 121 640 138" data-label="Equation-Block">
+<math display="block">\omega = k \cdot v = k_z v_z + k_1 \cdot v_1,</math>
+</div>
+<div data-bbox="65 157 515 176" data-label="Text">
+<p>as shown in going from (53.12) to (53.13).</p>
+</div>
+<div data-bbox="65 176 965 213" data-label="Text">
+<p>Let us calculate, as an example, the permittivity tensor in the region of a simple (<math>n = 1</math>) electron cyclotron resonance. We shall also suppose that</p>
+</div>
+<div data-bbox="350 229 965 249" data-label="Equation-Block">
+<math display="block">|k_z|v_{Te}/\omega_{Be} \ll 1, \quad k_1 v_{Te}/\omega_{Be} \ll 1. \quad (55.4)</math>
+</div>
+<div data-bbox="65 267 967 378" data-label="Text">
+<p>Then it is sufficient to use for the distribution function just one term of the Fourier series—the expression (53.19), corresponding to the given value of <math>n</math>. Because of the second condition (55.4), this function can be expanded in powers of <math>k_1</math>. When <math>n = 1</math>, only the zero-order term need be taken in such an expansion, since cyclotron absorption at the frequency <math>\omega_{Be}</math> does not require the external field to be non-uniform in the xy-plane.</p>
+</div>
+<div data-bbox="91 379 547 396" data-label="Text">
+<p>Thus we write the distribution function as</p>
+</div>
+<div data-bbox="370 413 965 451" data-label="Equation-Block">
+<math display="block">\delta f = Q_1 \frac{\omega_{Be} e^{ik_z \tau}}{i[k_z v_z - (\omega - \omega_{Be})]}, \quad (55.5)</math>
+</div>
+<div data-bbox="65 457 120 473" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="350 474 677 510" data-label="Equation-Block">
+<math display="block">Q_1 = - \frac{e f_0}{2\pi T \omega_{Be}} \int_0^{2\pi} E \cdot v e^{-i\tau} d\tau.</math>
+</div>
+<div data-bbox="68 515 154 532" data-label="Text">
+<p>Writing</p>
+</div>
+<div data-bbox="324 537 713 555" data-label="Equation-Block">
+<math display="block">E \cdot v = E_x v_1 \cos \tau + E_y v_1 \sin \tau + E_z v_z,</math>
+</div>
+<div data-bbox="65 570 531 589" data-label="Text">
+<p>and carrying out the integration, we obtain</p>
+</div>
+<div data-bbox="376 600 965 632" data-label="Equation-Block">
+<math display="block">Q_1 = - \frac{e v_1}{2T \omega_{Be}} f_0(E_x - iE_y). \quad (55.6)</math>
+</div>
+<div data-bbox="67 652 965 690" data-label="Text">
+<p>With this distribution function, the polarization vector (54.1) has only x- and y-components. After the integration over <math>v_1 dv_1 d\phi</math>, they are</p>
+</div>
+<div data-bbox="68 706 959 744" data-label="Equation-Block">
+<math display="block">P_x = -iP_y = (E_x - iE_y) \frac{e^2 N_e}{2\omega m k_z} \left( \frac{m}{2\pi T} \right)^{1/2} \int_{-\infty}^{\infty} \exp\left(-\frac{m v_z^2}{2T}\right) \frac{dv_z}{v_z - (\omega - \omega_{Be})/k_z - i0 \operatorname{sgn} k_z}.</math>
+</div>
+<div data-bbox="68 763 965 800" data-label="Text">
+<p>An integral of this form can be expressed in terms of the function <math>F</math> defined by (31.3). We obtain finally as the components of the permittivity tensor†</p>
+</div>
+<div data-bbox="249 809 965 874" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \epsilon_{xx} - 1 &amp;= \epsilon_{yy} - 1 = i\epsilon_{xy} = \frac{\Omega_e^2}{2\omega(\omega - \omega_{Be})} F\left(\frac{\omega - \omega_{Be}}{\sqrt{2v_{Te}}|k_z|}\right), \\ \epsilon_{zz} - 1 &amp;= \epsilon_{xz} = \epsilon_{vz} = 0. \end{aligned} \right\} \quad (55.7)</math>
+</div>
+<div data-bbox="68 882 965 913" data-label="Footnote">
+<p>†The pole <math>v_z = (\omega - \omega_{Be})/k_z</math> is passed below or above, according to the sign of <math>k_z</math>; this is the reason for the presence of the modulus of <math>k_z</math> in the argument of <math>F</math>.</p>
+</div>

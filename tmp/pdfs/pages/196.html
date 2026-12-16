@@ -1,0 +1,54 @@
+<div data-bbox="19 6 62 25" data-label="Page-Header">
+<p>§46</p>
+</div>
+<div data-bbox="311 3 658 23" data-label="Page-Header">
+<p>Convergent Collision Integrals</p>
+</div>
+<div data-bbox="916 9 954 22" data-label="Page-Header">
+<p>105</p>
+</div>
+<div data-bbox="19 37 954 59" data-label="Text">
+<p>direction of <math>\mathbf{v} - \mathbf{v}'</math>. Then, eliminating the delta function by integration over <math>dk_{\mathbf{p}}</math>, we find</p>
+</div>
+<div data-bbox="306 75 954 115" data-label="Equation-Block">
+<math display="block">\mathbf{q} = -\frac{4\pi i e^{i\mathbf{k}_{\perp} \cdot \mathbf{p}}}{|\mathbf{v} - \mathbf{v}'|} \int \frac{\mathbf{k}_{\perp} e^{i\mathbf{k}_{\perp} \cdot \mathbf{p}}}{k_{\perp}^2 \epsilon(\omega, k_{\perp}) (2\pi)^2} d^2 k_{\perp} \quad (46.12)</math>
+</div>
+<div data-bbox="19 134 954 174" data-label="Text">
+<p>where <math>\mathbf{k}_{\perp}</math>, like <math>\mathbf{p}</math>, is a two-dimensional vector in the plane perpendicular to <math>\mathbf{v} - \mathbf{v}'</math>. The frequency is</p>
+</div>
+<div data-bbox="381 193 954 212" data-label="Equation-Block">
+<math display="block">\omega = \mathbf{k}_{\perp} \cdot \mathbf{v} = \mathbf{k}_{\perp} \cdot \mathbf{V}. \quad (46.13)</math>
+</div>
+<div data-bbox="19 231 954 270" data-label="Text">
+<p>In the rest of this section we shall omit the suffix <math>\perp</math> and denote by <math>\mathbf{k}</math> this two-dimensional vector.</p>
+</div>
+<div data-bbox="42 270 553 289" data-label="Text">
+<p>We now calculate from (46.12) the quantities</p>
+</div>
+<div data-bbox="346 310 954 345" data-label="Equation-Block">
+<math display="block">B_{\alpha\beta} = \frac{1}{2} \int q_{\alpha} q_{\beta} |\mathbf{v} - \mathbf{v}'| d^2 \rho, \quad (46.14)</math>
+</div>
+<div data-bbox="19 367 954 446" data-label="Text">
+<p>which appear in the collision integral when it is expanded in powers of the small quantity <math>\mathbf{q}</math>; the cross-section <math>d\sigma</math> in (41.4) is here written as the impact area <math>d^2 \rho</math>. Writing the product of two integrals (46.12) as a double integral over <math>d^2 k d^2 k'</math>, we carry out the integration over <math>d^2 \rho</math> by means of the formula</p>
+</div>
+<div data-bbox="314 467 656 502" data-label="Equation-Block">
+<math display="block">\int e^{i\mathbf{p} \cdot (\mathbf{k} + \mathbf{k}')} d^2 \rho = (2\pi)^2 \delta(\mathbf{k} + \mathbf{k}').</math>
+</div>
+<div data-bbox="19 523 852 544" data-label="Text">
+<p>The integration over <math>d^2 k'</math> then simply removes the delta function, leaving</p>
+</div>
+<div data-bbox="321 561 954 602" data-label="Equation-Block">
+<math display="block">B_{\alpha\beta} = \frac{2e^2 e^{i'2}}{|\mathbf{v} - \mathbf{v}'|} \int \frac{\mathbf{k}_{\alpha} \mathbf{k}_{\beta} d^2 k}{k^4 |\epsilon(\mathbf{k} \cdot \mathbf{V}, k)|^2} \quad (46.15)</math>
+</div>
+<div data-bbox="19 621 954 661" data-label="Text">
+<p>where we have also used the fact that <math>\epsilon(-\omega, k) = \epsilon^*(\omega, k)</math> by (28.9). These integrals converge for small <math>k</math>, since <math>|\epsilon|^{-2} \rightarrow 0</math> as <math>\omega, k \rightarrow 0</math>.†</p>
+</div>
+<div data-bbox="19 660 954 837" data-label="Text">
+<p>Equation (46.15) involves the permittivity at the non-zero frequency <math>\omega = \mathbf{k} \cdot \mathbf{V}</math>; it is therefore sometimes said to take account of <i>dynamic screening</i>. The integrand in (46.15) depends on the direction of <math>\mathbf{V}</math> through the argument <math>\mathbf{k} \cdot \mathbf{V}</math> of the function <math>\epsilon</math>. This dependence disappears when the integral is calculated in the logarithmic approximation, in which the integration is limited to the range from <math>k \sim 1/a</math> to <math>k \sim \mu v^2 / |ee'|</math>. The most important values of <math>k</math> in the integral are those far from both these limits; in that range, <math>|\epsilon|^2 = 1</math>, and the integral reduces to <math>\int k_{\alpha} k_{\beta} d^2 k / k^4</math>. Averaging the integrand over all directions of <math>\mathbf{k}</math> in the plane perpendicular to <math>\mathbf{v} - \mathbf{v}'</math>, we return to the previous expression (41.8) with <math>L = \int dk / k</math>.</p>
+</div>
+<div data-bbox="19 837 954 895" data-label="Text">
+<p>To eliminate the divergence at large momentum transfers we must, as already mentioned, join the collision integral expanded in powers of <math>\mathbf{q}</math> to the unexpanded integral (J. Hubbard 1961, O. Aono 1962).</p>
+</div>
+<div data-bbox="19 906 954 953" data-label="Footnote">
+<p>†The elimination of the divergence due to Coulomb field screening in the Landau collision integral is due to R. Balescu (1960) and A. Lenard (1960). The completely convergent expression (46.7) was given by A. A. Rukhadze and V. P. Silin (1961).</p>
+</div>

@@ -1,0 +1,23 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,-3.25)--(0,4.94)node[left] {$n^2$};
+\draw[axisline] (0,0)--(9.69,0)node[below] {$\omega$};
+\draw[guide] (0,.9)node[left] {$1$}--(9.48,.9);
+\foreach \x in {1.14,3.2,6.16} \draw[guide] (\x,-3.2)--(\x,4.77);
+\node[above right] at (1.14,0) {$\omega_3$};
+\node[above right] at (3.2,0) {$\omega_2$};
+\node[below right] at (6.16,0) {$\omega_1$};
+\draw[track] (0,3.1)..controls (.55,3.22) and (.9,3.77)..(.99,4.72);
+\node[BodyBlue] at (.5,4.5) {I};
+\draw[thick,FieldTeal] (0,2.18)..controls (.76,2.08) and (1.22,1.62)..(1.8,1.62)
+ ..controls (2.89,1.62) and (3.09,3.2)..(3.06,4.72);
+\node[FieldTeal] at (2.58,4.32) {II};
+\draw[thick,AngleInk,dashed] (1.31,-3.05)..controls (1.4,-2.03) and (2.53,-1.03)..(3.76,0);
+\draw[thick,AngleInk] (3.76,0)..controls (5.09,1.114) and (5.86,2.79)..(5.98,4.72);
+\node[AngleInk] at (5.13,3.7) {III};
+\draw[track,dashed] (3.38,-3.02)..controls (3.46,-1.68) and (4.49,-.53)..(5.66,0);
+\draw[track] (5.66,0)..controls (6.83,.53) and (8.31,.73)..(9.5,.77);
+\node[BodyBlue] at (6.67,.59) {IV};
+\draw[FieldTeal,thick,dashed] (6.3,-2.9)..controls (6.4,-1.51) and (6.81,-.5)..(7.61,0);
+\draw[FieldTeal,thick] (7.61,0)..controls (8.25,.4) and (9,.52)..(9.5,.53);
+\node[FieldTeal] at (9.04,.23) {V};
+\end{tikzpicture}

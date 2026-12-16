@@ -1,0 +1,59 @@
+<div data-bbox="102 33 132 50" data-label="Page-Header">68</div>
+<div data-bbox="395 32 653 50" data-label="Page-Header">Kinetic Theory of Gases</div>
+<div data-bbox="102 64 376 83" data-label="Text">
+<p>With Hamilton's equations</p>
+</div>
+<div data-bbox="377 89 967 107" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{r}}_a = \partial H / \partial \mathbf{p}_a, \quad \dot{\mathbf{p}}_a = -\partial H / \partial \mathbf{r}_a, \quad (16.3)</math>
+</div>
+<div data-bbox="102 109 204 127" data-label="Text">
+<p>this gives</p>
+</div>
+<div data-bbox="308 127 967 165" data-label="Equation-Block">
+<math display="block">\frac{\partial f^{(N)}}{\partial t} + \sum_{a=1}^N \left\{ \frac{\partial f^{(N)}}{\partial \mathbf{r}_a} \cdot \dot{\mathbf{r}}_a + \frac{\partial f^{(N)}}{\partial \mathbf{p}_a} \cdot \dot{\mathbf{p}}_a \right\} = \frac{df^{(N)}}{dt} = 0, \quad (16.4)</math>
+</div>
+<div data-bbox="104 183 967 238" data-label="Text">
+<p>where the <math>\dot{\mathbf{r}}_a \equiv \mathbf{v}_a</math> and <math>\dot{\mathbf{p}}_a</math> are assumed to be expressed in terms of <math>\tau_1, \tau_2, \dots</math> by means of equations (16.3). Equation (16.4) expresses the content of Liouville's theorem.</p>
+</div>
+<div data-bbox="129 237 833 256" data-label="Text">
+<p>We write the Hamiltonian function for a monatomic gas in the form</p>
+</div>
+<div data-bbox="364 262 967 298" data-label="Equation-Block">
+<math display="block">H = \sum_{a \leq N} \frac{p_a^L}{2m} + \sum_{b &lt; a \leq N} U(|\mathbf{r}_a - \mathbf{r}_b|). \quad (16.5)</math>
+</div>
+<div data-bbox="105 310 967 365" data-label="Text">
+<p>Here it is assumed that there is no external field, and that the interaction between the gas particles reduces to the sum of their pair interactions. † Equation (16.4) then becomes</p>
+</div>
+<div data-bbox="312 373 967 411" data-label="Equation-Block">
+<math display="block">\frac{\partial f^{(N)}}{\partial t} + \sum_{a=1}^N \left\{ \frac{\partial f^{(N)}}{\partial \mathbf{r}_a} \cdot \mathbf{v}_a - \frac{\partial f^{(N)}}{\partial \mathbf{p}_a} \cdot \sum_{b &lt; a} \frac{\partial U_{ab}}{\partial \mathbf{r}_a} \right\} = 0, \quad (16.6)</math>
+</div>
+<div data-bbox="104 427 500 446" data-label="Text">
+<p>where <math>U_{ab}</math> (<math>a \neq b</math>) denotes <math>U(|\mathbf{r}_a - \mathbf{r}_b|)</math>.</p>
+</div>
+<div data-bbox="104 445 967 518" data-label="Text">
+<p>Let us now integrate this equation over <math>d\tau_2 \dots d\tau_v</math>. Then, of all the terms in the sum in (16.6), only those remain which involve differentiation with respect to <math>\mathbf{p}_1</math> or <math>\mathbf{r}_1</math>; the integrals of the other terms are transformed into integrals over infinite surfaces in momentum or coordinate space, and are zero. Thus we have</p>
+</div>
+<div data-bbox="255 528 967 565" data-label="Equation-Block">
+<math display="block">\frac{\partial f^{(1)}(t, \tau_1)}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f^{(1)}(t, \tau_1)}{\partial \mathbf{r}_1} = \mathcal{N} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial f^{(2)}(t, \tau_1, \tau_2)}{\partial \mathbf{p}_1} d\tau_2, \quad (16.7)</math>
+</div>
+<div data-bbox="104 576 967 613" data-label="Text">
+<p>where <math>f^{(2)}</math> is the two-particle distribution function normalized to unity, i.e. the integral</p>
+</div>
+<div data-bbox="369 623 967 656" data-label="Equation-Block">
+<math display="block">f^{(2)}(t, \tau_1, \tau_2) = \int f^{(N)} d\tau_3 \dots d\tau_v; \quad (16.8)</math>
+</div>
+<div data-bbox="105 669 967 724" data-label="Text">
+<p>the factor <math>\mathcal{N}</math> in (16.7) takes account of terms that differ only in the nomenclature of the variables of integration; strictly speaking, the number of such terms is <math>\mathcal{N} - 1</math>, but this is very large and may be replaced by <math>\mathcal{N}</math>.</p>
+</div>
+<div data-bbox="129 723 687 742" data-label="Text">
+<p>Similarly, integrating (16.6) over <math>d\tau_3 \dots d\tau_N</math>, we obtain</p>
+</div>
+<div data-bbox="108 750 967 831" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial f^{(2)}}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f^{(2)}}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial f^{(2)}}{\partial \mathbf{r}_2} - \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial f^{(2)}}{\partial \mathbf{p}_1} - \frac{\partial U_{13}}{\partial \mathbf{r}_2} \cdot \frac{\partial f^{(2)}}{\partial \mathbf{p}_2} \\ = \mathcal{N} \int \left[ \frac{\partial f^{(3)}}{\partial \mathbf{p}_1} \cdot \frac{\partial U_{13}}{\partial \mathbf{r}_1} + \frac{\partial f^{(3)}}{\partial \mathbf{p}_2} \cdot \frac{\partial U_{23}}{\partial \mathbf{r}_2} \right] d\tau_3, \end{aligned} \quad (16.9)</math>
+</div>
+<div data-bbox="108 840 751 860" data-label="Text">
+<p>where <math>f^{(3)}(t, \tau_1, \tau_2, \tau_3)</math> is the three-particle distribution function.</p>
+</div>
+<div data-bbox="106 867 969 911" data-label="Footnote">
+<p>†The latter assumption constitutes a model, but it does not affect the result in the first approximation (which corresponds to the Boltzmann equation): in this approximation, only pair collisions of particles occur, in which other (non-pair) interactions play no part.</p>
+</div>

@@ -1,0 +1,59 @@
+<div data-bbox="69 29 101 46" data-label="Page-Header">82</div>
+<div data-bbox="388 29 641 47" data-label="Page-Header">Kinetic Theory of Gass</div>
+<div data-bbox="71 59 976 114" data-label="Text">
+<p>What is usually of interest is not the correlation function itself but its Fourier transform with respect to coordinates and time, denoted by <math>(\delta f_1 \delta f_2)_{\omega k}</math>, where the suffixes 1 and 2 refer to the arguments <math>\Gamma_1</math> and <math>\Gamma_2</math>:</p>
+</div>
+<div data-bbox="230 122 978 156" data-label="Equation-Block">
+<math display="block">(\delta f_1 \delta f_2)_{\omega k} = \int_{-\infty}^{\infty} dt \int \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)} d^3x, \quad (19.12)</math>
+</div>
+<div data-bbox="71 169 976 241" data-label="Text">
+<p>the <i>spectral function</i> or <i>spectral correlation function</i> of the fluctuations. If a fluctuating function is expanded as a Fourier integral with respect to time and coordinates, the mean value of the products of its Fourier components is related to the spectral correlation function by</p>
+</div>
+<div data-bbox="242 255 974 275" data-label="Equation-Block">
+<math display="block">\langle \delta f_{\omega k}(\Gamma_1) \delta f_{\omega' k}(\Gamma_2) \rangle = (2\pi)^4 \delta(\omega + \omega') \delta(\mathbf{k} + \mathbf{k}') (\delta f_1 \delta f_2)_{\omega k}; \quad (19.13)</math>
+</div>
+<div data-bbox="71 288 241 306" data-label="Text">
+<p>cf. SP 1, § 122.</p>
+</div>
+<div data-bbox="71 306 977 379" data-label="Text">
+<p>It is easy to derive an equation which in principle allows a determination of the spectral function of the fluctuations without previous calculation of the space-time correlation function. Dividing the range of integration with respect to <math>t</math> in (19.12) into two parts, from <math>-\infty</math> to 0 and from 0 to <math>\infty</math>, and using (19.4), we have</p>
+</div>
+<div data-bbox="335 394 977 415" data-label="Equation-Block">
+<math display="block">(\delta f_1 \delta f_2)_{\omega k} = (\delta f_1 \delta f_2)_{\omega k}^{(+)} + (\delta f_2 \delta f_1)_{-\omega - k}^{(+)}, \quad (19.14)</math>
+</div>
+<div data-bbox="74 418 147 434" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="232 438 978 473" data-label="Equation-Block">
+<math display="block">(\delta f_1 \delta f_2)_{\omega k}^{(+)} = \int_0^{\infty} dt \int \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)} d^3x. \quad (19.15)</math>
+</div>
+<div data-bbox="71 485 978 559" data-label="Text">
+<p>To the equation (19.10) we apply the one-sided Fourier transformation (19.15). The terms containing derivatives with respect to <math>t</math> and <math>\mathbf{r}</math> are integrated by parts, using the facts that the correlation function must tend to zero as <math>\mathbf{r} \rightarrow \infty</math> and as <math>t \rightarrow \infty</math>, and must be given by (19.6) when <math>t = 0</math>. The required equation is then found to be</p>
+</div>
+<div data-bbox="295 572 980 594" data-label="Equation-Block">
+<math display="block">[i(\mathbf{k} \cdot \mathbf{v}_1 - \omega) - \hat{I}][(\delta f_1 \delta f_2)_{\omega k}^{(+)} = \bar{f}(\Gamma_1) \delta(\Gamma_1 - \Gamma_2)]. \quad (19.16)</math>
+</div>
+<div data-bbox="74 606 978 644" data-label="Text">
+<p>If we are interested in the fluctuations of the gas density, and not in those of the distribution function itself, it is appropriate to integrate equation (19.16) over <math>d\Gamma_2</math>:</p>
+</div>
+<div data-bbox="332 653 980 674" data-label="Equation-Block">
+<math display="block">[i(\mathbf{k} \cdot \mathbf{v} - \omega) - \hat{I}](\delta f(\Gamma) \delta N)_{\omega k}^{(+)} = \bar{f}(\Gamma). \quad (19.17)</math>
+</div>
+<div data-bbox="74 691 979 730" data-label="Text">
+<p>The spectral function <math>(\delta N^2)_{\omega k}</math> sought is found from the solution of this equation by a single integration, not a double one as in (19.3).</p>
+</div>
+<div data-bbox="74 728 980 782" data-label="Text">
+<p>Another method of finding <math>(\delta N^2)_{\omega k}</math> is based on the relation between the density correlation function and the generalized susceptibility with respect to a weak external field of the form</p>
+</div>
+<div data-bbox="415 789 982 809" data-label="Equation-Block">
+<math display="block">U(t, \mathbf{r}) = U_{\omega k} e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}; \quad (19.18)</math>
+</div>
+<div data-bbox="77 826 650 845" data-label="Text">
+<p>see SP 2, § 86.† If this field causes a density change</p>
+</div>
+<div data-bbox="426 855 980 873" data-label="Equation-Block">
+<math display="block">\delta N_{\omega k} = \alpha(\omega, \mathbf{k}) U_{\omega k}, \quad (19.19)</math>
+</div>
+<div data-bbox="96 886 532 902" data-label="Footnote">
+<p>†This relation exists only in the equilibrium case.</p>
+</div>

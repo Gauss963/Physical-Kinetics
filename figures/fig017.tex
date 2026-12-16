@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,-2.87)--(0,4.6) node[left] {$n^2$};
+\draw[axisline] (0,0)--(8.1,0)node[below] {$\omega$};
+\draw[guide] (0,1.22)node[left] {$1$}--(7.9,1.22);
+\draw[guide] (1.83,-2.85)--(1.83,4.33) (4.77,-2.85)--(4.77,4.33);
+\node[above right] at (1.83,0) {$\omega_{Bi}$};
+\node[above left] at (4.77,0) {$\omega_{Be}$};
+\draw[track] (0,2.09)..controls (.64,2.1) and (1.38,3.08)..(1.69,4.31);
+\draw[thick,FieldTeal] (0,2.09)..controls (.85,2.01) and (1.49,1.41)..(2.36,1.41)
+ ..controls (3.89,1.41) and (4.52,2.68)..(4.63,4.31);
+\draw[track,dashed] (2.06,-2.69)..controls (2.48,-1.86) and (4.17,-.56)..(5.24,0);
+\draw[track] (5.24,0)..controls (6.096,.448) and (7.01,.78)..(7.83,.99);
+\draw[FieldTeal,thick,dashed] (4.87,-2.76)..controls (5.09,-1.51) and (6.01,-.78)..(6.7,0);
+\draw[FieldTeal,thick] (6.7,0)..controls (7.045,.39) and (7.52,.64)..(7.83,.77);
+\end{tikzpicture}

@@ -1,0 +1,43 @@
+<div data-bbox="41 25 81 42" data-label="Page-Header">§51</div>
+<div data-bbox="347 25 607 42" data-label="Page-Header">Fluctuations in Plasmas</div>
+<div data-bbox="872 26 914 43" data-label="Page-Header">213</div>
+<div data-bbox="41 57 914 75" data-label="Text">
+<p>§34) to a function of the times <math>t_2</math> and <math>t_1 = t_2 + t</math> is made by means of the formula</p>
+</div>
+<div data-bbox="199 95 914 128" data-label="Equation-Block">
+<math display="block">\langle \delta \varphi_k(t_1) \delta \varphi_k(t_2) \rangle = \int e^{-i\omega t_1 - i\omega' t_2} \langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega' k}^{(+)} \rangle d\omega d\omega' / (2\pi)^2, \quad (51.16)</math>
+</div>
+<div data-bbox="41 147 914 293" data-label="Text">
+<p>where the integration is taken along contours in the complex <math>\omega</math> and <math>\omega'</math> planes which pass above all singularities of the integrand. We are interested in the asymptotic form of (51.16) as <math>t_1, t_2 \rightarrow \infty</math>. To find this, we must lower the contours of integration until they "catch" on the singularities; for instance, a singularity at <math>\omega = \omega_c</math> gives an asymptotic time dependence <math>\exp(-i\omega_c t)</math> of the integral with respect to <math>\omega</math>. It is easy to see that (51.15) has singularities only in the lower half-planes of <math>\omega</math> and <math>\omega'</math> (and not on the real axes), and therefore the asymptotic form of the integral (51.16), with (51.15) as <math>\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega' k}^{(+)} \rangle</math>, contains only damped terms.</p>
+</div>
+<div data-bbox="41 292 914 348" data-label="Text">
+<p>Let us consider, for example, the integral with respect to <math>\omega</math>. The factor <math>1/\epsilon_1(\omega, k)</math> in (51.15) has poles at the zeros of <math>\epsilon_1(\omega, k)</math>, which are all in the lower half of the <math>\omega</math>-plane.<sup>†</sup> The integral over <math>d^3p</math> in (51.15) has a similar property: it has the form</p>
+</div>
+<div data-bbox="402 366 554 400" data-label="Equation-Block">
+<math display="block">\int \frac{\psi(z) dz}{z - \omega/k - i0}</math>
+</div>
+<div data-bbox="41 420 914 493" data-label="Text">
+<p>with <math>z \equiv v_x</math> the component of <math>\mathbf{v}</math> along <math>\mathbf{k}</math>, and the factor <math>\psi(z)</math> can (according to the assumed properties of <math>\mu_k(\mathbf{p}, \mathbf{p}')</math>) have singularities only for complex <math>z</math>; an integral of this form has already been discussed at the end of §29, and shown to have poles only in the lower half of the <math>\omega</math>-plane.</p>
+</div>
+<div data-bbox="41 493 914 530" data-label="Text">
+<p>Thus the undamped part of the correlation function, which we wish to determine, arises only from the contribution of the first term in (51.14) to the integral (51.13):</p>
+</div>
+<div data-bbox="48 544 914 583" data-label="Equation-Block">
+<math display="block">\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega' k}^{(+)} \rangle = -\frac{4(2\pi)^5 \delta(\mathbf{k} + \mathbf{k}')}{k^4 \epsilon_1(\omega, k) \epsilon_1(\omega', k)} \sum_a e_a^2 \int \frac{\tilde{f}_a(p) d^3p}{(\omega - \mathbf{k} \cdot \mathbf{v} + i0)(\omega' + \mathbf{k} \cdot \mathbf{v} + i0)}. \quad (51.17)</math>
+</div>
+<div data-bbox="41 602 467 621" data-label="Text">
+<p>The integrand is transformed by putting</p>
+</div>
+<div data-bbox="94 639 863 675" data-label="Equation-Block">
+<math display="block">\frac{1}{(\omega - \mathbf{k} \cdot \mathbf{v} + i0)(\omega' + \mathbf{k} \cdot \mathbf{v} + i0)} = \frac{1}{\omega + \omega' + i0} \left[ \frac{1}{\omega - \mathbf{k} \cdot \mathbf{v} + i0} + \frac{1}{\omega' + \mathbf{k} \cdot \mathbf{v} + i0} \right].</math>
+</div>
+<div data-bbox="41 692 917 802" data-label="Text">
+<p>On the further integration with respect to <math>\omega'</math> in (51.16), a contribution not damped as <math>t \rightarrow \infty</math> comes from the residue at the pole <math>\omega' = -\omega - i0</math>, which is avoided by the contour of integration in the way shown in Fig. 14. In this sense, the factor <math>1/(\omega + \omega')</math> is to be interpreted as <math>-2\pi i \delta(\omega + \omega')</math>. The significance of the factors <math>1/(\omega \pm \mathbf{k} \cdot \mathbf{v})</math> in the subsequent integration with respect to <math>\omega</math> is given by (29.8), according to which</p>
+</div>
+<div data-bbox="231 811 730 846" data-label="Equation-Block">
+<math display="block">\frac{1}{\omega - \mathbf{k} \cdot \mathbf{v} + i0} - \frac{1}{\omega - \mathbf{k} \cdot \mathbf{v} - i0} = -2\pi i \delta(\omega - \mathbf{k} \cdot \mathbf{v});</math>
+</div>
+<div data-bbox="48 865 919 909" data-label="Footnote">
+<p><sup>†</sup>It is assumed that the distribution <math>\tilde{f}(p)</math> corresponds to a stable state of the plasma, so that the plasma waves are damped. It is evident that only in this case is there any meaning in the problem of stationary fluctuations.</p>
+</div>
+<div data-bbox="50 934 112 945" data-label="Page-Footer">P.G. 10 - O</div>

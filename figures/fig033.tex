@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[thin,Guide] (-2.27,0)--(7.94,0) (0,-3.17)--(0,3.17);
+\draw[Guide,dashed] (4.8,-3.17)--(4.8,3.17);
+\foreach \x in {-1.8,-.6,.6,1.8,3,4.2,5.4,6.6,7.8} \draw (\x,-.09)--(\x,.09);
+\foreach \x/\i/\j/\col/\other in {0/1/2/BodyBlue/FieldTeal,4.8/2/3/FieldTeal/ForceRed}{
+ \draw[\col,thick,motion=.72] (\x-.29,-3.17)--(\x-.29,3.17)node[above,xshift=-2pt]{$C_{\i}$};
+ \draw[\other,thick,motion=.72] (\x+.29,3.17)node[above,xshift=2pt]{$C_{\j}$}--(\x+.29,-3.17);
+}
+\draw[thin] (.05,.04)--(.73,.76)node[above right,inner sep=1pt]{$O$}
+ (4.83,.04)--(5.55,.76)node[above right,inner sep=1pt]{$\zeta_s$};
+\node[draw,circle] at (7.12,2.74) {$z$};
+\end{tikzpicture}

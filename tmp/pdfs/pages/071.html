@@ -1,0 +1,71 @@
+<div data-bbox="127 23 157 40" data-label="Page-Header">62</div>
+<div data-bbox="427 23 681 41" data-label="Page-Header">Kinetic Theory of Gases</div>
+<div data-bbox="125 53 977 106" data-label="Text">
+<p>pressure. It should be emphasized, however, that <math>\kappa</math> here is not a property of the gas alone: it depends also on the specific conditions of the problem, namely the distance <math>L</math> between the plates.</p>
+</div>
+<div data-bbox="125 106 977 159" data-label="Text">
+<p>A similar effect is the “viscosity” of a highly rarefied gas, which occurs, for example, in the relative motion of two plates in it (again with <math>L \ll l</math>). The viscosity coefficient <math>\eta</math> must here be defined so that</p>
+</div>
+<div data-bbox="449 178 977 196" data-label="Equation-Block">
+<math display="block">F = \eta V / L, \quad (15.15)</math>
+</div>
+<div data-bbox="125 213 977 266" data-label="Text">
+<p>where <math>F</math> is the friction force per unit area on the moving plate and <math>V</math> the relative speed of the plates. Replacing the mean free path <math>l</math> in (8.11) by the distance <math>L</math>, we have</p>
+</div>
+<div data-bbox="421 275 977 295" data-label="Equation-Block">
+<math display="block">\eta \sim m\bar{v}NL \sim LP \sqrt{m/T}, \quad (15.16)</math>
+</div>
+<div data-bbox="125 312 884 331" data-label="Text">
+<p>i.e. the viscosity of a rarefied gas is likewise proportional to the pressure.</p>
+</div>
+<div data-bbox="485 374 624 390" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="127 402 977 432" data-label="Text">
+<p><b>PROBLEM 1.</b> At the initial instant <math>t = 0</math>, a gas occupies the half-space <math>x &lt; 0</math>. Neglecting collisions, determine the density distribution at subsequent instants.</p>
+</div>
+<div data-bbox="147 430 750 445" data-label="Text">
+<p><b>SOLUTION.</b> If collisions are neglected, the transport equation reduces to</p>
+</div>
+<div data-bbox="475 457 636 472" data-label="Equation-Block">
+<math display="block">\partial f / \partial t + v \cdot \partial f / \partial r = 0,</math>
+</div>
+<div data-bbox="127 483 806 500" data-label="Text">
+<p>the general solution being <math>f = f(r - vt, v)</math>. With the given initial condition, we have</p>
+</div>
+<div data-bbox="361 511 747 526" data-label="Equation-Block">
+<math display="block">f_0 = f_0(v) \quad \text{for } v_x &gt; x/l, \quad f = 0 \quad \text{for } v_x &lt; x/l,</math>
+</div>
+<div data-bbox="127 537 612 553" data-label="Text">
+<p>where <math>f_0</math> is the Maxwellian distribution. The gas density is</p>
+</div>
+<div data-bbox="396 564 714 629" data-label="Equation-Block">
+<math display="block">\begin{aligned} N(t, x) &amp;= \int_{-\infty}^{\infty} \int_{-\infty}^x \int_{x/l}^x f_0(v) m^3 dv_x dv_y dv_z \\ &amp;= \frac{1}{2} N_0 \left[ 1 - \Phi \left( \frac{x}{l} \sqrt{\frac{m}{2T}} \right) \right], \end{aligned}</math>
+</div>
+<div data-bbox="129 632 186 646" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="464 652 648 683" data-label="Equation-Block">
+<math display="block">\Phi(\xi) = \frac{2}{\sqrt{\pi}} \int_0^t e^{-y^2} dy,</math>
+</div>
+<div data-bbox="129 695 979 725" data-label="Text">
+<p>and <math>N_0</math> is the initial density. Since collisions have been neglected, these formulae are actually valid only in the range <math>|x| \ll l</math>.</p>
+</div>
+<div data-bbox="129 723 979 751" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the force acting on a sphere of radius <math>R</math> moving in a rarefied gas with velocity <math>V</math>.</p>
+</div>
+<div data-bbox="147 750 670 765" data-label="Text">
+<p><b>SOLUTION.</b> The total resistance to the motion of the sphere is</p>
+</div>
+<div data-bbox="455 776 658 792" data-label="Equation-Block">
+<math display="block">F = -(4\pi/3)VR^2(\delta + 2\theta).</math>
+</div>
+<div data-bbox="129 804 980 833" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the speed of movement, in a rarefied gas, of a light plane disc whose sides are heated to different temperatures <math>T_1</math> and <math>T_2</math>.</p>
+</div>
+<div data-bbox="129 830 980 874" data-label="Text">
+<p><b>SOLUTION.</b> The speed <math>V</math> of the disc (in the direction perpendicular to its plane) is found from the condition that the total forces acting on the two sides of zero. It moves with the cooler side forwards at a speed given (when <math>T_2 &gt; T_1</math>) by</p>
+</div>
+<div data-bbox="483 880 633 895" data-label="Equation-Block">
+<math display="block">V = \gamma(T_2 - T_1)/2\delta.</math>
+</div>

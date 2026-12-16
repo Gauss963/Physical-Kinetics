@@ -1,0 +1,47 @@
+<div data-bbox="9 4 30 21" data-label="Page-Header">8</div>
+<div data-bbox="345 4 631 25" data-label="Page-Header">Kinetic Theory of Gases</div>
+<div data-bbox="9 36 969 152" data-label="Text">
+<p>see SP 1, §3. The total derivative here corresponds to differentiation along the phase path of the molecule, which is determined by its equations of motion. Liouville's theorem applies to a distribution function defined as the density in phase space (i.e. in the space of variables that are canonically conjugate generalized coordinates and momenta). This of course does not prevent <math>f</math> itself from being subsequently expressed in terms of any other variables.</p>
+</div>
+<div data-bbox="9 152 969 191" data-label="Text">
+<p>In the absence of an external field, the quantities <math>\Gamma</math> for a freely moving molecule remain constant, and only its coordinates <math>\mathbf{r}</math> vary; then</p>
+</div>
+<div data-bbox="366 210 969 230" data-label="Equation-Block">
+<math display="block">df/dt = \partial f / \partial t + \mathbf{v} \cdot \nabla f. \quad (3.2)</math>
+</div>
+<div data-bbox="9 250 969 290" data-label="Text">
+<p>If, on the other hand, the gas is in, for example, an external field <math>U(\mathbf{r})</math> acting on the coordinates of the centre of mass of the molecule (a gravitational field, say), then</p>
+</div>
+<div data-bbox="305 309 969 329" data-label="Equation-Block">
+<math display="block">df/dt = \partial f / \partial t + \mathbf{v} \cdot \nabla f + \mathbf{F} \cdot \partial f / \partial \mathbf{p}, \quad (3.3)</math>
+</div>
+<div data-bbox="9 349 774 369" data-label="Text">
+<p>where <math>\mathbf{F} = -\nabla U</math> is the force exerted on the molecule by the field.</p>
+</div>
+<div data-bbox="9 369 969 427" data-label="Text">
+<p>When collisions are taken into account, (3.1) is no longer valid, and the distribution function is no longer constant along the phase paths. Instead of (3.1), we have</p>
+</div>
+<div data-bbox="411 448 969 468" data-label="Equation-Block">
+<math display="block">df/dt = C(f), \quad (3.4)</math>
+</div>
+<div data-bbox="9 487 969 547" data-label="Text">
+<p>where <math>C(f)</math> denotes the rate of change of the distribution function by virtue of collisions: <math>dV d\Gamma C(f)</math> is the change due to collisions, per unit time, in the number of molecules in the phase volume <math>dV d\Gamma</math>. Equation (3.4), in the form</p>
+</div>
+<div data-bbox="359 567 619 587" data-label="Equation-Block">
+<math display="block">\partial f / \partial t = -\mathbf{v} \cdot \nabla f + C(f),</math>
+</div>
+<div data-bbox="9 606 972 667" data-label="Text">
+<p>with <math>df/dt</math> taken from (3.2), gives the total change in the distribution function at a given point in phase space; the term <math>dV d\Gamma \mathbf{v} \cdot \nabla f</math> is the decrease per unit time in the number of molecules in this phase space element because of their free motion.</p>
+</div>
+<div data-bbox="9 667 972 746" data-label="Text">
+<p>The quantity <math>C(f)</math> is called the <i>collision integral</i>, and equations of the form (3.4) go by the general name of <i>transport equations</i>. Of course, the transport equation becomes meaningful only when the form of the collision integral has been established. We shall now discuss this topic.</p>
+</div>
+<div data-bbox="9 746 972 844" data-label="Text">
+<p>When two molecules collide, their values of <math>\Gamma</math> are changed. Hence every collision undergone by a molecule transfers it out of a particular range <math>d\Gamma</math>; such collisions are referred to as "losses". The total number of collisions <math>\Gamma, \Gamma_1 \rightarrow \Gamma', \Gamma'_1</math> with all possible values of <math>\Gamma_1, \Gamma', \Gamma'_1</math> and given <math>\Gamma</math>, occurring in a volume <math>dV</math> per unit time, is equal to the integral</p>
+</div>
+<div data-bbox="269 864 708 899" data-label="Equation-Block">
+<math display="block">dV d\Gamma \int w(\Gamma'; \Gamma, \Gamma_1) ff_1 d\Gamma_1 d\Gamma' d\Gamma'_1.</math>
+</div>
+<div data-bbox="9 916 972 957" data-label="Text">
+<p>There are also collisions ("gains") which bring into the range <math>d\Gamma</math> molecules which originally had values outside that range. These are collisions <math>\Gamma', \Gamma'_1 \rightarrow \Gamma, \Gamma_1</math>, again with</p>
+</div>

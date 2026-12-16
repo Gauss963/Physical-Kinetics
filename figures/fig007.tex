@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\name in {0/a,-1.7/b}{
+ \draw[track,motion=.46] (-3.5,\y) node[left,black] {$C$} -- (-.97,\y);
+ \draw[track,motion=.55] (.97,\y) -- (3.5,\y) node[right,black] {$\Imag z=0$};
+ \node at (0,1.9*\y-.72) {(\name)};
+}
+\draw[track] (-.97,0)--(-.34,0) arc (180:360:.34)--(.97,0);
+\draw[track] (-.97,-1.7) .. controls +(.54,0) and +(-.46,0) .. (0,-3.1)
+ .. controls +(.46,0) and +(-.54,0) .. (.97,-1.7);
+\foreach \y in {0,-2.75} \fill[ForceRed] (0,\y) circle (1.7pt) node[above=2pt,black] {$\omega/k$};
+\fill[AngleInk] (0,-3.48) circle (1.7pt) node[right,black] {$z_0$};
+\end{tikzpicture}

@@ -1,0 +1,63 @@
+<div data-bbox="31 33 73 51" data-label="Page-Header">§53</div>
+<div data-bbox="208 29 738 52" data-label="Page-Header">:e Distribution Function in a Magnetic Field</div>
+<div data-bbox="895 34 940 51" data-label="Page-Header">223</div>
+<div data-bbox="31 64 937 101" data-label="Text">
+<p>solving equation (53.11) is convenient, based on expanding the function sought in a Fourier series with respect to the variable <math>\varphi</math>.</p>
+</div>
+<div data-bbox="55 101 287 117" data-label="Text">
+<p>With the substitution</p>
+</div>
+<div data-bbox="409 135 937 155" data-label="Equation-Block">
+<math display="block">\delta f = e^{-i\beta \sin \varphi} g \quad (53.14)</math>
+</div>
+<div data-bbox="31 173 461 191" data-label="Text">
+<p>in (53.11), we obtain for <math>g</math> the equation</p>
+</div>
+<div data-bbox="307 208 660 228" data-label="Equation-Block">
+<math display="block">\partial g / \partial \varphi + i\alpha g = e^{i\beta \sin \varphi} Q(v_z, v_\perp, \varphi).</math>
+</div>
+<div data-bbox="31 245 487 263" data-label="Text">
+<p>The solution is sought as a Fourier series</p>
+</div>
+<div data-bbox="368 281 937 315" data-label="Equation-Block">
+<math display="block">g = \sum_{s=-\infty}^{\infty} e^{is\varphi} g_s(v_z, v_\perp) \quad (53.15)</math>
+</div>
+<div data-bbox="31 335 451 354" data-label="Text">
+<p>and the coefficients <math>g_s</math> are found to be</p>
+</div>
+<div data-bbox="253 371 937 429" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} g_s &amp;= Q_s / i(\alpha + s), \\ Q_s(v_z, v_\perp) &amp;= \frac{1}{2\pi} \int_0^{2\pi} e^{i(\beta \sin \tau - s\tau)} Q(v_z, v_\perp, \tau) d\tau. \end{aligned} \right\} \quad (53.16)</math>
+</div>
+<div data-bbox="31 448 811 467" data-label="Text">
+<p>The expansion (53.15) automatically makes <math>\delta f</math> a periodic function of <math>\varphi</math>.</p>
+</div>
+<div data-bbox="31 467 939 522" data-label="Text">
+<p>First of all, the expression of <math>\delta f</math> as the series (53.14), (53.15) allows an immediate formulation of the conditions for spatial dispersion to be negligible. The wave number appears in the terms of the series through the parameters</p>
+</div>
+<div data-bbox="247 540 723 558" data-label="Equation-Block">
+<math display="block">\beta = k_\perp v_\perp / \omega_B, \quad \alpha + s = -(\omega - s\omega_B - k_z v_z) / \omega_B.</math>
+</div>
+<div data-bbox="31 575 939 613" data-label="Text">
+<p>The permittivity of the plasma is determined by the distribution function at speeds <math>v \sim v_T</math>. The wave number does not appear in this function if</p>
+</div>
+<div data-bbox="323 630 939 649" data-label="Equation-Block">
+<math display="block">k_\perp v_\perp \ll \omega_B, \quad |\omega - s\omega_B| \gg |k_z| v_T. \quad (53.17)</math>
+</div>
+<div data-bbox="31 667 940 722" data-label="Text">
+<p>The first inequality (53.17), and the second one with <math>s = 0</math>, are the same as the conditions (52.17). We see that, as well as these conditions, the frequency <math>\omega</math> must not be too close to any of the cyclotron resonances.</p>
+</div>
+<div data-bbox="31 722 940 759" data-label="Text">
+<p>In the neighbourhood of these resonances, the distribution function can be represented by a single term of the Fourier series under certain conditions, namely</p>
+</div>
+<div data-bbox="327 774 937 794" data-label="Equation-Block">
+<math display="block">|k_z| v_T \ll \omega_B, \quad |\omega - n\omega_B| \ll \omega_B, \quad (53.18)</math>
+</div>
+<div data-bbox="31 810 939 847" data-label="Text">
+<p>where <math>n</math> is any of the numbers <math>0, \pm 1, \pm 2, \dots</math>. It is easily seen that the <math>n</math>th term in the expansion (53.15) is then large compared with the others:</p>
+</div>
+<div data-bbox="296 864 674 883" data-label="Equation-Block">
+<math display="block">g_n \sim Q_n \omega_B / (|k_z v_T| + |\omega - n\omega_B|) \gg Q_n,</math>
+</div>
+<div data-bbox="31 899 939 919" data-label="Text">
+<p>whereas <math>g_s \ll Q_s</math> for <math>s \neq n</math> (since <math>|s\omega_B - \omega| \geq \omega_B</math>). Retaining this one term, we find</p>
+</div>

@@ -1,0 +1,56 @@
+<div data-bbox="65 26 107 42" data-label="Page-Header">134</div>
+<div data-bbox="394 26 634 42" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="65 57 972 94" data-label="Text">
+<p>To determine the <math>k</math>-dependent correction to the real part of the frequency, it is sufficient to put <math>\omega = \Omega_e</math> in the correction term in <math>\epsilon'</math>; then</p>
+</div>
+<div data-bbox="418 109 972 130" data-label="Equation-Block">
+<math display="block">\omega = \Omega_e \left(1 + \frac{3}{2} k^2 a_e^2\right) \quad (32.5)</math>
+</div>
+<div data-bbox="65 139 294 155" data-label="Text">
+<p>(A. A. Vlasov, 1938).</p>
+</div>
+<div data-bbox="88 156 644 174" data-label="Text">
+<p>The imaginary part of the frequency in this case is</p>
+</div>
+<div data-bbox="413 190 972 210" data-label="Equation-Block">
+<math display="block">\omega'' = -\frac{1}{2} \Omega_e \epsilon''(\omega, k), \quad (32.6)</math>
+</div>
+<div data-bbox="65 228 974 284" data-label="Text">
+<p>and is exponentially small with <math>\epsilon''</math>. To determine it (and also the coefficient of the exponential), we have to substitute in <math>\epsilon''_1</math> the already corrected value (32.5), obtaining</p>
+</div>
+<div data-bbox="333 286 974 322" data-label="Equation-Block">
+<math display="block">\gamma = \sqrt{\frac{\pi}{8} \frac{\Omega_e}{(ka_e)^3}} \exp \left[ -\frac{1}{2(ka_e)^2} - \frac{3}{2} \right] \quad (32.7)</math>
+</div>
+<div data-bbox="65 341 976 431" data-label="Text">
+<p>(L. D. Landau, 1946). Since <math>ka_e \ll 1</math>, the damping rate for plasma waves is in fact found to be exponentially small. It increases with decreasing wavelength, and for <math>ka_e \sim 1</math> (when formula (32.7) is no longer valid) it becomes of the same order of magnitude as the frequency, so that the concept of propagating plasma waves ceases to be meaningful.</p>
+</div>
+<div data-bbox="65 432 976 542" data-label="Text">
+<p>The above treatment relates, strictly speaking, only to an isotropic plasma, in which the permittivity tensor reduces, by (28.7), to two scalar quantities <math>\epsilon_1</math> and <math>\epsilon_i</math>. In an anisotropic plasma, i.e. when the distribution function <math>f(\mathbf{p})</math> depends on the direction of <math>\mathbf{p}</math>, there are no strictly longitudinal waves. Under certain conditions, however, "almost longitudinal" waves can propagate, in which the field component <math>E'''</math> transverse to <math>\mathbf{k}</math> is small compared with the longitudinal component <math>E^{(0)}</math>:</p>
+</div>
+<div data-bbox="460 559 976 578" data-label="Equation-Block">
+<math display="block">E^{(0)} \ll E^{(0)}. \quad (32.8)</math>
+</div>
+<div data-bbox="68 596 976 633" data-label="Text">
+<p>To ascertain these conditions, we note first of all that, when <math>E^{(0)}</math> is neglected, the equation <math>\text{div } \mathbf{D} = 0</math> gives</p>
+</div>
+<div data-bbox="324 641 704 660" data-label="Equation-Block">
+<math display="block">\mathbf{k} \cdot \mathbf{D} \approx k_\alpha \epsilon_{\alpha\beta} E_\beta^{(0)} = k_\alpha k_\beta \epsilon_{\alpha\beta} E^{(0)} / k = 0.</math>
+</div>
+<div data-bbox="68 677 976 714" data-label="Text">
+<p>This determines the dispersion relation for the waves, and may again be written in the form (32.1) if the "longitudinal" permittivity is defined as</p>
+</div>
+<div data-bbox="437 731 976 751" data-label="Equation-Block">
+<math display="block">\epsilon_1 = k_\alpha k_\beta \epsilon_{\alpha\beta} / k^2; \quad (32.9)</math>
+</div>
+<div data-bbox="68 769 976 805" data-label="Text">
+<p>this now depends on the direction of <math>\mathbf{k}</math>. However, <math>\epsilon_1 = 0</math> does not imply that <math>\mathbf{D} = 0</math>; the quantity</p>
+</div>
+<div data-bbox="340 809 697 828" data-label="Equation-Block">
+<math display="block">D_\alpha \approx \epsilon_{\alpha\beta} E_\beta^{(0)} = \epsilon_{\alpha\beta} k_\beta E^{(0)} / k \equiv \epsilon_\alpha E^{(0)}</math>
+</div>
+<div data-bbox="68 845 978 881" data-label="Text">
+<p>is not zero (whereas in an isotropic plasma <math>\epsilon_\alpha \equiv 0</math> when <math>\epsilon_1 = 0</math>). Next, from Maxwell's equation <math>\text{curl } \mathbf{B} = (1/c) \partial \mathbf{D} / \partial t</math> we estimate the magnetic field in the wave as</p>
+</div>
+<div data-bbox="431 897 607 916" data-label="Equation-Block">
+<math display="block">\mathbf{B} \sim (\omega/ck) \epsilon E^{(0)},</math>
+</div>

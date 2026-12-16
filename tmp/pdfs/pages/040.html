@@ -1,0 +1,57 @@
+<div data-bbox="25 30 67 48" data-label="Page-Header">§10</div>
+<div data-bbox="240 28 735 46" data-label="Page-Header">roximate Solution of the Transport Equation</div>
+<div data-bbox="892 30 924 46" data-label="Page-Header">31</div>
+<div data-bbox="25 59 703 79" data-label="Text">
+<p>where <math>\beta = m/2T</math>; the linear integral operator <math>I(g)</math> is defined by</p>
+</div>
+<div data-bbox="261 96 923 129" data-label="Equation-Block">
+<math display="block">I(g) = \iint v_{rel} f_{01}(g' + g' - g - g_1) d^3p_1 d\sigma, \quad (10.2)</math>
+</div>
+<div data-bbox="25 147 921 184" data-label="Text">
+<p>corresponding to the collision integral (3.9), and the equilibrium distribution function is†</p>
+</div>
+<div data-bbox="330 199 921 220" data-label="Equation-Block">
+<math display="block">f_0(v) = (N\beta^{3/2}/m^3\pi^{3/2})e^{-\beta k^2}. \quad (10.3)</math>
+</div>
+<div data-bbox="25 236 921 310" data-label="Text">
+<p>An efficient method of approximately solving equation (10.1) is based on expanding the required functions in terms of a complete set of mutually orthogonal functions, which may with especial advantage be taken as the Sonine polynomials (D. Burnett 1935). These are defined by‡</p>
+</div>
+<div data-bbox="317 326 923 359" data-label="Equation-Block">
+<math display="block">S_r^s(x) = \frac{1}{s!} e^x x^{-r} \frac{d^s}{dx^s} (e^{-x} x^{r+s}), \quad (10.4)</math>
+</div>
+<div data-bbox="25 379 801 399" data-label="Text">
+<p>where <math>r</math> is any number and <math>s</math> is a positive integer or zero. In particular,</p>
+</div>
+<div data-bbox="335 414 923 434" data-label="Equation-Block">
+<math display="block">S_r^0 = 1, \quad S_r^1(x) = r + 1 - x. \quad (10.5)</math>
+</div>
+<div data-bbox="25 451 890 471" data-label="Text">
+<p>The orthogonality property of these polynomials for a given <math>r</math> and different <math>s</math> is</p>
+</div>
+<div data-bbox="247 487 923 522" data-label="Equation-Block">
+<math display="block">\int_0^x e^{-x} x^r S_r^s(x) S_r^s(x) dx = \Gamma(r+s+1) \delta_{ss}/s!. \quad (10.6)</math>
+</div>
+<div data-bbox="51 541 612 560" data-label="Text">
+<p>We shall seek the solution of (10.1) as the expansion</p>
+</div>
+<div data-bbox="313 586 923 620" data-label="Equation-Block">
+<math display="block">\mathbf{g}(\mathbf{v}) = (\beta/N) \mathbf{v} \sum_{s=1}^{\infty} A_s S_{3/2}^s(\beta v^2). \quad (10.7)</math>
+</div>
+<div data-bbox="25 642 923 714" data-label="Text">
+<p>By omitting the term with <math>s=0</math>, we automatically satisfy the condition (7.4), the integral being zero because the polynomials with <math>s=0</math> and <math>s \neq 0</math> are orthogonal. The expression in parentheses on the left of (10.1) is the polynomial <math>S_{3/2}^1(\beta v^2)</math>, and this equation therefore becomes</p>
+</div>
+<div data-bbox="292 732 923 767" data-label="Equation-Block">
+<math display="block">-\mathbf{v} S_{3/2}^1(\beta v^2) = (\beta/N) \sum_{s=1}^{\infty} A_s I(\mathbf{v} S_{3/2}^s). \quad (10.8)</math>
+</div>
+<div data-bbox="25 784 923 806" data-label="Text">
+<p>Multiplying both sides scalarly by <math>\mathbf{v} f_0(v) S_{3/2}^1(\beta v^2)</math> and integrating over <math>d^3p</math>, we</p>
+</div>
+<div data-bbox="25 816 923 850" data-label="Footnote">
+<p>†The distribution function is everywhere taken to be defined in momentum space. This, however, does not prevent it from being expressed for convenience in terms of the velocity <math>\mathbf{v} = \mathbf{p}/m</math>.</p>
+</div>
+<div data-bbox="51 846 908 863" data-label="Footnote">
+<p>‡They differ only in normalization and affix numbering from the generalized Laguerre polynomials:</p>
+</div>
+<div data-bbox="373 870 579 899" data-label="Equation-Block">
+<math display="block">S_r^s(x) = \frac{(-1)^r}{(r+s)!} L_{r+s}^s(x).</math>
+</div>

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s in {0/-,6/+}{
+ \draw[pair] (\x,0)node[left,vertex]{$3^{\s}$}--++(0,1.66);
+ \draw[green] (\x,0)--++(-1.29,-1.29)node[below left,vertex]{$1^-$};
+ \draw[green] (\x+1.29,-1.29)node[below right,vertex]{$2^-$}--(\x,0);
+}
+\end{tikzpicture}

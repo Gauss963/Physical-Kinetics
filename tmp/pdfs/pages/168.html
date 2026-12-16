@@ -1,0 +1,51 @@
+<div data-bbox="34 27 77 46" data-label="Page-Header">§39</div>
+<div data-bbox="265 25 708 44" data-label="Page-Header">Solitons in a Weakly Dispersing Medium</div>
+<div data-bbox="894 26 938 43" data-label="Page-Header">159</div>
+<div data-bbox="31 57 938 149" data-label="Text">
+<p>Thus the successive antinodes of the wave move further apart. The wave profile near each antinode is obtained from (39.18) by taking the limit of <math>dn z</math> for <math>s = 1</math>, which is valid for finite <math>z</math>: <math>dn z = 1/\cosh z</math>. The result is again (39.13). In the limit <math>s \rightarrow 1</math>, therefore, a periodic wave separates into a sequence of widely spaced solitons.</p>
+</div>
+<div data-bbox="31 148 938 259" data-label="Text">
+<p>So far we have assumed that <math>\beta &gt; 0</math>. The case where <math>\beta &lt; 0</math> does not need special consideration, since a change in the sign of <math>\beta</math> in (39.4) is equivalent to the change <math>\xi \rightarrow -\xi</math>, <math>a \rightarrow -a</math>. Since this converts the argument <math>\xi - v_0 t</math> in (39.5) into <math>-\xi - v_0 t</math>, the wave propagation speed becomes <math>u = u_0 - v_0</math>. For instance, the above results for the soliton are altered only in that the function <math>a(\xi)</math> becomes negative, and the speed of the soliton <math>u &lt; u_0</math>.</p>
+</div>
+<div data-bbox="31 258 938 332" data-label="Text">
+<p>The Korteweg-de Vries equation has certain specific properties which lead to a number of general theorems. These are based on the formal relation between the equation and the eigenvalue problem for an equation of the Schrödinger type (C. S. Gardner, J. M. Greene, M. D. Kruskal and R. M. Miura, 1967).</p>
+</div>
+<div data-bbox="56 331 377 350" data-label="Text">
+<p>Let us consider the equation</p>
+</div>
+<div data-bbox="349 361 938 398" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \psi}{\partial \xi^2} + \left[ \frac{1}{6\beta} a(t, \xi) + \epsilon \right] \psi = 0, \quad (39.23)</math>
+</div>
+<div data-bbox="31 417 938 548" data-label="Text">
+<p>again taking the particular case <math>\beta &gt; 0</math>. This has the form of Schrödinger's equation with <math>-a(t, \xi)</math> as the potential energy depending on <math>t</math> as a parameter. Let <math>a(t, \xi)</math> be positive in some range of <math>\xi</math>, and tend to zero as <math>\xi \rightarrow \pm\infty</math>. Then the equation (39.23) has eigenvalues <math>\epsilon</math> corresponding to a finite motion in the potential well <math>-a(t, \xi)</math>; since <math>a</math> depends on <math>t</math>, these eigenvalues will in general also depend on <math>t</math>. We shall show that the eigenvalues <math>\epsilon</math> do <i>not</i> depend on <math>t</math> if <math>a(\xi, t)</math> satisfies the Korteweg-de Vries equation (39.4).</p>
+</div>
+<div data-bbox="56 547 381 565" data-label="Text">
+<p>Expressing <math>a</math> from (39.23) as</p>
+</div>
+<div data-bbox="384 571 593 590" data-label="Equation-Block">
+<math display="block">a = -6\beta(\psi''/\psi + \epsilon),</math>
+</div>
+<div data-bbox="31 608 651 628" data-label="Text">
+<p>and substituting in (39.4), we find by a direct calculation</p>
+</div>
+<div data-bbox="364 645 938 665" data-label="Equation-Block">
+<math display="block">\psi^2 d\epsilon/dt = (\psi'A - \psi A')', \quad (39.24)</math>
+</div>
+<div data-bbox="31 665 105 683" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="264 684 938 719" data-label="Equation-Block">
+<math display="block">A(t, \xi) = 6\beta \left( \frac{1}{\beta} \frac{\partial \psi}{\partial t} - \frac{3}{\psi} \psi' \psi'' + \psi'' - \frac{1}{6} \epsilon \psi' \right); \quad (39.25)</math>
+</div>
+<div data-bbox="31 738 940 814" data-label="Text">
+<p>here it is important that the right-hand side of (39.24) is expressed in terms of the derivative with respect to <math>\xi</math> of an expression that vanishes as <math>\xi \rightarrow \pm\infty</math> (the eigenfunctions of the discrete spectrum of (39.23) are zero at infinity). Integration of (39.24) with respect to <math>\xi</math> over the whole range from <math>-\infty</math> to <math>\infty</math> therefore gives</p>
+</div>
+<div data-bbox="402 831 577 867" data-label="Equation-Block">
+<math display="block">\frac{d\epsilon}{dt} \int_{-\infty}^{\infty} \psi^2 d\xi = 0</math>
+</div>
+<div data-bbox="31 886 899 907" data-label="Text">
+<p>and, since this normalization integral of <math>\psi</math> is not zero, it follows that <math>d\epsilon/dt = 0</math>.</p>
+</div>
+<div data-bbox="56 904 942 925" data-label="Text">
+<p>We shall now show that equation (39.23) has only one discrete eigenvalue for a</p>
+</div>

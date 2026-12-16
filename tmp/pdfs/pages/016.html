@@ -1,0 +1,48 @@
+<div data-bbox="31 11 63 30" data-label="Page-Header">§3</div>
+<div data-bbox="281 6 671 25" data-label="Page-Header">The Boltzmann Transport Equation</div>
+<div data-bbox="907 9 926 25" data-label="Page-Header">7</div>
+<div data-bbox="29 39 926 142" data-label="Text">
+<p>quantum-mechanical terms, the transitions considered being between states forming a discrete series. These are states of a pair of molecules moving in a given finite volume. The probability amplitudes of various collision processes form a unitary matrix <math>\hat{S}</math>, the <i>scattering matrix</i> or <i>S-matrix</i>. The unitarity condition is <math>\hat{S}^\dagger \hat{S} = 1</math>, or, in explicit form with the matrix suffixes which label the various states,</p>
+</div>
+<div data-bbox="330 162 617 194" data-label="Equation-Block">
+<math display="block">\sum_n S_{in}^\dagger S_{nk} = \sum_n S_{ni}^* S_{nk} = \delta_{ik}.</math>
+</div>
+<div data-bbox="30 208 301 229" data-label="Text">
+<p>In particular, when <math>i = k</math>,</p>
+</div>
+<div data-bbox="406 244 538 275" data-label="Equation-Block">
+<math display="block">\sum_n |S_{ni}|^2 = 1.</math>
+</div>
+<div data-bbox="29 295 924 395" data-label="Text">
+<p>The square <math>|S_{ni}|^2</math> gives the probability of a collision with the transition <math>i \rightarrow n, \dagger</math> and the above equation is simply the normalization condition for probabilities: the sum of the probabilities for all possible transitions from a given initial state is unity. The unitarity condition may also be written as <math>\hat{S} \hat{S}^\dagger = 1</math>, with the opposite order of the factors <math>\hat{S}</math> and <math>\hat{S}^\dagger</math>. We then have <math>\sum_n S_{in} S_{kn}^* = \delta_{ik}</math>, and when <math>i = k</math></p>
+</div>
+<div data-bbox="406 421 537 451" data-label="Equation-Block">
+<math display="block">\sum_n |S_{in}|^2 = 1,</math>
+</div>
+<div data-bbox="29 466 924 523" data-label="Text">
+<p>so that the sum of the probabilities for all possible transitions to a given final state is unity. Subtracting from each sum the one term with <math>n = i</math> (transition without change of state), we can write</p>
+</div>
+<div data-bbox="368 537 576 569" data-label="Equation-Block">
+<math display="block">\sum_n' |S_{ni}|^2 = \sum_n' |S_{in}|^2.</math>
+</div>
+<div data-bbox="29 585 780 610" data-label="Text">
+<p>This is the required equation. In terms of the functions <math>w</math>, it becomes</p>
+</div>
+<div data-bbox="195 627 923 665" data-label="Equation-Block">
+<math display="block">\int w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1) d\Gamma' d\Gamma'_1 = \int w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) d\Gamma' d\Gamma'_1. \quad (2.9)</math>
+</div>
+<div data-bbox="29 699 438 725" data-label="Section-Header">
+<h3>§3. The Boltzmann transport equation</h3>
+</div>
+<div data-bbox="29 738 921 786" data-label="Text">
+<p>Let us now go on to derive the basic equation in the kinetic theory of gases, which is satisfied by the distribution function <math>f(t, \mathbf{r}, \Gamma)</math>.</p>
+</div>
+<div data-bbox="29 776 921 842" data-label="Text">
+<p>If collisions between molecules were entirely negligible, each gas molecule would constitute a closed subsystem, and the distribution function of the molecules would obey Liouville's theorem, according to which</p>
+</div>
+<div data-bbox="416 859 920 884" data-label="Equation-Block">
+<math display="block">df/dt = 0; \quad (3.1)</math>
+</div>
+<div data-bbox="29 883 923 949" data-label="Footnote">
+<p><sup>†</sup>For large values of the time <math>t</math>, <math>|S_{ni}|^2</math> is proportional to <math>t</math>, and division by <math>t</math> gives the transition probability per unit time; cf. RQT, §64. If the wave functions of the initial and final particles are normalized to one particle per unit volume, this "probability" has the same dimensions (volume/time) as the quantity <math>w d\Gamma d\Gamma_1</math> defined by (2.1).</p>
+</div>

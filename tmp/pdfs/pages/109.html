@@ -1,0 +1,53 @@
+<div data-bbox="77 21 117 39" data-label="Page-Header">100</div>
+<div data-bbox="367 21 690 40" data-label="Page-Header">The Diffusion Approximation</div>
+<div data-bbox="77 54 804 73" data-label="Text">
+<p>From (23.8), this equation is to be solved with the added condition</p>
+</div>
+<div data-bbox="427 92 980 125" data-label="Equation-Block">
+<math display="block">\int \mathbf{g}^+(\omega, \mathbf{p}) d^3p = 0. \quad (23.11)</math>
+</div>
+<div data-bbox="77 145 980 184" data-label="Text">
+<p>If the solution of (23.9) is known, the required spectral expansion of the current correlation function can be found by simple integration: we write</p>
+</div>
+<div data-bbox="267 202 787 237" data-label="Equation-Block">
+<math display="block">(j_\alpha j_\beta)_\omega = \int_{-\infty}^{\infty} dt \int e^{i\omega t} \langle \delta f(t, \mathbf{p}) \delta f(0, \mathbf{p}') \rangle v_\alpha v_\beta' d^3p d^3p'</math>
+</div>
+<div data-bbox="77 257 742 276" data-label="Text">
+<p>and proceed exactly as in the derivation of (19.14), obtaining</p>
+</div>
+<div data-bbox="289 296 980 329" data-label="Equation-Block">
+<math display="block">(j_\alpha j_\beta)_\omega = e^2 \int \{g_\beta^{(+)}(\omega, \mathbf{p}) v_\alpha + g_\alpha^{(+)}(-\omega, \mathbf{p}) v_\beta\} d^3p. \quad (23.12)</math>
+</div>
+<div data-bbox="77 349 980 406" data-label="Text">
+<p>We shall take the specific case of a constant mean free path <math>l</math>. In the equilibrium state, with no electric field, the function <math>\bar{f}</math> is the equilibrium Maxwellian distribution <math>f_0(p)</math>. The solution of equation (23.9) is then</p>
+</div>
+<div data-bbox="408 424 980 460" data-label="Equation-Block">
+<math display="block">\mathbf{g}^{(+)} = \frac{\mathbf{p} f_0(p)}{p \mathcal{V} / (1 - i\omega l/v)}, \quad (23.13)</math>
+</div>
+<div data-bbox="77 470 327 487" data-label="Text">
+<p>as is easily seen, since</p>
+</div>
+<div data-bbox="427 497 980 530" data-label="Equation-Block">
+<math display="block">\int (\mathbf{p} - \mathbf{p}') d\sigma = \sigma_t \mathbf{p}. \quad (23.14)</math>
+</div>
+<div data-bbox="77 551 980 607" data-label="Text">
+<p>If <math>\omega \tau_p \ll 1</math> (where <math>\tau_p \sim l/v_T</math> is the relaxation time as regards the direction of the momentum), we can neglect the term <math>-i\omega l/v</math> in the denominator of (23.13). A calculation of the integral (23.12) then leads to the result</p>
+</div>
+<div data-bbox="420 625 980 645" data-label="Equation-Block">
+<math display="block">(j_\alpha j_\beta)_\omega = (2T\sigma/\mathcal{V}) \delta_{\alpha\beta}, \quad (23.15)</math>
+</div>
+<div data-bbox="77 662 980 774" data-label="Text">
+<p>where <math>\sigma = e^2 N_e b_0</math> is the conductivity of the gas in a weak field, and <math>b_0</math> the mobility in a weak field, given by (22.17). The result (23.15) is, of course, in agreement with Nyquist's general formula for equilibrium fluctuations of the current (see SP 2, §78). For let us consider a cylindrical volume of gas parallel to the <math>x</math>-axis. Since the current density is already volume-averaged, the total current <math>J = j_x S</math>, where <math>S</math> is the cross-sectional area of the cylinder. From (23.15), we then have</p>
+</div>
+<div data-bbox="340 791 980 811" data-label="Equation-Block">
+<math display="block">(J^2)_\omega = 2T\sigma S^2 / \mathcal{V} = 2T\sigma S / L = 2T/R, \quad (23.16)</math>
+</div>
+<div data-bbox="80 828 884 849" data-label="Text">
+<p>where <math>L = \mathcal{V}/S</math> is the length of the sample, and <math>R = L/\sigma S</math> its resistance.†</p>
+</div>
+<div data-bbox="80 847 980 885" data-label="Text">
+<p>When <math>E \neq 0</math>, equation (23.9) is solved by successive approximation, in the same way as (22.6), but whereas the latter equation determined a scalar function, (23.9) is</p>
+</div>
+<div data-bbox="80 895 980 927" data-label="Footnote">
+<p><sup>†</sup>In comparing with SP 2 (78.1), it must be remembered that <math>\hbar\omega \ll T</math> and that by the condition <math>\omega \tau_p \ll 1</math> there is no dispersion of the conductivity, so that <math>Z = R</math>.</p>
+</div>

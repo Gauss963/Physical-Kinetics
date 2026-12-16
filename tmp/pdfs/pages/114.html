@@ -1,0 +1,51 @@
+<div data-bbox="21 34 64 52" data-label="Page-Header">§24</div>
+<div data-bbox="291 32 606 49" data-label="Page-Header">Recombination and Ionization</div>
+<div data-bbox="841 31 883 48" data-label="Page-Header">105</div>
+<div data-bbox="21 63 881 101" data-label="Text">
+<p>Integrating the equation <math>s = \text{constant}</math> with the boundary condition (24.11), we have</p>
+</div>
+<div data-bbox="302 108 595 146" data-label="Equation-Block">
+<math display="block">f/f_0 = \text{constant} \times \int_0^{|\epsilon|} \frac{d|\epsilon|}{Bf_0} + 1.</math>
+</div>
+<div data-bbox="21 165 882 201" data-label="Text">
+<p>The constant is <math>-\alpha</math> if it is determined so as to satisfy the condition (24.12). Thus we find as the final result</p>
+</div>
+<div data-bbox="246 219 882 258" data-label="Equation-Block">
+<math display="block">\frac{1}{\alpha} = \int_0^x \frac{d|\epsilon|}{Bf_0} = \frac{2T^{3/2}}{\pi^{3/2}(ze^2)^3} \int_0^x \frac{e^{-|\epsilon|/T}|\epsilon|^{5/2}}{B(-|\epsilon|)} d|\epsilon|. \quad (24.13)</math>
+</div>
+<div data-bbox="21 275 884 423" data-label="Text">
+<p>This formula relates to a process in which the "third body" is an unexcited atom. If the gas is strongly ionized (which is still compatible with the condition <math>T \ll I</math>) and sufficiently dense, recombination with a second electron as the third body may become the principal process. The recombination rate then becomes proportional to <math>N_e^2 N_\mu</math>, so that the recombination coefficient itself, defined as before by (24.1), is proportional to <math>N_e</math>. Since the energy relaxation in electron collisions is quick, the method described above for calculating the recombination coefficient is inapplicable in this case.</p>
+</div>
+<div data-bbox="385 459 525 476" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="29 489 886 520" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the radiative recombination coefficient for capture of an electron to the ground state of a hydrogen atom at temperatures <math>T \ll I = e^4 m / 2\hbar^2</math>, the ionization potential of this atom.</p>
+</div>
+<div data-bbox="29 518 886 547" data-label="Text">
+<p><b>SOLUTION.</b> The cross-section for recombination of a slow electron with a proton at rest, to the ground level of the hydrogen atom, is</p>
+</div>
+<div data-bbox="350 557 558 589" data-label="Equation-Block">
+<math display="block">\sigma_{\text{rec}} = \frac{2^{10}\pi^2(e^2/\hbar c)a_B^2/I^2}{3(2.71\dots)^4 m^2 c^2 v_e^2},</math>
+</div>
+<div data-bbox="29 600 888 633" data-label="Text">
+<p>where <math>v_e</math> is the speed of the electron, and <math>a_B = \hbar^2/me^2</math> the Bohr radius; see RQT, formulae (56.13) and (56.14). The mean value <math>\langle v_e^{-1} \rangle = (2m/\pi T)^{1/2}</math>. The result is, in accordance with (24.3),</p>
+</div>
+<div data-bbox="243 641 665 675" data-label="Equation-Block">
+<math display="block">\alpha = \frac{2^{10}\pi^{3/2}}{3(2.71)^4} \left(\frac{e^2}{\hbar c}\right)^3 \frac{a_B^3 I}{\hbar} \left(\frac{I}{T}\right)^{1/2} = 35 \left(\frac{e^2}{\hbar c}\right)^3 \frac{a_B^3 I}{\hbar} \left(\frac{I}{T}\right)^{1/2}</math>
+</div>
+<div data-bbox="29 686 889 732" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the recombination coefficient given by (24.13), neglecting the influence of the electron binding in the excited atom on its collision with the unexcited atom, and assuming that the transport cross-section for these collisions is independent of the velocity.</p>
+</div>
+<div data-bbox="51 728 717 746" data-label="Text">
+<p><b>SOLUTION.</b> The "diffusion coefficient" <math>B(\epsilon)</math> is calculated as in §22; the result is</p>
+</div>
+<div data-bbox="355 755 889 773" data-label="Equation-Block">
+<math display="block">B(\epsilon) = (N/3m)\langle v_{ad}^2 \rangle \langle \sigma_p \rho^3 \rangle, \quad (1)</math>
+</div>
+<div data-bbox="29 782 890 857" data-label="Text">
+<p>where <math>N</math> is the density of atoms in the gas, <math>m</math> the electron mass and <math>v_{ad}</math> the relative speed of the excited and unexcited atoms. The speeds <math>v_{ad}</math> have a Maxwellian distribution, with the particle mass represented by the reduced mass <math>\frac{1}{2}M</math> (where <math>M</math> is the mass of the atom); hence <math>\langle v_{ad}^2 \rangle = 6T/M</math>. Next, <math>p</math> in (1) is the electron momentum in the field of the ion; the averaging of <math>\sigma_p \rho^3</math> is taken over the region of the electron phase space <math>\tau(\epsilon)</math> corresponding to a given value of <math>|\epsilon|</math>. With <math>\sigma_i = \text{constant}</math>, we find</p>
+</div>
+<div data-bbox="287 867 630 931" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\sigma_p \rho^3) &amp;= \frac{\sigma_i}{\tau(\epsilon)} \int p^3 \delta\left(|\epsilon| + \frac{p^2}{2m} - \frac{ze^2}{r}\right) d^3x d^3p \\ &amp;= \frac{32\sqrt{2}}{3\pi} \sigma_i m |\epsilon|^{3/2}. \end{aligned}</math>
+</div>

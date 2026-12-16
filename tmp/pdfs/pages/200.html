@@ -1,0 +1,84 @@
+<div data-bbox="36 29 78 47" data-label="Page-Header">
+<p>§46</p>
+</div>
+<div data-bbox="318 26 653 45" data-label="Page-Header">
+<p>Convergent Collision Integrals</p>
+</div>
+<div data-bbox="898 27 940 44" data-label="Page-Header">
+<p>191</p>
+</div>
+<div data-bbox="36 61 940 117" data-label="Text">
+<p>SOLUTION. In calculating <math>\epsilon''</math> when <math>\omega \gg \nu</math>, we need consider only <math>ei</math> collisions, as explained in connection with the derivation of (44.8). Since the collision integral (46.7) differs from the usual Boltzmann integral only by the factor <math>|\epsilon|^{-2}</math> in front of <math>d\sigma_{\text{Ru}}</math>, the required <math>\epsilon''</math> can be calculated by means of the same formula (44.8):</p>
+</div>
+<div data-bbox="365 122 940 150" data-label="Equation-Block">
+<math display="block">\epsilon''(\omega) = \frac{4\pi e^2 N_i N_e}{3T\omega^3} (v_e^3(\sigma_i)_i)_e, \quad (1)</math>
+</div>
+<div data-bbox="36 164 940 207" data-label="Text">
+<p>where <math>(...)_e</math> and <math>(...)_i</math>, denote averaging over the equilibrium distribution of electron velocities <math>v_e</math> and ion velocities <math>v_i</math> respectively. The only difference from the calculations in §44 is that <math>\sigma_i</math> is now defined as</p>
+</div>
+<div data-bbox="312 212 940 240" data-label="Equation-Block">
+<math display="block">\sigma_i = \int (1 - \cos \chi) |\epsilon(\mathbf{q} \cdot \mathbf{v}_i \hbar, q/\hbar)|^{-2} d\sigma_{\text{Ru}}, \quad (2)</math>
+</div>
+<div data-bbox="36 254 940 311" data-label="Text">
+<p>and that <math>\sigma_i</math> has to be averaged over the ion velocities (which of course are not negligible here); in the argument <math>\omega = \mathbf{q} \cdot \mathbf{V}/\hbar</math> of the function <math>\epsilon</math>, the velocity of the centre of mass of the electron and the ion has been replaced, as an approximation, by the velocity of the ion. The Rutherford cross-section is written as</p>
+</div>
+<div data-bbox="284 313 940 346" data-label="Equation-Block">
+<math display="block">d\sigma_{\text{Ru}} = \frac{(ze^2)^2 m^2}{4p_e^4} \cdot \frac{2\pi \sin \chi d\chi}{\sin^2 \frac{1}{2\chi}} = \frac{8\pi(ze^2)^2 m^2}{p_e^2 q^3} dq, \quad (3)</math>
+</div>
+<div data-bbox="36 348 93 361" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="276 360 700 378" data-label="Equation-Block">
+<math display="block">q = 2p_e \sin \frac{1}{2} \chi, \quad 1 - \cos \chi = q^2/2p_e^2, \quad 0 \leq q \leq 2p_e.</math>
+</div>
+<div data-bbox="36 390 392 404" data-label="Text">
+<p>and <math>p_e = mv_e</math> is the electron momentum.</p>
+</div>
+<div data-bbox="36 403 940 433" data-label="Text">
+<p>The function <math>\epsilon(\omega, q/\hbar) - 1</math> is determined by (31.11), and consists of electronic and ionic parts. Since its argument in (2) <math>\hbar\omega = \mathbf{q} \cdot \mathbf{v}_i \ll qv_e</math>, the electronic part may be taken with <math>\omega = 0</math>. Then</p>
+</div>
+<div data-bbox="284 441 940 460" data-label="Equation-Block">
+<math display="block">\epsilon(\mathbf{q} \cdot \mathbf{v}_i \hbar, q/\hbar) - 1 = (\hbar^2/q^2 a_e^2)\{2 + F(v_{iq}/\sqrt{2v_i})\}, \quad (4)</math>
+</div>
+<div data-bbox="36 472 811 487" data-label="Text">
+<p>where <math>v_{iq}</math> is the component of <math>\mathbf{v}_i</math> along <math>q</math>, and we have used the fact that <math>a_i = a_e</math> if <math>z = 1</math>.</p>
+</div>
+<div data-bbox="56 486 700 501" data-label="Text">
+<p>Substitution of (3) and (4) in (2) and an obvious change of variables gives</p>
+</div>
+<div data-bbox="266 510 712 544" data-label="Equation-Block">
+<math display="block">(\sigma_i)_i = \frac{2\sqrt{\pi}e^4}{p_e^3} \int_0^\infty \int_0^\infty \frac{\xi e^{-\xi^2} d\xi d\xi}{[\xi + 2 + F'(\xi)]^2 + [F''(\xi)]^2},</math>
+</div>
+<div data-bbox="36 556 940 586" data-label="Text">
+<p>where <math>F = F' + iF''</math>. The integration-over <math>d\xi</math> is elementary; in substituting the limits, we must note that <math>\hbar^2/p_e^2 a_e^2 \ll 1</math>, and reject all terms <math>\sim \hbar^2/p_e^2 a_e^2</math> and those of higher orders. The result is</p>
+</div>
+<div data-bbox="318 595 940 613" data-label="Equation-Block">
+<math display="block">(\sigma_i)_i = (4\pi e^4/m^2 v_e^4) [\log(2mv_e a_e/\hbar + A)], \quad (5)</math>
+</div>
+<div data-bbox="36 614 93 628" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="186 631 780 660" data-label="Equation-Block">
+<math display="block">A = \frac{1}{\sqrt{\pi}} \int_0^\infty e^{-\xi^2} \left\{ \frac{2 + F'}{F''} \left[ \tan^{-1} \frac{2 + F'}{F''} - \frac{1}{2}\pi \right] - \frac{1}{2} \log[(2 + F')^2 + F''^2] \right\} d\xi.</math>
+</div>
+<div data-bbox="36 673 940 702" data-label="Text">
+<p>Here we have used the fact that <math>F'</math> and <math>F''</math> are respectively even and odd functions. A numerical calculation gives <math>A = -0.69</math>.</p>
+</div>
+<div data-bbox="56 701 587 716" data-label="Text">
+<p>The averaging in (1) is carried out by means of the formulae</p>
+</div>
+<div data-bbox="350 726 643 781" data-label="Equation-Block">
+<math display="block">(v^{-1}) = (2m/\pi T)^{1/2}, \\ \left\langle \frac{\log v}{v} \right\rangle = \left( \frac{m}{2\pi T} \right)^{1/2} \left[ \log \frac{2T}{m} - C \right],</math>
+</div>
+<div data-bbox="36 794 419 809" data-label="Text">
+<p>C being Euler's constant. The final result is</p>
+</div>
+<div data-bbox="262 818 940 875" data-label="Equation-Block">
+<math display="block">\epsilon'' = \frac{4\sqrt{(2\pi)}}{3} \frac{e^4 N_e}{T^{3/2} m^{1/2}} \frac{\Omega_e^2}{\omega^3} L_B, \quad L_B = \log \frac{\alpha_B(mT)^{1/2} a_e}{\hbar}, \\ \log \alpha_B = \frac{3}{2} \log 2 - \frac{1}{2} C + A = \log 1.06 \quad (6)</math>
+</div>
+<div data-bbox="36 886 392 901" data-label="Text">
+<p>(V. I. Perel' and G. M. Éliashberg 1961).</p>
+</div>
+<div data-bbox="56 900 662 915" data-label="Text">
+<p>PROBLEM 2. The same as Problem 1, but in the quasi-classical case.</p>
+</div>

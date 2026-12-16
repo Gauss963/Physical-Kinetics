@@ -1,0 +1,42 @@
+<div data-bbox="34 34 79 53" data-label="Page-Header">§ 16</div>
+<div data-bbox="246 30 736 50" data-label="Page-Header"><i>amical Derivation of the Transport Equation</i></div>
+<div data-bbox="886 30 916 47" data-label="Page-Header">71</div>
+<div data-bbox="32 61 916 136" data-label="Text">
+<p>From this, we express the derivative with respect to <math>\mathbf{p}_1</math> in terms of those with respect to <math>\mathbf{r}_1, \mathbf{r}_2</math> and <math>\mathbf{p}_2</math>, and substitute in (16.12). The term containing the derivative <math>\partial/\partial\mathbf{p}_2</math> disappears when the integral is transformed to a surface integral in momentum space. We then find</p>
+</div>
+<div data-bbox="214 151 916 185" data-label="Equation-Block">
+<math display="block">C(f(t, \mathbf{p}_1)) = \int \mathbf{v}_{\text{rel}} \cdot \frac{\partial}{\partial \mathbf{r}} \{f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20})\} d^3x d^3p_2, \quad (16.14)</math>
+</div>
+<div data-bbox="32 204 917 295" data-label="Text">
+<p>with the relative velocity of the particles <math>\mathbf{v}_{\text{rel}} = \mathbf{v}_1 - \mathbf{v}_2</math>, taking into account the fact that <math>\mathbf{p}_{10}</math> and <math>\mathbf{p}_{20}</math> (and therefore the whole expression in the braces) depend on <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math> only through the difference <math>\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2</math>. Replacing <math>\mathbf{r} = (x, y, z)</math> by cylindrical polar coordinates <math>z, \rho, \varphi</math> with the <math>z</math>-axis along <math>\mathbf{v}_{\text{rel}}</math>, we have <math>\mathbf{v}_{\text{rel}} \cdot \partial/\partial \mathbf{r} = v_{\text{rel}}\partial/\partial z</math>, and the integration over <math>dz</math> converts (16.14) into†</p>
+</div>
+<div data-bbox="206 312 918 346" data-label="Equation-Block">
+<math display="block">C(f(t, \mathbf{p}_1)) = \int [f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20})]_{z=-\infty}^{z=\infty} v_{\text{rel}}\rho d\rho d\varphi d^3p_2. \quad (16.15)</math>
+</div>
+<div data-bbox="34 364 920 456" data-label="Text">
+<p>We now use the fact that <math>\mathbf{p}_{10}</math> and <math>\mathbf{p}_{20}</math> are the initial (at time <math>t_0</math>) momenta of particles which at the final instant <math>t</math> have momenta <math>\mathbf{p}_1</math> and <math>\mathbf{p}_2</math>. If at the final instant <math>z = z_1 - z_2 = -\infty</math>, it is clear that at the initial instant the particles were "even further" apart, i.e. there has been no collision. In this case, therefore, the initial and final momenta are the same:</p>
+</div>
+<div data-bbox="298 474 649 492" data-label="Equation-Block">
+<math display="block">\mathbf{p}_{10} = \mathbf{p}_1, \quad \mathbf{p}_{20} = \mathbf{p}_2 \quad \text{for } z = -\infty.</math>
+</div>
+<div data-bbox="36 508 920 547" data-label="Text">
+<p>If <math>z = +\infty</math>, <math>\mathbf{p}_{10}</math> and <math>\mathbf{p}_{20}</math> act as the initial momenta for the collision which gives the particles momenta <math>\mathbf{p}_1</math> and <math>\mathbf{p}_2</math>; in this case, we write</p>
+</div>
+<div data-bbox="270 562 681 581" data-label="Equation-Block">
+<math display="block">\mathbf{p}_{10} = \mathbf{p}'_1(\rho), \quad \mathbf{p}_{20} = \mathbf{p}'_2(\rho) \quad \text{for } z = +\infty.</math>
+</div>
+<div data-bbox="38 598 921 635" data-label="Text">
+<p>These are functions of the coordinate <math>\rho</math>, which acts as the impact parameter for the collision. The product</p>
+</div>
+<div data-bbox="407 652 549 670" data-label="Equation-Block">
+<math display="block">\rho d\rho d\varphi = d\sigma</math>
+</div>
+<div data-bbox="40 688 443 706" data-label="Text">
+<p>is the classical collision cross-section.</p>
+</div>
+<div data-bbox="40 706 926 833" data-label="Text">
+<p>Lastly, it is to be noted that the explicit dependence of the functions <math>f(t_0, \mathbf{p}_{10})</math> and <math>f(t_0, \mathbf{p}_{20})</math> on <math>t_0</math> can be replaced in this approximation by a similar dependence on <math>t</math>. The validity of (16.11) requires only the inequality <math>t - t_0 \gg d/\bar{v}</math> to be satisfied: at the instant <math>t_0</math>, the distance between the particles must be large in comparison with the range <math>d</math> of the forces. The difference <math>t - t_0</math>, however, may be so chosen as to satisfy also the condition <math>t - t_0 \ll l/\bar{v}</math>, where <math>l</math> is the mean free path; the ratio <math>l/\bar{v}</math>, which is the mean free time, is just the characteristic quantity that determines the</p>
+</div>
+<div data-bbox="42 846 928 903" data-label="Footnote">
+<p>†The limits <math>z = \pm\infty</math> are to be understood as distances large compared with <math>d</math>, but small compared with the mean free path <math>l</math>; if they were taken literally, the result would be zero, since <math>f \equiv 0</math> outside the region occupied by the gas. This has arisen because in going from (16.12) to (16.14) we used equation (16.13), which is valid only until the particles in question undergo their next collisions.</p>
+</div>

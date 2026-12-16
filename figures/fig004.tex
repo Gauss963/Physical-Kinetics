@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,dash dot] (-1.13,0)--(7.62,0) node[right] {$z$};
+\draw[track] (0,-1.55)--(0,1.55);
+\draw[Guide,thin] (-1.13,1.55)--(0,1.55);
+\draw[dim] (-.8,0)--node[left] {$R$} (-.8,1.55);
+\draw[guide] (0,1.55)--(4.85,0);
+\draw[alt] (3.93,1.55)--(5.45,1.55) node[above,midway] {$\mathbf V$};
+\draw[vec] (4.85,0)--++(-34:1.91) node[below left,pos=.84] {$\mathbf v$};
+\draw[angle arc] (3.66,0) arc(180:162.28:1.19);
+\node[AngleInk] at (2.81,.29) {$\vartheta_0$};
+\draw[angle arc] (5.74,0) arc(0:-34:.89);
+\node[AngleInk] at (6.06,-.35) {$\vartheta$};
+\end{tikzpicture}

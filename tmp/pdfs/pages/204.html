@@ -1,0 +1,48 @@
+<div data-bbox="34 30 74 48" data-label="Page-Header">§47</div>
+<div data-bbox="309 28 639 46" data-label="Page-Header">Interaction via Plasma Waves</div>
+<div data-bbox="884 28 928 44" data-label="Page-Header">195</div>
+<div data-bbox="33 61 928 156" data-label="Text">
+<p>where <math>n</math> is a unit vector along <math>\mathbf{v} \times \mathbf{v}'</math>. Direct calculation of the Jacobian of the transformation shows that <math>d^3k</math> is replaced by <math>d\kappa dk_1 dk_2 / |\mathbf{v} \times \mathbf{v}'|</math>. The integration over <math>dk_1 dk_2</math> removes the delta functions (which make <math>k_1 = k_2 = 0</math>), and then <math>\mathbf{k} = \kappa \mathbf{n}</math>. The variable <math>\kappa</math> takes both positive and negative values; with integration over positive values only, we write</p>
+</div>
+<div data-bbox="255 173 928 210" data-label="Equation-Block">
+<math display="block">B_{\alpha\beta}^{(pl)} = \frac{2\pi e^4 n_a n_\beta}{|\mathbf{v} \times \mathbf{v}'|} 2 \int \int_{-\infty}^{\infty} \frac{\delta[\epsilon'(\omega, \kappa)]}{\kappa^2 |\epsilon''(\omega, \kappa)|} d\omega d\kappa. \quad (47.7)</math>
+</div>
+<div data-bbox="33 230 928 269" data-label="Text">
+<p>The permittivity of a two-temperature plasma in the ion-sound wave region (47.5) is given by†</p>
+</div>
+<div data-bbox="255 285 928 354" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \epsilon' &amp;= 1 - \Omega_i^2 / \omega^2 + 1/k^2 a_e^2, \\ \epsilon'' &amp;= \sqrt{\frac{\pi}{2}} \frac{\omega}{k^3} \left\{ \frac{\Omega_e^2}{v_{Te}^3} + \frac{\Omega_i^2}{v_{Ti}^3} \exp(-\omega^2 / 2k^2 v_{Ti}^2) \right\}. \end{aligned} \right\} \quad (47.8)</math>
+</div>
+<div data-bbox="33 372 928 429" data-label="Text">
+<p>The main contribution to the integral over <math>d\kappa</math> in (47.7) comes (as will be confirmed by the subsequent calculation) from the range <math>a_e \kappa \gg 1</math>; the last term in <math>\epsilon'(\omega, \kappa)</math> is therefore negligible. Since</p>
+</div>
+<div data-bbox="255 446 700 467" data-label="Equation-Block">
+<math display="block">\delta(1 - \Omega_i^2 / \omega^2) = \frac{1}{2} \Omega_i [\delta(\omega - \Omega_i) + \delta(\omega + \Omega_i)],</math>
+</div>
+<div data-bbox="33 486 442 505" data-label="Text">
+<p>the integration over <math>d\omega</math> in (47.7) gives</p>
+</div>
+<div data-bbox="303 524 650 562" data-label="Equation-Block">
+<math display="block">B_{\alpha\beta}^{(pl)} = n_a n_\beta \frac{4\pi e^4 \Omega_i}{|\mathbf{v} \times \mathbf{v}'|} \int \frac{d\kappa}{\kappa^2 \epsilon''(\Omega_i, \kappa)},</math>
+</div>
+<div data-bbox="33 579 775 600" data-label="Text">
+<p>or, substituting the expression for <math>\epsilon''</math> and using the variable <math>\xi = \kappa^2 a_i^2</math>,</p>
+</div>
+<div data-bbox="205 627 928 667" data-label="Equation-Block">
+<math display="block">B_{\alpha\beta}^{(pl)} = n_a n_\beta \frac{2\sqrt{(2\pi)} e^4 v_{Te} a_e^2}{|\mathbf{v} \times \mathbf{v}'| a_i^2} \int \frac{d\xi}{1 + \exp(-1/2\xi + \frac{1}{2}L_1)}, \quad (47.9)</math>
+</div>
+<div data-bbox="33 679 102 695" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="251 704 928 725" data-label="Equation-Block">
+<math display="block">L_1 = \log(\Omega_i^4 v_{Te}^6 / \Omega_e^4 v_{Ti}^6) = \log(z^2 M T_e^3 / m T_i^3). \quad (47.10)</math>
+</div>
+<div data-bbox="33 743 930 800" data-label="Text">
+<p>Because of the conditions (47.5), the integration in (47.9) must be taken over the range <math>(\Omega_i a_i / \Omega_e a_e)^2 \ll \xi \ll 1</math>. Since the integral converges for small <math>\xi</math>, the lower limit may be taken as zero.</p>
+</div>
+<div data-bbox="33 800 930 895" data-label="Text">
+<p>As <math>L_1 \rightarrow \infty</math>, the integral in (47.9) tends to zero; assuming that <math>L_1</math> is fairly large, we shall calculate it in the logarithmic approximation, i.e. take only the first term in the expansion in powers of <math>1/L_1</math>. The main contribution to the integral comes from the range where the exponential term in the denominator is negligible. For this, we must have <math>-1/2\xi + \frac{1}{2}L_1 &gt; 1</math>, i.e. the integral is to be taken from 0 to <math>1/(L_1 - 1) \approx 1/L_1</math>,</p>
+</div>
+<div data-bbox="33 919 930 950" data-label="Footnote">
+<p>†See (33.3). The ionic contribution to <math>\epsilon''</math> is also included in (47.8). Although it is exponentially small in the region (47.5), it determines the range of integration in (47.9) below.</p>
+</div>

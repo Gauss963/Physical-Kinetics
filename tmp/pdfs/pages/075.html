@@ -1,0 +1,59 @@
+<div data-bbox="106 32 137 49" data-label="Page-Header">66</div>
+<div data-bbox="413 30 660 48" data-label="Page-Header">Kinetic Theory of Gases</div>
+<div data-bbox="107 63 976 94" data-label="Text">
+<p>where <math>N_1</math> and <math>N_2</math> are the corresponding number densities of particles; the total density <math>N = N_1 + N_2</math>. The condition of zero total flux in the y-direction gives</p>
+</div>
+<div data-bbox="468 105 618 121" data-label="Equation-Block">
+<math display="block">N_1 \sqrt{T_1} = N_2 \sqrt{T_2}.</math>
+</div>
+<div data-bbox="110 135 850 152" data-label="Text">
+<p>A pressure <math>P = N_1 T_1 + N_2 T_2</math> acts on each plane, and the frictional force per unit area is</p>
+</div>
+<div data-bbox="348 165 738 247" data-label="Equation-Block">
+<math display="block">\begin{aligned} F_2 &amp;= -F_1 = mV \int_{v_y &gt; 0} v f d^3p \\ &amp;= V N_2 \sqrt{2mT_2/\pi} \\ &amp;= V N \sqrt{2m/\pi} (T_1 T_2)^{1/2} / (T_1^{1/2} + T_2^{1/2}). \end{aligned}</math>
+</div>
+<div data-bbox="109 263 277 278" data-label="Text">
+<p>If <math>T_1 = T_2 \equiv T</math>, then</p>
+</div>
+<div data-bbox="431 289 658 305" data-label="Equation-Block">
+<math display="block">F_2 = -F_1 = VP \sqrt{m/2\pi T}.</math>
+</div>
+<div data-bbox="109 316 428 332" data-label="Text">
+<p>in agreement with (15.15) and (15.16).</p>
+</div>
+<div data-bbox="109 330 979 359" data-label="Text">
+<p><b>PROBLEM 10.</b> Assuming complete accommodation, determine the heat transfer coefficient <math>\kappa</math> between two plates with almost equal temperatures <math>T_1</math> and <math>T_2</math>.</p>
+</div>
+<div data-bbox="109 356 979 400" data-label="Text">
+<p><b>SOLUTION.</b> With complete accommodation, the molecules incident on plate 1 have an equilibrium distribution with temperature <math>T_2</math>. The energy flux from plate 1 to plate 2 is therefore <math>q = \alpha_0(T_2 - T_1)</math>. Taking <math>\alpha_0</math> from Problem 4 and determining <math>\kappa</math> from (15.13), we find</p>
+</div>
+<div data-bbox="416 413 661 442" data-label="Equation-Block">
+<math display="block">\kappa = \alpha_0 L = \frac{PL}{\sqrt{2\pi m T}} (c_v + \frac{1}{2}),</math>
+</div>
+<div data-bbox="109 455 446 470" data-label="Text">
+<p>in accordance with the estimate (15.14).</p>
+</div>
+<div data-bbox="109 469 979 498" data-label="Text">
+<p><b>PROBLEM 11.</b> Determine the gas density on the axis behind a circular disc of radius <math>R \ll l</math>, moving in a gas with a velocity <math>-V</math> much greater than the mean thermal speed <math>v_T</math> of the atoms.</p>
+</div>
+<div data-bbox="109 496 979 552" data-label="Text">
+<p><b>SOLUTION.</b> When <math>V \gg v_T</math>, the particles reflected from the rear surface of the disc are unimportant (except for a narrow region near that surface; see below). The problem is a matter of the "shadow" of the disc in the incident flow. In coordinates for which the disc is at rest (and the gas is moving with velocity <math>V</math>), in the absence of the disc the distribution function would be</p>
+</div>
+<div data-bbox="395 564 697 595" data-label="Equation-Block">
+<math display="block">f_0(v) = \frac{N_0}{(2\pi m T)^{1/2}} \exp \left\{ -\frac{m(v-V)^2}{2T} \right\}.</math>
+</div>
+<div data-bbox="111 608 846 625" data-label="Text">
+<p>In the presence of the disc, the number density of gas particles on the z-axis (Fig. 4) is</p>
+</div>
+<div data-bbox="393 637 700 667" data-label="Equation-Block">
+<math display="block">N(z) = 2\pi \int_0^\infty \int_{\delta_0}^\pi f_0(v) p^2 \sin \vartheta d\vartheta dp.</math>
+</div>
+<div data-bbox="111 681 979 725" data-label="Text">
+<p>where <math>\vartheta</math> is the angle between <math>v</math> and the z-axis, and <math>\delta_0</math> the angle subtended by the radius of the disc at the point of observation on the z-axis (<math>\tan \delta_0 = R/z</math>; particles with <math>\vartheta &lt; \delta_0</math> are cut off by the disc). Integration, with the condition <math>V \gg v_T</math>, gives</p>
+</div>
+<div data-bbox="267 736 825 849" data-label="Equation-Block">
+<math display="block">\begin{aligned} N(z) &amp;= \frac{N_0}{V} \left( \frac{m}{2\pi T} \right)^{1/2} \int_0^\infty \exp \left\{ -\frac{m}{2T} [(v - V \cos \vartheta_0)^2 + V^2 \sin^2 \theta_0] \right\} v dv \\ &amp;\approx N_0 \cos \vartheta_0 \exp \left\{ -\frac{mV^2}{2T} \sin^2 \vartheta_0 \right\} \\ &amp;= N_0 \frac{z}{\sqrt{(R^2 + z^2)}} \exp \left\{ -\frac{mV^2}{2T} \frac{R^2}{R^2 + z^2} \right\}, \end{aligned}</math>
+</div>
+<div data-bbox="111 863 982 906" data-label="Text">
+<p>where <math>N_0</math> is the gas density far from the disc. The integration over <math>dp</math> is carried out with the assumption that <math>\cos \vartheta_0 \gg v_T/V</math>; it can be shown that this inequality is also the condition for particles reflected from the rear face to be negligible.</p>
+</div>

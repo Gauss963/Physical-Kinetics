@@ -1,0 +1,47 @@
+<div data-bbox="12 4 45 20" data-label="Page-Header">12</div>
+<div data-bbox="348 4 634 24" data-label="Page-Header">Kinetic Theory of Gases</div>
+<div data-bbox="12 36 977 114" data-label="Text">
+<p>part of the change in the distribution function. The change in this function due to the free motion of the molecules, on the other hand, cannot alter the entropy of the gas, since this part of the change in the distribution function is given (for a gas in an external field <math>U(\mathbf{r})</math>) by the first two terms on the right-hand side of the equation</p>
+</div>
+<div data-bbox="305 132 684 151" data-label="Equation-Block">
+<math display="block">\partial f / \partial t = - \mathbf{v} \cdot \nabla f - \mathbf{F} \cdot \partial f / \partial \mathbf{p} + C(f).</math>
+</div>
+<div data-bbox="12 171 528 189" data-label="Text">
+<p>Their contribution to the derivative <math>dS/dt</math> is</p>
+</div>
+<div data-bbox="52 206 944 243" data-label="Equation-Block">
+<math display="block">- \int \log f [- \mathbf{v} \cdot \partial f / \partial \mathbf{r} - \mathbf{F} \cdot \partial f / \partial \mathbf{p}] dV d\Gamma = \int [\mathbf{v} \cdot \partial / \partial \mathbf{r} + \mathbf{F} \cdot \partial / \partial \mathbf{p}] (f \log f / e) dV d\Gamma.</math>
+</div>
+<div data-bbox="12 257 979 375" data-label="Text">
+<p>The integral over <math>dV</math> of the term involving the derivative <math>\partial / \partial \mathbf{r}</math> is transformed by Gauss's theorem into a surface integral; it gives zero on integration through the whole volume of the gas, since <math>f = 0</math> outside the region occupied by the gas. Similarly, the term involving the derivative <math>\partial / \partial \mathbf{p}</math>, on integration over <math>d^3p</math>, becomes an integral over an infinitely distant surface in momentum space, and likewise gives zero.</p>
+</div>
+<div data-bbox="45 376 654 396" data-label="Text">
+<p>The change in the entropy is therefore expressed by</p>
+</div>
+<div data-bbox="323 417 979 453" data-label="Equation-Block">
+<math display="block">dS/dt = - \int \log f \cdot C(f) d\Gamma dV. \quad (4.3)</math>
+</div>
+<div data-bbox="12 475 979 552" data-label="Text">
+<p>This integral can be transformed by a device which, with a view to later applications, we shall formulate for the general integral <math>\int \varphi(\Gamma) C(f) d\Gamma</math>, where <math>\varphi(\Gamma)</math> is any function of the quantities <math>\Gamma</math>. With the collision integral in the form (3.6), we write</p>
+</div>
+<div data-bbox="103 561 903 598" data-label="Equation-Block">
+<math display="block">\int \varphi(\Gamma) C(f) d\Gamma = \int \varphi_w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) f' f'_1 d^4\Gamma - \int \varphi_w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1) ff_1 d^4\Gamma,</math>
+</div>
+<div data-bbox="12 622 979 684" data-label="Text">
+<p>where for brevity <math>d^4\Gamma = d\Gamma d\Gamma_1 d\Gamma' d\Gamma'_1</math>. Since the integration here is over all the variables <math>\Gamma, \Gamma_1, \Gamma', \Gamma'_1</math>, we can, without altering the integral, rename the variables in any manner. Interchanging <math>\Gamma, \Gamma_1</math> and <math>\Gamma', \Gamma'_1</math> in the second integral, we find</p>
+</div>
+<div data-bbox="241 693 789 729" data-label="Equation-Block">
+<math display="block">\int \varphi(\Gamma) C(f) d\Gamma = \int (\varphi - \varphi')_w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) f' f'_1 d^4\Gamma</math>
+</div>
+<div data-bbox="12 751 979 810" data-label="Text">
+<p>Interchanging here <math>\Gamma, \Gamma'</math> and <math>\Gamma_1, \Gamma'_1</math>, taking half the sum of the resulting integrals, and noting the obvious symmetry of <math>w</math> with respect to the two colliding particles, we obtain the transformation rule</p>
+</div>
+<div data-bbox="226 830 979 866" data-label="Equation-Block">
+<math display="block">\int \varphi(\Gamma) C(f) d\Gamma = \frac{1}{2} \int (\varphi + \varphi_1 - \varphi' - \varphi'_1)_w f' f'_1 d^4\Gamma. \quad (4.4)</math>
+</div>
+<div data-bbox="12 886 829 908" data-label="Text">
+<p>In particular, <math>\int C(f) d\Gamma = 0</math>: with <math>C(f)</math> here in the form (3.7), we have</p>
+</div>
+<div data-bbox="298 926 979 960" data-label="Equation-Block">
+<math display="block">\int C(f) d\Gamma = \int w'(f' f'_1 - ff_1) d^4\Gamma = 0. \quad (4.5)</math>
+</div>

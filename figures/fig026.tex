@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(8.08,0)node[below] {$x$};
+\foreach \x/\n/\z/\w in {0/1/0/-.38,6/2/L/.38}{
+ \path[pattern=north east lines,pattern color=Guide] (\x,-2.1) rectangle ++(\w,4.2);
+ \draw[track] (\x,-2.1)node[below,black]{$x=\z$}--(\x,2.1)node[above,black]{\n};
+}
+\draw[vec] (1.47,1.03)--(4.53,1.03)node[midway,above]{$k_+$};
+\draw[alt] (4.53,-.97)--(1.47,-.97)node[midway,below]{$k_-$};
+\end{tikzpicture}

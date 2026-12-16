@@ -1,0 +1,59 @@
+<div data-bbox="51 0 94 19" data-label="Page-Header">132</div>
+<div data-bbox="390 0 631 19" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="51 38 972 70" data-label="Text">
+<p>with the function <math>F</math> given by (31.3); the ions make an analogous contribution to <math>\epsilon_i - 1</math>. In the limiting cases,</p>
+</div>
+<div data-bbox="266 80 972 144" data-label="Equation-Block">
+<math display="block">\epsilon_i - 1 = -\frac{\Omega_e^2}{\omega^2} \left[ 1 + \left( \frac{kv_{Te}}{\omega} \right)^2 \right] + i \sqrt{\frac{\pi}{2}} \frac{\Omega_e}{\omega ka_e} \exp \left( -\frac{\omega^2}{2k^2v_{Te}^2} \right) \quad (4)</math>
+<math display="block">(\omega \gg kv_{Te} \gg kv_H),</math>
+</div>
+<div data-bbox="352 156 972 219" data-label="Equation-Block">
+<math display="block">\epsilon_i - 1 = -\frac{1}{(ka_e)^2} - \frac{1}{(ka_i)^2} + i \sqrt{\frac{\pi}{2}} \frac{\Omega_e}{\omega ka_e} \quad (5)</math>
+<math display="block">(\omega \ll kv_H \ll kv_{Te}).</math>
+</div>
+<div data-bbox="53 233 972 265" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the permittivity of an ultra-relativistic electron plasma, with the temperature <math>T_e \gg mc^2</math> (V. P. Silin, 1960).</p>
+</div>
+<div data-bbox="51 263 972 309" data-label="Text">
+<p><b>SOLUTION.</b> The transport equation retains its form (27.9) even in the relativistic case. Accordingly, such formulae as (29.9) and (2) in Problem 2 remain valid. In the ultra-relativistic case, the electron speed <math>v \approx c</math>, the electron energy is <math>cp</math>, and the equilibrium distribution function is</p>
+</div>
+<div data-bbox="398 318 625 337" data-label="Equation-Block">
+<math display="block">f(p) = (N_e c^3 / 8\pi T_e^3) e^{-cp/T_e}.</math>
+</div>
+<div data-bbox="67 350 457 367" data-label="Text">
+<p>The longitudinal permittivity is found to be</p>
+</div>
+<div data-bbox="296 377 972 411" data-label="Equation-Block">
+<math display="block">\epsilon_i - 1 = \frac{4\pi e^2 c}{kT_e} \int_1^1 \int_0^\infty \frac{f(p) \cos \theta \cdot 2\pi p^2 dp d \cos \theta}{kc \cos \theta - \omega - i0}, \quad (6)</math>
+</div>
+<div data-bbox="51 424 972 459" data-label="Text">
+<p>where <math>\theta</math> is the angle between <math>\mathbf{k}</math> and <math>\mathbf{v}</math>. Integration of <math>f</math> over <math>2\pi p^2 dp</math> gives <math>N_e</math>, and then integration over <math>d \cos \theta</math>, passing below the pole <math>\cos \theta = \omega/k</math>, leads to the result</p>
+</div>
+<div data-bbox="318 469 972 546" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \epsilon'(\omega, k) - 1 &amp;= \frac{4\pi N_e e^2}{k^2 T_e} \left[ 1 + \frac{\omega}{2kc} \log \left| \frac{\omega - ck}{\omega + ck} \right| \right], \\ \epsilon''(\omega, k) &amp;= \pi\omega/2kc \quad \text{when } \omega/k &lt; c, \\ &amp;= 0 \quad \text{when } \omega/k &gt; c. \end{aligned} \right\} \quad (7)</math>
+</div>
+<div data-bbox="69 559 659 577" data-label="Text">
+<p>Similarly, starting from (2), we find for the transverse permittivity</p>
+</div>
+<div data-bbox="281 590 972 668" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \epsilon'(\omega, k) - 1 &amp;= \frac{\pi e^2 N_e c}{\omega k T_e} \left[ \left( 1 - \frac{\omega^2}{c^2 k^2} \right) \log \left| \frac{\omega - ck}{\omega + ck} \right| - \frac{2\omega}{ck} \right], \\ \epsilon''(\omega, k) &amp;= \pi(1 - \omega^2/c^2 k^2) \quad \text{when } \omega/k &lt; c, \\ &amp;= 0 \quad \text{when } \omega/k &gt; c. \end{aligned} \right\} \quad (8)</math>
+</div>
+<div data-bbox="51 681 972 712" data-label="Text">
+<p><b>PROBLEM 4.</b> Find the imaginary part of <math>\epsilon_i</math> for a non-relativistic (<math>T_e \ll mc^2</math>) electron plasma when <math>\omega/k \sim c \gg v_{Te}</math> (V. P. Silin 1960).</p>
+</div>
+<div data-bbox="69 711 962 728" data-label="Text">
+<p><b>SOLUTION.</b> From (29.9), which is valid for any electron speeds, we find by integration over <math>d \cos \theta</math></p>
+</div>
+<div data-bbox="284 740 972 774" data-label="Equation-Block">
+<math display="block">\epsilon''(\omega, k) = \frac{8\pi^3 e^2 \omega}{k^2 T_e} \int_{p_m}^\infty \frac{f(p)p^2}{v} dp, \quad p_m = \frac{mc\omega}{\sqrt{(c^2 k^2 - \omega^2)}} \quad (9)</math>
+</div>
+<div data-bbox="51 788 972 834" data-label="Text">
+<p>(the pole <math>\cos \theta = \omega/kv</math> lies on the contour of integration with respect to <math>\cos \theta</math> only if <math>\omega/kr &lt; 1</math>; the lower limit of integration over <math>dp</math> therefore corresponds to <math>v = \omega/k</math>). The distribution function for <math>T_e \ll mc^2</math>, valid for all electron speeds, is</p>
+</div>
+<div data-bbox="357 845 667 908" data-label="Equation-Block">
+<math display="block">f(p) = \frac{N_e}{(2\pi m T_e)^{3/2}} \exp \left( \frac{mc^2}{T_e} - \frac{\epsilon(p)}{T_e} \right),</math>
+<math display="block">\epsilon = c(p^2 + m^2 c^2)^{1/2},</math>
+</div>
+<div data-bbox="51 918 972 953" data-label="Text">
+<p>the value of the normalization integral being governed by the range <math>\epsilon - mc^2 \approx p^2/2m \sim T_e \ll mc^2</math>. In the integral (9), with <math>\omega/k \sim c \gg v_{Te}</math>, the important range of values of <math>p</math> is that near the lower limit. Putting in</p>
+</div>

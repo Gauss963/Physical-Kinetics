@@ -1,0 +1,69 @@
+<div data-bbox="41 27 943 48" data-label="Page-Header">
+<p>§ 19 Fluctua s of the Distribution Function in an Equilibrium Gas 83</p>
+</div>
+<div data-bbox="41 59 940 96" data-label="Text">
+<p>then from SP 2 (86.20) the spectral correlation function of the density is, in the classical limit,</p>
+</div>
+<div data-bbox="335 110 940 130" data-label="Equation-Block">
+<math display="block">(\delta N^2)_{\omega k} = (2T/\omega) \operatorname{im} \alpha(\omega, k). \quad (19.20)</math>
+</div>
+<div data-bbox="41 147 940 185" data-label="Text">
+<p>Let <math>\delta f(t, r)</math> be the change in the distribution function due to the same field; it satisfies the transport equation</p>
+</div>
+<div data-bbox="308 199 658 234" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \delta f + \mathbf{v} \cdot \frac{\partial}{\partial r} \delta f - \frac{\partial U}{\partial r} \cdot \frac{\partial \bar{f}}{\partial \mathbf{v}} = \hat{I} \delta f.</math>
+</div>
+<div data-bbox="41 255 571 273" data-label="Text">
+<p>The Fourier components of <math>\delta f(t, r, \Gamma)</math> are written</p>
+</div>
+<div data-bbox="383 291 588 309" data-label="Equation-Block">
+<math display="block">f_{\omega k}(\Gamma) = \chi_{\omega k}(\Gamma) U_{\omega k},</math>
+</div>
+<div data-bbox="41 326 902 345" data-label="Text">
+<p>in which the external field is separated as a factor. Then the equation for <math>\chi_{\omega k}</math> is</p>
+</div>
+<div data-bbox="303 360 940 380" data-label="Equation-Block">
+<math display="block">[i(k \cdot \mathbf{v} - \omega) - \hat{I}] \chi_{\omega k}(\Gamma) = ik \cdot \partial \bar{f} / \partial \mathbf{v}. \quad (19.21)</math>
+</div>
+<div data-bbox="41 398 940 435" data-label="Text">
+<p>The solution of this equation gives the required spectral correlation function by a single integration:</p>
+</div>
+<div data-bbox="314 453 940 486" data-label="Equation-Block">
+<math display="block">(\delta N^2)_{\omega k} = (2T/\omega) \operatorname{im} \int \chi_{\omega k}(\Gamma) d\Gamma \quad (19.22)</math>
+</div>
+<div data-bbox="417 552 563 568" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="41 581 943 610" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the density correlation function in a monatomic gas in equilibrium, neglecting collisions.</p>
+</div>
+<div data-bbox="41 608 943 638" data-label="Text">
+<p><b>SOLUTION.</b> For a monatomic gas, the quantities <math>\Gamma</math> are the three components of the momentum <math>p</math>. The solution of (19.10) for <math>\hat{I}_1 = 0</math> is</p>
+</div>
+<div data-bbox="284 648 696 665" data-label="Equation-Block">
+<math display="block">\langle \delta f(t, r, \mathbf{p}_1) \delta f(0, 0, \mathbf{p}_2) \rangle = \tilde{f}(\mathbf{p}_1) \delta(r - \mathbf{v}_1 t) \delta(\mathbf{p}_1 - \mathbf{p}_2),</math>
+</div>
+<div data-bbox="41 676 298 691" data-label="Text">
+<p>and its Fourier component is</p>
+</div>
+<div data-bbox="315 702 667 719" data-label="Equation-Block">
+<math display="block">(\delta f_1 \delta f_2)_{\omega k} = 2\pi \tilde{f}(\mathbf{p}_1) \delta(\mathbf{p}_1 - \mathbf{p}_2) \delta(\omega - k \cdot \mathbf{v}_1).</math>
+</div>
+<div data-bbox="41 729 943 747" data-label="Text">
+<p>Integration of these expressions with the Maxwellian function <math>\tilde{f}</math> gives as the density correlation function</p>
+</div>
+<div data-bbox="265 756 943 774" data-label="Equation-Block">
+<math display="block">(\delta N(t, r) \delta N(0, 0)) = \tilde{N}(m/2\pi T)^{3/2} t^{-3} \exp(-mr^2/2Tt^2), \quad (1)</math>
+</div>
+<div data-bbox="299 778 943 796" data-label="Equation-Block">
+<math display="block">(\delta N^2)_{\omega k} = (\tilde{N}/k)(2\pi m/T)^{1/2} \exp(-m\omega^2/2Tk^2). \quad (2)</math>
+</div>
+<div data-bbox="41 806 943 834" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a collision integral in the form <math>\hat{I}_1 g = -g/\tau</math> with a constant time <math>\tau</math>.</p>
+</div>
+<div data-bbox="41 833 943 862" data-label="Text">
+<p><b>SOLUTION.</b> Equation (19.16) reduces to an algebraic equation, from which we determine <math>(\delta f_1 \delta f_2)_{\omega k}^{(t)}</math>, and then find from (19.14)</p>
+</div>
+<div data-bbox="324 873 943 903" data-label="Equation-Block">
+<math display="block">(\delta f_1 \delta f_2)_{\omega k} = \frac{2\tau \tilde{f}(\mathbf{p}_1)}{[1 + \tau^2(k \cdot \mathbf{v}_1 - \omega)^2]} \delta(\mathbf{p}_1 - \mathbf{p}_2). \quad (3)</math>
+</div>

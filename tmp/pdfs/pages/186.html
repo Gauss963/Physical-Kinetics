@@ -1,0 +1,42 @@
+<div data-bbox="18 11 63 27" data-label="Page-Header">§44</div>
+<div data-bbox="353 11 571 27" data-label="Page-Header">Lorentzian Plasmas</div>
+<div data-bbox="870 11 913 27" data-label="Page-Header">177</div>
+<div data-bbox="18 42 913 134" data-label="Text">
+<p>The calculation of the coefficients for the expressions (43.8)–(43.10) requires the solution of the linearized transport equation with the Landau collision integral, which can be done only by approximate numerical methods. As an example, in a hydrogen plasma (<math>z = 1</math>) the coefficients in the expressions for <math>\sigma</math>, <math>\kappa</math> and <math>\eta</math> are respectively 0.6, 0.9 and 0.4.</p>
+</div>
+<div data-bbox="21 171 287 189" data-label="Section-Header">
+<h4>§44. Lorentzian plasmas</h4>
+</div>
+<div data-bbox="21 208 917 375" data-label="Text">
+<p>In calculating the electron contribution to the transport coefficients in a plasma, it is in general necessary to take account of both <math>ei</math> and <math>ee</math> collisions. However, if the ion charge is sufficiently large, <math>ei</math> collisions may have a predominant effect: the <math>ee</math> collision cross-section is proportional to <math>(e^2)^2</math> and the frequency <math>\nu_e</math> of such collisions is proportional also to the electron density <math>N_e</math>; similarly, the frequency of <math>ei</math> collisions is proportional to <math>(ze^2)^2 N_i = e^4 z_i N_e</math>, so that <math>\nu_{ei} \gg \nu_{ee}</math> if <math>z \gg 1</math>. A plasma in which <math>ee</math> collisions may be neglected in comparison with <math>ei</math> collisions is called a <i>Lorentzian plasma</i>. Although this is not a very realistic case, it is interesting both methodologically and for possible application to other systems.†</p>
+</div>
+<div data-bbox="21 375 917 524" data-label="Text">
+<p>Since the ion speeds are small compared with the electron speeds, they may be neglected in the first approximation, i.e. the ions may be regarded as at rest with a given distribution. In the problem of the behaviour of the plasma in an external electric field there is a preferred direction, that of the field <math>\mathbf{E}</math>. If the electron distribution function differs only slightly from the equilibrium form, <math>f = f_0(p) + \delta f</math>, the small correction <math>\delta f</math> is linear in the field, i.e. has the form <math>\delta f = \mathbf{p} \cdot \mathbf{E}g(p)</math>. Under these conditions, the electron–ion collision integral has the same form as that of the collision integral in §11 for the problem of diffusion of a light gas in a heavy gas:</p>
+</div>
+<div data-bbox="377 542 917 561" data-label="Equation-Block">
+<math display="block">C(f) = -\nu_{ei}(v)\delta f, \quad (44.1)</math>
+</div>
+<div data-bbox="24 579 604 598" data-label="Text">
+<p>with the speed-dependent <i>effective collision frequency</i></p>
+</div>
+<div data-bbox="386 614 919 635" data-label="Equation-Block">
+<math display="block">\nu_{ei}(v) = N_i v \sigma_i^{(ei)}, \quad (44.2)</math>
+</div>
+<div data-bbox="24 652 919 691" data-label="Text">
+<p>and <math>\sigma_i^{(ei)}</math> the transport cross-section for scattering of electrons by ions. With this quantity given by (41.7), and <math>zN_i = N_e</math>, we find</p>
+</div>
+<div data-bbox="343 706 919 726" data-label="Equation-Block">
+<math display="block">\nu_{ei}(v) = 4\pi z e^4 N_e L / m^2 v^3. \quad (44.3)</math>
+</div>
+<div data-bbox="24 744 853 763" data-label="Text">
+<p>In the rest of this section we shall write <math>\nu(v)</math> simply, omitting the suffixes <math>ei</math>.</p>
+</div>
+<div data-bbox="24 763 920 837" data-label="Text">
+<p>Let us now calculate the permittivity of a Lorentzian plasma in a spatially uniform (wave vector <math>\mathbf{k} = 0</math>) but periodically varying (<math>\propto e^{-i\omega t}</math>) electric field. The correction <math>\delta f</math> to the equilibrium distribution depends on the time in the same manner, and the transport equation for it is</p>
+</div>
+<div data-bbox="299 851 919 869" data-label="Equation-Block">
+<math display="block">-i\omega \delta f - e\mathbf{E} \cdot \partial f_0 / \partial \mathbf{p} + \nu(v)\delta f = 0. \quad (44.4)</math>
+</div>
+<div data-bbox="28 881 920 911" data-label="Footnote">
+<p><sup>†</sup>For example, a weakly ionized gas, where <math>ei</math> collisions are replaced by collisions between electrons and neutral atoms.</p>
+</div>

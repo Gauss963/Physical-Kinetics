@@ -1,0 +1,51 @@
+<div data-bbox="19 4 53 24" data-label="Page-Header">§6</div>
+<div data-bbox="149 0 807 21" data-label="Page-Header">The Transport Equation for a Slightly Inhomogeneous Gas</div>
+<div data-bbox="911 3 942 19" data-label="Page-Header">19</div>
+<div data-bbox="21 32 942 117" data-label="Text">
+<p>where <math>\mu</math> is the chemical potential of the gas. The distribution in a moving gas differs from (6.7) only by a Galilean transformation of the velocity, as already noted in §5. In order to write this function explicitly, we separate from the total energy <math>\epsilon(\Gamma)</math> of the molecule the kinetic energy of its translational motion:</p>
+</div>
+<div data-bbox="382 130 940 151" data-label="Equation-Block">
+<math display="block">\epsilon(\Gamma) = \frac{1}{2}mv^2 + \epsilon_{\text{int}}; \quad (6.8)</math>
+</div>
+<div data-bbox="24 171 942 236" data-label="Text">
+<p>the internal energy <math>\epsilon_{\text{int}}</math> includes the energy of rotation of the molecule and the vibrational energy. Replacing <math>\mathbf{v}</math> by <math>\mathbf{v} - \mathbf{V}</math>, we find the Boltzmann distribution in a moving gas:</p>
+</div>
+<div data-bbox="288 251 940 289" data-label="Equation-Block">
+<math display="block">f_0 = \exp\left(\frac{\mu - \epsilon_{\text{int}}}{T}\right) \exp\left(\frac{m(\mathbf{v} - \mathbf{V})^2}{2T}\right). \quad (6.9)</math>
+</div>
+<div data-bbox="26 311 942 414" data-label="Text">
+<p>In a slightly inhomogeneous gas, <math>f_0</math> depends on the coordinates and the time, as a result of the variation through the gas (and in the course of time) of its macroscopic properties: the velocity <math>\mathbf{V}</math>, the temperature <math>T</math> and the pressure <math>P</math> (and therefore <math>\mu</math>). Since the gradients of these quantities are assumed small, it is sufficient (in this approximation) to replace <math>f</math> by <math>f_0</math> on the left of the transport equation.</p>
+</div>
+<div data-bbox="28 412 942 492" data-label="Text">
+<p>The calculations can be somewhat simplified by noting the obvious fact that the kinetic coefficients, our real subject of interest, do not depend on the velocity <math>\mathbf{V}</math>. It is therefore sufficient to consider any one point in the gas, and to choose the point where <math>\mathbf{V}</math> (but not, of course, its derivatives) is zero.</p>
+</div>
+<div data-bbox="28 491 940 529" data-label="Text">
+<p>Differentiating the expression (6.9) with respect to time and then putting <math>\mathbf{V} = 0</math>, we obtain</p>
+</div>
+<div data-bbox="178 552 782 592" data-label="Equation-Block">
+<math display="block">\frac{T}{f_0} \frac{\partial f_0}{\partial t} = \left[ \left( \frac{\partial \mu}{\partial T} \right)_P - \frac{\mu - \epsilon(\Gamma)}{T} \right] \frac{\partial T}{\partial t} + \left( \frac{\partial \mu}{\partial P} \right)_T \frac{\partial P}{\partial t} + m\mathbf{v} \cdot \frac{\partial \mathbf{V}}{\partial t}.</math>
+</div>
+<div data-bbox="28 607 524 632" data-label="Text">
+<p>By the familiar formulae of thermodynamics,</p>
+</div>
+<div data-bbox="213 652 742 672" data-label="Equation-Block">
+<math display="block">(\partial \mu / \partial T)_P = -s, \quad (\partial \mu / \partial P)_T = 1/N, \quad \mu = w - Ts,</math>
+</div>
+<div data-bbox="28 687 940 725" data-label="Text">
+<p>where <math>w</math>, <math>s</math> and <math>1/N</math> are the heat function, entropy and volume per gas particle. Hence</p>
+</div>
+<div data-bbox="261 747 942 786" data-label="Equation-Block">
+<math display="block">\frac{T}{f_0} \frac{\partial f_0}{\partial t} = \frac{\epsilon(\Gamma) - w}{T} \frac{\partial T}{\partial t} + \frac{1}{N} \frac{\partial P}{\partial t} + m\mathbf{v} \cdot \frac{\partial \mathbf{V}}{\partial t}. \quad (6.10)</math>
+</div>
+<div data-bbox="28 795 130 821" data-label="Text">
+<p>Similarly,</p>
+</div>
+<div data-bbox="204 838 942 876" data-label="Equation-Block">
+<math display="block">\frac{T}{f_0} \mathbf{v} \cdot \nabla f_0 = \frac{\epsilon(\Gamma) - w}{T} \mathbf{v} \cdot \nabla T + \frac{1}{N} \mathbf{v} \cdot \nabla P + mv_\alpha v_\beta V_{\alpha\beta}, \quad (6.11)</math>
+</div>
+<div data-bbox="28 886 219 915" data-label="Text">
+<p>where for brevity</p>
+</div>
+<div data-bbox="279 927 940 965" data-label="Equation-Block">
+<math display="block">V_{\alpha\beta} = \frac{1}{2} \left( \frac{\partial V_\alpha}{\partial x_\beta} + \frac{\partial V_\beta}{\partial x_\alpha} \right), \quad V_{\alpha\alpha} = \text{div } \mathbf{V}; \quad (6.12)</math>
+</div>

@@ -1,0 +1,53 @@
+<div data-bbox="51 19 84 36" data-label="Page-Header">94</div>
+<div data-bbox="353 18 690 36" data-label="Page-Header">The Diffusion Approximation</div>
+<div data-bbox="48 50 983 174" data-label="Text">
+<p>respect to the change in direction of the momentum. In this integral, the molecules may be regarded as immovable (<math>N</math> being their number density); the number of collisions undergone by an electron per unit time and changing the direction of the momentum from <math>\theta</math> to <math>\theta'</math> (or vice versa) is <math>Nv d\sigma</math>, where <math>d\sigma</math> is the cross-section for scattering of an electron by a molecule at rest, which depends on <math>p</math> and on the angle <math>\alpha</math> between <math>\mathbf{p}</math> and <math>\mathbf{p}'</math>; we assume that the cross-section is already averaged over the orientations of the molecule.</p>
+</div>
+<div data-bbox="50 174 983 210" data-label="Text">
+<p>We shall consider a steady state with a time-independent distribution function, and accordingly the term <math>\partial f / \partial t</math> in (22.1) will be omitted.</p>
+</div>
+<div data-bbox="74 210 484 228" data-label="Text">
+<p>To calculate <math>B</math>, we use the equation</p>
+</div>
+<div data-bbox="407 244 624 263" data-label="Equation-Block">
+<math display="block">(\mathbf{v} - \mathbf{V})^2 = (\mathbf{v}' - \mathbf{V}')^2,</math>
+</div>
+<div data-bbox="50 280 983 371" data-label="Text">
+<p>which expresses the constant magnitude of the relative velocity of the two particles in an elastic collision; <math>\mathbf{v}</math>, <math>\mathbf{V}</math> and <math>\mathbf{v}'</math>, <math>\mathbf{V}'</math> are the initial and final velocities of the electron and the molecule. The change in the velocity of the molecule is small compared with that of the electron (<math>\Delta \mathbf{V} = -m \Delta \mathbf{v} / M</math>); hence, after expanding the above equation, we can put <math>\mathbf{V} = \mathbf{V}'</math>. Then</p>
+</div>
+<div data-bbox="352 379 682 397" data-label="Equation-Block">
+<math display="block">2\mathbf{V} \cdot (\mathbf{v} - \mathbf{v}') = v^2 - v'^2 \approx 2v \Delta v,</math>
+</div>
+<div data-bbox="50 415 540 434" data-label="Text">
+<p>where <math>\Delta v = v - v'</math> is a small quantity. Thus</p>
+</div>
+<div data-bbox="184 450 850 470" data-label="Equation-Block">
+<math display="block">(\Delta p)^2 = m^2(\Delta v)^2 = (m^2/v^2)[(\mathbf{V} \cdot \mathbf{v})^2 + (\mathbf{V} \cdot \mathbf{v}')^2 - 2(\mathbf{V} \cdot \mathbf{v})(\mathbf{V} \cdot \mathbf{v}')].</math>
+</div>
+<div data-bbox="50 487 984 543" data-label="Text">
+<p>The averaging of this expression is carried out in two stages. First, we average over the (Maxwellian) distribution of the molecular velocities <math>\mathbf{V}</math>. Because of the isotropy of this distribution, <math>\langle V_a V_\beta \rangle = \frac{1}{3} \delta_{a\beta} \langle V^2 \rangle</math>, and <math>\langle V^2 \rangle = 3T/M</math>. We therefore have</p>
+</div>
+<div data-bbox="187 558 986 578" data-label="Equation-Block">
+<math display="block">(\Delta p)^2 = (m^2 T / M v^2)(v^2 + v'^2 - 2\mathbf{v} \cdot \mathbf{v}') \approx (2m^2 T / M)(1 - \cos \alpha). \quad (22.2)</math>
+</div>
+<div data-bbox="50 595 986 631" data-label="Text">
+<p>We must now average over the collisions undergone by the electron per unit time; this is done by integrating over <math>Nv d\sigma</math>. The result is</p>
+</div>
+<div data-bbox="357 648 986 667" data-label="Equation-Block">
+<math display="block">B = Nm^2 v \sigma_i T / M = pm T / M l, \quad (22.3)</math>
+</div>
+<div data-bbox="50 685 986 719" data-label="Text">
+<p>where <math>\sigma_i = \int (1 - \cos \alpha) d\sigma</math> is the transport cross-section, and <math>l</math> the mean free path defined as</p>
+</div>
+<div data-bbox="462 729 986 747" data-label="Equation-Block">
+<math display="block">l = 1 / N \sigma_i, \quad (22.4)</math>
+</div>
+<div data-bbox="50 765 690 784" data-label="Text">
+<p>in general a function of <math>p</math>. The flux in (22.1) is therefore</p>
+</div>
+<div data-bbox="394 802 989 836" data-label="Equation-Block">
+<math display="block">s = -\frac{mp}{Ml} \left( vf + T \frac{\partial f}{\partial p} \right). \quad (22.5)</math>
+</div>
+<div data-bbox="54 854 989 892" data-label="Text">
+<p>Note that, according to (22.2), the change in the electron energy in the collision is <math>\Delta \epsilon \sim \bar{v} \Delta p \sim T(m/M)^{1/2} \sim \bar{\epsilon}(m/M)^{1/2}</math>. Hence an appreciable change in this energy</p>
+</div>

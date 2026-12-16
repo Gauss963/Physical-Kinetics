@@ -1,0 +1,47 @@
+<div data-bbox="76 17 118 33" data-label="Page-Header">224</div>
+<div data-bbox="361 17 656 35" data-label="Page-Header">Plasmas in Magnetic Fields</div>
+<div data-bbox="76 49 465 66" data-label="Text">
+<p>for the electron distribution function</p>
+</div>
+<div data-bbox="210 81 953 173" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \delta f &amp;= Q_n \frac{\omega_{Be} \exp[i\{n\varphi - (k_\perp v_\perp / \omega_{Be}) \sin \varphi\}]}{i[k_z v_z - (\omega - n\omega_{Be})]}, \\ Q_n &amp;= \frac{1}{2\pi} \int_0^{2\pi} \exp[-i\{n\tau - (k_\perp v_\perp / \omega_{Be}) \sin \tau\}] Q(v_z, v_\perp, \tau) d\tau. \end{aligned} \right\} \quad (53.19)</math>
+</div>
+<div data-bbox="76 184 953 290" data-label="Text">
+<p>The dependence of the distribution function on the angle <math>\varphi</math> is given explicitly by this formula. In particular, when <math>n = 0</math> and <math>k_\perp \rightarrow 0</math>, the distribution is independent of <math>\varphi</math>. The source of this property is evident from the condition <math>\omega \ll \omega_{Be}</math>, i.e. (53.18) with <math>n = 0</math>: the Larmor rotation frequency is much greater than the field variation frequency, and this "averages" the distribution frequency over the angle of rotation.<sup>†</sup></p>
+</div>
+<div data-bbox="76 345 657 363" data-label="Section-Header">
+<h4>§54. Permittivity of a magnetoactive Maxwellian plasma</h4>
+</div>
+<div data-bbox="76 381 951 417" data-label="Text">
+<p>The electron contribution to the permittivity tensor is calculated from the distribution function by means of the formula</p>
+</div>
+<div data-bbox="324 441 953 474" data-label="Equation-Block">
+<math display="block">P_\alpha = \frac{\epsilon_{\alpha\beta} - \delta_{\alpha\beta}}{4\pi} E_\beta = \frac{e}{i\omega} \int v_\alpha \delta f d^3p \quad (54.1)</math>
+</div>
+<div data-bbox="76 500 951 535" data-label="Text">
+<p>and the ion contribution is similar with <math>-ze</math> instead of <math>e</math>. For a Maxwellian plasma, the integration over <math>d^3p</math> in this expression can be carried out explicitly.</p>
+</div>
+<div data-bbox="99 534 929 553" data-label="Text">
+<p>The function <math>\delta f</math> is given by the integral (53.12), and from the definition (53.10)</p>
+</div>
+<div data-bbox="395 576 951 595" data-label="Equation-Block">
+<math display="block">Q = -(e\mathbf{E} \cdot \mathbf{v} / \omega_{Be} T) f_0. \quad (54.2)</math>
+</div>
+<div data-bbox="76 611 951 648" data-label="Text">
+<p>We can rewrite the integral more compactly by using instead of <math>\mathbf{k} = (k_z, \mathbf{k}_\perp)</math> and <math>\mathbf{E} = (E_z, \mathbf{E}_\perp)</math> the vectors</p>
+</div>
+<div data-bbox="331 669 951 689" data-label="Equation-Block">
+<math display="block">\mathbf{K} = (k_z \tau, 2\tilde{\mathbf{k}}_\perp \sin \frac{1}{2}\tau), \quad \tilde{\mathbf{E}} = (E_z, \tilde{\mathbf{E}}_\perp), \quad (54.3)</math>
+</div>
+<div data-bbox="76 710 951 750" data-label="Text">
+<p>where <math>\tilde{\mathbf{k}}_\perp</math> is <math>\mathbf{k}_\perp</math> turned through <math>\frac{1}{2}\tau</math> in the plane perpendicular to <math>\mathbf{B}_0</math>, and <math>\tilde{\mathbf{E}}_\perp</math> is <math>\mathbf{E}_\perp</math> turned through <math>\tau</math>. Then <math>\delta f</math> becomes</p>
+</div>
+<div data-bbox="254 770 764 806" data-label="Equation-Block">
+<math display="block">\delta f = -\frac{e}{T\omega_{Be}} \int_0^\infty \exp\left\{\frac{i}{\omega_{Be}} (\omega\tau - \mathbf{K} \cdot \mathbf{v})\right\} f_0(p) \tilde{\mathbf{E}} \cdot \mathbf{v} d\tau,</math>
+</div>
+<div data-bbox="76 829 622 848" data-label="Text">
+<p>where <math>f_0(p)</math> is the Maxwellian distribution function.</p>
+</div>
+<div data-bbox="99 878 763 895" data-label="Footnote">
+<p><sup>†</sup>The relevant arguments are given more fully for an analogous situation in § 1.</p>
+</div>

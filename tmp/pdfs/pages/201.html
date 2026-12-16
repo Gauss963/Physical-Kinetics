@@ -1,0 +1,68 @@
+<div data-bbox="57 13 99 30" data-label="Page-Header">192</div>
+<div data-bbox="384 12 621 30" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="57 48 953 79" data-label="Text">
+<p>SOI UTION. From (46.23) the expression for <math>\sigma_i</math> in the quasi-classical case is found by subtracting <math>\log(\gamma e^2/\hbar v)</math> from the logarithm in (5):</p>
+</div>
+<div data-bbox="363 89 953 120" data-label="Equation-Block">
+<math display="block">(\sigma_i)_h = \frac{2\pi e^4}{m^2 v_e^2} \left[ \log \frac{2mv_e^2 a_e}{\gamma e^2} + A \right]. \quad (7)</math>
+</div>
+<div data-bbox="57 134 589 150" data-label="Text">
+<p>For <math>e'</math>, <math>\lambda</math> e get formula (6), with the logarithm <math>L_B</math> replaced by</p>
+</div>
+<div data-bbox="257 160 953 177" data-label="Equation-Block">
+<math display="block">L_{cl} = \log(\Gamma a_e \alpha_{cl} e^2), \quad \log \alpha_{cl} = 2 \log 2 - 2C + A = \log 0.63. \quad (8)</math>
+</div>
+<div data-bbox="57 188 953 232" data-label="Text">
+<p>PROBLEM 3. Determine with improved logarithmic accuracy the rate of energy transfer from electrons to ions in a singly charged (<math>z = 1</math>) plasma, assuming the temperature difference between the electrons and the ions to be small (<math>\delta T = T_e - T_i \ll T_e</math>).†</p>
+</div>
+<div data-bbox="57 230 953 273" data-label="Text">
+<p>SOI UTION Since the ratio <math>m/M</math> is small (and therefore so is the energy transfer per event), it is clear from the start that the equation for the electron distribution function reduces to one of the Fokker–Planck type. It is (see § 21)</p>
+</div>
+<div data-bbox="342 286 657 316" data-label="Equation-Block">
+<math display="block">\frac{\partial f_e}{\partial l} = \frac{1}{p_e} \frac{\partial}{\partial p_e} \left\{ p_e^2 B(p_e) \left[ \frac{\partial f_e}{\partial p_e} + \frac{v_e}{T_i} f_e \right] \right\}.</math>
+</div>
+<div data-bbox="57 327 955 359" data-label="Text">
+<p>We multiply by <math>p_e^2/2m</math> and integrate over <math>4\pi e^2 dp_e</math>. After integrating by parts, we find as the rate of change of the electron energy</p>
+</div>
+<div data-bbox="358 371 637 401" data-label="Equation-Block">
+<math display="block">\frac{dE_e}{dl} = - \int B v_e \left[ \frac{\partial f_e}{\partial p_e} + \frac{v_e}{T_i} f_e \right] d^3 p_e.</math>
+</div>
+<div data-bbox="57 414 953 431" data-label="Text">
+<p>Assuming the electron distribution function Maxwellian, and the temperature difference small, we have</p>
+</div>
+<div data-bbox="375 441 953 491" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{dE_e}{dl} &amp;= \left( \frac{1}{T_e} - \frac{1}{T_i} \right) \int B v_e^2 f_e d^3 p_e \\ &amp;\approx - (\delta T/T^2) N_e (B v_e^2)_e. \end{aligned} \quad (9)</math>
+</div>
+<div data-bbox="57 504 955 534" data-label="Text">
+<p>The coefficient <math>B</math>, as in (21.11), is expressed in terms of the mean square of the change in the electron momentum in a collision with an ion:</p>
+</div>
+<div data-bbox="355 545 953 576" data-label="Equation-Block">
+<math display="block">B = \frac{\Sigma(\Delta p_e)^2}{2\delta l} = \frac{1}{2} N_i v_e \int ((\Delta p_e)^2)_i d\sigma. \quad (10)</math>
+</div>
+<div data-bbox="57 590 367 606" data-label="Text">
+<p>The value of <math>\Delta p_e</math> is given by (46.5):</p>
+</div>
+<div data-bbox="341 617 658 634" data-label="Equation-Block">
+<math display="block">\Delta p_e \approx -V \cdot q/v_e \approx -v_e \cdot q/v_e \equiv v_{iq} q/v_e.</math>
+</div>
+<div data-bbox="57 645 955 676" data-label="Text">
+<p>Substituting in (10) and thence in (9), and using the relation between <math>q</math> and the scattering angle <math>\chi</math> from Problem 1, we get</p>
+</div>
+<div data-bbox="282 686 955 703" data-label="Equation-Block">
+<math display="block">dE_e/dl = - (\delta T/T^2) N m^2 (v_e^3 (v_{iq}^2 \sigma_i))_e \quad (N_i = N_e \equiv N). \quad (11)</math>
+</div>
+<div data-bbox="57 715 955 746" data-label="Text">
+<p>Formula (11) is exactly analogous to (1) in Problem 1, and the subsequent calculations are therefore practically identical. In the Born case,</p>
+</div>
+<div data-bbox="350 757 666 787" data-label="Equation-Block">
+<math display="block">(v_{iq}^2 \sigma_i)_i = \frac{4\pi e^4 T}{m^2 M v_e^2} \left[ \log \frac{2mv_e a_e}{\hbar} + A_i \right],</math>
+</div>
+<div data-bbox="57 798 956 845" data-label="Text">
+<p>where <math>A_i</math> is an integral which differs from <math>A</math> in Problem 1 by having an additional factor <math>2\xi^2</math> in the integrand, a numerical calculation gives <math>A_i = -0.52</math>. The averaging over electron velocities is as in Problem 1. The final result is</p>
+</div>
+<div data-bbox="260 852 955 882" data-label="Equation-Block">
+<math display="block">\frac{dE_e}{dt} = - \frac{4\sqrt{2\pi m} N^2 e^2}{M T^{3/2}} L_B \delta T, \quad L_B = \log(\beta_B(mT)^{1/2} a_e/\hbar), \quad (12)</math>
+</div>
+<div data-bbox="77 902 875 920" data-label="Footnote">
+<p>†This problem was discussed by R. R. Ramazashvili, A. A. Rukhadze and V. P. Silin (1962).</p>
+</div>

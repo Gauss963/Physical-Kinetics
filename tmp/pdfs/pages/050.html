@@ -1,0 +1,45 @@
+<div data-bbox="42 22 83 40" data-label="Page-Header">§12</div>
+<div data-bbox="254 22 672 40" data-label="Page-Header">Diffusion of a Heavy Gas in a Light Gas</div>
+<div data-bbox="853 22 886 40" data-label="Page-Header">41</div>
+<div data-bbox="42 53 728 71" data-label="Text">
+<p>them. The distribution function of the light particles is Maxwellian:</p>
+</div>
+<div data-bbox="314 87 611 122" data-label="Equation-Block">
+<math display="block">f_0 = \frac{N_1}{(2\pi m_1 T)^{3/2}} \exp\left(-\frac{m_1 v^2}{2T}\right),</math>
+</div>
+<div data-bbox="44 142 454 159" data-label="Text">
+<p>where <math>m_1</math> is the mass of a light particle.</p>
+</div>
+<div data-bbox="44 159 886 230" data-label="Text">
+<p>Let us consider one particular heavy particle with velocity <math>\mathbf{v}</math>, and take coordinates moving with that particle; let <math>\mathbf{v}</math> denote the velocities of the light particles in these coordinates. The distribution function of the light particles in these coordinates is <math>f_0(\mathbf{v} + \mathbf{V})</math>; cf. (6.9). Assuming that <math>\mathbf{V}</math> is small, we can write</p>
+</div>
+<div data-bbox="308 248 886 266" data-label="Equation-Block">
+<math display="block">f_0(\mathbf{v} + \mathbf{V}) \approx f_0(\mathbf{v})(1 - m_1 \mathbf{v} \cdot \mathbf{V}/T). \quad (12.3)</math>
+</div>
+<div data-bbox="44 283 888 443" data-label="Text">
+<p>The required resistance <math>\mathbf{f}_r</math> can be calculated as the total momentum transferred to the heavy particle by light particles colliding with it per unit time. The frame of reference is unchanged in a collision. The light particle carries momentum <math>m_1 \mathbf{v}</math>; after the collision, in which its momentum is turned through an angle <math>\alpha</math>, it carries away an average momentum <math>m_1 \mathbf{v} \cos \alpha</math>. The average momentum transferred to the heavy particle in such a collision is therefore <math>m_1 \mathbf{v}(1 - \cos \alpha)</math>. Multiplying this by the flux of light particles with velocity <math>\mathbf{v}</math> and by the cross-section <math>d\sigma</math> for such a collision, and integrating, we obtain the total momentum transferred to the heavy particle:</p>
+</div>
+<div data-bbox="329 462 603 494" data-label="Equation-Block">
+<math display="block">\mathbf{f}_r = m_1 \int f_0(\mathbf{v} + \mathbf{V}) \mathbf{v} \mathbf{v} \sigma_t d^3 p,</math>
+</div>
+<div data-bbox="47 514 889 551" data-label="Text">
+<p>again with the notation (11.4). When <math>f_0(\mathbf{v} + \mathbf{V})</math> is substituted in the form (12.3), the first term gives zero in the integration over directions of <math>\mathbf{v}</math>, leaving</p>
+</div>
+<div data-bbox="312 567 622 601" data-label="Equation-Block">
+<math display="block">\mathbf{f}_r = -\frac{m_1^2}{T} \int f_0(\mathbf{v}) \mathbf{V} \cdot \mathbf{v} \mathbf{v} \sigma_t d^3 p,</math>
+</div>
+<div data-bbox="49 621 398 639" data-label="Text">
+<p>or, averaging over directions of <math>\mathbf{v}</math>,</p>
+</div>
+<div data-bbox="331 656 604 741" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{f}_r &amp;= -\frac{m_1^2}{3T} \mathbf{V} \int f_0(\mathbf{v}) \sigma_t v^3 d^3 p \\ &amp;= -N_1 \frac{m_1^2}{3T} \mathbf{V} \langle \sigma_t v^3 \rangle, \end{aligned}</math>
+</div>
+<div data-bbox="50 760 889 798" data-label="Text">
+<p>where the angle brackets again denote averaging over the ordinary Maxwellian distribution. Lastly, since in this case <math>N_1 \gg N_2</math>, we write <math>N_1 \approx N = P/T</math>, so that</p>
+</div>
+<div data-bbox="367 815 571 849" data-label="Equation-Block">
+<math display="block">\mathbf{f}_r = -\frac{m_1^2 P}{3T^2} \langle \sigma_t v^3 \rangle \mathbf{V}.</math>
+</div>
+<div data-bbox="54 867 892 890" data-label="Text">
+<p>Equating to zero the sum of the resistance <math>\mathbf{f}_r</math> and the external force <math>\mathbf{f}</math>, we find from</p>
+</div>

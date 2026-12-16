@@ -1,0 +1,50 @@
+<div data-bbox="72 13 116 30" data-label="Page-Header">152</div>
+<div data-bbox="409 13 648 30" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="72 45 983 82" data-label="Text">
+<p>Although this equation is non-linear, its solutions are independent of the mean plasma density: if <math>f_i(t, \mathbf{r})</math> is a solution, so is <math>Cf_i</math>, with any constant factor <math>C</math>.</p>
+</div>
+<div data-bbox="72 130 596 149" data-label="Section-Header">
+<h3>§38. Fluid theory for a two-temperature plasma</h3>
+</div>
+<div data-bbox="72 166 983 201" data-label="Text">
+<p>The theoretical treatment is particularly simple for a two-temperature plasma with</p>
+</div>
+<div data-bbox="489 216 983 233" data-label="Equation-Block">
+<math display="block">T_* \gg T_i. \quad (38.1)</math>
+</div>
+<div data-bbox="72 251 983 395" data-label="Text">
+<p>We have already seen in §33 that in this case undamped ion-sound waves can propagate in the plasma, with speed <math>\sim (T_e/M)^{1/2}</math>. This speed is characteristic of the propagation of perturbations in plasmas. Since it is large in comparison with the thermal speeds of the ions, by (38.1), the thermal spread of the ion speeds can be neglected in most problems of plasma motion. The motion of the ion component of the plasma is then described in the one-fluid approximation by a velocity <math>\mathbf{v} \equiv \mathbf{v}_0</math>, which is a specified function of position in space (and of the time), and satisfies the equation</p>
+</div>
+<div data-bbox="450 408 619 425" data-label="Equation-Block">
+<math display="block">M d\mathbf{v}/dt = ez\mathbf{E}.</math>
+</div>
+<div data-bbox="72 436 102 451" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="387 459 980 478" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v}/\partial t + (\mathbf{v} \cdot \nabla)\mathbf{v} = (ez/M)\mathbf{E}. \quad (38.2)</math>
+</div>
+<div data-bbox="72 496 671 515" data-label="Text">
+<p>This is to be combined with the equation of continuity</p>
+</div>
+<div data-bbox="416 532 980 550" data-label="Equation-Block">
+<math display="block">\partial N_i/\partial t + \operatorname{div}(N_i \mathbf{v}) = 0 \quad (38.3)</math>
+</div>
+<div data-bbox="72 567 980 604" data-label="Text">
+<p>and Poisson's equation, which determines the electric field potential <math>\varphi</math> (and hence the field <math>\mathbf{E} = -\nabla\varphi</math>):</p>
+</div>
+<div data-bbox="405 619 980 637" data-label="Equation-Block">
+<math display="block">\Delta\varphi = -4\pi e(zN_i - N_e). \quad (38.4)</math>
+</div>
+<div data-bbox="72 655 980 746" data-label="Text">
+<p>The electron distribution follows adiabatically the field distribution in plasma motions with speeds <math>\mathbf{v} \lesssim (T_e/M)^{1/2} \ll \mathbf{v}_{Te}</math>. As we have seen in §36, the specific expression for the electron density <math>N_e</math> then depends considerably on the nature of the field. For a field without potential wells, it is given simply by the Boltzmann formula (37.7), so that (38.4) becomes</p>
+</div>
+<div data-bbox="364 762 980 781" data-label="Equation-Block">
+<math display="block">\Delta\varphi = -4\pi e N_0 (zN_i/N_0 - e^{ez/T_e}). \quad (38.5)</math>
+</div>
+<div data-bbox="72 798 980 853" data-label="Text">
+<p>Equations (38.2), (38.3) and (38.5) form a complete set of equations for the functions <math>\mathbf{v}</math>, <math>N</math> and <math>\varphi</math>. They can be further simplified for a quasi-neutral plasma: in this case, (37.8) gives</p>
+</div>
+<div data-bbox="310 868 980 888" data-label="Equation-Block">
+<math display="block">e\varphi = T_e \log(zN_i/N_0), \quad e\mathbf{E} = -(T_e/N_i)\nabla N_e, \quad (38.6)</math>
+</div>

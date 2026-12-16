@@ -1,0 +1,47 @@
+<div data-bbox="101 33 132 50" data-label="Page-Header">90</div>
+<div data-bbox="385 31 667 50" data-label="Page-Header">The Diffusion Approximat</div>
+<div data-bbox="101 65 171 82" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="283 93 979 126" data-label="Equation-Block">
+<math display="block">\tilde{A}_\alpha = \int q_\alpha w(\mathbf{p}, \mathbf{q}) d^3 q, \quad B_{\alpha\beta} = \frac{1}{2} \int q_\alpha q_\beta w(\mathbf{p}, \mathbf{q}) d^3 q. \quad (21.3)</math>
+</div>
+<div data-bbox="100 145 980 199" data-label="Text">
+<p>Thus the transport equation is now a differential (not integro-differential) equation. The quantities <math>\tilde{A}_\alpha</math> and <math>B_{\alpha\beta}</math> may be symbolically written as follows to show their significance more clearly:</p>
+</div>
+<div data-bbox="363 223 979 245" data-label="Equation-Block">
+<math display="block">\tilde{A}_\alpha = \sum q_\alpha / \delta t, \quad B_{\alpha\beta} = \sum q_\alpha q_\beta / 2\delta t, \quad (21.4)</math>
+</div>
+<div data-bbox="100 270 980 305" data-label="Text">
+<p>where the summations are over the (large) number of collisions that occur in the time <math>\delta t</math>.</p>
+</div>
+<div data-bbox="100 306 980 343" data-label="Text">
+<p>The expression on the right of (21.2) is the divergence in momentum space, <math>-\partial s_\alpha / \partial p_\alpha</math>, of the vector</p>
+</div>
+<div data-bbox="411 361 980 445" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} s_\alpha &amp;= -\tilde{A}_\alpha f - \frac{\partial}{\partial p_\beta} (B_{\alpha\beta} f) \\ &amp;= -A_\alpha f - B_{\alpha\beta} \partial f / \partial p_\beta, \\ A_\alpha &amp;= \tilde{A}_\alpha + \partial B_{\alpha\beta} / \partial p_\beta. \end{aligned} \right\} \quad (21.5)</math>
+</div>
+<div data-bbox="100 459 980 513" data-label="Text">
+<p>Thus equation (21.2) is, as it should be, an equation of continuity in momentum space, and so the number of particles is automatically conserved in the process. The vector <math>\mathbf{s}</math> is the particle flux density in momentum space.</p>
+</div>
+<div data-bbox="100 513 980 622" data-label="Text">
+<p>According to equations (21.4), the coefficients in the transport equation are expressible in terms of the average characteristics of the collisions, and in this sense their calculation is a purely mechanical problem. In fact, however, there is no need to calculate the <math>A_\alpha</math> and <math>B_{\alpha\beta}</math> individually; they can be expressed in terms of one another by means of the condition for the flux to be zero in statistical equilibrium. In the present case, the equilibrium distribution function is</p>
+</div>
+<div data-bbox="380 639 701 658" data-label="Equation-Block">
+<math display="block">f = \text{constant} \times \exp(-\mathbf{p}^2/2MT),</math>
+</div>
+<div data-bbox="101 676 982 712" data-label="Text">
+<p>where <math>M</math> is the mass of the heavy gas particles and <math>T</math> the temperature of the light gas. Substitution of this expression in the equation <math>\mathbf{s} = 0</math> gives</p>
+</div>
+<div data-bbox="459 730 980 749" data-label="Equation-Block">
+<math display="block">MTA_\alpha = B_{\alpha\beta} p_\beta. \quad (21.6)</math>
+</div>
+<div data-bbox="101 767 500 785" data-label="Text">
+<p>Thus the transport equation becomes</p>
+</div>
+<div data-bbox="361 802 980 837" data-label="Equation-Block">
+<math display="block">\frac{\partial f(t, \mathbf{p})}{\partial t} = \frac{\partial}{\partial p_\alpha} \left[ B_{\alpha\beta} \left( \frac{p_\beta}{MT} f + \frac{\partial f}{\partial p_\beta} \right) \right]. \quad (21.7)</math>
+</div>
+<div data-bbox="103 855 983 910" data-label="Text">
+<p>The coefficients in the first two terms of the expansion of the collision integral are of the same order of magnitude; the reason is that the averaging of the first powers of the quantities <math>q_\alpha</math> in (21.4), whose sign is variable, involves a greater</p>
+</div>

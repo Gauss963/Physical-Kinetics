@@ -1,0 +1,60 @@
+<div data-bbox="121 32 152 48" data-label="Page-Header">24</div>
+<div data-bbox="410 32 656 49" data-label="Page-Header">Kinetic Theory of Gases</div>
+<div data-bbox="123 63 355 80" data-label="Section-Header">
+<h3>§ 8. Viscosity in the gas</h3>
+</div>
+<div data-bbox="123 98 953 184" data-label="Text">
+<p>The viscosity of a gas is calculated by means of the transport equation in the same way as the thermal conductivity. The only difference is that the deviation from equilibrium is due not to the temperature gradient but to the non-uniformity of the gas flow as regards the macroscopic velocity <math>V</math>. It is again assumed that the characteristic dimensions of the problem <math>L \gg l</math>.</p>
+</div>
+<div data-bbox="123 184 953 236" data-label="Text">
+<p>There are, as we know, two kinds of viscosity, the corresponding coefficients being usually denoted by <math>\eta</math> and <math>\zeta</math>. They are defined as the coefficients in the viscous stress tensor <math>\sigma'_{\alpha\beta}</math> which forms part of the momentum flux tensor:</p>
+</div>
+<div data-bbox="403 253 953 271" data-label="Equation-Block">
+<math display="block">\Pi_{\alpha\beta} = P\delta_{\alpha\beta} + \rho V_\alpha V_\beta - \sigma'_{\alpha\beta}, \quad (8.1)</math>
+</div>
+<div data-bbox="342 277 953 297" data-label="Equation-Block">
+<math display="block">\sigma'_{\alpha\beta} = 2\eta(V_{\alpha\beta} - \frac{1}{3}\delta_{\alpha\beta} \operatorname{div} V) + \zeta\delta_{\alpha\beta} \operatorname{div} V, \quad (8.2)</math>
+</div>
+<div data-bbox="123 312 953 366" data-label="Text">
+<p>where <math>V_{\alpha\beta}</math> is defined by (6.12); see FM, § 15. In an incompressible fluid, only the viscosity <math>\eta</math> occurs. The “second viscosity” <math>\zeta</math> appears in motion such that <math>\operatorname{div} V \neq 0</math>. It is convenient to calculate the two coefficients separately.</p>
+</div>
+<div data-bbox="123 366 953 400" data-label="Text">
+<p>Omitting the temperature-gradient term from the general transport equation (6.19), we can write</p>
+</div>
+<div data-bbox="268 416 953 436" data-label="Equation-Block">
+<math display="block">mv_\alpha v_\beta (V_{\alpha\beta} - \frac{1}{3}\delta_{\alpha\beta} \operatorname{div} V) + [\frac{1}{3}mv^2 - \epsilon(\Gamma)/c_t] \operatorname{div} V = I(\chi), \quad (8.3)</math>
+</div>
+<div data-bbox="123 453 953 505" data-label="Text">
+<p>where the terms containing the first and second viscosities have been separated on the left-hand side. In calculating the first viscosity, we have to assume that <math>\operatorname{div} V = 0</math>. The resulting equation can be identically rewritten as</p>
+</div>
+<div data-bbox="400 521 953 541" data-label="Equation-Block">
+<math display="block">m(v_\alpha v_\beta - \frac{1}{3}\delta_{\alpha\beta} v^2) V_{\alpha\beta} = I(\chi), \quad (8.4)</math>
+</div>
+<div data-bbox="123 558 689 575" data-label="Text">
+<p>where the two tensor factors on the left have zero trace.</p>
+</div>
+<div data-bbox="146 575 650 593" data-label="Text">
+<p>The solution of this equation is sought in the form</p>
+</div>
+<div data-bbox="477 609 953 628" data-label="Equation-Block">
+<math display="block">\chi = g_{\alpha\beta} V_{\alpha\beta}, \quad (8.5)</math>
+</div>
+<div data-bbox="123 644 953 681" data-label="Text">
+<p>where <math>g_{\alpha\beta}(\Gamma)</math> is a symmetric tensor; since the trace <math>V_{\alpha\alpha} = 0</math>, by adding a term in <math>\delta_{\alpha\beta}</math> to <math>g_{\alpha\beta}</math> we can always ensure that <math>g_{\alpha\alpha} = 0</math>, without altering <math>\chi</math>. The equation for <math>g_{\alpha\beta}</math> is</p>
+</div>
+<div data-bbox="411 697 953 718" data-label="Equation-Block">
+<math display="block">m(v_\alpha v_\beta - \frac{1}{3}\delta_{\alpha\beta} v^2) = I(g_{\alpha\beta}). \quad (8.6)</math>
+</div>
+<div data-bbox="123 734 629 752" data-label="Text">
+<p>The extra conditions (6.3) are necessarily satisfied.</p>
+</div>
+<div data-bbox="123 752 953 786" data-label="Text">
+<p>The momentum flux is calculated from the distribution function as the integral (5.8). The required part of this, namely the viscous stress tensor, is</p>
+</div>
+<div data-bbox="347 804 953 836" data-label="Equation-Block">
+<math display="block">\sigma'_{\alpha\beta} = -(m/T) \int v_\alpha v_\beta f_0 \chi \, d\Gamma = \eta_{\alpha\beta\gamma\delta} V_{\gamma\delta}, \quad (8.7)</math>
+</div>
+<div data-bbox="386 848 953 878" data-label="Equation-Block">
+<math display="block">\eta_{\alpha\beta\gamma\delta} = -(m/T) \int f_0 v_\alpha v_\beta g_{\gamma\delta} \, d\Gamma. \quad (8.8)</math>
+</div>
+<div data-bbox="703 919 718 935" data-label="Page-Footer">\(/\)</div>

@@ -1,0 +1,42 @@
+<div data-bbox="31 7 62 25" data-label="Page-Header">§9</div>
+<div data-bbox="272 7 654 25" data-label="Page-Header">Symmetry of the Kinetic Coefficients</div>
+<div data-bbox="869 9 904 25" data-label="Page-Header">27</div>
+<div data-bbox="28 38 904 130" data-label="Text">
+<p>in a general form without discussing specific mechanisms of relaxation. However, in a specific calculation of kinetic coefficients from the transport equations, the symmetry principle does not yield any extra conditions to be imposed on the solution of the equations. In such a calculation the requirements of the principle are necessarily satisfied. It is useful to see how this occurs.</p>
+</div>
+<div data-bbox="28 129 903 239" data-label="Text">
+<p>In the general formulation of Onsager's principle (see SP 1, §120), there appears a set of quantities <math>x_a</math> which describe the deviation of the system from equilibrium, and a set of quantities "thermodynamically conjugate" to these, <math>X_a = -\partial S/\partial x_a</math> (where <math>S</math> is the entropy of the system). The relaxation process of a system slightly departing from equilibrium is described by equations which determine the rates of change of the <math>x_a</math> as linear functions of the <math>X_a</math>:</p>
+</div>
+<div data-bbox="382 255 904 283" data-label="Equation-Block">
+<math display="block">\dot{x}_a = - \sum_b \gamma_{ab} X_b, \quad (9.1)</math>
+</div>
+<div data-bbox="31 302 904 340" data-label="Text">
+<p>where the <math>\gamma_{ab}</math> are the kinetic coefficients. According to Onsager's principle, if <math>x_a</math> and <math>x_b</math> behave in the same way under time reversal, then</p>
+</div>
+<div data-bbox="416 358 904 376" data-label="Equation-Block">
+<math display="block">\gamma_{ab} = \gamma_{ba}. \quad (9.2)</math>
+</div>
+<div data-bbox="31 395 713 413" data-label="Text">
+<p>The rate of change of the entropy is given by the quadratic form</p>
+</div>
+<div data-bbox="318 431 904 461" data-label="Equation-Block">
+<math display="block">\dot{S} = - \sum_a X_a \dot{x}_a = \sum_{a,b} \gamma_{ab} X_a X_b. \quad (9.3)</math>
+</div>
+<div data-bbox="31 478 904 515" data-label="Text">
+<p>The first of these expressions is often convenient for establishing the correspondence between the <math>\dot{x}_a</math> and the <math>X_a</math>.</p>
+</div>
+<div data-bbox="31 515 906 626" data-label="Text">
+<p>For thermal conductivity, we take as the rates <math>\dot{x}_a</math> the components <math>q'_a</math> of the dissipative heat flux vector (at any given point in the medium); the suffix <math>a</math> is then the same as the vector suffix <math>\alpha</math>. The corresponding quantities <math>X_a</math> are the derivatives <math>T^{-2} \partial T / \partial x_a</math>; cf. SP 2, §88. Equations (9.1) correspond to <math>q'_a = -\kappa_{a\beta} \partial T / \partial x_\beta</math>, so that the kinetic coefficients <math>\gamma_{ab}</math> are the quantities <math>T^2 \kappa_{a\beta}</math>. According to Onsager's principle, we should have <math>\kappa_{a\beta} = \kappa_{\beta a}</math>.</p>
+</div>
+<div data-bbox="31 624 906 719" data-label="Text">
+<p>Similarly, for the viscosity, we take as the <math>\dot{x}_a</math> the components <math>\sigma'_{a\beta}</math> of the viscous momentum flux tensor; the corresponding <math>X_a</math> are <math>-V_{a\beta}/T</math> (the suffix <math>a</math> here answering to the pair of tensor suffixes <math>\alpha\beta</math>). Equations (9.1) correspond to <math>\sigma'_{a\beta} = \eta_{a\beta\gamma\delta} V_{\gamma\delta}</math>, and the kinetic coefficients are <math>T \eta_{a\beta\gamma\delta}</math>. According to Onsager's principle, we must have <math>\eta_{a\beta\gamma\delta} = \eta_{\gamma\delta a\beta}</math>.</p>
+</div>
+<div data-bbox="31 718 907 809" data-label="Text">
+<p>In the problems of thermal conduction and viscosity of gases, considered in §§7 and 8, the symmetry of the tensors <math>\kappa_{a\beta}</math> and <math>\eta_{a\beta\gamma\delta}</math> was a necessary consequence of the isotropy of the medium, independent of the solution of the transport equation. We shall show, however, that it would also follow from this solution, independently of the isotropy of the gas.</p>
+</div>
+<div data-bbox="31 809 908 862" data-label="Text">
+<p>The procedure for problems of thermal conduction and viscosity in a slightly inhomogeneous gas was to seek the correction to the equilibrium distribution function in the form</p>
+</div>
+<div data-bbox="386 879 907 908" data-label="Equation-Block">
+<math display="block">\chi = \sum_a g_a(\Gamma) X_a, \quad (9.4)</math>
+</div>

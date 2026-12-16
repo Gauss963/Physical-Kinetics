@@ -1,0 +1,53 @@
+<div data-bbox="58 41 99 57" data-label="Page-Header">174</div>
+<div data-bbox="385 41 618 58" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="58 72 542 90" data-label="Text">
+<p>volume and unit time is given by the integral</p>
+</div>
+<div data-bbox="300 108 707 142" data-label="Equation-Block">
+<math display="block">dE/dt = \int \epsilon C(f) d^3p = - \int \epsilon \operatorname{div}_p s d^3p,</math>
+</div>
+<div data-bbox="58 162 316 180" data-label="Text">
+<p>or, integrating by parts,</p>
+</div>
+<div data-bbox="302 198 954 231" data-label="Equation-Block">
+<math display="block">dE/dt = \int s \cdot (\partial \epsilon / \partial p) d^3p = \int s \cdot v d^3p; \quad (42.1)</math>
+</div>
+<div data-bbox="58 252 857 270" data-label="Text">
+<p>the integral over an infinite surface in momentum space is, as usual, zero.</p>
+</div>
+<div data-bbox="58 270 956 360" data-label="Text">
+<p>In the sums (41.3) which determine the electron and ion fluxes in momentum space, the only terms remaining are those which correspond to electron-ion collisions; the electron-electron and ion-ion terms are zero for Maxwellian distributions. Substituting in these remaining terms the Maxwellian distributions with temperatures <math>T'</math> and <math>T</math>, we obtain for the ion flux</p>
+</div>
+<div data-bbox="358 379 650 412" data-label="Equation-Block">
+<math display="block">s_\alpha = \int ff' \left( \frac{v_\beta}{T} - \frac{v'_\beta}{T'} \right) B_{\alpha\beta} d^3p'.</math>
+</div>
+<div data-bbox="60 432 956 467" data-label="Text">
+<p>From (41.5), <math>B_{\alpha\beta} v'_\beta = B_{\alpha\beta} v_\beta</math>; making this change and substituting the flux in (42.1), we find</p>
+</div>
+<div data-bbox="300 487 956 521" data-label="Equation-Block">
+<math display="block">\frac{dE}{dt} = \left( \frac{1}{T} - \frac{1}{T'} \right) \int \int ff' v_\alpha v_\beta B_{\alpha\beta} d^3p d^3p'. \quad (42.2)</math>
+</div>
+<div data-bbox="60 541 958 613" data-label="Text">
+<p>Since the electrons have small masses, their mean speeds are large compared with those of the ions. We can therefore put <math>v'_\alpha - v_\alpha \approx v'_\alpha</math> in <math>B_{\alpha\beta}</math>. Then the quantities <math>B_{\alpha\beta}</math> no longer depend on the <math>v_\alpha</math>, and in (42.2) we can carry out the integration over <math>d^3p</math>:</p>
+</div>
+<div data-bbox="329 625 688 658" data-label="Equation-Block">
+<math display="block">\int f v_\alpha v_\beta d^3p = \frac{1}{3} \delta_{\alpha\beta} N v^3 = \delta_{\alpha\beta} NT/M.</math>
+</div>
+<div data-bbox="60 673 121 689" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="343 705 956 739" data-label="Equation-Block">
+<math display="block">\frac{dE}{dt} = \frac{NT}{M} \left( \frac{1}{T} - \frac{1}{T'} \right) \int f' B d^3p'. \quad (42.3)</math>
+</div>
+<div data-bbox="60 759 958 796" data-label="Text">
+<p>Finally, substituting here from (41.8) <math>B = 4\pi e^4 z^2 L / v'</math> (where <math>ze</math> is the ion charge), and noting that for a Maxwellian distribution</p>
+</div>
+<div data-bbox="353 814 657 848" data-label="Equation-Block">
+<math display="block">\int f' d^3p' / v' = N' \sqrt{2m/\pi T'},</math>
+</div>
+<div data-bbox="60 853 172 869" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="317 885 956 920" data-label="Equation-Block">
+<math display="block">\frac{dE}{dt} = \frac{4NN'z^2 e^4 \sqrt{2\pi m} L}{MT^{3/2}} (T' - T). \quad (42.4)</math>
+</div>

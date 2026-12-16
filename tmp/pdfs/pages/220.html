@@ -1,0 +1,42 @@
+<div data-bbox="41 41 80 59" data-label="Page-Header">§51</div>
+<div data-bbox="352 39 622 57" data-label="Page-Header">Fluctuations in Plasmas</div>
+<div data-bbox="904 39 949 56" data-label="Page-Header">211</div>
+<div data-bbox="41 70 952 162" data-label="Text">
+<p>Subtracting (51.4) and (51.5) from the exact equations (51.1) and (51.2), we obtain equations for the fluctuating parts of the distribution functions and the potential. The terms in the transport equation that are quadratic in <math>\delta\varphi</math> and <math>\delta f_a</math> describe the influence of collisions on the fluctuations. Neglecting these terms and considering the case of spatial homogeneity, i.e. putting</p>
+</div>
+<div data-bbox="384 177 950 198" data-label="Equation-Block">
+<math display="block">\bar{f}_a = \bar{f}_a(\mathbf{p}), \quad \bar{\varphi} = 0, \quad (51.6)</math>
+</div>
+<div data-bbox="41 216 299 234" data-label="Text">
+<p>we obtain the equations</p>
+</div>
+<div data-bbox="313 251 950 287" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta f_a}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f_a}{\partial \mathbf{r}} - e_a \frac{\partial \delta \varphi}{\partial \mathbf{r}} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}} = 0, \quad (51.7)</math>
+</div>
+<div data-bbox="326 298 950 332" data-label="Equation-Block">
+<math display="block">\Delta d\varphi = -4\pi \sum_a e_a \int \delta f_a d^3p. \quad (51.8)</math>
+</div>
+<div data-bbox="41 352 952 405" data-label="Text">
+<p>These equations enable us to express the functions <math>\delta f_a(t, \mathbf{r}, \mathbf{p})</math> at any instant <math>t</math> in terms of their values at some initial instant <math>t = 0</math>, and hence to express the correlation function</p>
+</div>
+<div data-bbox="348 425 950 443" data-label="Equation-Block">
+<math display="block">\langle \delta f_a(t_1, \mathbf{r}_1, \mathbf{p}_1) \delta f_b(t_2, \mathbf{r}_2, \mathbf{p}_2) \rangle \quad (51.9)</math>
+</div>
+<div data-bbox="41 461 954 663" data-label="Text">
+<p>in terms of its value for <math>t_1 = t_2 = 0</math>. This initial value of the correlation function, which we denote by <math>g_{ab}(\mathbf{r}_1 - \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2)</math>, is a largely (see below) arbitrary function. It must be emphasized immediately that this is not the single-time correlation function which (together with the complete different-time correlation function) we are trying to find. The central point which ensures the effectiveness of the method under discussion is that with an arbitrary choice of the function <math>g</math> the correlation function (51.9) thus calculated reduces in the course of time (when <math>t_1</math> and <math>t_2</math> are of the order of the Landau damping time) to a function only of the difference <math>t = t_1 - t_2</math>, independent of the choice of <math>g</math>. The problem is thereby solved: this limiting function is the required different-time correlation function, and its value for <math>t_1 - t_2 = 0</math> is the single-time correlation function.</p>
+</div>
+<div data-bbox="41 663 954 717" data-label="Text">
+<p>To carry out the above programme, we use the components of a Fourier expansion with respect to the coordinates and a one-sided Fourier expansion with respect to the time:</p>
+</div>
+<div data-bbox="267 735 954 770" data-label="Equation-Block">
+<math display="block">\delta f_{a\omega\mathbf{k}}^{(+)}(\mathbf{p}) = \int d^3x \int_0^\infty dt e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)} \delta f_a(t, \mathbf{r}, \mathbf{p}), \quad (51.10)</math>
+</div>
+<div data-bbox="41 794 952 833" data-label="Text">
+<p>and similarly for <math>\varphi_{\omega\mathbf{k}}^{(+)}</math>. Multiplying equations (51.7) and (51.8) by <math>e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)}</math> and integrating over <math>dt</math> from 0 to <math>\infty</math> and over <math>d^3x</math>, we obtain</p>
+</div>
+<div data-bbox="227 854 750 876" data-label="Equation-Block">
+<math display="block">i(\mathbf{k} \cdot \mathbf{v} - \omega) \delta f_{a\omega\mathbf{k}}^{(+)} - ie_a \mathbf{k} \cdot (\partial \bar{f}_a / \partial \mathbf{p}) \delta \varphi_{\omega\mathbf{k}}^{(+)} = \delta f_{a\mathbf{k}}(0, \mathbf{p}),</math>
+</div>
+<div data-bbox="316 890 952 923" data-label="Equation-Block">
+<math display="block">-k^2 \delta \varphi_{\omega\mathbf{k}}^{(+)} = 4\pi \sum_a e_a \int \delta f_{a\omega\mathbf{k}}^{(+)} d^3p. \quad (51.11)</math>
+</div>

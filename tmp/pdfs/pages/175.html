@@ -1,0 +1,59 @@
+<div data-bbox="68 26 109 42" data-label="Page-Header">166</div>
+<div data-bbox="391 26 622 42" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="67 58 954 112" data-label="Text">
+<p>As <math>k \rightarrow 0</math>, <math>\varphi(k)</math> tends to a constant and has no singularity. Hence the asymptotic form of the integral in (40.22) as <math>r \rightarrow \infty</math> is determined by the singularity of this function at <math>\hbar k = 2p_F</math>. Near that point,</p>
+</div>
+<div data-bbox="362 129 653 166" data-label="Equation-Block">
+<math display="block">\varphi_k = \frac{e_1 \pi \hbar^2}{\beta p_F^2} \left[ 1 + \frac{\alpha}{\beta} \xi \log \frac{1}{|\xi|} \right].</math>
+</div>
+<div data-bbox="68 185 868 203" data-label="Text">
+<p>The contribution from this region to the asymptotic value of the integral is</p>
+</div>
+<div data-bbox="341 219 667 241" data-label="Equation-Block">
+<math display="block">\varphi(r) \approx (2e_1 \alpha / \pi \beta^2 r) \operatorname{im}(e^{2ip_F r \hbar} J),</math>
+</div>
+<div data-bbox="369 247 645 283" data-label="Equation-Block">
+<math display="block">J = \int_{-\infty}^{\infty} \xi \log \frac{1}{|\xi|} e^{2ip_F r \xi \hbar} d\xi;</math>
+</div>
+<div data-bbox="68 301 954 337" data-label="Text">
+<p>because of the rapid convergence (see below), the integration with respect to <math>\xi</math> can be taken from <math>-\infty</math> to <math>\infty</math>.</p>
+</div>
+<div data-bbox="68 337 954 393" data-label="Text">
+<p>To calculate the integral <math>J</math>, we divide it into two parts, from <math>-\infty</math> to 0 and from 0 to <math>\infty</math>, and in each part we turn the contour of integration in the complex <math>\xi</math>-plane until it lies along the positive imaginary axis. Then, putting <math>\xi = iy</math>, we obtain</p>
+</div>
+<div data-bbox="322 410 709 446" data-label="Equation-Block">
+<math display="block">J = \int_0^{\infty} e^{-2p_F r y \hbar} \left[ \log \frac{1}{-iy} - \log \frac{1}{iy} \right] y dy.</math>
+</div>
+<div data-bbox="70 464 947 484" data-label="Text">
+<p>The difference in the brackets is just <math>i\pi</math>, so that <math>J = i\pi(\hbar/2p_F r)^2</math>. The final result is</p>
+</div>
+<div data-bbox="380 501 954 537" data-label="Equation-Block">
+<math display="block">\varphi(r) \approx \frac{e_1 \alpha \hbar^2}{2\beta^2 p_F^2} \frac{\cos 2p_F r \hbar}{r^3}. \quad (40.23)</math>
+</div>
+<div data-bbox="70 557 957 629" data-label="Text">
+<p>Thus the potential of the screened field far from the charge oscillates with an amplitude that decreases according to a power law. This result, derived for a degenerate plasma with <math>T = 0</math>, remains valid for low temperatures at distances <math>r \ll \hbar v_F / T</math>.</p>
+</div>
+<div data-bbox="462 663 591 680" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="75 690 959 720" data-label="Text">
+<p>Determine the spectrum of electron oscillations of a degenerate plasma at <math>T = 0</math> in the quasi-classical range of values of <math>k</math>.</p>
+</div>
+<div data-bbox="75 718 959 748" data-label="Text">
+<p><b>SOLUTION.</b> The function <math>\omega(k)</math> is given by <math>\epsilon_1(\omega, k) = 0</math>, with <math>\epsilon_1</math> from (40.17). For small <math>k</math> (<math>kv_F \ll \Omega_e</math>), it is found that <math>kv_F/\omega \ll 1</math>: expanding <math>\epsilon_1(\omega, k)</math> in powers of this ratio, we find</p>
+</div>
+<div data-bbox="416 759 959 789" data-label="Equation-Block">
+<math display="block">\omega = \Omega_e \left[ 1 + \frac{3}{10} \left( \frac{kv_F}{\Omega_e} \right)^2 \right] \quad (1)</math>
+</div>
+<div data-bbox="75 802 957 819" data-label="Text">
+<p>(A. A. Vlasov t938).<sup>†</sup> This part of the spectrum corresponds to ordinary plasma oscillations: cf. (32.5).</p>
+</div>
+<div data-bbox="75 817 959 848" data-label="Text">
+<p>For large <math>k</math> (<math>kv_F \gg \Omega_e</math>, but still <math>\hbar k \ll p_F</math>), we find that <math>\omega \approx kv_F</math>. Solving the equation <math>\epsilon_1 = 0</math> by successive approximation, we find</p>
+</div>
+<div data-bbox="363 856 959 873" data-label="Equation-Block">
+<math display="block">\omega = kv_F [1 + 2 \exp(-2k^2 v_F^2 / 3\Omega_e^2 - 2)] \quad (2)</math>
+</div>
+<div data-bbox="75 883 959 912" data-label="Footnote">
+<p><sup>†</sup>The condition <math>\hbar \Omega_e \ll \epsilon_F</math> for the frequency <math>\Omega_e</math> to be quasi-classical in a degenerate plasma is the same as the condition (40.4) for an ideal plasma.</p>
+</div>

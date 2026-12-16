@@ -1,0 +1,34 @@
+\begin{tikzpicture}[mechanics]
+\foreach \i/\a/\b/\c/\d/\name in {0/2/1.28/4.07/3.46/a,1/1.63/1.56/2.23/2.87/b,2/3.01/2.96/3.62/3.97/c}{
+\begin{scope}[yshift=-\i*6cm]
+\draw[axisline] (0,0)--(5.62,0)node[below]{$k_x$};
+\draw[axisline] (0,0)--(0,4.79)node[left]{$\omega(k_x)$};
+\node at (2.68,-.73) {(\name)};
+\draw[guide] (-.68,\b)--(\a,\b) (-.68,\d)--(\c,\d);
+\draw[dim] (-.55,\b)--(-.55,\d)node[left,midway,black]{$fu$};
+\draw[ForceRed,dashed] ($(\a,\b)!-.22!(\c,\d)$)--($(\a,\b)!1.24!(\c,\d)$);
+\ifcase\i
+ \draw[track] (.68,1.03)..controls (1.22,1.09) and (1.64,1.14)..(2,1.28)
+ ..controls (3.08,1.70) and (3.81,2.51)..(4.07,3.46)
+ ..controls (4.20,3.935) and (4.2,4.22)..(4.27,4.57);
+\or
+ \draw[guide] (4,0)node[below]{$k_{x0}$}--(4,3.49);
+ \draw[track] (.57,.45)..controls (.93,.83) and (1.26,1.19)..(1.63,1.56)
+ ..controls (2.37,2.30) and (3.36,3.14)..(4,3.49)
+ ..controls (4.64,3.84) and (4.86,3.98)..(5.24,4.07);
+ \draw[thick,FieldTeal] (.59,1.92)..controls (1.10,2.27) and (1.73,2.6)..(2.23,2.87)
+ ..controls (2.73,3.14) and (3.38,3.36)..(4,3.49)
+ ..controls (4.62,3.62) and (4.9,3.65)..(5.29,3.68);
+\or
+ \draw[guide] (1.84,0)node[below]{$k_{x0}$}--(1.84,2);
+ % Both branches have slope 1.5 at the common point.
+ \draw[track] (1.43,.61)..controls (1.47,1.23) and (1.52,1.52)..(1.84,2)
+ ..controls (2.48,2.96) and (3.17,3.65)..(3.62,3.97)
+ ..controls (3.935,4.194) and (4.2,4.31)..(4.51,4.59);
+ \draw[thick,FieldTeal] (1.04,.61)..controls (1.28,1.11) and (1.52,1.52)..(1.84,2)
+ ..controls (2.16,2.48) and (2.53,2.76)..(3.01,2.96)
+ ..controls (3.49,3.16) and (4.09,3.31)..(4.71,3.38);
+\fi
+\foreach \p in {(\a,\b),(\c,\d)} \fill[ForceRed] \p circle (1.2pt);
+\end{scope}}
+\end{tikzpicture}

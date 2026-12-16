@@ -1,0 +1,69 @@
+<div data-bbox="39 13 82 31" data-label="Page-Header">
+<p>§30</p>
+</div>
+<div data-bbox="380 12 568 30" data-label="Page-Header">
+<p>Landau Damping</p>
+</div>
+<div data-bbox="39 50 68 64" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="323 64 917 103" data-label="Equation-Block">
+<math display="block">\epsilon_l'' = -\frac{4\pi^2 e^2 m}{k^2} \left[ \frac{df(p_x)}{dp_x} \right]_{v_x=\omega/k}. \quad (30.2)</math>
+</div>
+<div data-bbox="39 120 917 197" data-label="Text">
+<p>The complex permittivity signifies that there is dissipation of the electric field energy in the medium. The formulae for the mean energy <math>Q</math> of a monochromatic electric field dissipated per unit time and volume are as follows. If this field is written in the complex form</p>
+</div>
+<div data-bbox="394 203 557 223" data-label="Equation-Block">
+<math display="block">\mathbf{E} = \mathbf{E}_{\omega k} e^{i(k \cdot r - \omega t)},</math>
+</div>
+<div data-bbox="39 237 580 256" data-label="Text">
+<p>then in the general case of an anisotropic medium†</p>
+</div>
+<div data-bbox="286 270 921 304" data-label="Equation-Block">
+<math display="block">Q = \frac{i\omega}{8\pi} \cdot \frac{1}{2} [\epsilon_{\beta\alpha}^*(\omega, \mathbf{k}) - \epsilon_{\alpha\beta}(\omega, \mathbf{k})] E_\alpha^* E_\beta; \quad (30.3)</math>
+</div>
+<div data-bbox="39 321 920 361" data-label="Text">
+<p>the dissipation is governed by the anti-Hermitian part of the tensor <math>\epsilon_{\alpha\beta}</math>. If this tensor is symmetric, the part in question is just the imaginary part:</p>
+</div>
+<div data-bbox="344 375 920 396" data-label="Equation-Block">
+<math display="block">Q = (\omega/8\pi) \epsilon_{\alpha\beta}''(\omega, \mathbf{k}) E_\alpha E_\beta^*. \quad (30.4)</math>
+</div>
+<div data-bbox="39 410 921 448" data-label="Text">
+<p>In the case of a longitudinal field, only the imaginary part of the longitudinal permittivity remains:</p>
+</div>
+<div data-bbox="391 456 921 476" data-label="Equation-Block">
+<math display="block">Q = (\omega/8\pi) \epsilon_l'' |\mathbf{E}|^2. \quad (30.5)</math>
+</div>
+<div data-bbox="39 486 384 505" data-label="Text">
+<p>Substitution of (30.2) then gives</p>
+</div>
+<div data-bbox="312 514 920 552" data-label="Equation-Block">
+<math display="block">Q = -|\mathbf{E}|^2 \frac{\pi m e^2 \omega}{2k^2} \left[ \frac{df(p_x)}{dp_x} \right]_{v_x=\omega/k}. \quad (30.6)</math>
+</div>
+<div data-bbox="44 571 923 685" data-label="Text">
+<p>Thus dissipation occurs even in a collisionless plasma, a phenomenon predicted by L. D. Landau (1946) and known as <i>Landau damping</i>. Being independent of collisions, it is fundamentally different from dissipation in ordinary absorbing media: the collisionless dissipation does not involve an increase of the entropy and is therefore a thermodynamically reversible process, an aspect to which we shall return in §35.</p>
+</div>
+<div data-bbox="69 686 921 706" data-label="Text">
+<p>The mechanism of Landau damping is closely connected with spatial dispersion.</p>
+</div>
+<div data-bbox="65 720 518 738" data-label="Text">
+<p>†This expression is derived from the general formula</p>
+</div>
+<div data-bbox="420 749 548 766" data-label="Equation-Block">
+<math display="block">Q = (\mathbf{E} \cdot \dot{\mathbf{D}})/4\pi,</math>
+</div>
+<div data-bbox="46 776 923 824" data-label="Text">
+<p>where the angle brackets denote time averaging; see ECM, §61. Here it is assumed that <math>\mathbf{E}</math> and <math>\mathbf{D}</math> are real. If <math>\mathbf{E}</math> is written in the complex form, it has to be replaced in the expression for <math>Q</math> by <math>\frac{1}{2}(\mathbf{E} + \mathbf{E}^*)</math>. The corresponding vector <math>\mathbf{D}</math> has the components</p>
+</div>
+<div data-bbox="350 833 615 852" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \{ \epsilon_{\alpha\beta}(\omega, \mathbf{k}) E_\beta + \epsilon_{\alpha\beta}(-\omega, -\mathbf{k}) E_\beta^* \},</math>
+</div>
+<div data-bbox="49 858 276 876" data-label="Text">
+<p>and <math>\dot{\mathbf{D}}</math> has the components</p>
+</div>
+<div data-bbox="333 880 633 899" data-label="Equation-Block">
+<math display="block">\frac{1}{2} i\omega \{ -\epsilon_{\alpha\beta}(\omega, \mathbf{k}) E_\beta + \epsilon_{\alpha\beta}(-\omega, -\mathbf{k}) E_\beta^* \}.</math>
+</div>
+<div data-bbox="49 909 926 939" data-label="Text">
+<p>On averaging the product <math>\mathbf{E} \cdot \mathbf{D}</math> and using the property (28.6), we obtain (30.3); cf. the next-bull-one footnote.</p>
+</div>

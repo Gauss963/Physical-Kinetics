@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s/\t in {0/-/-,3.45/+/+,6.9/+/- ,10.35/-/+}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0)--(0,1) (1.39,0)--(1.39,1);
+ \draw[green] (1.39,0)node[right,vertex]{$\t$}--(0,0)node[left,vertex]{$\s$};
+ \draw[green] (0,0)--(-.62,-1.22)node[below,vertex]{$-$};
+ \draw[green] (2.01,-1.22)node[below,vertex]{$-$}--(1.39,0);
+ \end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,5 @@
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P $Q/draw.py && tectonic -Z search-path="$(pwd)" $Q/dtest.tex --keep-logs >$Q/dout 2>&1 || { tail $Q/dout;exit 1; }
+tail $Q/dout
+$P $Q/proof.py $Q/dtest.pdf 1 2 2 806

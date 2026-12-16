@@ -1,0 +1,59 @@
+<div data-bbox="63 16 104 32" data-label="Page-Header">112</div>
+<div data-bbox="362 16 683 33" data-label="Page-Header">The Diffusion Approximation</div>
+<div data-bbox="63 46 970 121" data-label="Text">
+<p>The equations (26.18) and (26.19) are solved by Fourier analysis. A set of algebraic equations for the Fourier components <math>\omega_{ik}^{(0)}</math> and <math>\varphi_{ik}^{(0)}</math> is obtained, differing from (26.18) and (26.19) by the change of operators <math>\nabla \rightarrow i\mathbf{k}</math>, <math>\Delta \rightarrow -\mathbf{k}^2</math>. The Fourier component of the function <math>\omega^{(0)}(\mathbf{r})</math> (26.15) on the right of (26.19) is</p>
+</div>
+<div data-bbox="406 138 629 172" data-label="Equation-Block">
+<math display="block">\omega_{\mathbf{k}}^{(0)} = -\frac{e^2}{\epsilon T} \frac{4\pi}{k^2 + 1/a^2}.</math>
+</div>
+<div data-bbox="63 194 733 212" data-label="Text">
+<p>The final result for the Fourier component of the potential is</p>
+</div>
+<div data-bbox="308 229 968 265" data-label="Equation-Block">
+<math display="block">\varphi_{ik}^{(0)} = \frac{4\pi e^2 z_1 z_2 q}{\epsilon T a^2} \frac{i\mathbf{k} \cdot \mathbf{E}}{k^2(k^2 + 1/a^2)(k^2 + q/a^2)}, \quad (26.20)</math>
+</div>
+<div data-bbox="63 275 136 291" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="395 296 968 333" data-label="Equation-Block">
+<math display="block">q = \frac{b_1^{(0)} z_1 - b_2^{(0)} z_2}{(z_1 - z_2)(b_1^{(0)} + b_2^{(0)})}. \quad (26.21)</math>
+</div>
+<div data-bbox="63 353 754 372" data-label="Text">
+<p>Since <math>z_1</math> and <math>z_2</math> have opposite signs, it is evident that <math>0 &lt; q &lt; 1</math>.</p>
+</div>
+<div data-bbox="63 371 968 408" data-label="Text">
+<p>The function <math>\varphi_2^{(0)}(\mathbf{r}_1, \mathbf{r}_2)</math> is the additional potential at <math>\mathbf{r}_1</math> when there is an ion 2 at <math>\mathbf{r}_2</math>. The corresponding field strength is</p>
+</div>
+<div data-bbox="334 426 701 445" data-label="Equation-Block">
+<math display="block">\mathbf{E}_2^{(0)}(\mathbf{r}) = -\nabla_1 \varphi_2^{(0)}(\mathbf{r}_1, \mathbf{r}_2) = -\nabla \varphi_2^{(0)}(\mathbf{r}).</math>
+</div>
+<div data-bbox="63 464 970 500" data-label="Text">
+<p>Its value for <math>\mathbf{r}_1 = \mathbf{r}_2</math> (i.e. <math>\mathbf{r} = 0</math>) gives the required field which acts on the ion 2 itself and thus alters its mobility.</p>
+</div>
+<div data-bbox="90 500 587 520" data-label="Text">
+<p>The Fourier component <math>\mathbf{E}_{ik}^{(0)} = -i\mathbf{k}\varphi_{ik}^{(0)}</math>. Hence</p>
+</div>
+<div data-bbox="227 537 810 573" data-label="Equation-Block">
+<math display="block">\mathbf{E}_2^{(0)}(0) = \left[ - \int i\mathbf{k}\varphi_{ik}^{(0)} e^{i\mathbf{k} \cdot \mathbf{r}} \frac{d^3k}{(2\pi)^3} \right]_{\mathbf{r}=0} = - \int i\mathbf{k}\varphi_{ik}^{(0)} d^3k / (2\pi)^3.</math>
+</div>
+<div data-bbox="63 593 592 611" data-label="Text">
+<p>Substitution of (26.20) here leads to the integral</p>
+</div>
+<div data-bbox="336 629 700 666" data-label="Equation-Block">
+<math display="block">\mathbf{I} = \int \frac{\mathbf{k}(\mathbf{k} \cdot \mathbf{E})}{k^2(k^2 + 1/a^2)(k^2 + q/a^2)(2\pi)^3} d^3k.</math>
+</div>
+<div data-bbox="63 685 970 740" data-label="Text">
+<p>The averaging over the directions of <math>\mathbf{k}</math> replaces <math>\mathbf{k}(\mathbf{k} \cdot \mathbf{E})</math> by <math>\frac{1}{3}k^2\mathbf{E}</math>, and the integral with respect to <math>k</math> is then calculated from the residues of the integrand at the poles <math>k = i/a</math> and <math>k = i\sqrt{q/a}</math>:</p>
+</div>
+<div data-bbox="387 747 610 766" data-label="Equation-Block">
+<math display="block">\mathbf{I} = \mathbf{E}a/12\pi(1 + \sqrt{q}).</math>
+</div>
+<div data-bbox="68 785 520 803" data-label="Text">
+<p>Thus the total field acting on the ion 2 is</p>
+</div>
+<div data-bbox="334 820 972 856" data-label="Equation-Block">
+<math display="block">\mathbf{E} + \mathbf{E}_2^{(0)}(0) = \left[ 1 - \frac{e^2|z_1z_2|q}{3\epsilon Ta(1 + \sqrt{q})} \right] \mathbf{E}. \quad (26.22)</math>
+</div>
+<div data-bbox="68 874 974 912" data-label="Text">
+<p>A similar result is obtained for the field acting on the ion 1, as is evident from the symmetry of the expression (26.22) with respect to the suffixes 1 and 2. Multiplying</p>
+</div>

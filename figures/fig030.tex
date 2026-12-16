@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\draw[guide] (0,-4.6)--(0,4.6) (-2.46,0)--(2.46,0);
+\foreach \i in {-1,1}{
+ \draw[track] (0,4.16*\i)ellipse(.64 and .20);
+ \draw[track,samples=260,domain=-4.16:4.16] plot ({\i*(.64+.067*sin(346.15385*(\x+4.16))^2)},\x);
+}
+\begin{scope}
+\clip (-.71,-4.15)rectangle(.71,4.15);
+\path[draw=FieldTeal,thick,fill=FieldTeal!10,rotate=-12] (0,0) ellipse (.275 and 3.14);
+\path[pattern=north west lines,pattern color=FieldTeal,rotate=-12] (0,0) ellipse (.275 and 3.14);
+\end{scope}
+\draw[vec] (0,0)--(168:2.22) node[above]{$\mathbf B$};
+\draw[angle arc] (168:1.66) arc(168:180:1.66);
+\node[below,AngleInk] at (-1.66,0) {$\theta$};
+\end{tikzpicture}

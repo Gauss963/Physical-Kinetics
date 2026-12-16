@@ -1,0 +1,32 @@
+<div data-bbox="91 34 122 51" data-label="Page-Header">70</div>
+<div data-bbox="399 34 657 53" data-label="Page-Header">Kinetic Theory of Gase.</div>
+<div data-bbox="91 65 970 156" data-label="Text">
+<p>Let <math>t_0</math> be some instant before the collision, when the two particles are still far apart (<math>|\mathbf{r}_{10} - \mathbf{r}_{20}| \gg d</math>, where the suffix zero denotes the values of quantities at that instant). The statistical independence of colliding particles means that at such an instant <math>t_0</math> the two-particle distribution function is the product of two one-particle functions <math>f^{(1)}</math>. Hence the integration of (16.10) from <math>t_0</math> to <math>t</math> gives</p>
+</div>
+<div data-bbox="357 172 970 192" data-label="Equation-Block">
+<math display="block">f^{(2)}(t, \tau_1, \tau_2) = f^{(1)}(t_0, \tau_{10})f^{(1)}(t_0, \tau_{20}). \quad (16.11)</math>
+</div>
+<div data-bbox="91 209 970 317" data-label="Text">
+<p>Here <math>\tau_{10} = (\mathbf{r}_{10}, \mathbf{p}_{10})</math> and <math>\tau_{20} = (\mathbf{r}_{20}, \mathbf{p}_{20})</math> are to be understood as those values of the coordinates and momenta which the particles must have at the instant <math>t_0</math> in order to acquire the necessary values <math>\tau_1 = (\mathbf{r}_1, \mathbf{p}_1)</math> and <math>\tau_2 = (\mathbf{r}_2, \mathbf{p}_2)</math> at the instant <math>t</math>; in this sense, <math>\tau_{10}</math> and <math>\tau_{20}</math> are functions of <math>\tau_1</math>, <math>\tau_2</math> and <math>t - t_0</math> (only <math>\mathbf{r}_{10}</math> and <math>\mathbf{r}_{20}</math> depend on <math>t - t_0</math>; the values of <math>\mathbf{p}_{10}</math> and <math>\mathbf{p}_{20}</math> relate to particles moving freely before the collision, and do not depend on the choice of <math>t - t_0</math>).</p>
+</div>
+<div data-bbox="91 316 970 408" data-label="Text">
+<p>Let us now return to (16.7), which is to become the transport equation. The left-hand side already has the required form; we shall now be concerned with the integral on the right, which is ultimately to become the collision integral in the Boltzmann equation. Substituting in this integral <math>f^{(2)}</math> from (16.11) and changing on both sides from <math>f^{(1)}</math> to <math>f = \mathcal{N}f^{(1)}</math>, we write</p>
+</div>
+<div data-bbox="378 425 685 459" data-label="Equation-Block">
+<math display="block">\frac{\partial f(t, \tau_1)}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f(t, \tau_1)}{\partial \mathbf{r}_1} = C(f),</math>
+</div>
+<div data-bbox="95 466 165 482" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="322 485 973 520" data-label="Equation-Block">
+<math display="block">C(f) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{f(t_0, \tau_{10})f(t_0, \tau_{20})\} d\tau_2. \quad (16.12)</math>
+</div>
+<div data-bbox="94 535 974 719" data-label="Text">
+<p>Only the range <math>|\mathbf{r}_2 - \mathbf{r}_1| \sim d</math>, i.e. the region in which the collision occurs, is important in the integral (16.12). In this range, however, we can neglect (in the first approximation, which is being considered here) the coordinate dependence of <math>f</math>, which varies appreciably only over distances <math>L</math>, the characteristic dimensions of the problem, which are certainly large in comparison with <math>d</math>. The final form of the collision integral will therefore be unaltered if, in order to simplify somewhat the analysis and the formulae, we take the case of spatial homogeneity, i.e. assume that <math>f</math> is independent of the coordinates. It may be noted immediately that the explicit time dependence through <math>\mathbf{r}_{10}(t)</math> and <math>\mathbf{r}_{20}(t)</math> then disappears from the functions <math>f(t_0, \mathbf{p}_{10})</math> and <math>f(t_0, \mathbf{p}_{20})</math>.</p>
+</div>
+<div data-bbox="94 718 973 809" data-label="Text">
+<p>We can transform the integrand in (16.12) by using the fact that the expression in the braces is an integral of the motion (and appeared as such in (16.11)); independently of this, it is obvious that <math>\mathbf{p}_{10}</math> and <math>\mathbf{p}_{20}</math>, the values of the momenta at a fixed instant <math>t_0</math>, are by definition integrals of the motion. Using also the fact mentioned above that they contain no explicit dependence on the time <math>t</math>, we have</p>
+</div>
+<div data-bbox="98 826 973 909" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20}) = \left( \mathbf{v}_1 \cdot \frac{\partial}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial}{\partial \mathbf{r}_2} - \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} - \frac{\partial U_{12}}{\partial \mathbf{r}_2} \cdot \frac{\partial}{\partial \mathbf{p}_2} \right) f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20}) = 0. \quad (16.13)</math>
+</div>

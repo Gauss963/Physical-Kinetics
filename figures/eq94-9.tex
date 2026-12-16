@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\node at (-1.42,0) {$-\ii\Sigma^{-+}={}$};
+\draw[pair] (0,-.64)node[left,vertex]{$-$}--(0,.64)node[left,vertex]{$-$}
+ (1.38,-.64)node[right,vertex]{$+$}--(1.38,.64)node[right,vertex]{$+$};
+\draw[exactgreen] (1.38,-.64)--(0,-.64);
+\draw[exactgreen] (1.38,.64) to[bend right=47] (0,.64);
+\draw[exactgreen] (0,.64) to[bend right=47] (1.38,.64);
+\node at (2.5,0) {$+$};
+\foreach \x in {3.45,4.65,5.85} \draw[exactgreen] (\x+1.20,0)--(\x,0);
+\draw[pair] (3.45,0)node[below,vertex]{$-$} to[bend left=55] (5.85,0)node[above right,vertex,yshift=1.5pt]{$-$}
+ (4.65,0)node[above,vertex]{$+$} to[bend right=55] (7.05,0)node[above,vertex]{$+$};
+\node at (7.93,0) {$+\cdots$};
+\end{tikzpicture}

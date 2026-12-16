@@ -1,0 +1,53 @@
+<div data-bbox="43 25 84 42" data-label="Page-Header">126</div>
+<div data-bbox="370 24 610 41" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="43 55 953 184" data-label="Text">
+<p>As is seen from (30.6), the dissipation is due to electrons whose speed in the direction of propagation of the electric wave is equal to the phase velocity of the wave, <math>v_x = \omega/k</math>; such electrons are said to be moving in phase with the wave.† The field is stationary with respect to these electrons, and can therefore do work on them that is not zero on averaging over time as it is for other electrons with respect to which the field oscillates. It is instructive to examine this mechanism more closely, with a direct derivation of (30.6) that does not use the transport equation.</p>
+</div>
+<div data-bbox="69 184 799 202" data-label="Text">
+<p>Let an electron be moving along the <math>x</math>-axis in a weak electric field</p>
+</div>
+<div data-bbox="358 218 953 238" data-label="Equation-Block">
+<math display="block">E(t, x) = \text{re}\{E_0 e^{i(kx - \omega t)} e^{i\delta}\} \quad (30.7)</math>
+</div>
+<div data-bbox="43 255 953 311" data-label="Text">
+<p>in that direction; the factor <math>e^{i\delta}</math> describes the slow application of the field beginning at <math>t = -\infty</math>. We shall seek the speed <math>v_x \equiv w</math> and the coordinate <math>x</math> of the moving electron in the form</p>
+</div>
+<div data-bbox="353 324 638 341" data-label="Equation-Block">
+<math display="block">w = w_0 + \delta w, \quad x = x_0 + \delta x,</math>
+</div>
+<div data-bbox="43 359 953 415" data-label="Text">
+<p>where <math>\delta w</math> and <math>\delta x</math> are the corrections to the unperturbed motion <math>x_0 = w_0 t</math> with constant speed <math>w_0</math>. The equation of motion of the electron, linearized with respect to small quantities, is</p>
+</div>
+<div data-bbox="322 429 660 490" data-label="Equation-Block">
+<math display="block">\begin{aligned} m \frac{d\delta w}{dt} &amp;= -eE(t, x_0) \\ &amp;= -e \text{re}\{E_0 e^{ikt(w_0 - \omega/k)} e^{i\delta}\}. \end{aligned}</math>
+</div>
+<div data-bbox="45 495 122 512" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="332 510 954 595" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \delta w &amp;= -\frac{e}{m} \text{re} \frac{E(t, x_0)}{ik(w_0 - \omega/k) + \delta}, \\ \delta x &amp;= -\frac{e}{m} \text{re} \frac{E(t, x_0)}{[ik(w_0 - \omega/k) + \delta]^2}. \end{aligned} \right\} \quad (30.8)</math>
+</div>
+<div data-bbox="69 612 783 632" data-label="Text">
+<p>The mean work done by the field on the electron per unit time is</p>
+</div>
+<div data-bbox="321 647 708 732" data-label="Equation-Block">
+<math display="block">\begin{aligned} q &amp;= -e \langle w E(t, x) \rangle \\ &amp;= -e \langle (w_0 + \delta w) E(t, x_0 + \delta x) \rangle \\ &amp;\approx -e w_0 \left\langle \frac{\partial E}{\partial x_0} \delta x \right\rangle - e \langle \delta w \cdot E(t, x_0) \rangle, \end{aligned}</math>
+</div>
+<div data-bbox="45 736 294 755" data-label="Text">
+<p>or, in complex form, ‡</p>
+</div>
+<div data-bbox="305 760 687 781" data-label="Equation-Block">
+<math display="block">q = -\frac{1}{2} e \text{re}\{w_0 \delta x \partial E^* / \partial x_0 + \delta w \cdot E^*\}.</math>
+</div>
+<div data-bbox="66 807 954 838" data-label="Footnote">
+<p>†Note that the difference <math>\omega - k</math>. v is the field frequency in a frame of reference moving with the electron. ‡If two quantities A and B periodic in time are written in complex form (<math>\propto e^{-i\omega t}</math>), then</p>
+</div>
+<div data-bbox="344 847 651 865" data-label="Equation-Block">
+<math display="block">\langle \text{re } A \cdot \text{re } B \rangle = \frac{1}{4} \langle (A + A^*)(B + B^*) \rangle.</math>
+</div>
+<div data-bbox="48 875 847 894" data-label="Text">
+<p>On averaging, the products AB and A*B*, which contain <math>e^{-2i\omega t}</math> and <math>e^{2i\omega t}</math>, give zero, leaving</p>
+</div>
+<div data-bbox="316 901 680 920" data-label="Equation-Block">
+<math display="block">\langle \text{re } A \cdot \text{re } B \rangle = \frac{1}{4} (AB^* + A^*B) = \frac{1}{2} \text{re}(AB^*).</math>
+</div>

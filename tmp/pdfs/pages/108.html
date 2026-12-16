@@ -1,0 +1,42 @@
+<div data-bbox="18 25 60 45" data-label="Page-Header">§23</div>
+<div data-bbox="164 23 759 42" data-label="Page-Header">Fluctuations in a Weakly Ionized Non-equilibrium Gas</div>
+<div data-bbox="878 24 911 41" data-label="Page-Header">99</div>
+<div data-bbox="18 57 913 187" data-label="Text">
+<p>The transport equation (22.1) takes account of the collisions of electrons only with molecules, not with other electrons. There is therefore no mechanism here to establish a single-time correlation between electrons with different momenta, and the "initial" condition for the function <math>g(t, \mathbf{p})</math> is the same as in the equilibrium state. Since we are concerned with the fluctuation of the distribution function averaged over the whole volume of the gas, the constancy of the number of particles (electrons) has to be taken into account.<sup>†</sup> According to (20.17), we then have</p>
+</div>
+<div data-bbox="198 205 723 239" data-label="Equation-Block">
+<math display="block">\langle \delta f(0, \mathbf{p}) \delta f(0, \mathbf{p}') \rangle = \frac{1}{q_e} [\bar{f}(\mathbf{p}) \delta(\mathbf{p} - \mathbf{p}') - \frac{1}{N_e} \bar{f}(\mathbf{p}) \bar{f}(\mathbf{p}')]</math>
+</div>
+<div data-bbox="18 259 751 279" data-label="Text">
+<p>(where <math>N_e</math> is the electron density), and hence for the initial function</p>
+</div>
+<div data-bbox="339 298 911 329" data-label="Equation-Block">
+<math display="block">g(0, \mathbf{p}) = \frac{1}{q_e} \bar{f}(\mathbf{p})(\mathbf{v} - \mathbf{V}), \quad (23.6)</math>
+</div>
+<div data-bbox="18 348 911 390" data-label="Text">
+<p>where <math>\mathbf{V}</math> is the mean electron velocity in the state having the distribution <math>\bar{f}(\mathbf{p})</math>. This velocity is, of course, parallel to the field <math>\mathbf{E}</math>; we may write it as</p>
+</div>
+<div data-bbox="401 408 912 426" data-label="Equation-Block">
+<math display="block">\mathbf{V} = -eb\mathbf{E}, \quad (23.7)</math>
+</div>
+<div data-bbox="18 445 913 483" data-label="Text">
+<p>where <math>b</math> is the mobility. The constancy of the total number of electrons signifies that <math>\int \delta f d^3p = 0</math>, and so</p>
+</div>
+<div data-bbox="373 503 912 536" data-label="Equation-Block">
+<math display="block">\int g(t, \mathbf{p}) d^3p = 0. \quad (23.8)</math>
+</div>
+<div data-bbox="18 558 913 633" data-label="Text">
+<p>Following the method described in § 19, we take the one-sided Fourier transform of (23.5), multiplying by <math>e^{i\omega t}</math> and integrating with respect to <math>t</math> from 0 to <math>\infty</math>. The term <math>e^{i\omega t} \partial g / \partial t</math> is integrated by parts with the initial condition (23.6) and the condition <math>g(\infty, \mathbf{p}) = 0</math>. The result is</p>
+</div>
+<div data-bbox="179 648 912 725" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; -i\omega g^{(+)} - e(\mathbf{E} \cdot \partial / \partial \mathbf{p}) g^{(+)} - \frac{1}{p^2} \frac{\partial}{\partial p} \left[ \frac{mTp^3}{Ml} \left( \frac{v}{T} g^{(+)} + \frac{\partial g^{(+)}}{\partial p} \right) \right] \\ &amp; + N_e v \int [g^{(+)}(\mathbf{p}) - g^{(+)}(\mathbf{p}')] d\sigma = \frac{1}{q_e} \bar{f}(\mathbf{p})(\mathbf{v} - \mathbf{V}), \end{aligned} \quad (23.9)</math>
+</div>
+<div data-bbox="18 734 87 751" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="321 762 912 797" data-label="Equation-Block">
+<math display="block">g^{(+)}(\omega, \mathbf{p}) = \int_0^\infty e^{i\omega t} g(t, \mathbf{p}) dt. \quad (23.10)</math>
+</div>
+<div data-bbox="18 816 915 930" data-label="Footnote">
+<p><sup>†</sup>As we are concerned only with the influence on fluctuations of the departure from equilibrium caused by the presence of the field, we neglect fluctuations of the total number of electrons resulting from ionization and recombination processes. These fluctuations may be strictly absent when all the electrons are formed by impurities with low ionization potential; the total number of electrons is then simply equal to the total number of impurity atoms. We also neglect fluctuations in the concentration of neutral molecules. The relative fluctuation of this concentration is certainly small in comparison with the corresponding quantity for electrons, since the electron density is much less than the molecular concentration.</p>
+</div>

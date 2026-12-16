@@ -1,0 +1,47 @@
+<div data-bbox="63 25 106 42" data-label="Page-Header">122</div>
+<div data-bbox="389 25 628 42" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="63 57 964 131" data-label="Text">
+<p>the momentum. For such a function, the direction of the vector <math>\partial f_0 / \partial \mathbf{p}</math> is the same as that of <math>\mathbf{p} = m\mathbf{v}</math>, and its scalar product with <math>\mathbf{v} \times \mathbf{B}</math> is zero. In the linear approximation, therefore, the magnetic field does not affect the distribution function. The resulting equation for <math>\delta f</math> is</p>
+</div>
+<div data-bbox="381 145 964 183" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta f}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f}{\partial \mathbf{r}} = e\mathbf{E} \cdot \frac{\partial f_0}{\partial \mathbf{p}}. \quad (29.1)</math>
+</div>
+<div data-bbox="63 196 964 235" data-label="Text">
+<p>The function <math>\delta f</math> is assumed to be proportional to <math>\exp[i(\mathbf{k} \cdot \mathbf{r} - \omega t)]</math>, like the field <math>\mathbf{E}</math>. Then (29.1) gives</p>
+</div>
+<div data-bbox="395 236 964 272" data-label="Equation-Block">
+<math display="block">\delta f = \frac{e\mathbf{E}}{i(\mathbf{k} \cdot \mathbf{v} - \omega)} \cdot \frac{\partial f_0}{\partial \mathbf{p}}. \quad (29.2)</math>
+</div>
+<div data-bbox="63 286 964 362" data-label="Text">
+<p>The condition for the field to be small results from the requirement that <math>\delta f</math> be small in comparison with <math>f_0</math>. The coefficient of <math>\partial f_0 / \partial \mathbf{p}</math> in (29.2) is the amplitude of the momentum acquired by the electron in the field <math>\mathbf{E}</math>. This must be small in comparison with the mean momentum <math>m\bar{v}</math> determined according to the distribution <math>f_0</math>.</p>
+</div>
+<div data-bbox="63 361 984 435" data-label="Text">
+<p>In an unperturbed plasma, the electron charge density is balanced at every point by the ion charges, and the current density is identically zero, since the plasma is isotropic. The charge density and current density in the plasma perturbed by the field are</p>
+</div>
+<div data-bbox="319 441 964 477" data-label="Equation-Block">
+<math display="block">\rho = -e \int \delta f d^3p, \quad \mathbf{j} = -e \int \mathbf{v} \delta f d^3p. \quad (29.3)</math>
+</div>
+<div data-bbox="63 493 964 531" data-label="Text">
+<p>These quantities, like <math>\delta f</math>, are proportional to <math>\exp[i(\mathbf{k} \cdot \mathbf{r} - \omega t)]</math>, and according to (28.1) their relation to the dielectric polarization is given by</p>
+</div>
+<div data-bbox="384 546 964 564" data-label="Equation-Block">
+<math display="block">i\mathbf{k} \cdot \mathbf{P} = -\rho, \quad -i\omega\mathbf{P} = \mathbf{j}. \quad (29.4)</math>
+</div>
+<div data-bbox="63 580 964 618" data-label="Text">
+<p>The method of taking the integrals in (29.3) requires more precise specification, however, since the function <math>\delta f</math> has a pole at</p>
+</div>
+<div data-bbox="461 632 964 650" data-label="Equation-Block">
+<math display="block">\omega = \mathbf{k} \cdot \mathbf{v}. \quad (29.5)</math>
+</div>
+<div data-bbox="63 664 967 834" data-label="Text">
+<p>In order to attach a meaning to the integral, we shall consider not a strictly harmonic field (<math>\propto e^{-i\omega t}</math>) but one which is applied with infinite slowness from <math>t = -\infty</math> onwards. This description of the field corresponds to adding to its frequency an infinitesimal positive imaginary part, i.e. replacing <math>\omega</math> by <math>\omega + i\delta</math> with <math>\delta \rightarrow +0</math>: we then have <math>E \propto e^{-i\omega t} e^{i\delta} \rightarrow 0</math> as <math>t \rightarrow -\infty</math>, and the unlimited increase of the field caused by the factor <math>e^{i\delta}</math> is unimportant as <math>t \rightarrow \infty</math>, since the causality principle shows that it cannot affect what is observed at finite times <math>t</math> (whereas with <math>\delta &lt; 0</math> the field would have been large in the past, and this would prevent the use of the approximation linear in the field). Thus the rule for avoiding the poles (29.5) is expressed by</p>
+</div>
+<div data-bbox="447 852 964 871" data-label="Equation-Block">
+<math display="block">\omega \rightarrow \omega + i0; \quad (29.6)</math>
+</div>
+<div data-bbox="67 885 603 904" data-label="Text">
+<p>this was first established by L. D. Landau (1946).</p>
+</div>
+<div data-bbox="67 903 967 942" data-label="Text">
+<p>The rule (29.6) can also be arrived at from a different standpoint, by including in the transport equation an infinitesimal collision integral <math>C(f) = -\nu\delta f</math>. The addition</p>
+</div>

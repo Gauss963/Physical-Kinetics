@@ -1,0 +1,44 @@
+<div data-bbox="68 21 112 38" data-label="Page-Header">216</div>
+<div data-bbox="396 21 630 38" data-label="Page-Header">Collisions in Plasmas</div>
+<div data-bbox="66 53 266 70" data-label="Text">
+<p>(<math>\hbar\omega \ll T</math>) becomes</p>
+</div>
+<div data-bbox="317 87 959 106" data-label="Equation-Block">
+<math display="block">(E_\alpha E_\beta)_{\omega \mathbf{k}} = - (2\omega T/\hbar c^2) \text{im } D_{\alpha\beta}^R(\omega, \mathbf{k}); \quad (51.27)</math>
+</div>
+<div data-bbox="66 123 957 142" data-label="Text">
+<p>see SP 2 (76.3), (77.2). In a medium with spatial dispersion, the Green's function is†</p>
+</div>
+<div data-bbox="250 160 959 194" data-label="Equation-Block">
+<math display="block">D_{\alpha\beta}^R(\omega, \mathbf{k}) = \frac{4\pi\hbar}{\omega^2 \epsilon_i / c^2 - k^2} \left( \delta_{\alpha\beta} - \frac{k_\alpha k_\beta}{k^2} \right) + \frac{4\pi\hbar c^2}{\omega^2 \epsilon_i} \frac{k_\alpha k_\beta}{k^2}. \quad (51.28)</math>
+</div>
+<div data-bbox="66 212 959 250" data-label="Text">
+<p>Substitution of the longitudinal part of this function (the second term) in (51.27) gives (51.25) and (51.26).</p>
+</div>
+<div data-bbox="91 250 721 268" data-label="Text">
+<p>Lastly, let us return to (51.4) and show that the expression</p>
+</div>
+<div data-bbox="360 286 959 320" data-label="Equation-Block">
+<math display="block">e_a \frac{\partial}{\partial \mathbf{p}} \cdot \left\langle \frac{\partial \delta \varphi(t, \mathbf{r})}{\partial \mathbf{r}} \delta f_a(t, \mathbf{r}, \mathbf{p}) \right\rangle \quad (51.29)</math>
+</div>
+<div data-bbox="66 338 959 410" data-label="Text">
+<p>on the right-hand side is in fact the same as the familiar expression for the collision integral in a plasma. The quantity (51.29) is obtained from the correlation function <math>\langle \delta \varphi(t, \mathbf{r}) \delta f_a(0, 0) \rangle</math> by differentiation with respect to <math>\mathbf{r}</math> followed by putting <math>\mathbf{r} = 0</math>. Thus we find</p>
+</div>
+<div data-bbox="72 420 959 454" data-label="Equation-Block">
+<math display="block">\left\langle \frac{\partial \delta \varphi}{\partial \mathbf{r}} \delta f_a \right\rangle = \int i\mathbf{k}(\delta \varphi \delta f_a)_{\omega \mathbf{k}} d\omega d^3k / (2\pi)^4 = - \int \mathbf{k} \text{im}(\delta \varphi \delta f_a)_{\omega \mathbf{k}} d\omega d^3k / (2\pi)^4, \quad (51.30)</math>
+</div>
+<div data-bbox="66 476 957 512" data-label="Text">
+<p>the latter expression being derived by means of (51.22). From (51.21), with (51.20) and (51.24), we have</p>
+</div>
+<div data-bbox="193 529 824 639" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{im}(\delta \varphi \delta f_a)_{\omega \mathbf{k}} &amp;= \left\{ -\pi \mathbf{k} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}_a} (\delta \varphi^2)_{\omega \mathbf{k}} - \frac{8\pi^2 \epsilon''}{k^2 |\epsilon|^2} \bar{f}_a \right\} e_a \delta(\omega - \mathbf{k} \cdot \mathbf{v}_a) \\ &amp;= - \frac{32\pi e_a}{k^4 |\epsilon|^2} \sum_b e_b^2 \int \mathbf{k} \cdot \left\{ \frac{\partial \bar{f}_a}{\partial \mathbf{p}_a} \bar{f}_b - \bar{f}_a \frac{\partial \bar{f}_b}{\partial \mathbf{p}_b} \right\} \times \\ &amp;\quad \times \delta(\omega - \mathbf{k} \cdot \mathbf{v}_b) d^3p_b \cdot \delta(\omega - \mathbf{k} \cdot \mathbf{v}_a). \end{aligned}</math>
+</div>
+<div data-bbox="66 653 959 689" data-label="Text">
+<p>Substitution of this in (51.30) easily converts (51.29) to the Balescu–Lenard collision integral (§ 47).</p>
+</div>
+<div data-bbox="66 689 959 814" data-label="Text">
+<p>In this proof, it may appear strange that, to calculate the collision integral, it was sufficient to consider fluctuations in a collisionless plasma. This occurs because the important Fourier components of the electric field in collisions in plasmas are those with <math>k \geq 1/a \gg 1/l</math>, so that collisions may be neglected. The situation here is exactly similar to that in the derivation of the Boltzmann transport equation (§ 16): equation (16.10) signifies the neglect of the influence of collisions on the pair correlation function.</p>
+</div>
+<div data-bbox="66 866 959 897" data-label="Footnote">
+<p>†This is obtained from SP 2 (75.20), by dividing that expression into transverse and longitudinal parts, and replacing <math>\epsilon</math> in the two parts by <math>\epsilon_i(\omega, k)</math> and <math>\epsilon_a(\omega, k)</math> respectively.</p>
+</div>

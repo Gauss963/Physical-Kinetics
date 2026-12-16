@@ -1,0 +1,34 @@
+\begin{tikzpicture}[mechanics]
+\foreach \j/\letter in {0/a,1/b,2/c}{
+\begin{scope}[xshift=\j*4.63cm]
+ \draw[Guide,thin] (0,-1.93)--(0,2.16);
+ \node[draw,circle,inner sep=2pt] at (1.66,2.16) {$k$};
+ \node at (0,-2.39) {(\letter)};
+ \ifnum\j=0
+  \draw[track,motion=.53] (-1.94,0)--(0,0);
+  \draw[track,motion=.88] (0,0)--(1.94,0);
+  \fill[ForceRed] (-1.05,.87) circle(1.55pt) node[above] {$A$};
+  \fill[FieldTeal] (.86,1.32) circle(1.55pt) node[above] {$B$};
+  \fill[AngleInk] (.7,-.96) circle(1.55pt) node[below] {$C$};
+ \else
+  \draw[track,motion=.45] (-1.94,0)--(-1.45,0);
+  \draw[track] (-1.45,0)..controls (-1.39,-.79) and (-.72,-.79)..(-.65,0);
+  \draw[track,motion=.35] (-.65,0)--(.78,0);
+  \draw[track] (.78,0)..controls (.84,.60) and (1.36,.60)..(1.42,0);
+  \draw[track,motion=.72] (1.42,0)--(1.94,0);
+  \draw[ForceRed,dashed,->] (-1.47,1.08)..controls (-1.18,.63) and (-1.08,.27)..(-1.05,-.21);
+  \fill[ForceRed] (-1.05,-.31) circle(1.55pt);
+  \node[ForceRed] at (-1.05,-.91) {$A$};
+  \draw[AngleInk,dashed,->] (.64,-1.31)..controls (.93,-.86) and (1.09,-.42)..(1.1,.10);
+  \fill[AngleInk] (1.1,.20) circle(1.55pt);
+  \ifnum\j=1
+   \fill[FieldTeal] (.78,1.43) circle(1.55pt) node[above] {$B$};
+   \node[AngleInk] at (1.75,.36) {$C$};
+  \else
+   \draw[FieldTeal,dashed,->] (.49,1.57)..controls (.71,1.39) and (.96,1.1)..(1.06,.82);
+   \fill[FieldTeal] (1.1,.7) circle(1.55pt) node[right] {$B$};
+   \node[AngleInk] at (.48,.31) {$C$};
+  \fi
+ \fi
+\end{scope}}
+\end{tikzpicture}

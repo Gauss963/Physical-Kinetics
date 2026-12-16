@@ -1,0 +1,51 @@
+<div data-bbox="27 14 60 35" data-label="Page-Header">§ 3</div>
+<div data-bbox="275 3 661 25" data-label="Page-Header">The Boltzmann Transport Equation</div>
+<div data-bbox="895 3 916 20" data-label="Page-Header">9</div>
+<div data-bbox="27 33 920 89" data-label="Text">
+<p>all possible <math>\Gamma_1, \Gamma', \Gamma'_1</math> and given <math>\Gamma</math>. The total number of such collisions in the volume <math>dV</math> per unit time is</p>
+</div>
+<div data-bbox="254 89 673 125" data-label="Equation-Block">
+<math display="block">dV d\Gamma \int w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1) f' f'_1 d\Gamma_1 d\Gamma' d\Gamma'_1.</math>
+</div>
+<div data-bbox="27 133 918 186" data-label="Text">
+<p>Subtracting the losses from the gains, we thus find that as a result of all collisions the relevant number of molecules is increased, per unit time, by</p>
+</div>
+<div data-bbox="282 198 656 233" data-label="Equation-Block">
+<math display="block">dV d\Gamma \int (w' f' f'_1 - w f f_1) d\Gamma_1 d\Gamma' d\Gamma'_1,</math>
+</div>
+<div data-bbox="31 259 222 279" data-label="Text">
+<p>where for brevity</p>
+</div>
+<div data-bbox="251 289 920 313" data-label="Equation-Block">
+<math display="block">w \equiv w(\Gamma', \Gamma'_1; \Gamma, \Gamma_1), \quad w' \equiv w(\Gamma, \Gamma_1; \Gamma', \Gamma'_1). \quad (3.5)</math>
+</div>
+<div data-bbox="57 328 796 355" data-label="Text">
+<p>We therefore have the following expression for the collision integral:</p>
+</div>
+<div data-bbox="282 373 922 408" data-label="Equation-Block">
+<math display="block">C(f) = \int (w' f' f'_1 - w f f_1) d\Gamma_1 d\Gamma' d\Gamma'_1. \quad (3.6)</math>
+</div>
+<div data-bbox="33 427 923 509" data-label="Text">
+<p>In the second term in the integrand, the integration over <math>d\Gamma' d\Gamma'_1</math> relates only to <math>w</math>, since <math>f</math> and <math>f_1</math> do not depend on these variables. This part of the integral can therefore be transformed by means of the unitarity relation (2.9). The collision integral then becomes</p>
+</div>
+<div data-bbox="293 527 924 563" data-label="Equation-Block">
+<math display="block">C(f) = \int w' (f' f'_1 - f f_1) d\Gamma_1 d\Gamma' d\Gamma'_1, \quad (3.7)</math>
+</div>
+<div data-bbox="37 584 473 604" data-label="Text">
+<p>in which both terms have the factor <math>w'</math>.†</p>
+</div>
+<div data-bbox="37 602 926 642" data-label="Text">
+<p>Having established the form of the collision integral, we can write the transport equation as</p>
+</div>
+<div data-bbox="257 662 927 698" data-label="Equation-Block">
+<math display="block">\partial f / \partial t + \mathbf{v} \cdot \nabla f = \int w' (f' f'_1 - f f_1) d\Gamma_1 d\Gamma' d\Gamma'_1. \quad (3.8)</math>
+</div>
+<div data-bbox="39 717 929 760" data-label="Text">
+<p>This integro-differential equation is also called the <i>Boltzmann equation</i>; it was first derived by Ludwig Boltzmann, the founder of the kinetic theory, in 1872.</p>
+</div>
+<div data-bbox="39 757 931 892" data-label="Text">
+<p>The equilibrium statistical distribution must satisfy the transport equation identically. This condition is in fact fulfilled. The equilibrium distribution is stationary and (in the absence of an external field) uniform; the left-hand side of (3.8) is therefore identically zero. The collision integral also is zero, since the integrand vanishes by virtue of (2.5). The equilibrium distribution for a gas in an external field also satisfies the transport equation, of course. We need only recall that the left-hand side of the transport equation is the total derivative <math>df/dt</math>, which is</p>
+</div>
+<div data-bbox="44 906 933 941" data-label="Footnote">
+<p><sup>†</sup>The possibility of transforming the collision integral by means of (2.9) was noted by E. C. G. Stueckelberg (1952).</p>
+</div>

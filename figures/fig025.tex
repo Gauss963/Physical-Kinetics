@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.82,0)--(4.04,0)node[below] {$k$};
+\draw[axisline] (0,-1.22)--(0,4.62)node[left] {$\omega$};
+\draw[track,domain=-3.56:3.56,samples=110] plot (\x,{.28*\x*\x});
+\draw[FieldTeal,thick] (-3,0)--(1.54,4.54);
+\node[FieldTeal,right] at (0,2.76) {$\omega_{Be}$};
+\draw[ForceRed,dashed,thick] (-2.39,{.28*2.39^2})
+ ..controls +(.34,-.455) and +(.34,.34)..(-2.39,.61)
+ (-1.45,1.55)..controls +(-.34,-.34) and +(-.34,.276)..(-1.45,{.28*1.45^2});
+\end{tikzpicture}

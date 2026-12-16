@@ -1,0 +1,48 @@
+<div data-bbox="33 33 77 50" data-label="Page-Header">§49</div>
+<div data-bbox="259 32 719 51" data-label="Page-Header">Quasi-linear Theory of Landau Damping</div>
+<div data-bbox="907 33 950 50" data-label="Page-Header">203</div>
+<div data-bbox="33 61 952 100" data-label="Text">
+<p>the small quantity <math>E_k e^{i(k \cdot r - \omega t)}</math>, we put <math>f \approx f_0</math>. In the first term, we neglect the slow variation of <math>f_k</math> with <math>t</math>. Then we get for <math>f_k</math> the usual expression</p>
+</div>
+<div data-bbox="387 111 954 146" data-label="Equation-Block">
+<math display="block">f_k = \frac{ieE_k}{\omega - k \cdot v} \cdot \frac{\partial f_0}{\partial p}, \quad (49.17)</math>
+</div>
+<div data-bbox="33 163 952 199" data-label="Text">
+<p>where, in the subsequent integrations, <math>\omega</math> is to be taken to have the customary meaning <math>\omega + i0</math>.</p>
+</div>
+<div data-bbox="33 198 952 270" data-label="Text">
+<p>Next, we substitute in (49.16) the complete expressions (49.12) and (49.13) for <math>E</math> and <math>f</math>, with <math>f_k</math> from (49.17), and average over the statistical distribution of waves by means of (49.11). All terms linear in the perturbation drop out; the quadratic terms determine the derivative <math>\partial f_0 / \partial t</math> as</p>
+</div>
+<div data-bbox="117 280 859 317" data-label="Equation-Block">
+<math display="block">\frac{\partial f_0}{\partial t} = e^2 \frac{\partial}{\partial p_\alpha} \left\{ \frac{\partial f_0}{\partial p_\beta} \int_{k=k_0} \frac{k_\alpha k_\beta}{k^2} (E^2)_k \left[ \frac{i}{\omega - k \cdot v + i0} - \frac{i}{\omega - k \cdot v - i0} \right] \frac{d^3 k}{(2\pi)^3} \right\}</math>
+</div>
+<div data-bbox="33 337 954 374" data-label="Text">
+<p>Replacing the difference in the square brackets by <math>2\pi\delta(\omega - k \cdot v)</math> according to (29.8), we have finally</p>
+</div>
+<div data-bbox="373 385 954 419" data-label="Equation-Block">
+<math display="block">\frac{\partial f_0}{\partial t} = \frac{\partial}{\partial p_\alpha} \left( D_{\alpha\beta}^{(nl)} \frac{\partial f_0}{\partial p_\beta} \right), \quad (49.18)</math>
+</div>
+<div data-bbox="33 425 104 441" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="240 445 954 482" data-label="Equation-Block">
+<math display="block">D_{\alpha\beta}^{(nl)}(p) = 2\pi e^2 \int_{k=k_0} (E^2)_k \frac{k_\alpha k_\beta}{k^2} \delta(\omega - k \cdot v) \frac{d^3 k}{(2\pi)^3}. \quad (49.19)</math>
+</div>
+<div data-bbox="33 501 954 538" data-label="Text">
+<p>Equations (49.14) and (49.18) constitute the required complete set. The theory of plasma waves based on them is called the <i>quasi-linear theory</i>.†</p>
+</div>
+<div data-bbox="33 536 954 735" data-label="Text">
+<p>Equation (49.18) has the form of a diffusion equation in velocity space, with <math>D_{\alpha\beta}^{(nl)}</math> as the diffusion coefficient tensor; the superscript <math>nl</math> indicates that this “diffusion” is due to non-linearity effects. The coefficients as functions of the electron velocity are zero except in a range <math>\Delta v</math> near <math>v_0</math>, which is related to the spread <math>\Delta k</math> by (49.3). In this velocity range, diffusion occurs and there is a corresponding distortion of the distribution function (which remains Maxwellian for the bulk of the electrons). The nature of the distortion is evident from the general properties of diffusion processes: diffusion causes a smoothing, or in this case a plateau of width <math>\sim \Delta v</math> on the tail of the function <math>f_0(p)</math> at <math>v \approx v_0 \gg v_{Te}</math>, as shown diagrammatically in Fig. 13. With this type of distortion, the principal change is in the derivative <math>\partial f_0 / \partial p</math>, while <math>f_0</math> itself remains close to the Maxwellian value.</p>
+</div>
+<div data-bbox="33 735 954 772" data-label="Text">
+<p>Let us estimate the relaxation time <math>\tau_{nl}</math> for this process. Since the equalization is to take place over a range <math>\Delta p = m\Delta v</math>, we have</p>
+</div>
+<div data-bbox="387 782 954 801" data-label="Equation-Block">
+<math display="block">\tau_{nl} \sim m^2(\Delta v)^2 / D^{(nl)}. \quad (49.20)</math>
+</div>
+<div data-bbox="33 811 954 849" data-label="Text">
+<p>To estimate the diffusion coefficient, we note that from (49.10) <math>(E^2)_k (\Delta k / 2\pi)^3 \sim \langle E^2 \rangle</math>. The presence of the delta function in (49.19) is equivalent, in order of magnitude, to</p>
+</div>
+<div data-bbox="33 859 954 903" data-label="Footnote">
+<p>†It was developed by A. A. Vedenov, E. P. Velikhov and R. Z. Sagdeev (1961). Equations (49.14) and (49.18) were independently derived by Yu. A. Romanov and G. F. Filippov (1961) and by W. E. Drummond and D. Pines (1961).</p>
+</div>

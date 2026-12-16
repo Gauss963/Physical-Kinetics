@@ -1,0 +1,63 @@
+<div data-bbox="83 26 114 43" data-label="Page-Header">92</div>
+<div data-bbox="361 25 675 43" data-label="Page-Header">The Diffusion Approximation</div>
+<div data-bbox="83 59 112 73" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="364 84 964 119" data-label="Equation-Block">
+<math display="block">\frac{\partial f}{\partial t} = \frac{1}{p^2} \frac{\partial}{\partial p} p^2 \left\{ f A + \frac{B}{p^2} \frac{\partial}{\partial p} f p^2 \right\}, \quad (21.10)</math>
+</div>
+<div data-bbox="83 130 150 145" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="427 156 960 188" data-label="Equation-Block">
+<math display="block">B = \frac{1}{2} \sum (\delta p)^2 / \delta t. \quad (21.11)</math>
+</div>
+<div data-bbox="80 209 960 245" data-label="Text">
+<p>The expression in the braces is the radial flux <math>s</math> in momentum space. It must reduce to zero the case of the equilibrium distribution</p>
+</div>
+<div data-bbox="356 263 676 281" data-label="Equation-Block">
+<math display="block">f = \text{constant} \times \exp(-p^2/2mT),</math>
+</div>
+<div data-bbox="80 299 960 352" data-label="Text">
+<p>where <math>m</math> is the mass of a light particle and <math>T</math> the temperature of the heavy gas. This condition gives a relation between <math>A</math> and <math>B</math>, and the transport equation (21.10) thus becomes</p>
+</div>
+<div data-bbox="308 367 960 402" data-label="Equation-Block">
+<math display="block">\frac{\partial f}{\partial t} = -\frac{1}{p^2} \frac{\partial(p^2 s)}{\partial p}, \quad s = -B \left( \frac{p}{mT} f + \frac{\partial f}{\partial p} \right). \quad (21.12)</math>
+</div>
+<div data-bbox="449 443 593 459" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="80 474 960 517" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the diffusion coefficient in momentum space (<math>B</math> in equation (21.9)) for an admixture of a heavy gas in a light one, assuming the speeds of the heavy particles to be small compared with those of the light ones.</p>
+</div>
+<div data-bbox="80 515 960 585" data-label="Text">
+<p><b>SOLUTION.</b> As shown in the text, under the conditions stated the momentum transfer may be calculated by assuming the heavy particle to be fixed and neglecting the change in its energy in the collision. The change in the momentum of the heavy particle is then calculated as the equal change in that of the light particle: <math>(\Delta p)^2 = 2p'^2(1 - \cos \alpha)</math>, where <math>p'</math> is the momentum of the light particle and <math>\alpha</math> the angle through which it is scattered. Hence</p>
+</div>
+<div data-bbox="363 597 673 625" data-label="Equation-Block">
+<math display="block">\sum (\Delta p)^2 = \delta t \int 2p'^2(1 - \cos \alpha) N v' d\sigma,</math>
+</div>
+<div data-bbox="80 639 704 654" data-label="Text">
+<p>where <math>N</math> is the number density of light gas particles, and we have finally</p>
+</div>
+<div data-bbox="438 665 600 681" data-label="Equation-Block">
+<math display="block">B = (N/3m)(p'^3 \sigma_i),</math>
+</div>
+<div data-bbox="80 692 960 722" data-label="Text">
+<p>where <math>\sigma_i = f(1 - \cos \alpha) d\sigma</math> is the transport cross-section, and the averaging is taken over the light gas particle distribution.</p>
+</div>
+<div data-bbox="80 721 960 749" data-label="Text">
+<p><b>PROBLEM 2.</b> Use the Fokker-Planck equation to determine the mobility of a heavy particle in a light gas.</p>
+</div>
+<div data-bbox="80 747 960 802" data-label="Text">
+<p><b>SOLUTION.</b> When an external field is present, a term <math>F \cdot \partial f / \partial p</math> is added to the left-hand side of (21.9), <math>F</math> being the force acting on the particle. Assuming this force to be small, we seek a steady solution of the equation in the form <math>f = f_0 + \delta f</math>, where <math>f_0</math> is the Maxwellian distribution and <math>\delta f \ll f_0</math>. The equation for <math>\delta f</math> is then</p>
+</div>
+<div data-bbox="385 812 647 842" data-label="Equation-Block">
+<math display="block">B \frac{\partial}{\partial p} \cdot \left( \frac{\partial \delta f}{\partial p} + \frac{p}{MT} \delta f \right) = F \cdot \frac{\partial f_0}{\partial p}</math>
+</div>
+<div data-bbox="80 845 142 859" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="417 873 617 900" data-label="Equation-Block">
+<math display="block">B \left( \frac{\partial \delta f}{\partial p} + \frac{p}{MT} \delta f \right) = F f_0,</math>
+</div>
+<div data-bbox="693 954 704 964" data-label="Page-Footer">1</div>

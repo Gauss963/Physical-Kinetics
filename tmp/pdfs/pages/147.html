@@ -1,0 +1,56 @@
+<div data-bbox="75 30 115 48" data-label="Page-Header">138</div>
+<div data-bbox="397 28 634 46" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="77 61 520 79" data-label="Section-Header">
+<h3>§34. Relaxation of the initial perturbation</h3>
+</div>
+<div data-bbox="75 97 976 189" data-label="Text">
+<p>Let us consider the problem of solving the transport equation with a self-consistent field for given initial conditions (L. D. Landau, 1946). We shall take only the case of a purely potential electric field (<math>\mathbf{E} = -\nabla\varphi</math>) and zero magnetic field, assuming that only the electron distribution is perturbed (the ion distribution remaining unchanged).</p>
+</div>
+<div data-bbox="77 189 976 226" data-label="Text">
+<p>We shall also suppose that the initial perturbation is small: the initial electron distribution function is</p>
+</div>
+<div data-bbox="385 236 976 255" data-label="Equation-Block">
+<math display="block">f(0, \mathbf{r}, \mathbf{p}) = f_0(p) + g(\mathbf{r}, \mathbf{p}), \quad (34.1)</math>
+</div>
+<div data-bbox="77 270 976 326" data-label="Text">
+<p>where <math>f_0(p)</math> is the equilibrium (Maxwellian) distribution, and <math>g \ll f_0</math>. The perturbation remains small at subsequent instants, of course, so that the equations may be linearized; we shall seek the distribution function in the form</p>
+</div>
+<div data-bbox="374 341 976 360" data-label="Equation-Block">
+<math display="block">f(t, \mathbf{r}, \mathbf{p}) = f_0(p) + \delta f(t, \mathbf{r}, \mathbf{p}). \quad (34.2)</math>
+</div>
+<div data-bbox="77 374 976 430" data-label="Text">
+<p>For the small correction <math>\delta f</math> and the potential <math>\varphi(t, \mathbf{r})</math> of the self-consistent field (a quantity of the same order of smallness) we find a set of equations comprising the transport equation</p>
+</div>
+<div data-bbox="374 444 976 480" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta f}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f}{\partial \mathbf{r}} + e \nabla \varphi \cdot \frac{\partial f_0}{\partial \mathbf{p}} = 0 \quad (34.3)</math>
+</div>
+<div data-bbox="77 490 329 509" data-label="Text">
+<p>and Poisson's equation</p>
+</div>
+<div data-bbox="417 513 976 546" data-label="Equation-Block">
+<math display="block">\Delta \varphi = 4\pi e \int \delta f d^3p \quad (34.4)</math>
+</div>
+<div data-bbox="77 563 810 584" data-label="Text">
+<p>(the equilibrium electron charge is compensated by the ion charge).</p>
+</div>
+<div data-bbox="77 583 976 657" data-label="Text">
+<p>Since these equations are linear and do not explicitly involve the coordinates, the required functions <math>\delta f</math> and <math>\varphi</math> may be expanded as Fourier integrals with respect to the coordinates, and equations may be written for each Fourier component separately. That is, it suffices to consider solutions having the form</p>
+</div>
+<div data-bbox="399 668 976 717" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta f(t, \mathbf{r}, \mathbf{p}) &amp;= f_k(t, \mathbf{p}) e^{i\mathbf{k} \cdot \mathbf{r}}, \\ \varphi(t, \mathbf{r}) &amp;= \varphi_k(t) e^{i\mathbf{k} \cdot \mathbf{r}}. \end{aligned} \quad (34.5)</math>
+</div>
+<div data-bbox="77 730 670 750" data-label="Text">
+<p>For such solutions, equations (34.3) and (34.4) become</p>
+</div>
+<div data-bbox="339 764 976 784" data-label="Equation-Block">
+<math display="block">\partial f_k / \partial t + i\mathbf{k} \cdot \mathbf{v} f_k + ie\varphi_k \mathbf{k} \cdot \partial f_0 / \partial \mathbf{p} = 0, \quad (34.6)</math>
+</div>
+<div data-bbox="406 803 976 837" data-label="Equation-Block">
+<math display="block">k^2 \varphi_k = -4\pi e \int f_k d^3p. \quad (34.7)</math>
+</div>
+<div data-bbox="77 847 979 885" data-label="Text">
+<p>To solve these equations, it is sufficient to use a one-sided Fourier transformation, the transform <math>f_{\omega k}^{(+)}(\mathbf{p})</math> of the function <math>f_k(t, \mathbf{p})</math> being defined as</p>
+</div>
+<div data-bbox="391 903 976 939" data-label="Equation-Block">
+<math display="block">f_{\omega k}^{(+)}(\mathbf{p}) = \int_0^\infty e^{i\omega t} f_k(t, \mathbf{p}) dt. \quad (34.8)</math>
+</div>

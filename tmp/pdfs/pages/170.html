@@ -1,0 +1,47 @@
+<div data-bbox="43 17 87 34" data-label="Page-Header">§40</div>
+<div data-bbox="222 17 752 36" data-label="Page-Header">Permittivity of a Degenerate Collisionless Plasma</div>
+<div data-bbox="895 19 937 36" data-label="Page-Header">161</div>
+<div data-bbox="418 49 547 65" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="61 71 920 88" data-label="Text">
+<p>Determine the coefficients <math>\alpha</math> and <math>\beta</math> in equation (39.2) for ion-sound waves in a plasma with <math>T_i \ll T_e</math>.</p>
+</div>
+<div data-bbox="43 85 935 115" data-label="Text">
+<p>SOLUTION. The dispersion coefficient <math>\beta</math> is found from (33.4) by expanding in terms of the small quantity <math>ka_e</math>:</p>
+</div>
+<div data-bbox="440 125 526 141" data-label="Equation-Block">
+<math display="block">\beta = a_e^2 u_0,</math>
+</div>
+<div data-bbox="43 152 232 169" data-label="Text">
+<p>where <math>u_0 = (zT/M)^{1/2}</math>.</p>
+</div>
+<div data-bbox="43 167 937 265" data-label="Text">
+<p>In determining the non-linearity coefficient <math>\alpha</math>, we may neglect the dispersion, i.e. consider the limiting case <math>k \rightarrow 0</math>. In this limit, the plasma may always be regarded as quasi-neutral, and accordingly be described by the mechanical equations of an isothermal ideal gas (38.3), (38.7). Putting <math>N_i = N_0 + \delta N</math>, we can write these equations as far as the second-order terms in the small quantities <math>\delta N</math> and <math>v</math>. In these second-order terms, we can put <math>v = u_0 \delta N / N_0</math>, as in the linear approximation for a wave propagating in the positive <math>x</math>-direction (<math>u_0</math> being the speed of the waves in the linear approximation). The equations then become</p>
+</div>
+<div data-bbox="298 277 674 350" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial \delta N}{\partial t} + N_0 \frac{\partial v}{\partial x} &amp;= -\frac{\partial}{\partial x} (v \delta N) = -\frac{2u_0}{N_0} \delta N \frac{\partial \delta N}{\partial x}, \\ \frac{\partial v}{\partial t} + \frac{u_0^2}{N_0} \frac{\partial \delta N}{\partial x} &amp;= \frac{u_0^2}{N_0^2} \delta n \frac{\partial \delta N}{\partial x} - v \frac{\partial v}{\partial x} = 0. \end{aligned}</math>
+</div>
+<div data-bbox="43 361 937 392" data-label="Text">
+<p>Differentiating the first equation with respect to <math>t</math>, the second with respect to <math>x</math>, and eliminating <math>\partial^2 v / \partial t \partial x</math>, we find</p>
+</div>
+<div data-bbox="273 404 702 434" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial}{\partial t} - u_0 \frac{\partial}{\partial x} \right) \left( \frac{\partial}{\partial t} + u_0 \frac{\partial}{\partial x} \right) \delta N = -\frac{2u_0}{N_0} \frac{\partial}{\partial t} \left( \delta N \frac{\partial \delta N}{\partial x} \right).</math>
+</div>
+<div data-bbox="43 446 939 490" data-label="Text">
+<p>With the same accuracy, we replace the derivative <math>\partial/\partial t</math> on the right, and in the difference <math>\partial/\partial t - u_0 \partial/\partial x</math> on the left, by <math>-u_0 \partial/\partial x</math>. Lastly, cancelling the differentiation <math>\partial/\partial x</math> on both sides and comparing the result with (39.2), we have</p>
+</div>
+<div data-bbox="441 503 533 517" data-label="Equation-Block">
+<math display="block">\alpha = u_0 / N_0.</math>
+</div>
+<div data-bbox="46 562 600 580" data-label="Section-Header">§40. Permittivity of a degenerate collisionless plasma</div>
+<div data-bbox="46 598 939 671" data-label="Text">
+<p>In calculating the permittivity of a collisionless plasma in §§29 and 31, we entirely neglected all quantum effects. The results thus obtained are resulted, first of all, as to temperature by the condition that degeneracy be absent; for electrons, this condition is</p>
+</div>
+<div data-bbox="388 689 939 710" data-label="Equation-Block">
+<math display="block">T \gg \epsilon_F \sim \hbar^2 N_e^{2\beta} / m, \quad (40.1)</math>
+</div>
+<div data-bbox="46 726 940 766" data-label="Text">
+<p>where <math>\epsilon_F = p_F^2 / 2m</math> and <math>p_F</math> is the limiting momentum of the Fermi distribution at <math>T = 0</math>, which is related to the number density of electrons by <math>p_F^3 / 3\pi^2 \hbar^3 = N_e</math>.</p>
+</div>
+<div data-bbox="46 764 942 912" data-label="Text">
+<p>Moreover, the possibility of applying the classical Boltzmann equation to a plasma in an external field involves the imposition of certain conditions on the field frequency <math>\omega</math> and wave vector <math>\mathbf{k}</math>. The characteristic distances (<math>\sim 1/k</math>) over which the field varies must be large compared with the electron de Broglie wavelength <math>\hbar/\bar{p}</math>, and the corresponding uncertainty (<math>\sim \hbar k</math>) in the momentum must be small compared with the width (<math>\sim T/\bar{v}</math>) of the region over which the electron thermal distribution extends. For a non-degenerate plasma, <math>\bar{p} \sim T/\bar{v} \sim (mT)^{1/2}</math>, so that the two conditions coincide. For a degenerate plasma, <math>\bar{p} \sim p_F</math>, <math>v \sim v_F = p_F m</math>, but</p>
+</div>

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[mechanics]
+\node at (0,0) {$-\ii\Sigma={}$};
+\draw[pair] (1.37,-.72)node[below,vertex]{$-$}--(1.37,.56)node[left,vertex]{$-$};
+\draw[exactgreen] (1.37,.56)..controls +(-.86,1.04) and +(.86,1.04)..(1.37,.56);
+\node at (2.36,0) {$+$};
+\draw[pair] (3,-.26) arc (180:0:.56);
+\draw[exactgreen] (4.12,-.26)node[below,vertex]{$-$}--(3,-.26)node[below,vertex]{$-$};
+\node at (4.83,0) {$+$};
+\draw[pair] (5.56,-.64)node[left,vertex]{$-$}--(5.56,.64)node[left,vertex]{$-$}
+ (6.94,-.64)node[right,vertex]{$-$}--(6.94,.64)node[right,vertex]{$-$};
+\draw[exactgreen] (6.94,-.64)--(5.56,-.64);
+\draw[exactgreen] (6.94,.64) to[bend right=47] (5.56,.64);
+\draw[exactgreen] (5.56,.64) to[bend right=47] (6.94,.64);
+\node at (7.84,0) {$+$};
+\foreach \x in {8.52,9.58,10.64} \draw[exactgreen] (\x+1.06,-.2)--(\x,-.2);
+\draw[pair] (8.52,-.2) node[below,vertex]{$-$} to[bend left=55] (10.64,-.2)node[above right,vertex,yshift=1.5pt]{$-$}
+ (9.58,-.2)node[above,vertex]{$-$} to[bend right=55] (11.7,-.2)node[above,vertex]{$-$};
+\node at (12.58,0) {$+\cdots,$};
+\end{tikzpicture}

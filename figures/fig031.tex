@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,thin] (-3.1,-3.4)rectangle(3.1,3.4);
+\draw[guide,->] (0,-3.4)--(0,4.37)node[left]{$p_x$};
+\draw[guide,->] (-3.1,0)--(4.66,0)node[below]{$p_z$};
+\foreach \i in {-1,1}{
+ \draw[guide] (\i*1.08,-3.4)--(\i*1.08,3.4);
+ \draw[track] (\i*1.08,-3.4)--(\i*1.08,-2.68)
+ ..controls (\i*1.08,-1.39) and (\i*1.87,-1.05)..(\i*1.87,0)
+ ..controls (\i*1.87,1.05) and (\i*1.08,1.39)..(\i*1.08,2.68)--(\i*1.08,3.4);
+}
+\node[below left,inner sep=1pt] at (-1.08,-.04) {$-p_1$};
+\node[below left] at (1.08,0) {$p_1$};
+\end{tikzpicture}

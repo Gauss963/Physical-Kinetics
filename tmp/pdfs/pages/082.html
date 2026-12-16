@@ -1,0 +1,48 @@
+<div data-bbox="39 11 87 28" data-label="Page-Header">§ 17</div>
+<div data-bbox="164 11 792 30" data-label="Page-Header">The Transport Equation Including Three-particle Collisions</div>
+<div data-bbox="889 11 920 28" data-label="Page-Header">73</div>
+<div data-bbox="41 41 920 78" data-label="Text">
+<p>the initial coordinates and momenta in a <i>three-body</i> problem, which will be supposed solved in principle.†</p>
+</div>
+<div data-bbox="41 77 920 132" data-label="Text">
+<p>To write down and transform the subsequent formulae, it is convenient to define an operator <math>\hat{S}_{123}</math> whose effect on a function of the variables <math>\tau_1, \tau_2, \tau_3</math> (pertaining to the three particles in the three-body problem) is to change these variables according to</p>
+</div>
+<div data-bbox="322 146 920 195" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \mathbf{r}_a \rightarrow \bar{\mathbf{r}}_a &amp;= \mathbf{r}_{a0} + (\mathbf{p}_{a0}/m)(t - t_0), \\ \mathbf{p}_a \rightarrow \bar{\mathbf{p}}_a &amp;= \mathbf{p}_{a0}. \end{aligned} \right\} \quad (17.3)</math>
+</div>
+<div data-bbox="41 208 923 409" data-label="Text">
+<p>Similarly, the operator <math>\hat{S}_{12}</math> will make this change in functions of the variables <math>\tau_1</math> and <math>\tau_2</math> which pertain to the two particles in the two-body problem. An important property of the transformation (17.3) is that for times <math>t - t_0 \gg d/\bar{v}</math> it is no longer time-dependent: for such <math>t - t_0</math>, the particles are far apart and move freely with constant velocities <math>\mathbf{v}_{a0} = \mathbf{p}_{a0}/m</math>, the values of the <math>\mathbf{r}_{a0}</math> vary with time as constant <math>-\mathbf{v}_{a0}(t - t_0)</math>, and the time dependence in (17.3) disappears. Moreover, if there were no interaction between the particles, the transformation (17.3) would reduce to an identity: in motion that is free at all times, the right-hand sides are identically equal to the left-hand sides. For the same reason, if one of the particles, say particle 1, does not interact with particles 2 and 3, then <math>\hat{S}_{123} \equiv \hat{S}_{23}</math>; the operators <math>\hat{S}_{12}</math> and <math>\hat{S}_{13}</math> then reduce to unity. It is therefore evident that the operator</p>
+</div>
+<div data-bbox="327 423 923 444" data-label="Equation-Block">
+<math display="block">\hat{G}_{123} = \hat{S}_{123} - \hat{S}_{12} - \hat{S}_{13} - \hat{S}_{23} + 2 \quad (17.4)</math>
+</div>
+<div data-bbox="45 462 924 536" data-label="Text">
+<p>is zero if any one of the three particles does not interact with the other two, i.e. this operator separates from the functions the part that is due to the interaction of all three particles (whereas the three-body problem also includes, as particular cases, pair interactions, with the third particle in free motion).</p>
+</div>
+<div data-bbox="71 534 479 554" data-label="Text">
+<p>With the operator <math>\hat{S}_{123}</math>, (17.2) becomes</p>
+</div>
+<div data-bbox="210 567 924 590" data-label="Equation-Block">
+<math display="block">f^{(3)}(t, \tau_1, \tau_2, \tau_3) = \hat{S}_{123} \bar{f}^{(1)}(t, t_0, \tau_1) \bar{f}^{(1)}(t, t_0, \tau_2) \bar{f}^{(1)}(t, t_0, \tau_3), \quad (17.5)</math>
+</div>
+<div data-bbox="47 596 118 613" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="293 632 926 654" data-label="Equation-Block">
+<math display="block">\bar{f}^{(1)}(t, t_0, \tau) = f^{(1)}(t_0, \mathbf{r} - \mathbf{p}(t - t_0)/m, \mathbf{p}); \quad (17.6)</math>
+</div>
+<div data-bbox="50 668 848 691" data-label="Text">
+<p>the shift of the argument <math>\mathbf{r}</math> in <math>f^{(1)}</math> compensates that due to the operator <math>\hat{S}_{123}</math>.</p>
+</div>
+<div data-bbox="50 687 928 743" data-label="Text">
+<p>The two-particle distribution <math>f^{(2)}</math> is obtained by integrating the function <math>f^{(3)}</math> with respect to the variables <math>\tau_3</math>, and integration with respect to <math>\tau_2</math> and <math>\tau_3</math> gives the distribution function <math>f^{(1)}</math>:</p>
+</div>
+<div data-bbox="310 762 928 795" data-label="Equation-Block">
+<math display="block">f^{(2)}(t, \tau_1, \tau_2) = \int f^{(3)}(t, \tau_1, \tau_2, \tau_3) d\tau_3, \quad (17.7)</math>
+</div>
+<div data-bbox="307 806 928 839" data-label="Equation-Block">
+<math display="block">f^{(1)}(t, \tau_1) = \int f^{(3)}(t, \tau_1, \tau_2, \tau_3) d\tau_2 d\tau_3. \quad (17.8)</math>
+</div>
+<div data-bbox="52 853 928 887" data-label="Footnote">
+<p>†In practice, of course, an analytical solution of the three-body problem can be given only in a few cases such as that of hard spheres.</p>
+</div>

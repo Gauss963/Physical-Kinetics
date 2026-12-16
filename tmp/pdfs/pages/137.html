@@ -1,0 +1,50 @@
+<div data-bbox="61 22 103 39" data-label="Page-Header">128</div>
+<div data-bbox="392 22 628 40" data-label="Page-Header">Collisionless Plasmas</div>
+<div data-bbox="61 55 508 73" data-label="Section-Header">
+<h3>§31. Permittivity of a Maxwellian plasma</h3>
+</div>
+<div data-bbox="61 91 956 127" data-label="Text">
+<p>We can apply formula (29.10) to an electron plasma with an equilibrium (Maxwellian) electron distribution</p>
+</div>
+<div data-bbox="335 144 957 181" data-label="Equation-Block">
+<math display="block">f(p_x) = \frac{N_e}{(2\pi m T_e)^{1/2}} \exp\left(-\frac{p_x^2}{2m T_e}\right), \quad (31.1)</math>
+</div>
+<div data-bbox="61 199 957 255" data-label="Text">
+<p>where <math>T_e</math> is the temperature of the electron gas; the quantities pertaining to electrons are given the suffix <math>e</math> with a view to the later consideration of the ion component also. The result is</p>
+</div>
+<div data-bbox="310 274 957 310" data-label="Equation-Block">
+<math display="block">\epsilon_l(\omega, k) = 1 + \frac{1}{(ka_e)^2} \left[ 1 + F\left(\frac{\omega}{\sqrt{2kv_{le}}}\right) \right], \quad (31.2)</math>
+</div>
+<div data-bbox="61 327 617 347" data-label="Text">
+<p>where the function <math>F(x)</math> is defined by the integral<sup>†</sup></p>
+</div>
+<div data-bbox="379 362 957 446" data-label="Equation-Block">
+<math display="block">\begin{aligned} F(x) &amp;= \frac{x}{\sqrt{\pi}} \int_{-\infty}^{\infty} \frac{e^{-z^2}}{z-x-i0} dz \\ &amp;= \frac{x}{\sqrt{\pi}} P \int_x^{\infty} \frac{e^{-z^2}}{z-x} dz + i\sqrt{\pi x e^{-x^2}} \end{aligned} \quad (31.3)</math>
+</div>
+<div data-bbox="61 468 376 486" data-label="Text">
+<p>and the parameters used are</p>
+</div>
+<div data-bbox="319 503 957 523" data-label="Equation-Block">
+<math display="block">v_{Te} = \sqrt{(T_e/m)}, \quad a_e = \sqrt{(T_e/4\pi N_e e^2)}. \quad (31.4)</math>
+</div>
+<div data-bbox="61 541 957 578" data-label="Text">
+<p>The quantity <math>v_{Te}</math> is a mean thermal speed of the electrons; <math>a_e</math> is the Debye length, determined by their charge, temperature and density.</p>
+</div>
+<div data-bbox="61 577 957 615" data-label="Text">
+<p>The limiting expressions for the function <math>F(x)</math> for large and small <math>x</math> are easily found directly from the definition (31.3). For <math>x \gg 1</math>, we write</p>
+</div>
+<div data-bbox="225 630 802 668" data-label="Equation-Block">
+<math display="block">\frac{x}{\sqrt{\pi}} P \int_{-\infty}^{\infty} \frac{e^{-z^2}}{z-x} dz = -\frac{1}{\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-z^2} \left( 1 + \frac{z}{x} + \frac{z^2}{x^2} + \dots \right) dz.</math>
+</div>
+<div data-bbox="61 687 762 707" data-label="Text">
+<p>The integrals of the terms odd in <math>x</math> are zero; the remainder give</p>
+</div>
+<div data-bbox="289 726 957 759" data-label="Equation-Block">
+<math display="block">F(x) + 1 \approx -\frac{1}{2x^2} - \frac{3}{4x^4} + i\sqrt{\pi x e^{-x^2}}, \quad x \gg 1. \quad (31.5)</math>
+</div>
+<div data-bbox="61 777 957 798" data-label="Text">
+<p>For <math>x \ll 1</math>, we first make the change of variable of integration <math>z = u + x</math>, and then</p>
+</div>
+<div data-bbox="61 815 957 916" data-label="Footnote">
+<p><sup>†</sup>The various representations of <math>F(x)</math>, and detailed numerical tables of it, are given by V. N. Faddeeva and N. M. Terent'ev, <i>Tables of Values of the Function <math>w(z) \approx e^{-z^2}[t - (2i/\sqrt{\pi})f_0' e^{z^2} dt]</math> for Complex Argument</i>, Pergamon. Oxford, 1961. The function <math>w(x)</math> which they tabulate is related to <math>F(x)</math> by <math>F(x) = i\sqrt{\pi x w(x)}</math>. See also M. Abramowitz and I. A. Stegun, <i>Handbook of Mathematical Functions</i>. National Bureau of Standards, Washington, 1964; Dover Publishing Company, New York, 1965. Another convenient, and more comprehensive, tabulation is that of <math>Z(x) = F(x)/x</math> by B. D. Fried and S. D. Conte, <i>The Plasma Dispersion Function</i>, Academic Press, New York, 1961.</p>
+</div>

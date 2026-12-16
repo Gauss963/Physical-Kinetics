@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(7.65,0) node[below] {$k$};
+\draw[axisline] (0,0)--(0,5.4) node[left] {$\omega$};
+\foreach \y/\s in {3.52/e,1.42/i} \draw (0,\y)node[left]{$\Omega_{\s}$}--(.11,\y);
+\node[below] at (2.66,0) {$1/a_e$};
+\node[below] at (6.49,0) {$1/a_i$};
+\draw[track] (0,3.52)..controls (1.55,3.52) and (2.75,3.52)..(3.73,4.66);
+\draw[track,dashed] (3.73,4.66)..controls +( .2,.233) and +(-.07,-.18)..(4.07,5.24);
+\draw[thick,FieldTeal] (0,0)..controls (2.3,1.18) and (2.42,1.42)..(3.53,1.42)
+ ..controls (4.91,1.42) and (6.06,1.31)..(6.85,1.93);
+\draw[thick,FieldTeal,dashed] (6.85,1.93)..controls +(.11,.086) and +(-.07,-.11)..(7.18,2.3);
+\end{tikzpicture}
