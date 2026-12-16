@@ -1,0 +1,32 @@
+348 Metals
+a first approximation we can take pf= pr in the difference (82.10), i.e. replace it by
+(7, pr)— o(77', Pr). (82.11)
+The dependence on 7, however, is strong, in the sense that |n — 7'] = ~ T is of
+the same order of magnitude as the range over which » varies considerably.
+Let Lo be the operator obtained from I,,, (82.9) on replacing (82.10) by (82.11):
+then
+Tepn(e) = Lol) + Li(g),
+and Lo > Li. The electron transport equation (in the presence of both an electric
+field and a temperature gradient) is
+— (ee + PVT) -vT2= Lug) + Lie). (82.12)
+The two terms on the right have quite different physical meanings: the first causes
+rapid energy relaxation, the second causes slow diffusive relaxation with respect to
+the direction of the quasi-momentum.
+There are two obvious properties of the operator Lo. First, it is zero for any
+function of pr only, since the difference (82.11) is zero. Second, the integral
+| Loy) dn = 0: (82.13)
+Lo describes collisions in which only the energy changes, and (82.13) simply states
+the conservation of the number of electrons having a given direction of p.
+We shall seek the solution of the transport equation in the form
+(PF) = a(pr) + b(m, pr), (82.14)
+where a(pr) is a function of pr only, and |a|>|b]. The fact that a (for which the
+part Lo of the collision integral is zero) is large expresses the rapidity of the energy
+relaxation. Substituting (82.14) in (82.12) and neglecting the relatively small term
+L,(b), we find
+-(cE vr) -yF8— L(b) + Li(a). (82.15)
+The two terms on the right are in general of the same order of magnitude.
+However, in the calculation of electrical or thermal conductivity, only one of these
+terms is important, as can be seen by means of the fact that the linearized
+electron-phonon operator I.p, (and therefore Lo and L,) acting on the function
+(7, pr) does not change its parity with respect to nt. We therefore divide g into
+This has been shown in §79 for [%3,. We shall not pause to give the exactly similar proof for Tepne-

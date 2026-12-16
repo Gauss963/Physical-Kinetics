@@ -1,0 +1,41 @@
+20 Kinetic Theory of Gases
+in the last term in (6.11), we have made the identical substitution
+Vedg AVo/OXa = Vatp Vag.
+
+The left-hand side of the transport equation is found by adding the expressions
+(6.10) and (6.11). All derivatives of macroscopic quantities with respect to time can
+be expressed in terms of their spatial gradients by means of the equations of an
+ideal (non-viscous and thermally non-conducting) medium; the inclusion of dis.
+sipative terms here would lead to quantities of a higher order of smallness. At the
+point where V = 0, Euler’s equation gives
+
+aV/at = —(1/p)VP = —(1/Nm)VP. (6.13)
+At this same point, the equation of continuity gives dN/at =— N div V, or
+
+1 ON 10P 10T :
+
+Na Pa Ta ‘vY (6.14)
+with the equation of state for an ideal gas, N = P/T. Lastly, the equation of
+conservation of entropy, ds/dt + V. Vs =0, gives ds/at = 0, or
+
+cp oT 1 oP _
+T ot P ot , (6.15)
+with the use of the thermodynamic formulae
+(ds/dT)p =c,/T, (as/AP)r = — 1/P,
+Cp being the specific heat, again per molecule; the second of these formulae relates
+to an ideal gas. Equations (6.14) and (6.15) give
+1 oT 1. 1 oP Cp
+22 t Oe 6.16)
+T at c div V, P at c, div V (
+since for an ideal gas c, —c, = 1.
+A straightforward calculation leads to the result
+afo = f{e= w — Te ~ (1) ,. |
+at +v.Vfo T T v.VT + muvg Vag + c, divVj. (6.17)
+It must be emphasized that no specific assumption has so far been made about the
+temperature dependence of the thermodynamic quantities; only the general equa
+tion of state of an ideal gas has been used. For a gas with a classical rotation of
+molecules, and vibrations not excited, the specific heat is independent of tenr
+perature, and the heat function ist
+w=cpT. (6.18)
++The energy e() of the molecule is assumed to be measured from its lowest value; accordingly thé
+temperature-independent additive constant in w is omitted.

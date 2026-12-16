@@ -1,0 +1,43 @@
+192 Collisions in Plasmas
+Sot UTION, From (46.23) the expression for « in the quasi-classical case is found by subtracting
+log(ye"/kt) from the logarithm in (5):
+_ 2ae* 2mve Oe
+(or) = moe [toe 2 + al (7)
+For e’. 4e get formula (6), with the logarithm Le replaced by
+La=log( faeaule’), log a= 2 log2—2C + A = log 0.63. (8)
+PROBLEM 3. Determine with improved logarithmic accuracy the rate of energy transfer from electrons to
+ions ina singly charged (z = 1) plasma. assuming the temperature difference between the electrons and the
+ions to be small (6T = T. — T) < Te).t
+SoOtUTION Sincethe ratio m/M is small (and therefore so is the energy transfer per event), it is clear from
+the start that the equation for the electron distribution function reduces to one of the Fokker—Planck type. Itis
+(see §21)
+fe 1 8 [ep yf ale g
+We multiply by pe /2n and integrate over 4¢ dpe. After integrating by parts, we findas the rate of change of
+the electron energy
+dE. of. Ve | V
+—<=-] Beel>—tafeld p.
+di J . [ar Tk yae
+Assuming the electron distribution function Maxwellian, and the temperature difference small, we have
+dE fl 1 Me at
+di (F 7) J Bote Pe
+~~ (8TIT*)Ne(Boe (9)
+The coefficient B, as in (21.11), is expreseed in terms of the mean square of the change in the electron
+momentum in a collision with an ion:
+S(Apey
+p= 20!) i Na | (ap.F do. (10)
+261
+The value of Ape is given by (46.5):
+Ape =—V.qlte =— ¥.. q/Ve = vig ve.
+Substituting in (10) and thence in (9), and using the relation between q and the scattering angle x from
+Problem I, we get
+dEddi = — (8TIT*)NmF(ce(vigatde (Ni = Ne = N)- a)
+Formula (11) is exactly analogous to (1) in Problem I, and the subsequent calculations are therefore
+practically identical. In the Born case,
+4ne'T 2Zmvelte
+(vigor = mM? [toe —}; * Ail,
+where A is an integral which differs from A in Problem I by having an additional factor 28? in the
+integrand, a numerical calculation gives Ai = — 0.52. The averaging over electron velocities is as in
+Problem 1. The final result is
+dE. 4V(2am)N*e° _ n
+dt = “ape Ls 5T, Ls= log(Ba(mT) addi), (12)
++This problem was discussed by R. R. Ramazashvili, A. A. Rukhadze and V. P. Silin (1962).

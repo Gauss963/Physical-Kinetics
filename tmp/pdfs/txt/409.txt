@@ -1,0 +1,39 @@
+400 The Diagram Technique for Non-equilibrium Systems
+PROBLEM
+Find Green's functions for a homogeneous stationary state of a phonon gay in a liquid.
+SOLUTION. Similarly to the definitions (92.4), we have for the phonon ficld
+ID = (pip). Dit = (6461), 70)
+where j’ =p" is the operator of the variable part of the density of the medium. Since this operator is
+self-conjugate. the functions ({) are related by
+Diz = Du. @)
+and they of course again have the property (92.9).
+For a gas of non-inleracting phonons (see SP 2 (24,10)),
+.  Z
+p=p" => (2%) (éxe”* er ee a GB)
+where po is the unperturbed density and u the speed of sound. Subsliyuting (3) in (1) and changing from
+summation to inlegration, we have
+ip” “U, n- & | werene™ ukey
+ety atker wtin, Kd*k
++ (uu Je Kear uk tany*
+or, replacing the variable of integration k by —k in the second term and expressing the mean values in
+terms of the occupation numbers N, of the phonon stales,
++t0) ¢ _ pok Pid u hor d*k
+ip ans |B (me +(l+N we™Je™ Gay
+The integrand (without the factor e’“"') is the Fourier component with respect to the coordinates.
+Fxpansion with respect to time, also, gives
+iD" "(w, k) = 1 apok{N.b(w — uh) + (1+ N 4)8(@ + uk)}. (4)
+For the function D® we have, according to (2),
+D®™"(@, k) = D®™ *(—«, —k). (5)
+Two further Green’s functions are defined by
+iD =(Tpipz), iDis = (Tpipr), (6)
+with
+Dn =Da, Dit = Di. 7)
+For non-interacting phonons, a similar calculation gives (cf. SP 2. §31. Problem)
+DO™(w, k) = ~[D™"(o, KP"
+aPok (ft -
+= On {|ssacre o tuk—i0 2ai[ Nvb(w — uk) + N-.5(@ + uk)] fp. (8)
+In accordance with (7), D'”~(w, k) = D®™ “(—w, ~k).
+It follows from (8) that in the coordinate representation the function D°' “(t, r) satisfies the equation
+2
+(Z2- wa) D°-U,1) = md(NDIW, t
+which replaces (92.14) for the Green's functions of ordinary particles.

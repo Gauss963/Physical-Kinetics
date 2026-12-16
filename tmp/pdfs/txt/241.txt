@@ -1,0 +1,43 @@
+232 Plasmas in Magnetic Fields
+For an electromagnetic field whose dependence on the time and coordinates is
+given by exp(— iwt + ik. r), Maxwell's equations (28.2) becomet
+kxE=oB/c, kxB=—oD/c, (56.1)
+k.B=0, k.D=0. (56.2)
+Sukstitution of the first equation (56.1) in the second gives
+w*D/c* = —k X (k x E) = Ek’—k(k - E).
+or in components
+E,k?- k.kpEg = wD, Ic? = w€pEglc’. (56.3)
+
+The condition for these linear homogeneous equations to be compatible is the
+
+vanishing of the determinant:
+
+|k78ap — kakp w’ eplc’| =0. (56.4)
+This is the required dispersion relation.— For a given (real) k, it determines the
+frequencies w(k) (in general complex), i.e. the eigenvibration spectrum of the
+medium. In the general case where frequency dispersion and Spatial dispersion are
+present, equation (56.4) defines an infinity of branches of the function w(k).
+
+Let us consider electromagnetic waves in a magnetoactive cold plasma whose
+permittivity tensor is given by (52.7) and (52.11).8 Since this tensor is Hermitian,
+the values of k’c?/w* determined by (56.4) are obviously real.
+
+In the absence of spatial dispersion, €,, depends only on w, and the dispersion
+relation (56.4) is therefore algebraic with respect to k. Expansion of the deter-
+minant gives by a simple calculation|
+
+A(kclw)' + B(kclw)? + C = 0. (56.5)
+where
+A= éagkakglk? = €, Sin? 6 + @ cos’ 6 = 4, (56.6)
+B =—e,e(1 + cos” 6) — (e,?— g’) sin’ 6, (56.7)
+C= e(e,’- 99), (56.8)
+and 6 is the angle between k and Bo. For given values of w and 6, equation (56.5)
+
+*The variable magnetic field B of the wave is not to be confused with the constant field Bo
+
+#Called in crystal optics the Fresnel equation.
+
+§Electromagnetic waves in a magnetoactive cold plasma were first studied (the role of ions being
+neglected) by E. V. Appleton (1928) and H. Lassen (1927).
+
+In which it is convenient to take one of ihe coordinate planes, say xz. to pass through Bo and k.

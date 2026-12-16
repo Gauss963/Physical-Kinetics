@@ -1,0 +1,44 @@
+40 Kinetic Theory of Gases
+concentration of the light gas, that concentration is proportional to VT, i.e. the
+light gas is concentrated in the regions where the temperature is high.
+
+The diffusion coefficient is, in order of magnitude,
+
+D~ il, (11.13)
+where o is the mean thermal speed of the light-gas molecules and | ~ 1/No the
+mean free path. There is a well-known elementary derivation of this formula. The
+number of molecules of gas | passing across unit area perpendicular to the x-axis
+from left to right per unit time is equal in order of magnitude to the product N,v,
+where the density N, must be taken at a distance | to the left of the area, i.e. at the
+points from which the molecules reach that area without undergoing collisions. We
+similarly find the number of molecules crossing the same area from right to left,
+and the difference between the two numbers gives the diffusion flux:
+
+i~ N(x —-Di-Ni(x+ lo ~—- lo dNj/ dx,
+which gives (11.13).7
+§12. Diffusion of a heavy gas in a light gas
+
+Let us now consider the opposite limiting case, where the concentration of the
+heavy gas in the mixture is small. In this case, the diffusion coefficient may be
+calculated indirectly without using the transport equation, by finding the mobility
+of the heavy-gas particles, regarding this gas as being in an external field. The
+mobility b is related to the diffusion coefficient of the same particles by the familiar
+Einstein’s relation
+
+D=bT; (12.1)
+see FM, §59. )
+
+The mobility is, by definition, the proportionality coefficient between the mean
+velocity V acquired by a gas particle in the external field, and the force f exerted on
+the particle by the field:
+
+V = Of. (12.2)
+The velocity V is determined from the condition that the force f balances the
+resistance f, exerted on the moving heavy patticle by the light particles; collisions
+between heavy particles may be neglected, because there are relatively few of
+
+tDiffusion, thermal conduction and viscosity are brought about by the same mechanism, namely direct
+molecular transport. The thermal conduction may be regarded as a “diffusion of energy” and the
+viscosity as a “diffusion of momentum”. We may therefore assert that the diffusion coefficient D, the
+thermometric conductivity x =«/Nc, and the kinematic viscosity v = 7/Nm are of the same order of
+magnitude; this leads to the formulae (7.10) for the thermal conductivity and (8.11) for the viscosity.

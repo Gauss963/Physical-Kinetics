@@ -1,0 +1,35 @@
+§67 The Transport Equation for Phonons in an Insulator 289
+Mw’é? ~ T; estimating the characteristic frequency aS w ~ u/d,t we find
+(dd) ~ TIMu? < |. (67.5)
+The collision integral is, as always, the difference between the numbers of proces-
+ses (per unit time) which create phonons in a given state g, k, and which remove
+phonons from that state. Taking account of three-phonon processes only, we have
+I
+CIN) = | 45 > wk. ke; k)5(e@ ~ «1 ~ w2) X
+RiR2
+x [UN + DN\N2- N(N, + I(N2 + 13) |
++ > w(k, ki; k,)5(w,- w — w) x
+B1-E3
+x [(N + DCN, + Ni NN\(N3 + ni} Pkyl(2a0)', (67.6)
+where N, = N,,(ki), w1 = @,(ki),--- The first term in the braces corresponds to the
+direct and reverse processes
+(g, kK) (21, ki) + (22,2), ke = k —k, — bz (67.7)
+the factor 3 in this term takes into account the fact that, because of the identity of
+the phonons, we have to sum only over half of the final states. The second term in
+the braces corresponds to processes
+(6,kb)A@(e.k) t+ (ek), k= k+k, +b; (67.8)
+the factor } is not needed in this term, since one of the two phonous formed by the
+decay is specified. In the integrand of (67.6), it should be noted, the triple products
+NNN; and NN\N; cancel.
+The collision integral is identically zero for the equilibrium phonon distribution,
+the Planck distribution
+No=(e®? — 1! (67.9)
+This is easily shown for the integral (67.6) by direct calculation: multiplication of
+the factors gives
+No(Noi + 1)(Noz + 1) = (No + DNoiNo2 exp[(o1 + @2—- @)/ TY, (67.10)
+and by the law of conservation of energy the exponential factor on the right is
+equal to unity.
+If Umklapp processes were absent, not only the total energy but also the total
+quasi-momentum of the phonons would be zero. Then not only the distribution
+tIn the estimates, we shall regard u as the speed of sound, although this is of course lilerally correct
+only for long-wavelength acoustic phonons.

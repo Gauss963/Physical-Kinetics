@@ -1,0 +1,52 @@
+140 Collisionless Plasmas
+
+In order to determine the time dependence of the potential by means of the
+
+inversion formula
+w= [ jt Gig. (34 14
+
+$x Itt Sonttc €  PuxEo, 14)
+it is necessary first to establish the analytical properties of ¢,, as a function of the
+complex variable w.
+
+An expression of the form
+gun = [ gx(te™ dt
+oO
+
+as a function of the complex variable w is meaningful only in the upper half-plane.
+The same applies correspondingly to the expression (34.13), where the integration
+is along a contour (the real p,-axis) which passes below the pole p, = mu/h. We
+have seen in §29 that the function of the variable w defined by such an integral,
+when analytically continued into the lower half-plane, has singularities only at
+singularities of g(px). We shall assume that g,(p,) as a function of the complex
+variable p, is an entire function (i.e. has no singularity at finite p,); then the integral
+under consideration also defines an entire function of w,
+
+It has been noted in §31 that the permittivity « of a Maxwellian plasma is again
+an entire function of w. Thus the function ¢,,, analytic throughout the w-plane, is
+the quotient of two entire functions. Hence it follows that the only singularities
+(poles) of ¢. are the zeros of its denominator, i.e. of €(w, hk).
+
+These arguments lead to the asymptotic form in which the potential ¢,(t)
+decreases for large values of the time t. In the inversion formula (34.14), the
+integration is taken along a horizontal line in the w-plane. However, if ¢,,, is taken
+to be the analytic function thus defined in the whole plane, we can move the
+contour of integration into the lower half-plane in such a way as not to cross any of
+the poles of the function. Let w, = w4+ iw, be the root of e(w, k) = 0 that has the
+smallest (in magnitude) imaginary part, i.e. that lies nearest the real axis. The
+integration in (34.14) is taken along a contour moved sufficiently far beneath the
+point w = «, and passing round this point (and round other poles lying above it) in
+the manner shown in Fig. 9. Then only the residue at the pole a; is important in the
+integral (when ¢ is large); the remaining parts of the integral, including that along
+the horizontal part of the contour, are exponentially small in comparison with that
+residue, ‘Since the integrand contains a factor e““" which decreases rapidly with
+increasing |im w|. Thus the asymptotic law of decrease of the potential is given by
+
+u(t) « efit e leit, (34.15)
+ie. the field perturbation is exponentially damped in the course of time, with
+damping rate yy = |w;|-t
+
+tIf the initial function gy(px) has a singularity, the competing values of w include not only the zeros of
+a(w,k) but also the singularities of gi. that result from the singularity of the integral in (34.13). In
+particular, if gs(ps) has a singularity, for instance a break, on the real axis, then gx will have 3
+singularity at a real value of w = kvx. Such a perturbation is not damped at all in a collisionless plasma.

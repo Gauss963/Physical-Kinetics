@@ -1,0 +1,51 @@
+308 Insulators
+
+The above formulae are sufficient to determine the temperature dependence of
+the sound absorption coefficient. Let us first consider the range of high tem-
+peratures.
+
+In this case, the collision integral I(x) contains the temperature as a factor T?
+(see the beginning of §68). On the left-hand side of the transport equation (72.6),
+we have wdNo/dw ~ — T/w, and for the majority of the phonons the frequency
+w~® is independent of the temperature. For these frequencies, therefore,
+
+X ~ C/T) Aap Vag.
+From (72.9), in which we must put No¥ T/w > I, we now find that the dissipative
+functioa is independent of the temperature. The same is true of the absorption
+coefficient, obtained by dividing the dissipative function by the energy flux in the
+sound wave, which is independent of the temperature. When T > 9, therefore, both
+the viscosity part and the thermal-conduction part of the sound absorption
+coefficient are independent of the temperature.
+
+At low temperatures there is, first of all, a fundamental difference from the
+problem of thermal conduction: the sound absorption coefficient is finite even when
+Umklapp processes (whose frequency is small at low temperatures) are neglected.
+In the thermal conduction case, the absence of any solution of the transport
+equation when Umklapp processes are neglected was shown by the contradiction
+arising on multiplication of this equation by k and integration over the whole
+phonon spectrum: the right-hand side is then zero, but the left-hand side is
+certainly not zero; cf. (69.6). For equation (72.6), however, the contradiction does
+not occur: since its left-hand side is an even function of k, it becomes an odd
+function on multiplication by k, and vanishes on integration over d°k. Here we
+assume that the integral of the term containing the Umklapp process operator, i.e.
+of kIy(,), is also zero. Since this is not ensured by any conservation law, a certain
+condition is thereby imposed on the solution of the transport equation: the function
+x(k) must be even in k (and kI-(y) is then an odd function, since it is easily shown
+that the operator [ does not change the parity of y). This condition eliminates the
+arbitrariness due to the existence (in contrast to Umklapp processes) of an “extra”
+solution of the form x =k. &V, an odd function of k, and ensures a correct passage
+to the limiting case where these processes are absent.
+
+When T <6, phonons with energy w ~ T are the most important in the collision
+integral (and in the dissipative function). These are long-wavelength phonons in the
+acoustic branches of the spectrum; their frequency varies linearly with k, and they
+therefore have k ~ T/u. According to (66.14), the function w in the integral (67.17)
+for collisions of such phonons is w « kk,k,. The distribution function No depends
+only on the ratio w/T, so that No~ 1 when w ~ T. The integration is over d?k, =
+k,? dk, do,, and for k; over a region ~T. Each factor k, k,, k, therefore contributes a
+factor T to the integral, and the delta function gives a factor 1/T. Thus the whole
+integral, as regards its temperature dependence, is estimated as yT*. The left-hand
+side of the transport equation (72.6) is independent of the temperature when w ~ T.
+Hence we have, when w ~ J,
+
+x x TAU ap.

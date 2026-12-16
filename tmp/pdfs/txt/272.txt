@@ -1,0 +1,50 @@
+§60 The Drift Approximation 263
+where v. is the mean electron-ion collision frequency. The particular feature of
+(60.34) is that it becomes infinite as vj; 0, whatever the value of v,. The physical
+significance of this divergence is that when the speed vj is small the orbit spends a
+long time in the field of the ion, during which the drift carries it to a great distance.
+
+In reality, of course, formula (60.34) becomes invalid when v; is small, for a
+variety of reasons: (1) if ra; >a, then for |v|<v7 the ion can leave the electron
+during the collision time, and this mechanism cuts off the divergence at |v;| ~ vx;; (2)
+in deriving the formula, it is always assumed that |AR,| <p; (3) the orbit can leave
+the ion in question because of drift in the field of other particles (a three-body
+collision).
+
+The above formulae solve the problem of constructing the transport equation in
+the drift approximation. In particular, it enables us to find the transport coefficients
+for the plasma in the first non-vanishing approximation with respect to 1/B; see
+Problem 1.
+
+Lastly, it has to be explained how the integration over d’p formally restores the
+symmetry under time reversal, as already utilized in writing (60.13). The loss of this
+symmetry is shown by the change in sign of the deflection AR, in (60.33) when the
+direction of B is reversed. The previous sign can be restored, however, by changing
+the sign of the integration variable, p——p, so that the change in the sign of B can
+have no effect in this approximation. (In range I, the magnetic field never affects
+the scattering process.)
+
+PROBLEMS
+
+PROBLEM 1. In the drift’ approximation, determine the Hall coefficient @ and the transverse
+conducuvity o, of the plasma (S. T. Belyaev. 1955).
+
+SOLUTION. Considering a plasma wilh an electron density gradient (but with no eleciric field or
+temperalure gradien), we assume the distribution function fe Maxwellian in (60.16) and (60.21),
+obtaining
+
+j= (cT/B)b x VN, + eDiViNe,
+the transverse diffusion coefficient being
+D =1N«(AR,)),
+where the bar denotes averaging over the Maxwellian distribution of the electrons. On comparing with
+the general expression (58.13), we find in the first approximation with respect to 1/B the previous
+expression (59.8) for &. In the next approximation,
+wo. = Tle’NRB’D: - (1)
+In range II (see (60.17)), we take (AR,)) from (60.34). With logarithmic accuracy,
+Jef" = (many [ exp(—moy/2T)dvyl ul
+a Umf2nTy” log(vrel Umn)
+
+where uma is determined by one of the mechanisms mentioned at the end of the section. For example,
+putting vUmin~ Ura We find
+
+DY = [(2am)'27e?c?NIT'? B?} log(Mim) log(alrac)- (2)

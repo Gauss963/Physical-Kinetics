@@ -1,0 +1,43 @@
+336 Metals
+This property has already been made use of in the integrals (79.1) and (79.3).
+
+A further simplification is achieved by taking into account the symmetry
+(expressed by the fact that the operators U, are real) with which the phonon
+creation and annihilation operators appear in the electron-phonon interaction
+operator. Because of this, the emission of a phonon with quasi-momentum k is
+equivalent to the absorption of one with quasi-cmomentum —k. We shall also use
+the fact that the electron energies €, and €, are close to the Fermi energy ep. Let pr
+and p¢ be vectors in the directions of p and p', ending on the Fermi surface, and let
+the functions w be expressed in terms of the directions of pe and py and the
+differences n, = €)— €r, Ny = €, — €- Which represent the closeness of the electron
+energy to er. As regards these variables, w is a slowly varying function, which
+changes appreciably only in ranges ~e- > T. Neglecting quantities ~ 7 ~ T, we can
+put »,=17,=0 in these functions. The equivalence mentioned above is then
+expressed by the equation
+
+w(pis k; pr) = (pF; pr, —k), (79.6)
+the w being functions only of the directions of pr and py. If now we change the
+variable of integration k to —k in the second term in (79.1), the coefficients w in the
+two integrals become equal; since w_, = «,, the change simply replaces N, by N_,.
+
+The integrals (79.1) and (79.3) are, of course, zero when the equilibrium electron
+and phonon distribution functions are substituted. The linearization of these
+integrals for small deviations from equilibrium is carried out simultaneously with
+respect to both distribution functions, which we write as
+
+n=nj(e)+ df, N =No(w)+8N,
+- dmg _ no(1—no)
+Si=—aEe T °” (79.7)
+ONo No(i + No)
+6N =-—~—y =—>+ >".
+N aw * T x
+The transformation is exactly similar to those in §§67 and 74. For example, the
+expression in the braces in the first term in (79.1), rewritten as
+n’ oN n
+— —p? + ee
+(ma nd+ Nye,
+is put into the form
+, i ,
+no(1 — no)\(i + No) Fe —@tx).
+This is conveniently transformed further by means of the equation
+no(E)[1 — noCE’)] = [no(€) — no(e) Nol ~ €’), (79.8)

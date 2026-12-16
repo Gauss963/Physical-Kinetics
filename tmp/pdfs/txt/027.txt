@@ -1,0 +1,45 @@
+18 Kinetic Theory of Gases
+where I(x) denotes the linear integral operator
+
+I(x) = | Ww’ fox’ + xi- x — x) aT, dT’ dT. (6.5)
+Here we have used the equation fofor = ffir; the factor fy can be taken outside the
+integral, since there is no integration over dT.
+
+The integral (6.5) is identically zero for the functions
+
+xX =constant, xy =constantXe, x=p.dV, (6.6)
+where 5V is a constant vector; this result for the second and third functions
+follows from the conservation of energy and momentum in each collision. The
+functions (6.6), which are independent of time and coordinates, therefore satisfy
+the transport equation itself.
+
+The origin of these solutions is simple. The transport equation is identically
+satisfied by the equilibrium distribution function with any (constant) particle
+density and temperature. It is therefore necessarily satisfied also by the small
+correction
+
+5f = (Afol IN)SN = foSNIN,
+which arises when the density changes by 5N; this gives the first solution (6.6).
+Similarly, the equation is satisfied by the increment
+of = (fof AT)8T,
+which arises when T changes by a small constant amount 5T. The derivative dfo/dT
+is made up of a term constant X fp (arising from differentiation of the normalization
+factor in fy) and a term proportional to ef; this gives the second solution (6.6). The
+third solution expresses Galileo’s relativity principle: the equilibrium distribution
+function must satisfy the transport equation in any other inertial frame. When we
+change to a frame moving relative to the original one with a small constant velocity
+dV, the velocities v of the molecules become v+ 8V, and the distribution function
+therefore receives the increment
+SF = (dfo/dv). 5V = — (fol T)p. V,
+corresponding to the third solution (6.6). The “extra” solutions (6.6) are excluded
+by applying the three conditions (6.3).
+
+We shall transform the left-hand side of the transport equation in a general
+manner, which covers both thermal conduction and viscosity. That is, we allow the
+presence of gradients of all macroscopic properties of the gas, including the
+macroscopic velocity V.
+
+The equilibrium distribution function in a gas at rest (V = 0) is the Boltzman"
+distribution, which we write as
+
+fo= exp(H=EO), (6.7)

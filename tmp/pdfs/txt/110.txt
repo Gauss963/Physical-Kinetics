@@ -1,0 +1,38 @@
+§23 Fluctuations in a Weakly Ionized Non-equilibrium Gas 101
+written for a vector function. The leading terms in the expansion of such a function
+(depending on the constant vector E and the variable vector p) may be written as
+8°, p) = h(w, p)n + e{go(w, p) +n. egi(@, P)}, (23.17)
+with g: <2; here n = p/p, e= E/E. The function fr) is
+F(p) = folp) +n. ef(p), (23.18)
+with fo and f; = eElfi/v as calculated in § 22.
+We substitute (23. 17)-(23.18) in (23.9) and separate the terms odd and even with
+respect to p. Again assuming w7, <1, we find, collecting the odd terms,
+(v/I{hn + g,e(n. e)} — e(e. dgo/ap)eE = fov/V;
+terms which are certainly small (in the ratio m/M) in comparison with those given
+are omitted. Hence
+h(p) = If(p)/V, gi(@, p) = (eElm/p) ago(@, p)/ ap. (23.19)
+
+The terms even in p have to satisfy equation (23.9) only after averaging over the
+directions of p, in accordance with the fact that (23.17) gives only the leading terms
+in the expansion of the function sought. A straightforward calculation using the
+expressions (23.19) leads to the following equation for the function go(«, p):
+
+~iog+ 42 (p's) =2.{erofe+ 2282 (ppy}
+180+ TT 5p (p'S) ¥ eEbfy + 3p ap (pfo) (23.20)
+where
+- 1 (,2 See) _ e° E?lm ago
+Ss iM (p 20+ mpT ap 3p ap’
+This is to be solved with the added condition
+| B0(w, p) d°p = 0, (23.21)
+to which (23.11) reduces on substitution of (23.17).
+
+When the function g™ is known, the required current correlation function is
+found by means of (23.12). Substituting the expansion (23.17) and making a simple
+transformation with the use of (23.19), we obtain
+
+.:, _¢ 2e7l 3 2le? dp
+(Cicde)o = beg Zar vfo d°p — EES se [go(w, p) + 8o(—-@, ee (23.22)
+
+The term — iwgy in (23.20) becomes important when w ~ mv/MI, i.e. when wr, ~ 1,
+where 7, is the relaxation time as regards the electron energy. Thus the dispersion
+of the current fluctuations begins at these frequencies.

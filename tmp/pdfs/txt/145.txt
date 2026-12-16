@@ -1,0 +1,45 @@
+136 Collisionless Plasmas
+As k increases, this formula becomes invalid, but we still have w > ck (and Landau damping ts therefore
+absent). In the limit of large k, the frequency w tends to ck according to
+2kc™
+=ck -~iiy 2
+w= eb[1+2e%0( ~3a2-,~2)}
+PROBLEM 3. The same as Problem 2, but for transverse waves,
+SOLUTION. With the expression for E(w, k) derived in §31, Problem 3, we find the dispersion relation
+wo =atiek? for wo >ck
+The limiting expression for large k is
+w= ea Fk,
+Here too. we have w > ck, and so there is no damping.
+§33. lon-sound waves
+
+As well as the plasma waves associated with electron oscillations, there can also
+propagate, in a plasma, waves in which both the electron density and the ion
+density oscillate significantly. This branch of the oscillation spectrum has weak
+damping (so that the concept of wave propagation has meaning) when the ion gas
+temperature in the plasma is small in comparison with the electron temperature:
+
+T; < T.. (33.1)
+
+It will be confirmed by the result of the calculation that the phase velocity of
+
+these waves satisfies the inequalities
+
+vy < olk < UTe. (33.2)
+The smallness of the Landau damping under these conditions is obvious from the start:
+since the phase velocity is outside the principal ranges of the thermal speeds for both
+ions and electrons, only a small fraction of the particles can move in phase with the
+wave and thus take part in energy exchange with it.
+
+The contribution of the electrons to the permittivity under the conditions (33.2) is
+given by the limiting formula (31.10), and that of the ions by (31.7) with the electron
+quantities replaced by ion quantities. To the necessary accuracy, we have
+
+Q? I . V T w
+e =1-—3+5—>|1 +i = ——}.- 33.3)
+w (kay 'V2 fer (
+Neglecting at first the relatively small imaginary part, we obtain from the equation
+gq = 0
+2 2 ka 2 zT, k?
+2-2 e i 2te_ Ke 33.4)
+OT Rae M 1+Kae (
+in the latter expression we have used the fact that N, = zN;.

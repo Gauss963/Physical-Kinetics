@@ -1,0 +1,36 @@
+112 The Diffusion Approximation
+The equations (26.18) and (26.19) are solved by Fourier analysis. A set of
+algebraic equations for the Fourier components w{} and oy is obtained, differing
+from (26.18) and (26.19) by the change of operators V->ik, A> — kK. The Fourier
+component of the function w(r) (26.15) on the right of (26.19) is
+(0) _ _@ 4a
+OK eT + Va™
+The final result for the Fourier component of the potential is
+Ame*z\22.q ik.E
+i) 142
+Px Ta? k (k? + 1a®)(k? + qla’y (26.20)
+where
+_ bMz, = bz,
+qq (1 _ 2b + bey (26.21)
+Since 2, and z2 have opposite signs, it is evident that0<q <1.
+The function ¢$"(r, r) is the additional potential at r,; when there is an ion 2 at r2.
+The corresponding field strength is
+EM) = —Vies (nr) = — Ver).
+Its value for r, = r2 (i.e. r= 0) gives the required field which acts on the ion 2 itself
+and thus altcrs its mobility.
+The Fourier component ES) = —ikg$?. Hence
+E@=[- | ike Perr Ak |_=-fixer avery
+° ™ (27 Jr-0 * ,
+Substitution of (26.20) here leads to the integral
+{= | k(k . E) a’k
+kk? + Ifa ke + qla VQn)>>
+The averaging over the directions of k replaces k(k.E) by $k’E, and the integral
+with respect to k is then calculated from the residues of the integrand at the poles
+k =ifa and k =iVq/a:
+I= Ea/12a(1 + Vq).
+Thus the total field acting on the ion 2 is
+2
+ay = | 1 ——_© 1212214
+E+E%() [1 sare ale (26.22)
+A similar result is obtained for the field acting on the ion 1, as is evident from the
+symmetry of the expression (26.22) with respect to the suffixes 1 and 2. Multiplying

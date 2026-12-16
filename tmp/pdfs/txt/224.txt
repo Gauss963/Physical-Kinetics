@@ -1,0 +1,34 @@
+§5] Fluctuations in Plasmas 215
+(Se(t, NSf,(0,0)). If, however, the correlation function is defined as
+(5f.(t. r)5p(0, 0)), then we have
+(5f.5¢) ux = (Spfa)-w.—n = (SpSfa Ei (51.22)
+cf. SP 1 (122.13).
+Lastly, the frequency correlation function of the distribution function is
+(5fa Sf uk = 2775a65(p1 — pr)fa(pr)5(w — k . vi)
++ AAG (x . fa) (, . fe)
+(w—k.v,+i0)(w —k. v2— i0) Op, Op
+_ Bene {(k ; uAY, 8(w —k. v2)
+k dp)” a(w, k\(@—k.v + 10)
+ah\j 8(w —k- v2) }
++(k-=— }f,§ = 2
+( Op2 f e{(w, k)(w —k. v2 — i0) (51.23)
+This is the Fourier transform of the correlation function
+(Sfo(t, r, prdfn (0, 0, pz).
+If the f, in (51.20)-(51.23) are taken to be the Maxwellian functions foa, we obtain
+the correlation functions of fluctuations in an equilibrium collisionless plasma.
+Let us consider, for example, fluctuations of the potential. For a Maxwellian
+plasma, the imaginary part of the longitudinal permittivity may be expressed as
+" _ 4n’w 2 3 4
+ci(@, k)= “frp D &? | foulp)d(w —k. v) d’p (51.24)
+(cf. (30.1)); the generalization to particles of several types is obvious. Substituting
+this expression in (51.20), we obtain
+(5¢’)ux = 87Tet(w, k)/wk?|e(w, k)P. (51.25)
+The correlation function of the longitudinal electric field is
+(E.Ep)ux = kakg(S07)ux- (51.26)
+This result could, of course, also be derived from the general macroscopic theory
+of equilibrium electromagnetic fluctuations given in SP 2, §§75-77.t According to
+that theory, the frequency correlation function of the electric field is expressed in
+terms of the retarded Green’s function by a formula which in the classical limit
++The self-consistent field in a plasma is a macroscopic quantity, and the macroscopic theory of
+fluctuations is therefore applicable to it. The distribution function, however, is not a macroscopic
+quantity, and its fluctuations always require kinetic treatment.

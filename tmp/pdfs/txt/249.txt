@@ -1,0 +1,49 @@
+240 Plasmas in Magnetic Fields
+w~ uh
+= Ke
+an
+LY
+a
+7
+/
+/
+/
+/
+/
+/
+Fic, 20.
+curve of w ~Q, as a function of k? becomes a straight line from the origin, whose
+equation is the same as (32.5).
+
+When thermal motion is neglected, the oscillations im plasma reSonances are
+longitudinal. This property does not in general occur when spatial dispersion is
+taken into account: A = eqyk,.kglk? = & becomes a function of k, and the condition
+€,=0 for the oscillations to be longitudinal is incompatible with relation given
+by the dispersion relation between the same variables w, k and 6. Both at the
+plasma resonance points themselves, which cease to be distinctive, and near them,
+the waves remain almost longitudinal, however: since A ts small and the wave is
+slow (w/kc is small), the transverse component E is small in comparison with E®,
+according to (32.10).
+
+Let us now turn to the case A,, <0. Figure 21 shows how w — w, varies with k in
+
+way
+<= x
+“
+7
+7
+/
+/
+/
+/
+/
+/
+f
+|
+Fic. 21.
+
+tFor this reason, the waves which (in a magnetoactive plasma) correspond to the upper part of the
+continuous curve in Fig. 20 are usually called plasma waves, in contrast to the ordinary or extraordinary
+waves Corresponding to the lower part of the curve. This terminology is conventional, however: there is
+really just one branch of Oscillations, whose point of intersection with the abscissa axis (w = w1) has no
+distinctive feature.

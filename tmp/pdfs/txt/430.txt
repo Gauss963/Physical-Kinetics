@@ -1,0 +1,42 @@
+§97 High-frequency Properties of Superconductors. Limiting Cases 421
+The integral with respect to cos @ is calculated from the residue at the pole
+cos 6 = i0, and is equal to iz. The integral with respect to p, written as
+| Ang pe d
+de n ™
+diverges logarithmically when |n|<A. With a cut-off at [y[~ @A/kup (where kv ~
+w), we find with logarithmic accuracy
+all 2 [ * dy
+= A.2 —,
+[a eeaPF wbjkup 1
+Thus
+Ne. e?pr'Aw log(kv-le)
+, = —_——_ 5, TL AT 4. dy,-4)T 11 .
+Qk) =e tach TT + ees 1 (97-6)
+The imaginary part of Q determines the dissipation; a negative sign of this par!
+corresponds to a positive imaginary part of the permittivity.
+
+The expression (97.6) becomes invalid when T—> T, and N, and A tend to zero.
+The principal contribution to the integral with respect to p in (97.5) here comes
+from the range n ~ T > A, and in it we may put A= 0. The result is
+
+--;3,Né
+Q(a, k) lame kop’
+where N = pp/37h’ is the electron density. This expression simply represents the
+anomalous skin effect in a normal metal, with the dispersion relation € = p?/2m.t
+PIPPARD CASE
+In a static magnetic field, the Pippard limiting case corresponds to the inequality
+hkvp > Mo ~ To. (97.7)
+To consider an alternating electromagnetic field, we add the further condition
+kur > ow. (97.8)
+
+The calculations in this case are considerably simplified by first subtracting from
+Q(a, k) (96.24) its static value Q(0,k); this is equivalent to omitting the constant
+term Ne?/mc and subtracting from each term (e++¢€-+ hw)! in the integrand a
+similar term with w = 0. The difference Q(w, k) — Q(0, k) is found to be proportional
+to 1/k. The Pippard-case Q(0, k) has a similar dependence on k:
+
+cB 4nNe? 37? A
+0K=—5, pa eZ Ata; c)
+COW = Fre BE nc® ahve’ anh oF (97.9)
++See (86.16). In making the comparison, it is important that K in this case is independent of ¢, and
+that Q relates j to A, not to E as o does in (86.16).

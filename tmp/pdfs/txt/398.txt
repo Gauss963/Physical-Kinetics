@@ -1,0 +1,55 @@
+§90 Quantum Oscillations of the Conductivity of Metals in a Magnetic Field 389
+where
+
+Nex(E) = N(E, Pzex(E)), Dex €) = B(E, Drerl€)),
+and the + signs in the exponent refer to the cases in which p.., is respectively a
+maximum or a minimum of n(e, p-); the summation is over all extrema.
+
+The integral (90.21) in turn is exactly analogous to the integral SP 2 (63.9),
+differing only in the slowly varying factors b and dn,,/de=cmz/ehB in the
+integrand; these factors, and |d?n/dp,|4'”, may be replaced by thei: values at € = 2,
+i.e. on the Fermi surface. The integration over e and the summation over o then
+lead to the final result
+
+- “ Sex, |
+w= -Dio%@c {1S 24 }
+Oy 2d. ( Yosy COS ehB 47>
+512 2. 442 2 32 ~
+2 a7 (eh) be {aS A 90.22)
+Oy =~ opelen Sinha; ©08 (™Eexm&lmn), (
+Ay = 20 7IT} hap, wn = eBlm*c,
+where S,,, &x, m% and b,, are taken at € = p on the Fermi surface.t
+
+If for a given direction of B there is only one extremal cross-section of the Fermi
+surface, there is proportionality between the oscillatory parts of the conductivity
+oyy and the longitudinal magnetic susceptibility, Comparison of (90.22) with SP 2
+(63.13) gives
+
+- _Qr)*h'msbe dM,
+Os = or 90.23
+sy Sixx 0B ( )
+
+The foregoing calculations presuppose that the oscillation amplitude of the
+conductivity is small in comparison with its averaged value, This requirement is
+indeed the condition for the whole theory in §§ 84 and 85 to be applicable; it is clear
+that the averaged values have real significance only if they form the major part of
+the conductivity tensor.
+
+When fiwg ~ T, the oscillation amplitude is determined by the leading terms in
+the sum in (90,22), with | ~ 1, A, ~ 1. According to the definition in (90.15), the value
+of b,x can be estimated as b,, ~ GB?/pp. The derivative @7S/dp.2 ~ 1. Hence we have
+the following estimate of the oscillation amplitude:
+
+61G ~ (apler)"?,  tiap ~ T. (90.24)
+This ratio is small, because of the obligatory condition (90.3).
+
+If T <hwp, however, the estimate is changed. The oscillation amplitude is then
+determined by the sum of a large number of terms in (90.22), having A, ~ I, Le.
+| ~ hwg/T > 1. The number of such terms is of the order of [ itself. In comparison
+with the previous estimate, we now have an additional factor [771 ~ (iwp/T)™, so
+
++The oscillations of the conductivity were discussed by A. I. Akhiezer (1939) and by B. I. Davydov
+and I, Ya. Pomeranchuk (1939) for a quadratic electron dispersion relation, and by A. M. Kosevich and
+V. V. Andreev (1960) for any dispersion relation,
+
+PK wWw-Z

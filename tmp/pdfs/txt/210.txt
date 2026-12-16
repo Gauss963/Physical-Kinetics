@@ -1,0 +1,36 @@
+§49 Quasi-linear Theory of Landau Damping 201
+where E_, = Ef since E is real. The hypothesis (49.4) as to the nature of the initial
+perturbation signifies that the integration in (49.6) is in practice taken only over the
+neighbourhoods of the points k= +kp. The condition of spatial uniformity of the
+perturbation is easily formulated by writing the quadratic tensor E,E, as a double
+integral:
+ary. CK ark!
+After averaging over the statistical distribution, this expression should be in-
+dependent of r.f For this to be so, the mean value (E,,E,,) must contain the delta
+function 6(k +k’). Since the plasma waves are longitudinal, we then write
+f _ akakp poo '
+(Exa Eg) = (277) yp? (Es Ok tk’). (49.7)
+This relation is to be regarded as a definition of the quantities symbolically denoted
+by (E’),. These are real quantities. The expression (49.7) is zero except when
+k=-—k’, and is symmetrical with respect to the interchange of k and k’. Hence
+(E’), = (E’).,; and a change in the sign of k is equivalent to taking the complex
+conjugate. The mean square (E’) is expressed in terms of these quantities by
+(E’) = (E?), d*ki(2z)’. (49.8)
+The integration in (49.6), and therefore in (49.8), is (as already mentioned) taken
+over the neighbourhoods of the points ky and — kp. It is, however, more Convenient
+to eliminate — ky by putting (49.6) in the form
+E ={ ret Tk oe, (49.9)
+k>ko (27)
+where the integration is taken only over the neighbourhood of the point k = Ko, and
+c.c. denotes the complex conjugate. Accordingly, (49.8) is written as
+(E?) =2 [ (E2), Pki(Q7), (49.10)
+kkg
+and the relations (49.7) as
+* Inn Kkg '
+(ExaE Eg) = (27) (E), kK d(k—k’),
+(49.11)
+(Exe Exg) = 0.
+tFor perturbations of the type under consideration, the integrals Ex = f E(r)e~™*' d*x in fact diverge,
+since E(r) is not zero at infinity. This, however, is not important in the formal derivations. which involve
+Mean squares that are Certainly finite.
+t

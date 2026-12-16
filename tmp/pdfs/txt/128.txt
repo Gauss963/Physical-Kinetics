@@ -1,0 +1,44 @@
+§28 Spatial Dispersion in Plasmas 119
+time t depends in general on the values of E(t, r) not only at that instant but also at
+all previous instants (see ECM, §58). In a plasma, it is additionally a non-local
+relation: the value of D(t,r) at a point r depends on the values of E(t, r) not only at
+that point but in general also throughout the plasma. This is because a “free” (ie.
+collisionless) movement of particles in the plasma is governed by the field values all
+along their trajectories.
+
+The general linear relation between the functions D(t, r) and E(t, r) may be written
+(on the assumption that the unperturbed plasma is in a steady state)
+
+t
+D,(t, vr) = E,(t, r) +f | K.p(t — t', 5, r')Eg(t', r') d°x' dt’
+For a spatially homogeneous plasma, the kernel K,g of the integral operator
+depends only on the difference r—r' of the arguments. Writing r—r'= p, t— t’= 7,
+we can rewrite the above relation as
+D,(t, r) = E,(t, r) +f | K.g(7, p)Eg(t — 7,r—-p) Bpdz. (28.3)
+
+In the usual way, an expansion as a Fourier series or integral allows the field to
+be represented as a set of plane waves in which E and D are proportional to
+ere) For such waves, the relation between D and E becomes
+
+Da = €og(@, K)Eg, (28.4)
+where the permittivity tensor is
+€ap (0, K) = Bap + [ | Kap(r. pe") Bpdr. (28.5)
+0
+From this definition it follows at once that
+€qg(— w, —k) = €%(w, k). (28.6)
+
+Thus the non-localness of the relation between E and D has the result that the
+permittivity of the plasma depends on the wave vector as well as on the frequency.
+This is referred to as spatial dispersion, in the same way as the frequency
+dependence is called time dispersion or frequency dispersion.
+
+Reiurning to equations (28.1) and (28,2), we may recall that in the formulation of
+Maxwell’s equations for variable fields in ordinary media the introduction of the
+dielectric polarization P is accompanied by that of the magnetization M, the mean
+microscopic current being divided into two parts dP/dt and c curl M; in a plane
+wave, these become —iwP and ickX™M. In the presence of spatial dispersion,
+however, when all quantities depend on k in any event, this division is inap-
+propriate.
+
+If the current j and the charge density p are fully included in the definition of the
+polarization P, as in (28.1), the latter in general depends on both the electric field E

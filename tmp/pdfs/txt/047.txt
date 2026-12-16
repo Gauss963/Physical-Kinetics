@@ -1,0 +1,41 @@
+38 Kinetic Theory of Ga
+where g is a function of p and x only. In substituting in (11.1), it is sufficient to
+retain the fy term on the left-hand side; in the collision integral, the fy term
+disappears:
+
+Cf) =gNw | F(p, «)(cos 6’—cos @) do’;
+the function g, which is independent of the angles, has been taken outside the
+integral.
+
+This integral may be simplified as follows. We take the direction of the momen-
+tum p as the polar axis for the measurement of angles. Let ¢ and g’ be the
+azimuths of the x-axis and the momentum p’ relative to this polar axis. Then
+
+cos 0'= cos @ cosa +sin @ sina cos(¢ — ¢’).
+
+The solid-angle element do’ = sina dadg’, since a is the polar angle for the
+momentum p’. The integral of the term in cos(¢—@') gives zero from the in-
+tegration over dg’. The result is
+
+C(f) = — Nroi(p)vg cos 6 = — Noot(p)vaf, (11.3)
+where
+
+op) =27 | F(p, a)(1 — cos a) sin a da
+
+= [ (cos «) do (11.4)
+
+is Called the transport cross-section for collisions.
+
+From (11.1), we now find
+
+-—_| 4fo
+g(p, x) = Noo ax" (11.5)
+
+The diffusion flux i is, by definition, the flux of molecules of one component of
+the mixture (in this case, the light component). It is calculated from the distribution
+function as the integral
+
+i= | tv dp, (11.6)
+or, since the vector i is along the x-axis,
+i= [ cos. fop= | cos*9. gua’; (11.7)
+|

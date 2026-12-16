@@ -1,0 +1,33 @@
+§92 ¢ —n’s Functions for a Non-equilibrium System 399
+Thus we find, for example,
+O-*¢9 py ge yori eee
+GO(tr)=+ “7 | ny exp{ip .r— ie(p)t + int} Qn)”
+where t = ft; — f2, r= r1—Yr2. With an identical transformation of this expression into
+GO (t.r) = +201 | n, exp(ip . r— iwt )8(w — € + p) dw d’pi(27)',
+we See that
+GO *(e, p) = + 27in,8(w — € + 2). (92.20)
+Similarly,
+G'"(w, p) = — 2ai(1 ¥ n,)8(w — € + p). (92.21)
+To calculate G®, it is most convenient to start directly from the equation
+[i 2 e-i0) + n |G. = 3B,
+; Lad
+solve it by the Fourier method, and use the fact that G*(w, p) cannot have a ™
+singularity in the upper half of the w-plane. This gives immediately
+GR (co, p) = [@ — e(p) + p + i0)'; (92,22)
+the function G(w, p) is found from this, in accordance with (92.13), by simply
+taking the complex conjugate.
+Lastly, (92.12) then gives
+G™ (@, p)=[e—e(p)+ p +i | + 2ain,6(w — e+ p)
+| .
+= Pore tp fmt Any (wo —€ +H). (92.23)
+
+Note that (92.22) is independent of the properties of the state (i.e. of the
+distribution n,) over which the averaging is carried out. This property of G®* (and of
+G4) is not in fact dependent on the homogeneity and stationarity of the state of
+the system, which were assumed in the derivation of (92.22): the function
+G(X,, X2) is necessarily dependent only on the difference X;— X.
+
+For an equilibrium system, n, in (92.21)-(92.23) is to be taken as the Fermi or
+Bose distribution function. The G functions are then expressed in terms of T and
+p.; this achieves the change from averaging over a given stationary quantum State
+to averaging over the Gibbs distribution.

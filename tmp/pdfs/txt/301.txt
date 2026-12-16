@@ -1,0 +1,46 @@
+292 Insulators
+To a solution of (67.13), we can always add the obvious solution of the homogeneous
+equation,
+
+xX = constant X w, (67.18)
+which makes the integral (67.17) identically zero because of the conservation of
+energy in collisions. As already explained in §6, this “extra’’ solution corresponds
+simply to a small constant change in the temperature, and is excluded by the
+further condition (67.14).
+
+A second “extra’”’ solution,
+
+x =k. 6V, (67.19)
+with 5V a constant, corresponds to a small change in the velocity of the phonon gas
+as a whole (cf. (6.6)), and is excluded by the presence of Umklapp processes, which
+have the effect that the total phonon quasi-momentum is not conserved.
+
+§68. Thermal conduction in insulators. High temperatures
+
+Equation (67.13) allows us to determine immediately the temperature dependence
+of the thermal conductivity of an insulator at temperatures much greater than the
+Debye temperature © ~ u/d (or fu/d in ordinary units).
+
+The maximum phonon energy in all branches of the spectrum is of the order of ©.
+Hence, when T > ©, the energies of all phonons w <T, and for most of them w ~ O.
+The equilibrium distribution function (67.9) then becomes
+
+No = Tlw > I. (68.1)
+In the collision integral (67.17), the temperature separates as a factor T”: the
+function w for frequencies w ~© does not affect the temperature dependence of
+the integral. On the left-hand side of (67.13), NuWdT ~ I/w does not involve the
+temperature. Hence
+
+x < VIIT?, 8N = —(dNldw)y * VTIT,
+and so the heat fluxt
+q=> | wudN dki(2ay x VIIT.
+&
+
+The thermal conductivity is thus inversely proportional to the temperature:
+
+K<HT, TPO; (68.2)
+
++The obvious vanishing of q in equilibrium follows formally from the vanishing of the integral over
+d*k because the integrand is an odd function of kt the frequency w(k), and therefore No(w), are even
+functions of k, and the velocity u = dw/ dk is an odd function. The function w(k) is even because of the
+symmetry under time reversal, whatever the symmetry of the crystal lattice (see SP I, § 69).

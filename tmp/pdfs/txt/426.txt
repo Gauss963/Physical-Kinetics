@@ -1,0 +1,41 @@
+§96 High-frequency Properties of Superconductors. General Formula 417
+|
+C C2 Cs
+@) K,
+I
+|
+|
+|
+|
+Fic. 32.
+where G® and G4 are analytic functions, the retarded and advanced Green’s
+functions (see SP 2. § 37); the imaginary z-axis is in general a cut for the function
+G(z).
+We now rotate the contours so as to pass vertically on either side of the cuts
+rez =O and rez= &, (Fig. 33; the infinitely distant parts which close the contours
+G C2 Co C3
+i} ©
+|
+\
+|
+|
+PS |
+| pS.
+!
+|
+|
+i)
+|
+\
+|
+Fic. 33.
+are not shown). On the pair of lines C,, C, we change the variable of integration by
+putting z = iw’, and on C), C3 we put z— ¢, = iw’. Then, when £, > 0,
+Iu) = ~ Ze [ . {tan 12° [GR(w')- GXwGA(o' ~ ik.)
+7 4m J 2T .
+io'+ & R A(,.? Reoae '
++ tan Spo [G-(@) ~ G2(w WG? (@' + if,)} dw’. (96.21)
+In the derivation of this equation, £ has been fixed as 27sT. For such values,
+io" + btn "i tan
+tan 7 tan aT 7 i tanh >F-
+The fact that the expression (96.21) is analytic for all ¢, > 0 is then evident from the

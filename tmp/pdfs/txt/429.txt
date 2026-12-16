@@ -1,0 +1,41 @@
+420 Superconductors
+bracket is an odd function of p, we can then write
+Ne eé i €; | p? sin? 6 dp
+,k) =—-— tanh — tanh [= | ——~-———> .
+Q(T Ime aE aT |e, — €-— hw — 10 ah)
+We have tanh (e/2T) = 1—2no(e), where
+ng=[e"" + 1]! (97.2)
+is the distribution function of elementary excitations in a superconducting Fermi
+gas (a Fermi distribution with zero chemical potential), and thus put
+tanh £% — tanh £5 = 2[no(e.} — no(€-)]
+2T 2T
+= —2hk -V Ongl de,
+where
+v = de/dp = np/me.
+Then
+Ne? e ja k.vp?sin@ dp
+,k) = —— + —5- | ——- + EA .
+Q(o,k) me mc) d€ k.v—@w—i0 (27h) (97.3)
+
+When w = 0, this expression agrees, as it should, with the London value N,e?/mc,
+where N,(T) is the density of superconducting electrons.| We can therefore
+rewrite (97.3) in the equivalent form
+
+N,e? , we? [@ p’ sin’ 6 dp
+k) = —— + —} | ——-— -—* >. .
+Q(o, k) me mc) d€ k.v—w—i0(2ah) (97.4)
+The second term in this expression represents the contribution to the permittivity
+from the elementary excitations in the Fermi gas.t
+When w <kv, we may neglect w in the denominator of the integrand in (97.4):
+Ne? we? [ sin Od cos f aro p'
+»k) =— + OC | Sp 5
+Qt, k) mc 4n’ch’k Jy cos 6 —i0 de mv dp (97.5)
+tThis is easily shown by means of the formulae given in SP 2, §40, for the calculation of p, = mNz
+The function Q(0.k) tends to zero (as does N;) when T-> T,, as already mentioned in the last footnote
+to §96.
+
+This may be seen by comparing (97.4) with formula (2) in §31, Problem 2, for the transverse
+permittivity of a collisionless electron plasma. In making the comparison, it must be noted that the
+London case corresponds to the quasi-classical limit, so that the formula for a degenerate gas differs
+from that for a Maxwellian plasma only in the form of the distribution function and the dispersion
+relation e(p).

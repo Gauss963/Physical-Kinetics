@@ -1,0 +1,31 @@
+§10 9roximate Solution of the Transport Equation 31
+where B = m/2T; the linear integral operator I(g) is defined by
+1g) = | [ rafele'+ei-2-B) d’pi do, (10.2)
+corresponding to the collision integral (3.9), and the equilibrium distribution func-
+tion ist
+fo(v) = (NB??/mFar**)e- 8, (10.3)
+An efficient method of approximately solving equation (10.1) is based on
+expanding the required functions in terms of a complete set of mutually orthogonal
+functions, which may with especial advantage be taken as the Sonine polynomials
+(D. Burnett 1935), These are defined byt
+sie text 4 ex") (10.4)
+’ s} dx” .
+where r is any number and s is a positive integer or zero. In particular,
+SP=1, S'ojy=rtt—x. (10.5)
+The orthogonality property of these polynomials for a given r and different s is
+[ ex" SS(x)S5 (x) dx = Trt s + Wdye/s !. (10.6)
+0
+We shall seek the solution of (10.1) as the expansion
+av) = (BIN)v 2 A,Sin(Br*). (10.7)
+By omitting the term with s =0, we automatically satisfy the condition (7.4), the
+integral being zero because the polynomials with s =0 and s¥#0 are orthogonal.
+The expression in parentheses on the left of (10.1) is the polynomial S4,(Bv2), and
+this equation therefore becomes
+— vSha(Bv’) = (BIN) & AsI(vSin). (10.8)
+=
+Multiplying both sides scalarly by vfo(v)S'(Bu*) and integrating over d°p, we
++The distribution function is every where taken to be defined in momentum space. This, however, does
+not prevent it from being expressed for convenience in terms of the velocity v= p{m.
+They differ only in normalization and affix numbering from the generalized Laguerre polynomials:
+soy Cl |,
+Si (x)= (rtsyi Lias x).

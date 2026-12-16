@@ -1,0 +1,39 @@
+CHAPTER VI
+INSTABILITY THEORY
+§61. Beam instability
+ACCORDING to the results of §34, the amplitude of a perturbation wi.h wave vector
+k in a homogeneous unbounded medium has the asymptotic form (a. t > ©)
+eit (61.1)
+where w(k) is the frequency of waves propagating in the medium. In particular, for
+longitudinal waves in a plasma the frequencies w(k) are the roots of the equationt
+€(w, k) = 0. (61.2)
+
+The frequencies w(k) are in general complex. If the imaginary part imw = ~y<
+0, the perturbation is damped in the course of time. If, however, y <0 in some
+range of k, such perturbations grow: the medium is unstable with respect to
+oscillations in that range of wavelengths, and |-y| is then called the instability growth
+rate. We should emphasize immediately that, in referring to an “unlimited”’ in-
+crease of the perturbation, as exp(|y|t), we are considering here and subsequently
+only the behaviour in the linear approximation. In reality, of course, the increase is
+limited by non-linear effects.
+
+In a collisionless plasma, the imaginary part of the frequency is due to Landau
+damping. The thermodynamic equilibrium state of the plasma, corresponding to the
+absolute maximum of the entropy, is stable with regard to any perturbation.
+However, it has already been noted in §30 that, for non-equilibrium distributions in
+plasmas, the absorption of energy of the oscillations may be replaced by am-
+plification. This is shown by the appearance of a range of values of the independent
+variables k and w (w>0) in which the imaginary part of the permittivity is
+negative: e7(w, k)<0. It must be emphasized, however, that the existence of such
+ranges does not in itself necessarily signify that the plasma is unstable (at least in
+the linear approximation); some branch of the plasma oscillation spectrum must
+also actually fall in this range.
+
+A typical instance of instability is afforded by a directed beam of electrons
+passing through a plasma at rest (A. I. Akhiezer and Ya. B. Fainberg 1949, D.
+Bohm and E. P. Gross 1949). The beam is assumed to be electrically compensated:
+so an anisotropic plasma, this dispersion relation refers to quasi-longitudinal “slow” waves (see
+
+2).
+
+265

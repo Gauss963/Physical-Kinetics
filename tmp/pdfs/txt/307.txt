@@ -1,0 +1,41 @@
+298 Insulators
+
+T <0, however, the majority of the phonons have energies ~ T, and the number
+with energies ~ © is exponentially small. Thus, both for the phonon decay process
+and for the inverse process of coalescence of two phonons, the numbers of initial
+phonons, and therefore the numbers of processes, are exponentially small. It is
+easy to see that the fact that it is a three-phonon process is unimportant in these
+arguments, which apply equally to processes involving a greater number of
+phonons.
+
+In this situation, the physical picture of heat transfer is as follows. Numerous
+normal collisions of phonons, in which the total quasi-momentum is conserved,
+establish only “internal” equilibrium in the phonon gas, which may still be moving
+relative to the lattice with any velocity V. The small number of collisions with
+Umklapp change the distribution function only slightly, but establish a definite
+value of V, proportional to the temperature gradient; this in turn determines the
+heat flux. We shall now show how this picture is represented in the mathematical
+solution of the problem.t
+
+The transport equation is written as
+(ONol dT )u- VT = In(y) + lu). (69.1)
+the collision integral being separated into parts associated with normal and
+Umklapp collisions. The equilibrium distribution function corresponding to the
+movement of the gas as a whole with velocity V is obtained from N,(w) on
+replacing the argument w by w—k.V; when V is small, we have
+Nolw —k. V) ~ No(w) —k. VANo/ dw. (69.2)
+In accordance with the picture described above, we seek the solution of equation
+(69.1) in the form
+X=xn + xu, Xn =k.V; (69.3)
+xu is the part of the change in the distribution function that is due to Umklapp
+processes, and is small in comparison with yy. If vy and vy denote the orders of
+magnitude of the effective collision frequencies with and without Umklapp (wy <
+vy), then
+xulxn ~ vul Un. (69.4)
+Substitution in (69.1) gives
+(8No/ dT )u VT= Ty (xu) + Ty (xn ), (69.5)
+where the linear operators acting on the functions x are defined by (67.17). In (69.5)
+we have used the fact that Iy (yn) = 0, and omitted Iy(yu) as a small quantity; the
+tit should be noted that the unambiguous separation of Umklapp processes as a small effect is
+achieved by precisely the choice described in § 66 for the base cell in the reciprocal lattice, as a result of
+which all collisions between long-wavelength phonons only, with low energies, are normal ones.

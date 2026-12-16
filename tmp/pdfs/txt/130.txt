@@ -1,0 +1,46 @@
+§29 The Permittivity of a Collisionless Plasma 121
+In the expression (28.3), the range of correlation between the values of D and E
+at different points in space corresponds to the distances reo, over which the function
+K, (7, p) decreases significantly. We can therefore say that the order of magnitude
+of these distances is given by the smaller of | and #/w, taken for the particles
+(electrons or ions) that have the higher value of itt If v < w, then t/w is the smaller,
+and
+Teor ~ Ufo. (28.10)
+The spatial dispersion is considerable when kr,., = 1, and disappears when kreor < 1;
+in the latter case, e~*? ~ 1 in (28.5), and the integral no longer depends on k. With
+Yeor from (28.10), we therefore find that the spatial dispersion is important for waves
+whose phase velocity w/k is comparable with or less than the mean speed of the
+particles in the plasma. In the opposite limiting case, with
+wo > ki, (28.11)
+the spatial dispersion is not significant.
+
+It is important to note that the values of r.o, in plasmas may be large compared
+with the mean distances (~N “") between the particles. This is the condition that
+makes possible the macroscopic description of spatial dispersion in terms of the
+permittivity even when the dispersion is considerable. It has been mentioned in
+ECM, §83, that in ordinary media the correlation length is represented by the
+atomic dimensions, and hence the condition for the macroseopic theory to be
+applicable already requires the inequality kr..<1 to be satisfied (the wavelength
+must be large in comparison with atomic dimensions); for this reason, the spatial
+dispersion in such media (as manifested, for example, in the natural optical
+activity) is never more than a small correction.
+
+§29. The permittivity of a collisionless plasma
+
+In the general case of arbitrary k, when spatial dispersion plays an important part,
+the calculation of the permittivity requires the use of the transport equation. We
+shall do so on the assumptions that the dielectric polarization of the plasma
+involves only electrons, and that the movement of the ions is unimportant (this is
+Called an electron plasma). The condition for such assumptions to be admissible,
+and the generalization of the results, will be discussed in §31.
+
+For a weak field, we look for the electron distribution function in the form
+f = fo+ df, where fo is the stationary isotropic homogeneous distribution function
+"nperturbed by the field, and 8f the change in it due to the field. Neglecting the
+second-order terms in the transport equation, we have
+
+Phy. SE — e(e+*~*) Yo,
+
+ot or c op
+In an isotropic plasma, the distribution function depends only on the magnitude of
+TThis is correct for «. For e (if |< d/w), because of particle diffusion along the field, reo, ~ (lifw)?.

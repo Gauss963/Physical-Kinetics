@@ -1,0 +1,47 @@
+290 Insulators
+function (67.9), but also the functions
+_ ~1
+No= [exp2=E-¥— 1] (67.11)
+T
+
+corresponding to the translational motion (drift) of the phonon gas as a whole
+relative to the lattice with any velocity V, would be equilibrium functions. This
+result is in accordance with the general principles of statistical physics. It can also
+be proved directly: with the functions (67.11) as No, a further factor exp[V- (k—-
+k,~ k.)/T] appears on the right of (67.10), and is equal to unity for non-Umklapp
+processes, where k= k, + k2.
+
+The distribution (67.11) leads, of course, to a non-zero energy flux q. Thus, in the
+absence of Umklapp processes, a heat flux could exist in the crystal although the
+temperature were constant throughout the body; that is, the crystal would have an
+infinite thermal conductivity. A finite conductivity arises only because Umklapp
+processes exist.7
+
+To calculate the thermal conductivity, we have to write the transport equation
+for a crystal in which the temperature varies slowly through the volume. As usual,
+we seek the phonon distribution functions in the form
+
+N(r. k) = No(k) + 6N(r, k), (67.12)
+where SN is a small correction to the equilibrium function. The transport equations
+are then
+
+(u. VT)A@NoldT = I(6N), (67.13)
+where I(8N) is the linearized collision integral.
+
+The functions 5N must also satisfy the further condition
+
+> | w5N a’ki(27y = 0, (67.14)
+&
+which signifies that the perturbed distribution functions give the same value of the
+lattice energy density as do the equilibrium functions. As already noted in §6, this
+condition essentially specifies the definition of the temperature in a non-equilibrium
+body. The other conditions imposed on 5N in §6 do not apply to a phonon gas, in
+contrast to an ordinary gas. The number of particles in the phonon gas is not a fixed
+quantity, but depends on the temperature. The total actual momentum (not quasi-
+momentum) of the phonons in the crystal is necessarily zero, since otherwise there
+would be a flow of the solid, which is certainly impossible for an ideal (defect-free)
+crystal lattice. Each atom in the lattice executes only a finite motion, the oscillation
+about the lattice site; the mean momentum of such a motion is identically zero.
++The quantum theory of thermal conduction in insulators, based on the transport equation for
+phonons, is due to R. E. Peierls (1929), who also first drew attention to the role of Umklapp processes in
+transport processes in solids.

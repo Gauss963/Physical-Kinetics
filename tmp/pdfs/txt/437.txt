@@ -1,0 +1,48 @@
+428 Kinetics of Phase Transitions
+where Rim, is the minimum work needed to form a nucleus of a given size. This is
+made up of volume and surface parts, and for a spherical nucleus with radius a it 1s
+3
+Roin = eR +4ra‘a,
+3 cr
+where a is the surface tension coefficient and the critical radius a, is expressed in
+terms of the thermodynamic quantities for the two phases; see SP 1, $162,
+Problem 2. The value a = ag, corresponds to the maximum of Ryin(a), and near it
+Rin = 37002, —4 70a — ag). (99.2)
+The maximum of Rm corresponds to an exponentially sharp minimum of the
+distribution function. Neglecting the much slower variation with a of the coefficient
+of the exponential, we have
+fola) = fo(der) exp{4ra(a— ae)"T}, (99.3)
+wheret
+fo(a.,) = constant x exp{-— 4zaa2,/3T}.
+
+From the above discussion, the value a = a,, corresponds to the limit beyond
+which large quantities of the new phase begin to be formed. More precisely, we
+should refer not to a limit point a = a,, but to a critical range of values of a near
+that point, with width 6a ~ (T/4za)'”. The fluctuational development of nuclei in
+this size range can still, with appreciable probability, throw them back into the
+subcritical range, but nuclei beyond the critical range will inevitably develop into a
+new phase.
+
+Since the thermodynamic theory is limited to the stage before the actual phase
+transition, it cannot provide information about the course of this process, for
+instance the rate of the process. That would require a kinetic analysis of the
+development of the nuclei, which ultimately merge into the new phase.t
+
+Let f(t, a) be the required “‘kinetic”’ size distribution function of the nuclei. The
+“elementary process” which changes the size of a nucleus is the attachment to it,
+or the loss by it, of one molecule, and this is to be regarded as a small change, since
+in the present theory the nuclei are macroscopic objects. We may therefore
+describe the growth of the nuclei by a Fokker—Planck equation:
+
+aflat = — as/aa, (99.4)
+
++The coefficient of the exponential in fo(ac;) cannot be expressed in terms of just the macroscopic
+
+properties of the phases. For a qualitative estimate, we may suppose that this factor is proportional to
+
+the particle number density N, in the main phase (1) and to the derivative d V/da, where WN is the number
+
+of particles in a nucleus of the new phase (2). Putting Ni~ Wm, M ~ aedv2, where v) and v2 are the
+volumes per molecule in the two phases, we obtain as an estimate of the constant ac/vyu2.
+
+¥The theory given below is due to Ya. B. Zel’dovich (1942).

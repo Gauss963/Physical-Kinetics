@@ -1,0 +1,43 @@
+262 Plasmas in Magnetic Fields
+where 6 is the angle between v and b, and
+Li = log(mrgev jel Ze”) = log(mv yel Ze2 wpe) (60.28)
+is the Coulomb logarithm cut off at a maximum impact parameter p ~ ree (the upper
+limit of range I). Finally, expressing this result in terms of the drift variables, we
+have
+y _ 8027eC7Ly op + J
+2) (ei)
+(AR) B? (p+ 2)” . (60.29)
+A similar calculation gives
+i 8227 e*L Jvy
+(ei) Oe al
+(AyjAJ)i m (vp 7 2y" Bs (60.30)
+and the remaining two quantities are determined from (60.24).
+
+Let us now turn to range II. Here the drift variables are the natural ones, and the
+collision is described as a drift deflection of an orbit moving in the direction of b
+(the z-direction) in the Coulomb field of the ion at rest. The speed v, and therefore
+J are not changed by the drift; this in turn implies the conservation of vj, because
+of the conservation of energy in scattering by a heavy ion. Hence range II makes
+no contribution to the quantities (60.24).
+
+The contribution to ((AR,)’) is calculated as
+
+(ARH = ARlolde = [ AR alae, (60.31)
+where p is the position vector of the orbit centre (the value of R,) before the
+collision. The change in R, as the orbit travels in a constant uniform magnetic field
+B and a constant electric field E = ezR/R’ (the field of the ion) is determined by the
+drift equation
+
+dR, /dt = (c/B)b x E = (zec/B)b X R,[(RP + RY"; (60.32)
+see (60.6). In the first approximation, we can put on the right of this equation R, ~ p,
+R, = vit. The total change in R, ina collision is found by integrating (60.32) with respect
+to t from —= to ~, and is
+AR, = (2zec/ B|v,\)b x pip’. (60.33)
+Substituting this expression in (60.31) and carrying out the integration (with
+logarithmic accuracy, corresponding to the limits of range I), we find
+((AR,) i? = 82727e7c? Lyf B? |v], Lu = log(alree). (60.34)
+
+The contributions (60.29) and (60.34) are in general of the same order of
+magnitude:
+
+N, ((AR,)’) ~ Vail be ’

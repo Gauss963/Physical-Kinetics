@@ -1,0 +1,37 @@
+176 Collisions in Plasmas
+Similarly, the ton mean free path with regard to ion-ion collisions is
+i ~ Til4ae*NL, L; = log(aT,/e’), (43.4)
+where L; is the Coulomb logarithm with ion quantities in place of electron ones.
+The corresponding mean free time is
+ti ~ Wey ~ T2°M /4ae4NL,. (43.5)
+The quantity 7, determines the order of magnitude of the relaxation time for the
+establishment of local thermal equilibrium of the electron component of the
+plasma, and 7 the corresponding time for the ion component. Since the frequen-
+cies y, and v,, for ee and ei collisions are of the same order, 7, is not the relaxation
+time for the establishment of equilibrium between the electrons and the ions; it
+describes only the rate of momentum transfer from the electrons to the ions, not
+the rate of energy exchange between them. The relaxation time for electron-ion
+equilibrium is given by the quantity 7& determined in §42. A comparison of these
+various times shows that
+Teel Ti Ta ~ Ls (MIm)"?: (Mim). (43.6)
+The mean free path can be used to estimate the transport coefficients of the plasma.
+To estimate the electrical conductivity o, we use the familiar elementary “kinetic
+theory of gases” formula. The particles (carriers) with charge e and mass m, in free
+motion during a time 7, acquire from the electric field E an “ordered’’ speed
+V ~reE/m. The electric current density created by this motion ts j ~ eNV. The
+conductivity, which ts the proportionaltty factor between j and E, is therefore
+o ~e°Nalm ~ e*Ni{mez, (43.7)
+where I, m and vy are to be taken as the quantities pertaining to the lighter
+particles, i.e. the electrons. An estimate using this formula gives
+o ~ TeP fem"? L,. (43.8)
+The thermal conductivity is estimated similarly with the elementary formula
+(7.10). Electrons play the main part, and we have «x ~ N.l.vnce (where c, ~ 1 is the
+electronic specific heat), whence
+Kk ~ Te? Jem? L,. (43.9)
+The viscosity of the plasma, unlike the electrical and thermal conductivities, is
+due mainly to the movement of the ions, since most of the momentum of the
+plasma is concentrated in the ion component. Moreover, the momentum of an ion
+is not much changed by collisions with electrons, and for this reason it is sufficient
+to consider ii collisions only. From (8.11), the viscosity is estimated as n ~ N;Mlivn,
+whence
+n~M'?T7"Je*L. (43.10)

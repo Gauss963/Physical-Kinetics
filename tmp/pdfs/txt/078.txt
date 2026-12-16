@@ -1,0 +1,51 @@
+§16 Dynamical Derivation of the Transport Equation 69
+
+Continuing in this way, we should obtain an almost infinite (1 being very large)
+sequence of equations, each expressing f in terms of f“*”. All these equations
+are exact in the sense that no assumption has been made in them as to the
+rarefaction of the gas. To obtain a closed set of equations, the series has to be
+terminated in some way by making use of the condition that the gas is rarefied. In
+particular, the first approximation in this method corresponds to terminating the
+series already at the first equation, (16.7), in which the two-particle function f is
+expressed approximately in terms of f‘”. This is done by using the rarcfaction of
+the gas. by means of equation (16.9).
+
+Returning to this equation, we shall first of all show that the integral on the
+right-hand side is small. The function U(r) is noticeably different from zero only
+within the range of action of the forces, i.e. when r = d. Hence, in both parts of the
+integral in (16.9), the integrations over coordinates are in practice ony over the
+region |r;—r|$d or [r;—1m| Sd, ie. over a volume ~ d*. Since in an iategration
+over the whole volume of the gas, V~ Nr’, we should have f f%dz; =f, we
+obtain the estimate
+
+v [2 We gy BU ra
+
+“jap, ar, > or apy re
+From this we see that the right-hand side of (16.9) is small in the ratio (d/r)’ relative
+to the terms containing @U/ér on the left-hand side, and may therefore be
+neglected. The terms on the left constitute the total derivative df@/dt, in which r,,
+™, P1, p2 are regarded as functions of time which satisfy the equations of motion
+(16.3) with the two-body Hamiltonian
+
+2 2
+H =P 4 Pet U(r, — rd).
+Thus we have
+df ™t, 7, m)/dt = 0. (16.10)
+
+So far, all the transformations of the equations have been purely mechanical
+ones. To derive the transport equation, of course, some statistical assumption is
+also necessary. This may be formulated as the statistical independence of each
+pa of colliding particles, which has essentially been assumed in deriving the
+transport equation in §3 (where the collision probability was written in the form (2.1),
+Proportional to the product ff;). In the method under consideration, this statement
+acts as the initial condition for the differential equation (16.10). It creates the
+asymmetry in relation to the two directions of time, and as a result the irreversible
+transport equation is derived from the equations of mechanics invariant under time
+reversal. The correlation between the positions and the momenta of the gas
+
+Particles arises only as a result of their collisions and extends to distances
+~d. Thus the assumption of the statistical independence of colliding particles is
+also the source of the fundamental limitations as regards the distances and time
+intervals allowed by the transport equation, already discussed in §3.
+
+PR ee

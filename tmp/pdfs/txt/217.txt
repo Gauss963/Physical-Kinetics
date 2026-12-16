@@ -1,0 +1,46 @@
+208 Collisions in Plasmas
+
+Lastly, taking the space part of this 4-tensor in an arbitrary frame of reference,
+we have the following final expression for the quantities Bg in the collision
+integral:
+
+2 (lI-v.vicy
+Bap = 2mtee'?L —y VV v-VICY
+wo = Omer VE Cry —v. vey —
+n2 2 #2
+2,,02 ~ v.Vv _ _ y ~ yy faye
+«{(y Y (1 o ) 1 |o.5 a Dap co DVB
+2,82 fe
+ey (1 FV eavj+ vivp), (50.11)
+where
+y=edme?=(1-v"Je’y"”",
+y' = efm'c? = a _ vte?y *,
+are the Lorentz factors for the two particles. Despite its more complex form in
+comparison with the non-relativistic case. the three-dimensional tensor (50.11)
+again Satisfies the relations
+B. pvp = Bapv p- (50.12)
+
+To estimate the Coulomb logarithm, we note that in the relativistic case the Born
+situation occurs: ze"/hv ~ ze"}iic <1. Hence, for ee and ei collisions,
+
+L = log(palh) = log(T.alhc). (50.13)
+For ii collisions, T, must be replaced by T, (if the ions too are relativistic), or else
+the ordinary non-relativistic expressions should be used.
+
+The transport equation with the Coulomb collision integral is valid so long as
+Rutherford scattering is the principal cause of variation of the electron momentum
+and energy. The competing process here is bremsstrahlung (and also the Compton
+effect, if the plasma contains an appreciable number of photons). The Rutherford
+scattering (transport) cross-section is in order of magnitude
+
+Or ~ 2(e2]me?(mcJfePL ~ 2 e7]mc?y(me{ TL. (50.14)
+The cross-section for bremsstrahlung emission of a photon with energy fiw ~ T, is
+Ovr ~ (27/137)(e?/mc?)? log(Telme’); (50.15)
+cf. RQT (93.17). These cross-sections are comparable if
+T.lmc? ~ (137Lflog 137L)'”.
+PROBLEMS
+
+PROBLEM 1, Find the rate of energy transfer from electrons with temperature T > mc? to ions with
+temperature T; < Mc’.
+
+i]

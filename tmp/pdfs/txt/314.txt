@@ -1,0 +1,47 @@
+§72 Sound Absorption in Insulators. Long Waves 305
+of the velocity V, so that AV~ V/R?. We see that the term vy V is negligible if
+p{R?> vy. With the estimate (71.9), this condition becomes [y > leg, where
+
+legq~ R7Ily (71.10)
+acts as an effective phonon mean free path in the finite body. I* Iq> ly, on the
+other hand, the size of the body is unimportant, and (69.14) is valid.
+
+The process of heat transfer along the rod when [y > leg is a Poiscuille flow of a
+viscous phonon gas, and may be described by an effective thermal conductivity
+which determines the energy flux as — ker VT, where VT is the temperature gradient
+along the rod. This flux may be estimated by substituting (71.10) in the expression
+Ken ~ Cul. At low temperatures, the lattice specific heat C x T?, and ly ~ uj/py =
+T> according to (69.15). The effective thermal conductivity is therefore
+
+Ker * R?T® when R?2/ly <Iy <R; (71.11)
+it decreases with falling temperature.
+
+Lastly, at still lower temperatures, when also Iv > R, collisions between phonons
+become unimportant, as in the Knudsen case for highly rarefied ordinary gases.
+The role of the mean free path is then taken by the size R of the body, and the
+effective thermal conductivity is
+
+Ke~ CuR « T?R (71.12)
+
+(H. B. G. Casimir 1938).
+§72. Sound absorption in insulators. Long waves
+
+The nature of sound absorption in insulator crystals depends greatly on the
+relation between tlhe wavelength and the mean free path | of thermal phonons. If
+the wavelength is much greater than I (fl <1, where fis the sound wave vector), the
+macroscopic theory based on the equations of elasticity theory is valid (see TE,
+§35), according to which the sound absorption coefficient comprises two terms
+which are respectively determined by the thermal conductivity and the viscosity of
+the medium. Both terms are proportional to the square of the frequency. Our aim
+here is to find their dependence on the temperature.
+
+The thermal conductivity contribution to the sound absorption coefficient is
+given in order of magnitude byf
+
+2 2 2
+yn ~ wkTa*pluC’, (72.1)
+where a is the thermal expansion coefficient of the body, C the specific heat per
+unit volume and p the density. At high temperatures T > ©, the thermal conductivity
+tWe give the absorplion coefficient per unit path length. The frequency and temperature dependences
+are the same for the coefficient per unit time, since the two coefficients differ only by a constant factor.
+the velocity of sound.

@@ -1,0 +1,34 @@
+§74 Trar ort Equation for Quasi-particles in a Fermi Liquid 315
+where the momentum flux tensor is
+Tag = (Patg) + Sag (Xe) — E). (74.10)
+Finally, multiplying both sides of (74.4) by € and integrating, we similarly obtain
+the equation of conservation of energy:
+dE/at + divq=0,
+where the energy flux is
+q= (ev). (74.11)
+
+In equilibrium, all the fluxes i, q and Il,g are zero. We can derive expressions for
+them that are linear in the small correction 6n in the perturbed distribution (74.1).
+
+The equilibrium function no depends only on the energy of the quasi-particle,
+which in turn corresponds to the equilibrium distribution. Denoting this fact by the
+suffix zero to e€, we write the definition (74.1) in the more precise form
+
+n(r, p) = no(€o) + Sn(r, p). (74.12)
+If no is expressed as a function of the actual quasi-particle energy €, we must put
+No(€o) = No(€) — SE. Angl dE
+and the perturbed distribution function then becomes
+n(r. p) = no(e) + dii(r, p), (74.13)
+65n = 6n — Se. anolde
+_ _ ONo r a Ee 3
+= 6n Fe. f(p, p')Sn(r, p’) d’p'/(2ah)*.
+
+Since, in the integrals (74.8)-(74.11), « and v= de/dp are the actual energy and
+velocity of the quasi-particle. it is sufficient to substitute n in them in the form
+(74.13), which gives immediately
+
+i= | von. 2d’p/(2ah)'.
+q= | evdii .2d*pi(2ah)’, (74.14)
+Tes = | padgdit . 2d3p/(27h)?:
+in the last expression, we have also used (74.9). Now, as the first-order terms in 6"
+have been separated, we can of course treat € as e€o(p) in the integrals (74.14).

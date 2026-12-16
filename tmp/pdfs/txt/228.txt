@@ -1,0 +1,43 @@
+§52 ( ermittivity of a Collisionless Cold Plasma 219
+where Wge = eBo/mc. The polarization P due to the motion of the electrons, and
+therefore the induction D, are related to the electron velocity by (29.4):
+
+. _ D-E_._
+
+iw P = —iw Gn i= eN.v.
+
+The ionic contribution to the polarization is calculated in the same way, and the
+
+two contributions are additive. The result is
+Q 2 Q2
+= I- ——_2- — => .
+f1 w’— Whe w?— wi
+02407
+q=l-—“ as, (52.11)
+_ pee’ _ oO?
+8 w(@?— whe) w(w?— wh)”
+Here
+Wpe = CBofmc, wa; = zeBol Mc (52.12)
+are the electron and ion Larmor frequencies;t the values of these parameters are
+an important characteristic of a magnetoactive plasma (they are the frequencies of
+rotation of charged particles in circular orbits in the magnetic field).
+
+The ratios
+
+wpilope = zm/M, OQ, = (zm|/M)” (52.13)
+are small quantities. The ratio of the frequencies 0, and we, or 0; and wg, which
+depend on entirely different parameters (the plasma density, and the field By), may
+vary over a very wide range.
+
+The ion contribution to the permittivity of a magnetoactive plasma may, despite
+the large mass of the ions, be comparable with or even greater than the electron
+contribution at sufficiently low frequencies w. As w 0, the two terms in g Cancel,
+and g—0, as is easily seen by noting that
+
+OZ Jwpe = O7log (52.14)
+because of the electrical neutrality of the plasma (N, = zN;). The two terms in g
+remain of the same order of magnitude when w ~ wg, and the ion part of g is
+negligible when w > wz, In the transverse permittivity ¢€,, the two terms are
+comparable only in the range
+w ~ wpi(M/m)'? ~ (wgioge)"”.
+TAIso called cyclotron frequencies or gyro-frequencies.

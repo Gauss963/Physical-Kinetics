@@ -1,0 +1,28 @@
+438 Kinetics of Phase Transitions
+radius increases asymptotically with time according to
+a = (40D1/9)". (100.23)
+The grain size distribution is given at any time by (100.21): the number of grains
+whose radius is in the range da is P(a/a) da/a. The function P(u) is non-zero only
+when u <3, and is shown graphically in Fig. 35. The asymptotic distribution is
+independent of the initial distribution at the start of coalescence. The total number
+of grains per unit volume decreases with time according to
+N(t) = 0.5Q/Dot. (100.24)
+The supersaturation of the solution tends to zero:
+A(t) = (907/Dt)"8. (100.25)
+To see the significance of these relations, note that in the above treatment the
+total volume of the solution is regarded as infinite, and the total amount of solute is
+therefore infinite also. In a finite volume the process is of course complete after a
+finite time, when the whole of the solute has been precipitated into one mass.
+§101. Relaxation of the order parameter near a second-order phase transition
+It is well known that the change in state of a body in a second-order phase
+transition (phase transition of the second kind) is described by the order parameter
+ym, which is non-zero on one side of the transition point (in the “unsymmetrical”
+phase) and zero on the other side (in the “symmetrical” phase). The discussion in
+SP 1, Chapter XIV, related to the properties of bodies in thermodynamic equili-
+Plu)
+2
+15
+1
+o5
+fe} os Oo 1s uw
+Fic. 35.

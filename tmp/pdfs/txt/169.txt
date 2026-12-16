@@ -1,0 +1,46 @@
+160 Collisionless Plasmas
+stationary “potential” a(é) in the form (39.13), corresponding to one soliton. With
+this potential, (39.23) becomes
+"+ Cmtn + <u =0 (39.26)
+cosh a& ,
+where
+Uo= a,f6B, « =(a,/12B)'”. (39.27)
+The discrete eigenvalues of (39.26) are
+6, =—a(s—ny, s =3[-14+VU4+4Ujle)], n=0.1,2,...,
+where we must have n<s; see QM, §23, Problem 4. With the parameter values
+(39.27), s = 1, so that there is only one eigenvalue,
+e =—a,/12B. (39.28)
+
+If, however, a(t, €) represents an assembly of solitons at large intervals (so that
+there is no “interaction” between them), the eigenvalue spectrum of equation
+(39.23) consists of the “levels” (39.28) in each potential well, each level being
+determined by the amplitude a, of the corresponding soliton.
+
+Since the soliton propagation speed increases with the amplitude, a soliton of
+large amplitude will always eventually overtake one of smaller amplitude. An
+arbitrary initial assembly of solitons at large intervals, therefore, will ultimately,
+after a series of mutual “‘collisions”, become an assembly of solitons arranged in
+order of increasing amplitude (all perturbations described by the Korteweg-de
+Vries equation propagate in the same direction).
+
+The above results lead immediately to an interesting conclusion: the initial and
+final assemblies of solitons have the same total number and amplitudes, differing
+only in their order. This follows directly from the fact that each isolated soliton
+corresponds to one eigenvalue e, and the eigenvalues do not depend on the time.
+
+Any positive (a > 0) initial perturbation occupying a finite region of space and
+evolving in accordance with the Korteweg-de Vries equation ultimately breaks up
+into an assembly of isolated solitons whose amplitudes are independent of time.
+These amplitudes and the number of solitons can in principle be found by
+determining the spectrum of discrete eigenvalues of equation (39.23) with the initial
+distribution a(0, €) as the potential. If the initial perturbation contains also regions
+with a<0, however, its evolution will create a wave packet which gradually
+spreads out and does not break up into solitons.
+
+To avoid misunderstanding, however, we should specify more precisely what is
+meant by the initial perturbation in the Korteweg-de Vries equation. An actual
+perturbation formed in the medium at some instant evolves (in a way described by
+the complete wave equation, of the second order in the time) and in general
+separates into two perturbations propagating in the positive and negative x-
+directions. The “‘initial’ perturbation for the Korteweg-de Vries equation is to be
+taken as one of these two, immediately after the separation.

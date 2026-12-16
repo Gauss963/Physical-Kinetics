@@ -1,0 +1,51 @@
+70 Kinetic Theory of Gase.
+
+Let t be some instant before the collision, when the two particles are still far
+apart (|rjo— rol > d, where the suffix zero denotes the values of quantities at that
+instant). The statistical independence of colliding particles means that at such an
+instant fo the two-particle distribution function is the product of two one-particle
+functions f. Hence the integration of (16.10) from fo to f gives
+
+FOC, T1572) = FCtos Tr) f (to, 720). (16.11)
+Here 7,0 = (ro. Po) and 729 = (2, Po) are to be understood as those values of the
+coordinates and momenta which the particles must have at the instant fp in order to
+acquire the necessary values 7; = (1, p,) and 72= (ry, p2) at the instant f; in this
+sense, 79 and 7 are functions of 7, 7 and t — fo (only ry and ry depend on t — ty;
+the values of pio and py relate to particles moving freely before the collision, and
+do not depend on the choice of t — fo).
+
+Let us now return to (16.7), which is to become the transport equation. The
+left-hand side already has the required form; we shall now be concerned with the
+integral on the right, which is ultimately to become the collision integral in the
+Boltzmann equation. Substituting in this integral f@ from (16.11) and changing on
+both sides from f to f = Nf, we write
+
+afte), afm) _
+at +V;° ar, = C(f),
+
+where
+
+c= | 22-2 f(t, redflto, rahe (16.12)
+
+rr opr
+
+Only the range |r, — r,| ~ d, i.e. the region in which the collision occurs, is important
+in the integral (16.12). In this range, however, we can neglect (in the first ap-
+proximation, which is being considered here) the coordinate dependence of f,
+which varies appreciably only over distances L, the characteristic dimensions of
+the problem, which are certainly large in comparison with d. The final form of the
+collision integral will therefore be unaltered if, in order to simplify somewhat the
+analysis and the formulae, we take the case of spatial homogeneity, ie. assume that
+f is independent of the coordinates. It may be noted immediately that the explicit time
+dependence through rio(t) and ra(t) then disappcars from the functions f(to, pjo) and
+F (to, P20)-
+
+We can transform the integrand in (16.12) by using the fact that the expression in
+the braces is an integral of the motion (and appeared as such in (16.11)); in-
+dependently of this, it is obvious that pjo and py, the values of the momenta at a
+fixed instant fo, are by definition integrals of the motion. Using also the fact
+mentioned above that they contain no explicit dependence on the time t, we have
+
+d
+at f (to, Pro)f (to, P20)
+= (vie tye Bie. Te, ) bos Pudf(torbx) = 0. (16.13)

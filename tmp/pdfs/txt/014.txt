@@ -1,0 +1,46 @@
+§2 The Principle of Detailed Balancing 5
+arguments I.+ The ratio of w dI” dT to the absolute value of the relative velocity
+v-v, of the colliding molecules has the dimensions of area, and is the effective
+collision cross-section:
+do = wl’, 50,0) dV’ dT}. (2.2)
+lv—vil
+
+The function w can in principle be determined only by solving the mechanical
+problem of collision of particles interacting according to some given law. However,
+certain properties of this function can be elucidated from general arguments.
+
+The collision probability is known to have an important property which follows
+from the symmetry of the laws of mechanics (classical or quantum) under time
+reversal; see QM, § 144. Let I? denote the values of the quantities obtained from T
+by time reversal. This operation changes the signs of all linear and angular
+momenta; hence, if T=(p,M), then I? =(—p,—M). Since time reversal inter-
+changes the states that are ‘‘before”’ and “after” the collision we have
+
+w7.P TP) = 0007507077). (2.3)
+
+This relation implies, in a state of statistical equilibrium, the principle of detailed
+balancing, according to which the number of collisions T,P,>I’,T| is equal, in
+equilibrium, to the number I’, Ty)’ +I’, T,". For, expressing these numbers in the
+form (2.1), we have
+
+ww". PT, PD fofo aP dl, d0’ d¥{ = wt, P7307, Fi) fofor dV? dV {7 dV" aVi,
+where fo is the equilibrium (Boltzmann) distribution function. The product of phase
+volume élements dT dV, dI’ dT} is unaltered by time reversal; the differentials on
+the two sides of the above equation may therefore be omitted. Next, when t is
+replaced by —t, the energy is unchanged: e(T) = e(I'"), where e(T) is the energy of
+the molecule as a function of the quantities [. Since the equilibrium distribution
+function (in a gas at rest as a whole) depends only on the energy,
+
+fo(T) = constant x eT, (2.4)
+where T is the gas temperature, we have fo) = fo"). Lastly, by the law of
+Cofiservation of energy in the collision of two molecules € + €, = €'+ €}. Hence
+
+fofor = fofor, (2.5)
+and the above equation reduces to (2.3).
+This assertion remains valid, of course, for a gas moving with a macroscopic
+t - 4s ngs - . .
+customary acteristics of the inital (i) and final (f) states in w are written from right to left, w(f, i) as is
+ttt should be emphasized immediately that, although the free motion of molecules is assumed classical
+aloes not at all mean that their collision cross-section need not be determined quantum-mechanic-
+tiv, in fact, it usually must be so determined. The whole of the derivation of the transport equation
+en here is independent of the classical or quantum nature of the function w.

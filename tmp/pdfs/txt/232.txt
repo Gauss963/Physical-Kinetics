@@ -1,0 +1,39 @@
+§53 ( :e Distribution Function in a Magnetic Field 223
+solving equation (53.11) is convenient, based on expanding the function sought in a
+Fourier series with respect to the variable ¢.
+
+With the substitution
+
+Sf = e Bsineg (53.14)
+in (53.11), we obtain for g the equation
+dgldp + iag = e®*"*Q(v,, v1, @)-
+The solution is sought as a Fourier series
+g= X e*g.(v,, v1) (53.15)
+and the coefficients g, are found to be
+8s = Qli(a ts),
+oT psi 53.16
+Q.(v, v1) = a | e'P sine Q(v,, v1, 7) aT. ( )
+27 Jo
+The expansion (53.15) automatically makes 6f a periodic function of 9.
+
+First of all, the expression of Sf as the series (53.14), (53.15) allows an
+immediate formulation of the conditions for spatial dispersion to be negligible. The
+wave number appears in the terms of the series through the parameters
+
+B=ky,v,Jog, a+s = —(w— Sap — k,v,)/ wp.
+The permittivity of the plasma is determined by the distribution function at speeds
+v ~ vy. The wave number does not appear in this function if
+k,v, <ws, Jeo — swa| > |k,| vr. (53.17)
+The first inequality (53.17), and the second one with s =0, are the same as the
+conditions (52.17). We see that, as well as these conditions, the frequency w must
+not be too close to any of the cyclotron resonances.
+
+In the neighbourhood of these resonances, the distribution function can be
+represented by a single term of the Fourier series under certain conditions, namely
+
+|k,|vr < Wap, lw 7- nwa| < Wa, (53. 18)
+where n is any of the numbers 0, +1, +2... It is easily seen that the nth term in the
+expansion (53.15) is then large compared with the others:
+
+Bn ~ Q,.ws/ (|k,vr| + |w a nw,|) > Qns
+whereas g, SQ, for s#n (since |swg — w| = wag). Retaining this one term, we find

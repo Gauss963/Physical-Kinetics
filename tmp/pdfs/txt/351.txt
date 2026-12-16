@@ -1,0 +1,47 @@
+342 Metals
+Unlike ¢', however, ¢" is not zero when €= p. In the calculation of the cor-
+responding contribution to the current density, therefore, the leading term is not
+vancelled, and the result is small only in the sense that o" is relatively small. This
+means that the latter’s contribution to the thermoelectric coefficient is
+
+a" ~ a'(eT)(O/T) ~ O/eT. (80.12)
+At the lower end of the temperature range considered, where T ~ ©, we have
+ea" ~ 1 in place of the small quantity ea! ~ Ofer.
+
+The thermoelectric coefficient is thus composed of two additive parts. These may
+be of the same order of magnitude, but they vary differently with the temperature.
+The physical origin of the second term in @ is that heat transfer in the crystal
+causes a flux of phonons (a “phonon wind’’), which carries the electrons with it.t
+§81. Umklapp processes in metals
+
+The nature of electron-phonon scattering at low temperatures is quite different
+from that when T > ©. When T <QO, phonons are excited with energies w ~ T in
+the crystal (and belong in general to the acoustic branches of the spectrum). When
+such a phonon is emitted or absorbed, the electron energy changes by an amount
+~T, i.e. by an amount of the order of the total width of the blurred region in the
+Fermi distribution. The change in the electron quasi-momentum is equal to the
+phonon quasi-momentum. Since k ~ Tlu <Kyax, and kmax~ Pr, it follows that the
+electron quasi-momentum changes only by a relatively small amount. At low
+temperatures, therefore, there is a limiting case which is the opposite of elastic
+scattering: the electron relaxation in energy takes place considerably more rapidly
+than as regards the quasi-momentum direction.
+
+The energy relaxation is a rapid “mixing” in the blurred region of the Fermi
+distribution. The relaxation as regards direction is an equalization of the dis-
+tribution over this surface; it takes place in small amounts (~ T/u), ie. it is a slow
+diffusion over the surface.
+
+Before going on to a detailed consideration of the transport phenomena under
+these conditions, we shall make some general comments about the role of Umklapp
+processes. As in insulator crystals, the finiteness of the transport coefficients in an
+ideal metal crystal (without impurities or defects) is due to the occurrence of these
+processes. With only the normal processes that conserve the total quasi-momentum
+of electrons and phonons, the transport equations would have spurious solutions
+corresponding to the movement of the electron and phonon systems as a whole
+relative to the lattice. These are solutions of the type
+
+g=p.6V, xy=k. dV (81.1)
+with a constant vector 5V; cf. (67.19). They reduce to zero the collision integrals
+
+¥The role of phonon drag on electrons as regards transport effects in metals was elucidated by L. E,
+Gurevich (1946).

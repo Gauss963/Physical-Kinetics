@@ -1,0 +1,45 @@
+87 Thermal Conduction in the Gas 21
+
+The last term in (6.17) can then be simplified; equating (6.17) and (6.4), we write
+the transport equation in the final form
+
+- Tr
+fOr et v.Vt+ [ moup — bap OO WV.g = I(x). (6.19)
+In §$7 and 8, this equation will be further studied with reference to thermal
+conduction and viscosity.
+
+From the law of increase of entropy, it follows that a pressure gradient (in
+the absence of temperature and velocity gradients) does not bring about dissipative
+processes; cf. FM, §49. In the transport equation, this condition is necessarily
+satisfied, as is shown by the absence of the pressure gradient on the left of (6.19).
+§7. Thermal conduction in the gas
+
+To calculate the thermal conductivity of the gas, we have to solve the transport
+equation with a temperature gradient. Retaining only the first term on the left of
+(6.19), we have
+
+T —
+
+O-GEy vr =). (7.1)
+
+The solution is to be sought in the form
+x=g.VT, (7.2)
+where the vector g depends only on the quantities I, since a factor VT results on
+
+; g dep
+both sides of (7.1) when this substitution is made. Since the equation must be valid
+for any vector VT, the coefficients of this on the two sides must be equal, and so
+We obtain for g the equation
+e(1)—c¢,T
+vO at _ 1, (73)
+vaich does not involve VT (nor therefore any explicit dependence on the coor-
+nates),
+fra” function xX must also satisfy the conditions (6.3). With x in the form (7.2), the
+cont ‘Wo of these are necessarily satisfied, as is evident from the fact that (7.3)
+ves no vector parameters which might give the direction of the constant
+of hie Integrals f fog dT and f foeg dT’. The third condition imposes on the solution
+3) the further condition
+
+| fov-gar =o. (7.4)
+nt the transport equation has been solved and the function x is known, the
+™al conductivity can be determined by calculating the energy flux, or rather its

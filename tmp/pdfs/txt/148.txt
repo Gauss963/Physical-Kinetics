@@ -1,0 +1,35 @@
+§34 Relaxation of the Initial Perturbation 139
+The inverse transformation is given by
+fi (t j= [- eit FO y de (34 9
+Kt, Dp oti wk\p on’ 9)
+where the integral is taken along a straight line in the complex w-plane, parallel to
+and above the real axis (o >0), and also passing above all singularities of f..-T
+We multiply both sides of (34.6) by e““ and integrate with respect to t. Noting
+that
+{ fy elt dt = fem" ]o° — iw [ fem" dt
+0 ot Qo
+=— 87 ieof Ce,
+where g.(p) = f(0, p), and dividing both sides of the equation by i(k. v—w), we
+find
+1 . fel
+G4) — en _— Gy, 248
+fur i(k -y— oo) (2. ieo Vk ap . (34.10)
+Similarly, from (34.7),
+ko) =—41re | fp) dp. (34.11)
+Substitution of f[2 from (34.10) in (34.11) gives an equation for ¢%) alone, which
+yields the result
+4te gx(p) 3p
+Gy ___ STE yKAD) OP
+Pek =~ FE, kK) | i(k.v—w)" (34.12)
+with the longitudinal permittivity ¢«, from (29.9). Again using the momentum
+component p, = mv, along k, as in §29, we can rewrite this formula as
+dze * gx(Px) dpx
+__ 2x
+oS — Far B) | ike, So (24.18)
+where
+si(ps) = | ex(p) dp, dp..
+The transformation (34.8), (34.9) is just the familiar Laplace transformation
+« _ 1 m+o ,
+fh -{ f(te Mat, fines f foe” dp,
+in which p has been replaced by —iw and the contour of integration correspondingly changed in the
+expression giving the function f(t) in terms of its transform fp.

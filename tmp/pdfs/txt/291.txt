@@ -1,0 +1,35 @@
+282 Instability Theory
+| 2
+Y,
+t
+ao —e*!
+ZA
+x
+—
+kL
+CA
+x=0 xek
+Fic. 26.
+expression far from that boundary is
+w= a exp{i[ks(w)x — wt }}, (65.1)
+and k.(w) must be taken as the branch in this group for which im k,(w) has its
+algebraically least value for the given real w.t
+After reflection from the right-hand boundary x = L, the wave propagates to the
+left, and at sufficiently great distances from that boundary has the asymptotic form
+i = Roa exp{ik-(w)L} exp{i[k-(@)(x — L)— wt J}, (65.2)
+where k_(w) is the branch in this group for which im k-(w) has its algebraically
+greatest value. The coefficient R, depends on the wave transformation law at a
+particular boundary.
+Lastly, after a second reflection, this time at the left-hand boundary, we again
+have a wave propagating to the right:
+Wy = R,Riae'*+* IL pitk yx~ ot) (65.3)
+Since y(t, x) is One-valued, this must coincide with (65.1), so that
+R.R2 exp{i[k,(@) — k-(w)JL} = 1. (65.4)
+This determines the frequency spectrum for the finite system, i.e. is its dispersion
+relation.
+Taking the modulus of each side, we have
+|RiR2| exp{— im(k, — k_)L} = 1. (65.5)
+When L—~, the exponential factor tends to zero or infinity, depending on the sign
++That is, the leasi positive value if all im k.(w) >0, and the greatest (in absolute magnilude) negative
+value if there are branches for which im k.(w)<0, In the first case, (65.1) is lhe wave least rapidly
+damped (with increasing x); in the second case, it is the one most rapidly amplified.

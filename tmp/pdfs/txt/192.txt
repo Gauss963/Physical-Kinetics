@@ -1,0 +1,36 @@
+§45 Runaway Electrons 183
+derivative in the transport equation (45.4) may be neglected. Then
+4mp?S, = constant = trun. (45.8)
+This equation, with Sp given by (45.5), is a differential equation determining the
+distribution function f. The constant ity, gives the required total number of runaway
+electrons per unit time and volume.
+We use the dimensionless variable u and constant b defined by
+u=plp, b=ElEs Pe =(mTJb)'. (45.9)
+Then equation (45.8) becomes
+_bdf_ «4 _yape
+a du (l-’)f =C, (45.10)
+where the constant C differs from n,, by a constant factor. Since we assume the field
+E <E,, the parameter b <1; in the present problem, this is the small parameter which
+gives the order of the approximation.t
+The solution of (45.10) is
+j-r-cr{ (u/F) du, (45.11)
+0
+where
+F= Ne exp] s5Gu‘— wh (45.12)
+(2amT,)” 2b~ ‘
+is the solution of the homogeneous equation. The normalization factor in F is
+determined from the condition that as u—0 the function f should become the
+Maxwellian distribution
+fo= ame exp(— u?/2b)
+o QamT.y? :
+As u >, the function F increases without limit, whereas f(u) must remain finite.
+Hence we have the condition f/F — 0 as u =, from which the constant C is found:
+Cc = Ne, i exp| ~ 35 Gut uy hu au] (45.13)
+(2amT,) 0 2b
+The integral is calculated by the saddie-point method, the exponent being expanded
+near its maximum at u = 1. This yields the following dependence of the number of
+runaway electrons per unit time and volume on the field E:
+trun ~ Nevee(vre) eXp(— Ed4E). (45.14)
+tIn particular, analysis of the angular pari of the transport equation shows that the directions of motion of
+the runaway electrons lie in the range of angles 6 ~ b’*.
+The formulation of the boundary conditions here is analogous to that in § 24.

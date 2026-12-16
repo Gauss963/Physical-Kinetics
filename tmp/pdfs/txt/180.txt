@@ -1,0 +1,45 @@
+§41 The Landau Collision Integral 171
+has magnitude q ~ u|v—v'|x, where yz is the reduced mass of the particles Hence
+B=3,’|v -vP fx? do = w|v—v'Po,
+
+where
+o= | (cos x) do ~3 { x? do
+is the transport cross-section. The differential cross-section for small-angle scatter-
+ing in a Coulomb field is given by the Rutherford formula
+4(ee')’ do 8ir(ee’y’? dx
+do = ya oe 41.6
+Bivvy" w'v—v'y" x” (41-6)
+where e and e’ are the charges on the colliding particles. Hence the transport
+cross-section is
+_ 4(ee'y’ =|
+Oo, = vv L, L= {| dyly. (41.7)
+The value of Byg is consequently
+2n(ee'y’ (va = vily aad
+Bug = = . ee . 41.
+Bo |\v-v'| L| Sep (v—v’) (41.8)
+
+The integral L is logarithmically divergent. The divergence at the lower limit has
+a physical cause—the slowness of the decrease of the Coulomb forces, which leads
+to a high probability of small-angle scattering. In reality, however, in an electrically
+neutral plasma the Coulomb field of a particle at sufficiently large distances is
+screened by other charges; let ymin denote the order of magnitude of the smallest
+angles for which the scattering can still be regarded as Coulomb scattering. The
+divergence at the upper limit arises simply because all formulae have been written
+on the assumption of small angles, and cease to be valid when x ~ 1. Since a
+logarithm of a large argument ts fairly insensitive to smali changes in that
+argument, we can take the limits of integration from estimates of their orders of
+magnitude, writing
+
+L = log(1/ Xin). (41.9)
+This quantity is called the Coulomb logarithm. It must be stressed at once that such
+a method of determining it restricts the whole discussion to what is called
+logarithmic accuracy, which neglects quantities small compared not only with the
+large quantity 1/Xmin but also with its logarithm.
+
+A practical estimate of ymin depends on whether the scattering of particles is to
+be described in classical or quantum-mechanical terms; the expression (41.8) itself
+is valid in either case, since purely Coulomb scattering is described by the
+Rutherford formula in both classical and quantum mechanics.t
+
+tin the quantum case, the exchange effect has 10 be taken into account in the scattering of like particles
+(electrons). This effect does not, howe ver, alter the limiting form (41.6) of the cross-section at small angles.

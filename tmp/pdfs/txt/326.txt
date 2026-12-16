@@ -1,0 +1,44 @@
+and the momentum flux ts given by a similar expression. In the energy flux, the
+approximation (74.18) is certainly inadequate: it would reduce q simply to the
+convective energy transfer e;-i, the first term in the expression
+=éd— —¢,) ato, 24'p
+qG=€pt [ we €r) Fe (e) Oahy™ (74.23)
+To ltneartze the collision integral, it must be noted that the equilibrium dis-
+tribution ny(e) as a function of the actual energy € makes the collision integral
+zero.t The linearization is thus carried out by substituting n in the form (74.13) and
+(74.16). The calculattons are similar to those in going from (67.6) to (67.17). The
+expression tn the square brackets in (74.5) is written in the form
+_ _ ony at n’ nm on ny
+CQ -n)d-njd- a) - aA tre —hiT=nt =n T-nlon |
+and we use the fact that
+nH _ Me @
+6 l-n l-mT
+The result ts
+C(n) = Ig)
+I i ' Uy , ’
+=F wrgno (1 — na — nay’ + oi — 9 — 9) X
+x &(e’ + €| —€ — €) d'p, d’p'(27h)®. (74,24)
+
+Note that the required perturbation of the distribution function (to be found by
+solving the transport equatton) occurs in the colliston integral as the same 6 that
+appears in the fluxes (74.14). If the terms in 6n can be omitted on the left of the
+transport equation (as in calculating the thermal conductivity and the viscosity; see
+§75), then the quasi-particle distribution function f(p, p') does not occur explicitly
+in the resulting equations: the equations with f for the unknown 6f are the same as
+those with f =0 for the unknown &6n. [n such problems, therefore, the Fermi-ltquid
+effects do not appear, and the situation ts formally identical with that for a Fermi
+gas.
+
+We shall show that a similar case occurs in a particular class of problems where
+the first-order terms in 5n have to be retained on the left-hand side of the transport
+equation. If the function no ts tndependent of the coordinates, these terms are
+
+a8n , a6n dey any dBe
+at or op op or
+oén ddn Ong 9 | , » ap’
+= ——+ . —S{.— —_— oo
+att’ ar’ ae ar F(p, p'dn(r, P) TE
+
+tThis is a general remark, which applies 10 any collision integral involving Fermi quasi-particles, not
+
+Only to (74.5).

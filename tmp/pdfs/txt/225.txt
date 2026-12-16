@@ -1,0 +1,36 @@
+216 Collisions in Plasmas
+(hw < T) becomes
+(EE Jok = _ (2wT/hc 2) im DE(e, k); (Ss 1 27)
+see SP 2 (76.3), (77.2). In a medium with spatial dispersion, the Green’s function ist
+R ___4ah __ kak ) | Amthc? kak,
+Dis(o.W= op (Sup “ue) + ee (51.28)
+Substitution of the longitudinal part of this function (the second term) in (51.27)
+gives (51.25) and (51.26).
+Lastly, let us return to (51.4) and show that the expression
+8. /abp(t,v) ) >
+a ap (eG 5fa(t, r, p) (51.29)
+on the right-hand side is in fact the same as the familiar expression for the collision
+integral in a plasma. The: quantity (51.29) is obtained from the correlation function
+(50(t, r)df.,(0, 0)) by differentiation with respect to r followed by putting r=0.
+Thus we find
+(ee 6fa) = | ik(5¢ Sfa)ux do Ck 2) = — | k im (89 5fa)ux deo dP ki(27)*, (51.30)
+the latter expression being derived by means of (51.22), From (51.21), with (51.20) and
+(51.24), we have
+. _f_ Of 2 _ 8m’e" = } _
+im (5p Sfa)ut ~ { ak apa (Se Yeok Ref? fa €,5(w k. Va)
+_ 32m 2, fafa pF fe}
+= lak > ° [x {5h fa app x
+x 6(w—k. vp) d’pp- 5(@ —K. Va).
+Substitution of this in (51.30) easily converts (51.29) to the Balescu-Lenard
+collision integral (§ 47).
+
+In this proof, it may appear strange that, to calculate the collision integral, it was
+sufficient to consider fluctuations in a collisionless plasma. This occurs because the
+important Fourier components of the electric field in collisions in plasmas are those
+with k = 1/a > 1/I, so that collisions may be neglected. The situation here is exactly
+similar to that in the derivation of the Boltzmann transport equation (§ 16): equation
+(16.10) signifies the neglect of the influence of collisions on the pair correlation
+function.
+
+This is obtained from SP 2 (75.20), by dividing that expression into transverse and longitudinal parts,
+and replacing € in the two parts by é(w,k) and e(w, k) respectively.

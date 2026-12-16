@@ -1,0 +1,40 @@
+§30 Landau Damping
+or
+4n’e'm [se]
+fa- Lee . 30 2
+€1 a dp, etalk ( )
+The complex permittivity signifies that there is dissipation of the electric field
+energy in the medium. The formulae for the mean energy Q of a monochromatic
+electric field dissipated per unit time and volume are as follows. If this field is
+written in the complex form
+E = E,e™*' wl)
+then in the general case of an anisotropic medium{
+i
+Q= én Wep.(w, k) ~ €p(w, KE* Ep; (30.3)
+the dissipation is governed by the anti-Hermitian part of the tensor e,,. If this
+tensor is symmetric, the part in question is just the imaginary part:
+Q = (w/82)e%g(w, K)ExEp- (30.4)
+In the case of a longitudinal field, only the imaginary part of the longitudinal
+permittivity remains:
+Q = (o/ 8a) e (EP. (30.5)
+Substitution of (30.2) then gives
+> 7mMe"w af.))
+= -fE/ —>—- [afte . 30 6)
+@ | | 2k dp, v, = afk (
+Thus dissipation occurs even in a collisionless plasma, a phenomenon predicted
+by L. D. Landau (1946) and known as Landau damping. Being independent of
+collisions, it is fundamentally different from dissipation in ordinary absorbing
+media: the collisionless dissipation does not involve an increase of the entropy and
+is therefore a thermodynamically reversible process, an aspect to which we shall
+return in §35.
+The mechanism of Landau damping is closely connected with spatial dispersion.
+tThis expression is derived from the general formula
+Q=€. D)i4z,
+where the angle brackets denote time averaging; see ECM, §61. Here it is assumed that E and D are real.
+If E is written in the complex form, it has to be replaced in the expression for Q by (E+ E*). The
+Corresponding vector D has the components
+He.p(w, k)Es + €ap(—w, —kK) ES},
+and D has the components
+riw{—€ap(w, kK)Ep + €op(—w, KES}.
+On averaging the product E.D and using the property (28.6), we obtain (30.3); cf. the next-bul-one
+footnote.

@@ -1,0 +1,48 @@
+334 Metals
+depending on the impurity concentration. In reality, however, there is no such
+limitation (L. D. Landau, 1934).
+
+The reason is that, because of the fixed positions of the impurity atoms and the
+elasticity of electron scattering by them, the whole problem of calculating the
+electric current can in principle be formulated as the quantum-mechanical problem
+of the motion of an electron in a given complex external field having a potential.
+For electron states determined as stationary states in this field, the energy has no
+uncertainty; at T = 0, the electrons occupy a range of states bounded by a sharp
+Fermi surface, but in the space of quantum numbers for motion in the field, not in
+momentum space. With this formulation of the problem, conditions of the type
+(78.18) do not arise.
+
+§79. Electron—phonon interaction
+
+In sufficiently pure metals, the chief mechanism for the establishment of equili-
+brium over a wide temperature range is the interaction between conduction
+electrons and phonons.
+
+The condition for an electron to be able to emit (or absorb) a phonon requires
+that the speed of the electron be greater than that of the phonon; compare the
+analogous result in §68 for the emission of a phonon by a phonon, The speed of
+electrons at the Fermi surface is, however, usually large in comparison with that of
+the phonons; the condition is therefore satisfied, and the main contribution to the
+electron-phonon collision integral comes from just these one-phonon processes.
+
+The collision integral then has the following form, analogous to the phonon-—
+phonon integral (67.6):
+
+Cepn(np) = exc k; p){n,(1 — a,)N,— aU — ng) + Ni} Xx
+
+x 8(€,— €s — oy) d*kl(2ay
+
++f wo p, k){n, (i — n,)U. + Ni) — nl — 1g) Ni} x
+
+x 8(€, + wx - Ey) aki2ry. (79.1)
+The first term corresponds to processes with emission of a phonon having quasi-
+momentum k by an electron having a given quasi-momentum p, and the reverse
+processes with absorption of a phonon k by electrons p’ with return to the
+quasi-momentum p:
+
+p=p'tk+b; (79.2a)
+
+in these processes, the transitions take place between an electron state with given
+energy €, and states of lower energy. The second term corresponds to processes
+
+tin §§ 79-83 the units used are such that # = I.

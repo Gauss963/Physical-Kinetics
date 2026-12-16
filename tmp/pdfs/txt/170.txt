@@ -1,0 +1,50 @@
+§40 Permittivity of a Degenerate Collisionless Plasma 161
+PROBLEM
+
+Determine the coefficients a and B in equation (39.2) for ion-ysound waves in a plasma with Ti < T..
+
+SoLuTION. The dispersion coefficient B is found from (33.4) by expanding in terms of the small
+quantity ka:
+
+B=a2uo,
+where to =(zTdM)',
+
+In determining the non-linearity coefficient a, we may neglect the dispersion, i.e. consider the limiting
+case k>0. In this limit, the plasma may always be regarded as quasi-neutral, and accordingly be
+described by the mechanical equations of an isothermal ideal gas (38.3), (38.7). Putting N, = No+ 6N, we
+can wrile these equations as far as the second-order terms in the small quantities 5N and v. In these
+second-order terms, we Can put v = twS5N/No, as in the linear approximation for a wave propagating in
+the positive x-direction (# being the speed of the waves in the linear approximation), [he equations
+then become
+
+a6N ov _ _ 20 5,, JBN
+att Neg = ay OND = ON A
+dv to BBN _ uc bn d5N | av _9
+at No ox Ne ax ax
+Differentiating the first equation with respeci to 1, the second with respect to x, and eliminating a vfatax,
+we find
+a a\fa a\..,_ 2am a f,,, dN
+(5- ws \(a Ho Sen ~~ No at (an ax ).
+With the same accuracy, we replace the derivative 4/01 on the right, and in the difference @/41 — und/ ax
+on the Ieft, by —und/dx. Lastly, cancelling the differentiation 4/4x on both sides and compuring the result
+with (39.2), we have
+a = tof No
+§40. Permittivity of a degenerate collisionless plasma
+
+In calculating the permittivity of a collisionless plasma in §§29 snd 31, we
+entirely neglected all quantum effects. The results thus obtained are resuicted, first
+of all, as to temperature by the condition that degeneracy be absent; for electrons,
+this condition is
+
+T > ep ~ NZ Im, (40.1)
+where €¢ = p-/2m and pr is the limiting momentum of the Fermi distribution at
+T = 0, which is related to the number density of electrons by pP/377h? = N,.
+
+Moreover, the possibility of applying the classical Boltzmann equation to a
+plasma in an externa! field involves the imposition of certain conditions on the field
+frequency w and wave vector k. The characteristic distances (~ 1/k) over which the
+field varies must be large compared with the electron de Broglie wavelength h/p,
+and the corresponding uncertainty (~hk) in the momentum must be small com-
+pared with the width (~T/v) of the region over which the electron thermal
+distribution extends. For a non-degenerate plasma, p ~ T/i ~ (mT), so that the
+two conditions coincide. For a degenerate plasma, p ~ pr, v ~ vp = prim, but

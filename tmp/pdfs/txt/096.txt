@@ -1,0 +1,46 @@
+§20  Fluctuat _. of the Distribution Function in a Non-equilibrium Gas 87
+Without the right-hand side, the homogeneous equation (20.10) has the solution
+g = foAfor+ fooAfo
+
+(20.11)
+— 5fo fo fo .
+Afo ay ON + ar AT + rv AV,
+corresponding to arbitrary small changes in the number of particles, the tem-
+perature, and the macroscopic velocity in the equilibrium distribution fo.
+
+This ‘“‘spurious” solution is, however, excluded by the condition that g—0 as
+lr; — ¥2| >. Hence, in the equilibrium case, when the integral C,, is identically zero,
+equation (20.10) gives @ =0, and we return to the initial condition (19.6).
+
+The right-hand side of (20.10), i.e. the pair collisions between particles in given
+states T, and I’,, may thus be regarded as the source of the single-time correlation
+of fluctuations in a non-equilibrium gas. By causing a simultaneous change in the
+occupation numbers of the two states, pair collisions generate a correlation
+between these numbers. In the equilibrium state, owing to the exact compensation
+of direct and reverse pair collisions, this mechanism has no effect and there are
+no single-time correlations.
+
+If the distribution f is independent of the coordinates r (as may happen when the
+deviation from equilibrium is maintained by an external field), we can consider
+fluctuations of the distribution function averaged over the whole volume of the gas,
+ie. of the function
+
+fe = 3 | fr Das, (20.12)
+which we denote by the same letter f but without the argument r. The correspond-
+ing correlation function satisfies an equation that differs from (20.3) in not having a
+term containing the derivative with respect to the coordinates:
+
+0 te) Ey 7 _
+(5+ Fae i, art 1)8f(0,12))=0 for t>0; (20.13)
+1
+on the left-hand side, a term has been added which arises from the force F acting
+on the particles in the external field. The single-time correlation function
+5 7 - = fr soo
+(5f0, PFO, Pa) = WFC, Te) — FCF) +L 5, - ry
+-) fOdep op
+
+=o, 19+ LO sr,-ry (20.14)
+
+Satisfies the equation
+[F: *s—+F,->— -Ut+ fy Joa 12) = Cre, 12). (20.15)
+op, OP2

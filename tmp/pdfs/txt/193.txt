@@ -1,0 +1,46 @@
+184 Collisions in Plasmas
+
+The coefficient of the exponential here is only dimensionally correct; a more accurate
+calculation would go beyond the approximation being used and call for a more
+accurate solution of the transport equation from the start.
+
+§46. Convergent collision integrals
+
+The transport equation with the Landau collision integral allows problems of
+plasma physics to be solved only with logarithmic accuracy: the large argument of the
+Coulomb logarithm is not fully determined. This uncertainty is due to the divergence
+of the integrals at large and small scattering angles. As already mentioned, the
+divergence at large angles has no fundamental significance: it results only from the
+expansion in powers of the momentum transfer q, and does not occur in the
+Boltzmann collision integral itself. The divergence at small angles is duc to neglecting
+the screening effect of the plasma on the scattering of particles by one another in it. To
+calculate the collision integral to a higher than logarithmic accuracy, we must
+consistently take account of screening throughout, and not only when determining the
+range of integration in the Coulomb logarithm.
+
+It has becn noted in § 41 that the conditions for the collision integral with screened
+interaction between charged particles to be applicable require that the distribution
+functions should not vary greatly in times ~ a/#,..and over distances ~ a. These same
+conditions enable us to treat the screening of the charges macroscopically as the result
+of dielectric polarization of the plasma.
+
+We shall consider the problem in two limiting cases: (1) when the Born ap-
+proximation of quantum mechanics can be applied to particle collisions, (2) when the
+collision process is quasi-classical.
+
+THE BORN CASE
+The first case occurs when
+Jee'|/hb,4 <1. (46.1)
+
+The influence of the dielectric medium on particle scattering is most clearly
+expressed in the language of the diagram technique. In the Born approximation, the
+scattering of two particles is described (in the non-relativistic case) by the diagramt
+
+atp pq
+a 2
+» { (46.2)
+p P’
+
++As in §41. the unprimed and primed quantities refer to the two colliding particles (which may be of the
+
+same or different types).

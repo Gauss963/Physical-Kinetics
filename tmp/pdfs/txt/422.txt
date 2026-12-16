@@ -1,0 +1,32 @@
+CHAPTER XI
+SUPERCONDUCTORS
+§96. High-frequency properties of superconductors. General formula
+FoRMULAF have been derived in SP 2, §51, which relate the current in a
+superconductor to the vector potenttal of the electromagnetic field there. Here,
+these formulae will be generalized to case of a field varying in time. As in SP 2,
+the investigation will be based on the BCS model, the electrons in a metal being
+regarded as an isotropic gas with a weak attraction between the particles.+
+As always in metals (and the more so in superconductors), the displacement
+current may be neglected in Maxwell’s equations:
+curl H = 47j/c. (96.1)
+Hence, in this approximation,
+div j=0. (96.2)
+To describe the field, we choose the gauge in which the scalar potentiz.l g = 0. The
+linear relation between the Fourier components (with respect to time and coor-
+dinates) of the current density and the vector potential of the field is written
+jal, k) = — Q(w, k)(ag — kokglk?)Ap(o, k), (96.3)
+which satisfies identically the equation (96.2), i.e. the condition k, j(w, k) = 0. The
+longitudinal part (parallel to k) of the vector A does not appear in (96.3), nor
+therefore in the equations at all, so that it can be taken as zero, with the assumption
+that k. A(w, k) = 0. With this choice of A, the relation between the current and the
+field reduces to
+j(@, k) = — Q(a, k)A(@, k). (96.4)
+Our object is to calculate the function Q(w,k). This is a generalized suscep-
+tibility, and to solve the problem we use the method described in §91. We formally
+include in the Hamiltonian of the superconductor a “vector potential” that depends
+on the Matsubara variable 7 (and on the coordinates):
+A(z, 1) = ACG, Ke, £, = QasT. (96.5)
+{The results in §§96 and 97 are due to J. Bardeen and D. C. Mattis (1958) and to A. A. Abrikosov, L.
+P. Gor’kov and I. M. Khalatnikov (1958).
+In this section we put h = 1.
+413

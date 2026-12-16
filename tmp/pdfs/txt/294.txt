@@ -1,0 +1,41 @@
+§66 Interaction of Phonons 285
+where WV is the number of cells in the lattice, M the total mass of the atoms in the
+cell, e'(k) the phonon polarization vectors, and w,(k) the energy of phonons of
+type g.t The substitution gives rise to terms which contain the operators é and é*
+in sets of three. These terms represent processes involving three phonons: products
+of the form é*é’é for the decay of one phonon into two, and ¢*¢éé for the
+coalescence of two colliding phonons into one; terms ¢¢€é and é*é*é* would
+correspond to processes that are prohibited by the law of conservation of energy.
+Les us write down, for example, the terms corresponding to the decay of a
+phonon k,, g, into two phonons k2, g2 and ky, g3. Changing in (66.1) from summation
+over nj, m, my to summation over »,=ni— nj, ¥2=M2—n3, m3, We can put these
+terms in the form
+A AA +
+: €1€2' 6; .
+AP. = Qa? DS ex —K)— ks) - rn}. 66.3
+dec W(w,0.03)7 2 p{i(ki — k2— ks) - ra,} (66.3)
+where
+0 = (2M)? SABRC, Pee Mpety expli(ky . 1, — kz. r.,)}, (66.4)
+vs
+¢,= Cuep oO, = (Ki). e, = ek), wee
+The exponential factor is separated in (66.3) which depends on the absolute
+position m of the cell in the lattice. Summation of this factor over all us gives 4 if
+k, —k;— ky is equal to any reciprocal lattice period b; otherwise, it is zero. Hence
+713) _ E1€2"65"
+Agee On (02)! (66 5)
+and the phonon quasi-momenta satisfy the conservation law
+k, = k2 + k; +b. (66.6)
+The condition (66.6) is to be regarded as an equation giving the value of, say, the
+quasi-momentum k; from specified values of k, and k>. The latter have to be taken
+within some one chosen unit cell of the reciprocal lattice (including all the
+physically different values of the quasi-momentum), and we have to verify that k; is
+also in that cell. This last condition determines the necessary value of b in (66.6),
+and does so unambiguously. For, if with specified k,, k; and b the vector k; lies in
+the chosen cell, then any change in b will certainly bring k; outside that cell.
+Processes (in this case, phonon decay) for which the law of conservation of
+quasi-momentum involves a non-zero vector b are called Umklapp processes, in con-
+trast to normal processes, for which b= 0. Note that the difference between these
+two classes of processes is to some extent conventional: any particular process may be
+of either class, depending on the choice of the base cell. It is important, however,
+tIn this chapter, we use units such that h = 1. The dimensions of the momentum and the wave vector
+are then the same, and those of the energy and the frequency are the same.

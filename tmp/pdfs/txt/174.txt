@@ -1,0 +1,37 @@
+§40 Permittivity of a Degenerate Collisionless Plasma 165
+the logarithm is to be taken as log |u|~—im if its argument u <0. The ‘plasma
+frequency” ©, is again defined as 0, = (4aN.e7{m)"2.
+In the quasi-classical limit hk <pr, hw <er,t formula (40.16) leads to a simple
+expression that does not involve ht:
+~1=3r5fi- oy other) +f 0 for |ew|> kv,
+“ Koel 2kvp 8 w—ker| li. 37 Q2w/2A(kve) for fol <kvp.
+(40.17)
+The static case is of particular interest. When w =0, the expression (40.16) as a
+function of k has a singularity at the point where fik is equal to the diameter of the
+Fermi sphere,
+hk =2pe; (40.18)
+at this point, the argument of one of the logarithms is zero. Near it,
+(0, k)— 1 = (e? Rather [1 — € log /[E)), (40.19)
+£=(hk-2pr)2pr, |el<1.
+We shall show that the presence of this singularity (called the Kohn singularity)
+leads to a change in the nature of the screening of the field of charges in the
+plasma, which ceases to be exponential.
+We write (40.19) in the form
+«(0, k) = B - a€ log(i/lél), (40.20)
+where a = e7/2hv;, and the constant B may include the non-singular contribution
+from the non-degenerate ionic component of the plasma.
+The Fourier component of the fiéld due to a small point charge e, at rest in the
+plasma is expressed in terms of the permittivity by
+Px = 4rre,/k7e,(0, k); (40.21)
+See §31, Problem 1. For the potential g(r) as a function of the distance from the
+charge e,, we have
+g(r) = | exe" Pki(2ry
+1. ° tk
+= r 40.2
+sari Oye k dk. (40 2)
+_ tAt T =0, these conditions are sufficient, since the limiting value of « as hkurfer—>0 and T~>0 is
+independent of the order of passage to the limits. The relation between fikug and T is therefore
+unimportant.
++The physical consequences of the singularity which results when the condition (40.t8) is satisfied
+Were noted by W. Kohn (1959).
+PK W-L

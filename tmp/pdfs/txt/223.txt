@@ -1,0 +1,40 @@
+214 Collisions tn Plasmas {
+. ©)
+Fic. 14.
+this notation implies that the integrations with respect to w and w' are taken along
+the real axis.
+
+Thus, to calculate the correlation function in the asymptotic limit of long times t,
+
+we inust make in the integral (51.17) the substitution
+[(o —k.vti0\(o' +k.v+i0)}"'>— (27)’8(@ + w)5(@—k.v). (51.18)
+The result ist
+(Sp LEGER) = (2ar)*5(w + w 6K + KS’) ar. (51.19)
+where
+320° =
+i ane 5(w —k. 3p. 51.20
+(59 ok = FC (pL & | fo(P)8(w —k.v) dp (51.20)
+It is scen from the definition (51.19) (cf. (19.13)) that the (S97), are the required
+Fourier transform of the correlation function—the frequency correlation function.
+Thus formula (51.20) gives the solution of the problem stated for fluctuations of the
+potential.
+
+The other correlation functions are determined similarly. For example, express-
+ing Sfiy in terms of 59%}. from (51.11), multiplying by 60% from (51.12), and
+averaging, we obtain the correlation function for the potential and the distribution
+function:t
+
+e,k ofa 8r’e, =
+_ aX _, Sa ok ta ef (p)8(w —k.v). (51.2
+
+(de 5fa)ux k.v—wtid dp (597) k ke (w, k) f (p) (@ v) ( 1 1)
+The order of 5 and 8f, in (5p5f.). is significant: by definition (cf. SP 1 (122.11)),
+(51.21) is the Fourier transform of the space-time correlation function
+tTo avoid misunderstanding, it may be mentioned that this is not the complete expression, but only the
+part with the singularity in w + w', which governs the asymptotic form of the Correlation function. In the
+complete expression, not all terms contain 8(w + w’), since the Corresponding function of 1) and I; depends
+
+on the difference 1 = 1)— 12 only asymptotically for large ti and I.
+
+¥Note that the avoidance rule for the coniour is opposite in the first term (w —i0 instead of w + i0).
+This is because, for w = — w’, k= —k’, we have (k'. v— w’— i0)'=—(k. v— w+ 10),

@@ -1,0 +1,38 @@
+§77 Transport Equation for Quasi-particles in a Bose Liquid 325
+frame of reference K at rest, in which the superflutd velocity ts y,. In this frame,
+the energy and momentum of a mass M of the liquid are
+E=e(p)+p.v,+4MvZ, P=p+My,. (77.2)
+From this we see that, in a liquid tn superflutd motion, the energy of a quasi-
+particle ts
+€(p) = e(p) +p. Ys; (77.3)
+cf. the arguments in the derivation of the superfluidity condition (SP 2, § 23).
+The derivatives which occur in the transport equation are thereforet
+dé de
+so F ate
+ap op
+: (77.4)
+d—€ de, a de
+—= =—+—(p. =—Vp+(p. .
+ar art aplP Ys) ap VP (p. V)v,
+In the second equation, we have used the facts that the energy € depends on the
+variable density p, and so may depend on the coordinates; and (in transforming the
+derivative of p.v,) that the superfluid flow ts always a potenttal flow:
+curly, =0. (77.5)
+The continuity equation for the density is
+oplat + divi=0, (77.6)
+where i is by definition the momentum of the liquid per unit volume. An expression
+for i can be found directly from the second formula (77.2) by summation over all
+the quasi-particles in unit volume:
+i= pv, +{p). (77.7)
+Here and in the rest of §77, the angle brackets denote integration over the
+momentum distribution:
+«2. = | ...nd pk2ah).
+It- remains to derive an equation for the superflutd velocity. To do so, we start
+from the law of conservation of momentum, expressed by
+di, , OT
+Sa 4 Oop =0, 77.8
+ot aXp ( )
+tFormula (77.2) has been derived, strictly speaking, for a homogeneous superfluid flow (v=
+constant). In an inhomogeneous flow, the energy may contain terms in the spatial derivatives of vs.
+However, if v; is assumed to vary slowly, these terms would lead to corrections of higher orders of
+smallness in the transport equation.

@@ -1,0 +1,51 @@
+§ 14 Phenomena in Slightly Rarefied Gases 49
+cases, the inclusion of corrections in the equations themselves would be an
+unjustifiable exaggeration of the attainable accuracy. We shall merely consider
+some typical correction terms and make estimates of them for motions of various
+kinds.
+
+First of all, let us note that the small parameter K = I/L is related in a certain way
+to two parameters which describe the fluid motion, namely the Reynolds number R
+and the Mach number M. The Reynolds number is defined as R ~~ VL/v, where V is
+the characteristic scale of velocity of the flow and v the kinematic viscosity; the
+Mach number M~ V/u, where u is the speed of sound. In a gas, the order of
+magnitude of the speed of sound is the same as the mean thermal speed @ of the
+molecules, and the kinematic viscosity v ~ lé. Hence R~ VL/lt, M ~ V/é and the
+Knudsen number
+
+K~ MIR. (14.3)
+
+Hence it is clear that the condition K <I for the flow to be governed by the linear
+
+equations of fluid dynamics imposes a limitation on the relative order of magnitude
+of R and M. Let us first consider “slow” motions, with
+
+RsIl, M€l. (14.4)
+
+Let us take any of the Burnett terms in the viscous stress tensor containing the
+
+product of two first derivatives of the velocity, for instance
+aV, dV,
+p?—* 8, 14.5
+Pr xy aX, (14.5)
+
+the coefficient pl? (where p is the gas density) is an order-of-magnitude estimate.
+This term gives a contribution o ~ pl’?V7/L’ to oi. The order of magnitude of the
+principal (Navier-Stokes) terms in the viscous stresses is
+
+ao ~ 1 Vax ~ pléVIL,
+and the ratio
+
+o4o™ ~1V/ILE ~FRIL?.
+Since RS |, we see that the terms (14.5) give a Correction to the viscous stresses
+whose relative order is S(I/L)’; the correction in the boundary conditions (see below)
+gives much larger corrections (~1/L) to the motion.
+
+The corrections are even smaller that arise from terms of the formt
+
+pl’ aT dT
+=< 14.6
+Mm AX_ OXp’ ( )
+if the temperature gradients are those which result from the motion itself; this
+follows because the characteristic temperature differences AT ~ TV7/u?. If,
+tTerms of this kind in the viscous stresses were first discussed by Maxwell (1879).

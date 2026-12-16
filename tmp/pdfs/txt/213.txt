@@ -1,0 +1,42 @@
+204 Collisions in Plasmas
+holp)
+\
+\.
+\
+\
+\
+\
+\
+\
+\
+\
+Mv D
+Fic. 13,
+multiplying the integral by 1/vpAk. Thus
+D" ~ eXE2)voAk ~ eXE’){koAv. (49.21)
+Lastly, expressing (E°) in terms of the amplitude go of the potential oscillations
+(~ k*lg,’), and substituting (49.21) in (49.20), we findt
+am ~ (Av)*[ko(e|gol/ mi)’. (49.22)
+
+In the above discussion, it is assumed of course that 7,, is much less than the
+Landau damping time 1/y; otherwise, the waves are damped bcfore non-linearity
+effects can appear. The applicability of (49.14), however, presupposes that I/y is
+much less than the electron mean free time: I/y<l1/y,, where », is the mean
+collision frequency. The latter condition does not guarantee the legitimacy of
+neglecting collisions in the phenomenon considered, i.e. of using the transport
+equation in the form (49.16): what is significant as regards the competition with
+non-linear effects is not the total collisional relaxation time but only the time for
+collisional relaxation in the range Av, which we denote by Tou.
+
+For relaxation in the range Av near vg> vz, which contains only a relatively
+small fraction of all the electrons, the position is similar to that in the problem of
+runaway electrons. The process is a diffusion in momentum space, the diffusion
+coefficient
+
+peo — MM Vee(v) v7 = 4re‘LN.T.lmv? ~ M1? Vee( Ure) V Tel D’, (49.23)
+i.e. the coefficient of af/dép in the flux (45.5) in momentum space.
+
+tWhen Av ~ (elgofm)'" and the theory given here is, strictly speaking, inapplicable (the sign > in
+(49.5) becoming ~ ), this estimate gives tm ~ ko (mlelgo))”. This result was to be expected when the
+spread Av of resonant speeds coincides with the speed amplitude of the electrons oscillating in the wave
+field: 71 has the same order of magnitude as the period of these oscillations.

@@ -1,0 +1,44 @@
+96 The Diffusion Approximation
+
+So far we have made no assumptions as to the form of the function I(p), and the
+integral of the first-order equation (22.11) can be written for any I(p). In order to
+obtain more specific results, we shall assume that | = constant, which is equivalent
+to assuming that the cross-section o; is independent of the momentum.} The
+integration of (22.11) gives
+
+€ x FIG .
+fo(p) = constant X ($+) e <7, (22.12)
+where
+y = (eElT)YV (Mim). (22.13)
+For the function f,(p), we have from (22.10) and (22.12)
+— m)\__yelT
+f for (3) eae: (22.14)
+
+The quantity y is the parameter that describes the extent to which the field
+affects the electron distribution. The limiting case of weak fields corresponds to
+y <I. In the first approximation, fo(p) then reduces to the unperturbed Maxwellian
+distribution: fp « e-!7, €=3T/2, and
+
+fi=—(eElT)fo, y <1. (22.15)
+The electric current generated in the gas is determined by the electron mobility
+p= = fe os 6. fd'p =-—- for a (22.16)
+-eE —-eEN, ¢ ° P 3eEN, 1@°P, °
+where N, is the electron number density.t A simple calculation with f, from (22.15)
+gives for the mobility in a weak field
+by = 2732? (mT). (22.17)
+This expression satisfies, as it should, the Einstein relation D = bT, where D is the
+diffusion coefficient (11.10).
+
+The significance of the inequality y <1 as the criterion of a weak field can be
+understood from the following simple arguments. It is evident that the influence of
+the field on the electron distribution will be weak so long as the energy acquired by
+an electron in its mean free time is small compared with that which it loses to an
+atom in a collision. The former energy is eEl, and the latter is
+
+Se ~ V8P ~ Vp ~ V(T/M)V(Tm),
+
+{This is always true at sufficiently low electron temperatures, since for slow particles the cross
+section tends to a limit independent of the energy (see QM, § 132). .
+
+¢Because of the orthogonality of different Legendre polynomials, only the term fo out of all those in
+the expansion (22.7) contributes to the normalization integral, and only f) cos @ contributes to v:.

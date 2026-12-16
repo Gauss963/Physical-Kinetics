@@ -1,0 +1,59 @@
+46 Kinetic Theory of Ga
+following independent tensor combinations having the symmetry properties of
+Napys-
+
+(1) e,5¢5 + Sas5 py,
+
+(2) 5.p5y8,
+
+(3) Saybgbs + Sgybabs + Sasbgb, + Sgsbaby,
+
+(4) Sagbybs + b,sbabz, (13.17)
+
+(5) babgbybs,
+
+(6) baygs + DoyOas + basdpy + besday,
+
+(7) Daybgbs + Deybabs + Dasbpb, + bgsbab,,
+where bag = — bga = Capyby- In all these combinations except (4), the property (13.16)
+follows automatically from the symmetry with respect to the pairs of suffixes a, B
+and y, 6; in (4), the two terms are combined in order to satisfy the condition
+(13.16).
+
+In accordance with the number of tensors (13.17), a gas in a magnetic field in
+general has seven independent viscosity coefficients. These may be defined as the
+coefficients in the following expression for the viscous stress tensor:
+
+oeg = 2N(Vag — 380g div V) + L8ag div V
+
++ ni(2Vap _ bap div V+ SapV sb bs _- 2Vayb,beg
+
+—2Ve,byb. + bubs div V + babs V,sbybs)
+
++ 274 Vaybybg + Veybyba — 2babg Vysbybs)
+
++ 73(Vaybpy + Ve,bay — Vysbaybubs — Vysbpybabs)
+
++ 2nd Visbaybgbs + Vysbgybabs) + Li(Sag Vysbybs + Dabg div V); (13.18)
+Vig is defined in (6.12). This is so constructed that y, m,..., ja are coefficients of
+tensors which give zero on contraction with respect to the suffixes a, B; { and
+are cocfficients of tensors with non-zero trace, and may be called second viscosity
+coefficients. Note that they contain not only the scalar div V but also Vsb,bs. The
+first two terms in (13.18) correspond to the usual expression for the stress tensor,
+so that 7 and Z are the ordinary viscosity coefficients.
+
+The tensors Kag and Nagys Must be true tensors, since they satisfy the condition of
+symmetry under inversion. The abandonment of this condition (for a gas of
+stereoisomeric material) would therefore not lead to the presence of any new
+terms.
+
+Such abandonment would, however, bring about new effects, with a heat flux q™
+due to the velocity gradients and viscous stresses o”” due to the temperature
+gradient. These cross-effects are described by the formulae
+
+qy” = Cy, ap Vp: oop” = — Gap. oT] OXy, (13.19)
+
+tlt is unnecessary to write down combinations of terms with two factors bog: since the product of two
+
+tensors éup,y reduces to products of tensors ag, such combinations would reduce to those already
+included in (13.17).

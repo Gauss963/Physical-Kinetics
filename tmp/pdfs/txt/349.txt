@@ -1,0 +1,48 @@
+340 Metals
+This means that the electron-phonon collision frequency vep,~ T (T/h in ordinary
+units), the mean free path | ~ vp/T, and (78.16) gives for the electrical conductivity
+(in ordinary units)tT
+
+o ~ Ne*him*T. (80.2)
+
+The electrical conductivity of the metal is thus inversely proportional to the
+temperature when T > ©. The Wiedemann—Franz law then shows that the thermal
+conductivity is constant:
+
+x ~ Ni/m*, (80.3)
+
+Let us now estimate the correction functions @ and y in the electron and phonon
+distributions in order to justify neglecting y in the collision integral. We can do
+this, for instance, in the case where there is an electric field but no temperature
+gradient.
+
+Since the electric field does not affect the motion of the phonons, the left-hand
+side of the transport equation for phonons is zero. The equation therefore reduces
+to the vanishing of the sum of the collision integrals for phonons with electrons and
+phonons with phonons:
+
+Tirel@) +L Re(x) + Ipnon(x) = 05 (80.4)
+the superscripts (1) and (2) distinguish the two parts of the integral (79.10) in the
+same way as was done in (79.11).
+
+The integral J,,,. is estimated similarly to Ip, above. Here, however, we must
+take into account that the integration over the electron quasi-momenta p is in
+practice taken only near the Fermi surface, over the volume of a layer with
+thickness ~T/vp and area ~p,’. The delta function adds a factor I/e- to the
+estimate of the integral. The result is
+
+2
+2 XT Tpr
+Tpre(x) ~~ TO ve. —xTler, FRAge)~ —eTler. (80.5)
+The phonon-phonon collision integral is estimated as
+Tonpr(X) ~~ Vph.phON ~~ Vphp( T10")x,
+with the effective collision frequency from (68.3):
+
+Vph,ph ~ T/ Mud ~ TV(m*/M).
+
+tNote that the quantum uncertainty of the electron energy, ~ fivepn ~ T, is of the order of the width of
+the blurred region in the electron distribution, This fact, however, does not make the results inapplic-
+able, for a reason similar to that given at the end of §78 in connection with scattering by impurities.
+Because of the relative slowness of the vibrations of atoms in the lattice, and the elasticity of electron
+scattering, the problem can in principle be formulated as that of electrons moving in the given potential
+field of the deformed lattice.

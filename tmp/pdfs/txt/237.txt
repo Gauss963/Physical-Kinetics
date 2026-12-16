@@ -1,0 +1,39 @@
+228 Plasmas in Magnetic Fields
+decreases, the poles come closer together, and in the limit By = 0 the pole values v,
+depend not on a discrete number n but on the continuous parameter k,.v,, in
+accordance with the condition
+wo=k.v=kw,t+k..vi,
+as shown in going from (53.12) to (53.13).
+Let us calculate, as an example, the perniittivity tensor in the region of a simple
+(n = 1) electron cyclotron resonance. We shall also suppose that
+|k-|urdose <1, kivrdwne <1. (55.4)
+Then it is sufficient to use for the distribution function just one term of the Fourier
+series—the expression (53.19), corresponding to the given value of n. Because of
+the second condition (55.4), this function can be expanded in powers of k,. When
+nu = 1, only the zero-order term need be taken in such an expansion, since cyclotron
+absorption at the frequency wz. does not require the external field to be non-
+uniform in the xy-plane.
+Thus we write the distribution function as
+Wpee™
+6f = Q — >} > 55.5
+f Cie — (w — wee)] ©>-9)
+with
+___ fo a -in
+Q: = 2aTwp. [ E.ve-" dz.
+Writing
+E.v= E,v, cos7 + Ev, sins + E,v,,
+and carrying out the integration, we obtain
+— 201 -j
+Q= Tam fo(E, —iE,). (55.6)
+With this distribution function, the polarization vector (54.1) has only x- and
+y-components. After the integration over v, dv, dg, they are
+. . en. { m \? 6° mov? dv
+P, = -iP, = (E,—iE,) = (25) | (33) Soe
+Py = (Ex 1B) a nk, \QaT) J *P\~ oT ) t= ~om)iky =10 sen ky
+An integral of this form can be expressed in terms of the function F defined by
+(31.3). We obtain finally as the components of the perniittivity tensort
+—l=6,—l=ie = F (Stes)
+Exx €yy xy 2w(w _ wae) 4 2 rel kel > (55.7)
+€2— 1 = 2 = yz = 0.
+*The pole v, = (w — wne){k; is passed below or above, according to the sign of k,; this is the reason for
+the presence of the modulus of k; in the argument of F.

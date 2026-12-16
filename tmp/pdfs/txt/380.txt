@@ -1,0 +1,48 @@
+§86 Anoralous Skin Effect 371
+this pole must be a. vided by writing k. v>k.v—i0:t
+
+.__ «2 { WE. v) dno 2d’p
+
+mre J k.v~i0 de (27h) (86.13)
+
+Neglecting as usual the thermal blurring of the equilibrium distribution function,
+we write dno/de = —5(€ — €) and transform the integral over d’p into one over the
+Fermi surface by (74.20). According to the usual formula of differential geometry,
+the area element is dS = do,/K, where do, is a solid-angle element for the direction
+ofthe normal vy to the surface and K is the Gaussian curvature of the surface, i.e.
+K = 1/R,R2, the reciprocal of the product of its principal radit of curvature at the
+point concerned. Noting also that the direction of the normal at any point on the
+Fermi surface is the same as that of the velocity v = de/dp, we find
+
+. die? pre .v) do,
+= —“YyWrhofh4hsgbkeow =n 86.
+ah K@) k.v-i0 (86.14)
+If the direction of v is specified by the azimuthal and polar angles ¢ and @ relative
+to the direction of k as polar axis, k. v= k cos 6 and do, = sin 6 dg dé.
+
+The integration in (86.14) with respect to the variable p = cos @ is taken over the
+segment —1<p <1 of the real axis, passing along a semicircle below the pole
+p=0. It is easy to see that the integral along the straight segments (i.e. the
+principal value) is then zero, leaving only the contribution from the semicircle. To
+prove this. we note that the function e(p) is even, and therefore the Fermi surface
+e(p) = €f is unchanged when p>~—p; since a change in the sign of p changes the
+sign of the normal vector vy, it follows that K(—v)= K(v). The integral in (86.14)
+can therefore be written as
+
+iff WE. v)do, ~{ v(E. v)do, |
+
+2\J K@)k.v—i0) J K(v)(k.v +i0))’
+where the braces contain the sum of the integrals obtained from each other by the
+change of variable of integration »--—y: the statement made above is then
+obvious.
+
+At the pole of the integrand, k. » = k cos 6 = 0, i.e. the normal v is perpendicular
+to the given direction of the wave vector k. The residue with respect to the variable
+cos @ is therefore the integral
+
+v(E.v)
+J kK) “?
+taken along the geometric locus of points on the Fermi surface for which vLk.
+Thus we have finally the relation between the current and the field in the form
+ju = Oop (k) Eg, (86.15)
+*This corresponds to the usual w> w+ i0 in w~k.v.

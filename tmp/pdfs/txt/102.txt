@@ -1,0 +1,50 @@
+§22 A Weakly Ionized Gas in an Electric Field 93
+and so 5f = foF . p[B. The mobility b is the coefficient in the equation
+v= f ap.v @p =bF.
+A calculation of the integral gives
+b = TIB =3mTIN(ap").
+in agreement with (12.4).
+§22. A weakly ionized gas in an electric field
+
+Let us consider an ionized gas in a uniform electric field E. This field perturbs the
+equilibrium distribution of free electrons m the gas and causes an electric current in
+it. We shall derive the transport equation which governs the electron distribution.
+If the 1onization is weak, the electron (and 10n) density in the gas 1s small. Hence
+only collisions between electrons and neutral molecules are important; those
+between electrons and ions or other electrons may be neglected. We shall also
+assume that the mean energy acquired by the electrons in the electric field is (even
+in a strong field: see below) insufficient to excite or ionize the molecules; the
+collisions between electrons and molecules may then be regarded as elastic.
+
+Because of the large difference between the electron mass m and the molecule
+mass M, the mean speed of the electrons is much greater than that of the
+molecules. For the same reason, the electron momentum changes its direction
+greatly in a collision, but its magnitude only slightly. Under these conditions, the
+collision integral in the transport equation falls into the sum of two parts which
+represent the changes in the number of particles in a given element of momentum
+space due to the change in the magnitude and in the direction of the momentui.;
+the first part may be expressed in the Fokker—Planck differential form.
+
+Because of the symmetry about the direction of the field, the distribution
+function depends on only two variables (apart from the time): the magnitude p of
+the momentum, and the angle 6 between p = mv and the direction of E (which we
+take as the z-axis). The transport equation for the function f(t, p, 0) has the formt
+
+of of 1@o,.2 |
+
+—=~-eE-— =—-——(p’s)+ Nov DP, 0) — f(t, p, @)] do, 1
+
+at ap pap P ) [f(t P, 6’) — F(t, p, 0) do. (22.1)
+where
+
+s=-B(2f+ af), B=!S (apyi/er.
+T ap 2
+
+The first term on the right of (22.1) corresponds to the right-hand side of the
+Fokker—Planck equation (21.12). The second term is the collision integral with
+
+The theory given in §22 is due to B. I. Davydov (1936). The limiting expression (22.18) was earlier
+derived by M. J. Druyvesteyn (1930).
+
+tn this book, e always denotes a positive quantity, the absolute magnitude of the unit charge. The
+charge on the electron is therefore —e.

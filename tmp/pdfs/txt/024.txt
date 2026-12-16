@@ -1,0 +1,47 @@
+§5 The Change to Macroscopic Equations 15
+
+To reduce (5.6) and (5.7) to the usual equations of fluid mechanics, however, we
+have still to express Tug and q in terms of macroscopic quantities. It has already
+peen mentioned that the macroscopic description of the gas presupposes
+sufficiently small gradients of its macroscopic properties. We can then suppose, as
+a first approximation, that in each separate region of the gas thermal equilibrium is
+reached, whereas the gas as a whole is not in equilibrium. Thus the distribution
+function f in each volume element is assumed to be a local equilibrium function,
+equal to the equilibrium function fp for the density, temperature and macroscopic
+velocity that prevail in that volume element. This approximation implies the neglect
+of all dissipative processes (viscosity and thermal conduction) in the gas. Equations
+(5.6) and (5.7) then naturally reduce to those for an ideal fluid; this may be proved
+as follows.
+
+The equilibrium distribution in a region of the gas moving as a whole with
+velocity V differs from that in a gas at rest only by a Galilean transformation; on
+changing to a frame of reference K’ that moves with the gas, we obtain the
+ordinary Boltzmann distribution. The velocities v’ of the molecules in this frame
+are related to those in the original frame K by v=v'+ V. We write
+
+Top = mN (v,0~)
+= mN(V, + vaV_g + v9)
+= mN(V.V¢_ + (0209);
+the terms V,vp, and Vgv, give zero on averaging over the directions of v’, since all
+
+. B Br
+directions of the velocity of a molecule in the frame K' are equally probable. For
+the same reason,
+
+(vq 5) = Kv) bap (5.10)
+me mean Square of the thermal velocity is (v”) = 3T/m, where T is the temperature
+of the gas. Finally, since NT is equal to the gas pressure P, we find
+
+Mag = pVaVep + SapP, (5.11)
+the familiar expr ‘ f h fi : : <4. . .
+tensor exp ession for t e momentum flux tensor in an ideal fluid; with this
+
+In ion (5.6) is equivalent to Euler’s equation in fluid mechanics (FM, §7).
+the fn er to transform the integral (5.9), we note that the energy € of a molecule in
+
+ame K is related to its energy e’ in the frame K’ by
+€=e'+mV.v'+imv2.
+Substitut; . —
+Stituting this and v = v'+V in q = Nev, we have
+q= NVLmV? +$mv? + €']
+. = VGpV?+ P + Ne’),

@@ -1,0 +1,35 @@
+§ 100 Kinetics of First-order Phase Transitions. Coalescence 437
+evident that the expression on the left of (100.19) can be independent of 7 only if x
+has the form
+x[v-7(w)] = Aewr™,
+The function 7(u) is calculated by elementary integration, and the result is
+(sz, u) = Ae "P(u), (100.20)
+where
+_ 3e uw expl— 1/1 —ju)] 3
+P(u) = a5 (u+3)"@—u)'"™ » U<d, (100.21)
+P(u) =0, u>i
+The constant A is determined by substituting (100.20) back into (100.19); numcrical
+evaluation of the resulting integral gives A = 0.9/x. The function P(u) is necessarily
+normalized to unity:
+ug 32 e™ 7
+I P(t) du -{ —— du = -{ e’dr=\1.
+0 o — vu 0
+The number of grains per unit volume is therefore
+ug _
+N -{ o(z,u) du = Ae* =9A/4t. (100.22)
+0
+It is easy to find also the value i averaged over the distribution (100.21). To do so,
+we consider the integral
+Uo ug 7 du 0
+[ P(u)(u — 1)du -{ eu — 1) = [ e"[u(7) — 1Jdz.
+0 0 —~ Cy ~o
+Substitution of u(7)— 1 from (100.9) gives
+4 oe 3 du*(7) _4 73 710
+3 [ie [« (7) + dr Jar=Stu (r)e"}-. =0.
+Thus
+uo uo
+ii ={ P(u)u du -{ P(u) du =1,
+0 0
+i.e. @ = a,,(t), the mean size being equal to the critical size.
+We can assemble the above formulae and rewrite the results in terms of the
+original variables—the grain radius a and the dimensional time t. The mean grain

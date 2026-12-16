@@ -1,0 +1,31 @@
+§65 Instability in Finite Systems 283
+of im(k, — k-). Hence, for sufficiently long systems, equation (65.5) is possible only
+if
+
+im[k,(w) — k-(w)] = 0. (65.6)
+In this case, therefore, the dispersion relation reduces to a form depending only on
+the properties of the medium itself and independent of the specific conditions at the
+boundaries. Equation (65.6) defines a curve in the w-plane, on which the discrete
+eigenfrequencies lie very close together (for large L). If the curve lies even partly
+in the upper half-plane, the system is unstable. Since this instability is due to the
+properties of the system as a whole, it is called global instability.
+
+Some further comments may be made on the relation between global instability
+of a finite system and the instability of an infinite medium. First of all, it is easy to
+see that in the presence of global instability the infinite medium is certainly
+unstable, since there exist real values of k for which im w(k)>0. For, by the
+definition of k.(w) and k-(w), their values for im w > & lie in different half-planes
+of k. The condition (65.6) signifies that, as imw decreases, the points k.(w) and
+k_(w) may come into the same half-plane, and do so (in the case of global
+instability) while im w > 0. Consequently, at least one of these points crosses the
+real axis even earlier, i.e. certainly while im w > 0; this proves the above statement.
+
+The converse statement, however, is valid only for absolute (not convective)
+instability of the infinite medium: the presence of absolute instability is sufficient to
+cause global instability of the finite system. The condition for absolute instability is
+that there exists a branch point of k(w) with im w > 0, and the coalescing branches
+belong to the k, and k groups. At such a point, the condition (65.6) is certainly
+satisfied also.
+
+A convectively unstable medium may be either stable or unstable when boun-
+daries are present.

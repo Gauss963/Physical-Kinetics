@@ -1,0 +1,47 @@
+324 Quantum Liquids
+In particular, tn the limit of high frequencies hw > T, we hence obtain
+y = (al4n’\(hw)’ (76.9)
+which establishes the relation between the coeffictents in (76.4) and (76.5).
+§77. Transport equation for quasi-particles in a Bose liquid
+
+If the mean free path of quast-particles in a Bose superfluid ts small in com-
+parison with the characteristic dimenstons of the problem. the motion of the liquid
+ts described by the Landau equations of two-velocity hydrodynamics (see FM,
+Chapter XVI). The disstpative terms in these equations contain several transport
+coefficients (the thermal conductivity and four viscosity coeffictents). Thetr cal-
+culation requires a detailed discussion of various scattering processes, the multi-
+plicity of which is due to the extstence of two types of quasi-particles (phonons and
+rotons). Actually, in liquid heltum, the sttuation ts further complicated by the
+instability of the initial part of the phonon spectrum. Such topics will not be
+discussed here.
+
+The mean free paths of the quasi-particles increase as the temperature falls, if
+only because of the decrease in their number density. Hence, at sufficiently low
+temperatures, there can easily be a considerable disequiltbrium of the quasi-particle
+system. Under these conditions, the equations of two-velocity hydrodynamics are
+not applicable. The concepts of the temperature and of the normal velocity v, also
+cease to be meaningful (they can be defined only in terms of an equtlibrium
+distribution of quasi-particles), and along with v, so does the separation of the
+liquid density into superfluid and normal parts. The total density p and the
+superfluid velocity v,, however, retain their meaning, and in this respect are
+essentially mechanical variables. The whole set of equations describing a superfluid
+must then consist of the transport equation for the quasi-particle distribution
+function n(t,r, p), the continuity equation for the density p, and the equation for
+the velocity y,.
+
+The transport equation has the usual formt
+
+on dn O€ On dE
+
+‘at tar ap ap ar o\"» (77.1)
+where € is the quasi hartice energy, depending on the superflutd velocity v, as a
+parameter; the symbol € ts retained for the quasi-particle energy in a fluid at rest.
+The relation between e€ and € ts established as follows.
+
+By definition, e(p) is the disperston relation for quast-particles tn a frame of
+reference Kg such that y, = 0. That ts, tn the presence of only one quast-particle the
+energy of the liquid (relative to that at T = 0) ts e(p), and its momentum ts equal to
+the momentum p of the quast-particle. We make a Galilean transformation to a
+
+It is, of course, assumed that the quasi-classicality condition is satisfied: all quantities vary only
+slightly over distances of the order of the quasi-particle wavelength f/p.

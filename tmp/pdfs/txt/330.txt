@@ -1,0 +1,49 @@
+§76 Sound Absorption in a Fermi Liquid 321
+This result can be more formally derived by noting that the absorption is described
+by the first correction term (with respect to the small parameter) in the sound
+dispersion relation:
+
+k = (@/u)(1 + iaw7), (76.2)
+where a is a constant. The imaginary part of this expression (for a real frequency)
+gives y; since 7 « T~?, we return to (76.1).
+
+When w7 ~ | the absorption becomes very strong, and the propagation of sound
+waves Cannot occur.
+
+When w7>1 the propagation of weakly damped waves (zero sound) again
+becomes possible. The absorption is described by a correction te1m in the dispersion
+relation, in this case involving the small parameter | /iwr:
+
+k=2 (1 +), (76.3)
+
+Uo WT
+where up ts the speed of propagation of zero sound. The absorption coefficient ts
+accordingly proportional to the colliston frequency: y % 1/7, and the latter ts in turn
+proportional to the squared width of the blurred region of the quasi-particle
+distribution. When fw <T, this width is governed by the temperature, so that
+I/7 « T?, and the absorption coefficient is
+y=aT?, T> ho > his. (76.4)
+
+If, however, iw > T (but still fiw <e- as the necessary condition for the whole
+theory to be applicable), the distribution is blurred in a regton of w:dth ~hw. The
+absorptton of zero sound is then
+
+y= bw’?, hw > T. (76.5)
+This case includes, in particular, zero sound of all frequenctes at T =0. It will be
+shown below that there is a relation between the constants a and b in (76.4) and
+(76.5).
+
+The difference in the nature of the absorption of ordinary and zero sound ts due
+to a difference in their physical nature. In an ordinary sound wave, tn any volume
+element small compared with the wavelength, the quasi-particle distribution cor-
+responds, in the first approximation, to equilibrium for a given local temperature
+and velocity of the liquid. In thts approxtmation, there is no dissipation, and sound
+absorption occurs only when we take into account the effect of the temperature
+and velocity gradtents on the quasi-particle distribution. In a zero sound wave,
+however, the vibrations themselves cause the distribution function to depart from
+equiltbrtum tn every volume element, and the collisions of quasi-particles cause
+absorption of sound.
+
+According to the basic ideas of normal Fermi liquid theory, a quasi-particle in
+such a liquid may be regarded in one sense as a particle in the self-consistent field
+of the surrounding particles. In a zero sound wave, this field is periodic in time and

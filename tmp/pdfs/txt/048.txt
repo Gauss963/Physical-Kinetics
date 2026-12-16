@@ -1,0 +1,34 @@
+$i Diffusion of a Light Gas in a Heavy Gas 39
+the fo term disappears on integration over angles. Substitution of (11.5) gives
+.___1 4 f fovcos’@ |,
+i=-Kea oa) f?
+-__! 4 f for »
+~ aal CG; dp.
+This expression may be written
+la ‘
+t=" aN ax {Ni(vlo,)},
+where the averaging is over the Maxwellian distribution. Lastly, we use the
+concentration c = N,/N ~ Nj/N2 (since by hypothesis N2> Nj), and replace N2
+approximately by N = P/T. The pressure being constant, we find the result
+. afc
+i=-}T ax {E(olo.)}
+_ 1 a aap lz |¢
+= —3(v/o,) ax 3¢T aT 7p (ulen) ax (11.8)
+This is to be compared with the phenomenological expression for the diffusion
+flux,
+. kr
+i=-ND Vota VT), (11.9)
+which defines the diffusion Coefficient D and the thermal diffusion ratio k;; the
+product D; = Dk; is the thermal diffusion coefficient (see FM, §58).t Thus we find
+D =(T/3P Kula). (11.10)
+_ p96, (ular)
+ky = cT 77 log T (11.11)
+In diffusion equilibrium in a non-uniformly heated gas, a concentration. dis-
+tribution is set up in which the diffusion flux i= 0. Equating to a constant the
+expression in the braces in (11.8), we obtain
+c = constant X _t (11.12)
+. (v/a) :
+Assuming that the cross-section o; is independent of the velocity, and noting that
+(v)~ (T/m,)'"”, we find that, in diffusion equilibrium of a mixture with a low
+tThe phenomenon of thermal diffusion was predicted by Enskog (1911) for precisely this model of a
+gas mixture.

@@ -1,0 +1,35 @@
+328 Quantum Liquids
+In the next approximation we substitute these on the right of (1):
+an vcos8 de | pio )
+= (+e
+
+bn de tv cos 6 — wk (5 p cos 0 }bp, (5)
+
+where @ is the angle between p and k. The phonon dispersion relation is written
+e(p) = uop(h+ ap’). v = aefap = w(1+3ap’),
+
+including the next term after the lincar one in the expansion, for liquid helium at ordinary pressures,
+a > 0, which means that the phonons are unstable with respect to spontaneous decay.
+
+The presence of « “resonance” denominator in (5) leads (see below) to a large logarithmic factor in
+the integration. We use only logarithmic accuracy and neglect on the right of (3) the term in &p, which
+does not have such a denominator. Then. climinating v, from (2) and (3), we finally arrive at the
+dispersion relation
+
+! z 2 %
+w 2 Uo p on dp
+oO r—uet= ASS | —_—P SP
+ROM p lew 8—1+3ap°—10 de 2th)” (6)
+where 5
+p dity\”
+= ¢t-——)}.
+A (1 Ny ie)
+The imaginary part of the integral with respect to cos @ is determined by passing round the pole (which
+is in the range of integration a > 0). The real part is culculated with logarithmic accuracy by cutting off
+the integration at the lower limil |—cos 0 ~ ap?~aT?Juy and at the upper limit I-cos0~1. The
+left-hand side of equation (6) is written as 2m Su — txy/w), where y is the absorption coefficient and 5
+the correction to the spced of sound (a = a+ 6u). Calculation of the integral gives
+Su = BpanAl4p) logtn'/aT?), -y = 3apnA/4p, (7)
+where pr = 2a T1458 un’ is the phonon part of the normal density of the liquid. The frequency and
+temperature dependences of y ure, of course, the same us those found in §73.
+_

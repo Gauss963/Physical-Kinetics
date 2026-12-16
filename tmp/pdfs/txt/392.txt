@@ -1,0 +1,36 @@
+§90 Quantum O ‘ations of the Conductivity of Metals in a Magnetic Field 383
+We shall suppose that the metal crystal lattice has an axis of symmetry with
+order higher than 2, and that the field B is along this axis (the z-axis). The quantities
+Quy Qyy and ayy = ay, form a two-dimensional symmetrical tensor in the xy-plane,
+which with the symmetry stated reduces to a scalar: ag = dy =), Gy =0. The
+quantities a,, and a,, form a two-dimensional vector in the same plane, and with
+the symmetry stated are zero. Thus there remain only the components
+Pxx = Pyy = (BlecN)(wpl—iw)ar, pu = (BlecN)(— io] wp)ar. (89.5)
+We again take the xz-plane to contain the directions of k and B. If p,, which is
+small compared with p,,, is neglected, the dispersion relation separates into the two
+equations
+Arial c? - kp, = 0, 4niw|c? — ke pax = 0;
+here we assume that the angle @ between k and B is not too close to 37, so that
+k,? is not too small (cos @ > w/wg). Hence we find as the dispersion relations for the
+two types of wave
+w= kuyV ay, (89.6)
+wo = kuslcos 6[Va,, °
+wheret
+ua = B/(4aNm*)!?, (89.7)
+These are called magnetoplasma waves. The two types are respectively analo-
+gous to the fast magnetosonic waves and the Alfvén waves in plasmas. Oscil-
+lations corresponding to the slow magnetosonic waves cannoi have a speed ow/k
+that satisfies the second condition (89.1), and therefore cannot occur in metals.
+§90. Quantum oscillations of the conductivity of metals in a magnetic field
+The theory of galvanomagnetic effects given in §§84 and 85 was quasi-classical,
+in the sense that quantum behaviour appeared only in the electron distribution
+function: the discreteness of the energy levels in the magnetic field (with closed
+electron trajectories) was not taken into account. This discreteness causes,
+however, a qualitatively new effect, namely oscillations of the conductivity as a
+function of the magnetic field, called the Shubnikov—de Haas effect. This is
+analogous to the oscillations of the magnetic moment (the de Haas—van Alphen
+tWith the dispersion relations (89.6), (89.7), the condition kur < w signifies that we must have ua > vr.
+In attainable fields B, this can in practice be satisfied only in semi-metals (such as bismuth) with a low
+carrier density.
++The possibility of such waves was noted by S. J. Buchsbaum and J. Golt (1961). The theory given
+here ts due to E. A. Kaner and V. G. Skobov (1963).

@@ -1,0 +1,39 @@
+248 Plasmas in Magnetic Fields
+In the next approximation, we seek the solution of equation (59.3) as df, =
+fe) + 6f., and obtain for Sf.? the equation
+wpev Xb. d5f fav = — 1(5fe”)
+= (ws. )I(v + bX Vi foe): (59.9)
+the operator V, cannot be taken outside I, since in the linearized collision integral
+the integrand contains among its coefficients quantities such as N, which depend on
+the coordinates.
+As already mentioned, the magnetic field is assumed so strong that wz, > v,. In
+this section, however, we shall make the further assumption that
+'pe = Utd Wee > Ae, (59.10)
+i.e, that wae <0,; this places an upper limit on the field. When this condition is
+satisfied, the field causes almost no curvature of the electron trajectories (and still
+less of the ion trajectories) in the collision region, and so has no effect on the
+collision process. The operator I therefore does not depend explicitly on the field.
+Then, by symmetry, the right-hand side of equation (59.9) must have a vector
+structure of the form v. bX V.g(v’); as regards the variable y, this is of the same
+kind as on the right of (59.4), but with b x V, in place of V,. The solution of (59.9) is
+therefore
+1 1
+Bf. = ——z- Iv. X (DX Vi)foc) = <r MW. Vi foe). (59.11)
+W Be W Be
+In the calculation of the current, a non-zero contribution comes only from ei
+collisions: since, under the conditions assumed, collisions are a Small effect, the
+contributions to the conductivity from ee and ei collisions may be considered
+separately, and this means, for example, that contribution from ee collisions is
+calculated from the distribution function obtained by solving the transport equation
+with only this collision integral on the right, as if the electrons did not collide with
+the ions at all. In that case, the integral f véf dp with 5f in the form (59.11) is
+zero, because the law of conservation of momentum in collisions with any
+distribution function f, gives identically
+| vCi(fe) Pp = 0;
+cf. §5.
+Thus, in calculating the electric current, J in (59.11) is to be taken as the
+electron-ion collision integral. Thent
+Tai(v . Vifoe) = — va(v\(v . Vi) foes (59.12)
+*Cf. (44.1). A formula of this type for C(f) is valid if collisions take place with particles which may be
+tegarded as immovable and if 8f has the form y- Ag(v), with A a constani vector. In the present case. A
+is represented by the vector operator V,.

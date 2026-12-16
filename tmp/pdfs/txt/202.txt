@@ -1,0 +1,38 @@
+§47 Interaction via Plasma Waves 193
+where : 1
+log Bp = 2log2 —2C + Ai = log 1.26.
+Similarly, in the quasi-classical case, we obtain an expression in the same form (12) but with Lg
+replaced by
+La=log(Ta,Bule’), log Ba = 2 log 2- 2C + Ar = log 0.75. (13)
+Formulae (12) and (13) refine the results of §42 by determining (for the case of a small temperature
+difference) the numerical factor in the argument of the logarithm in (42.6).
+§47, Interaction via plasnia waves
+In some cases, the inclusion of dynamic screening of the Coulomb interaction of
+particles in a plasma not only refines the argument of the Coulomb logarithm, but
+also leads to qualitatively new effects. To investigate these, we can ptt the collision
+integral in a form that gives the exact contribution from small-angle scattering, but
+only wuh logarithmic accuracy the contribution from large-angle scaticring.
+In the quasi-classical case, the large scattering angles (y ~ 1) arise from small
+tmpact parameters:
+p <lee'|fpo2y.
+The required collision integral has the Landau form, with the B,g from (46.15):
+reed kkg d?k
+Bag = | ca eS 47.1
+@-T—v) Bek. V. OE (47.1)
+where the integration is taken over the range up to
+Kmnax ~ pds alee’. (47.2)
+In the opposite (Born) case, the required form of the collision integral is feund
+by expanding the integrand in (46.7) in powers of q. The result is agesn a I s.adau
+integral, with the B,g given by the same formula (47.1), except that
+Kmmax ~ peel ; (47.3)
+the value of k is q/h for a momentum transfer q ~ p2i,4. Let us mention once more
+that the physical significance of the cut-off at large k is the same in the classical
+and Born cases: it takes place at scattering angles y ~ 1. The different relations
+between k and y in the two cases lead, however, to different expressions for Kmax-
+The Landau collision integral with the Bag from (47.1) is called the Bulescu-
+Lenard integral.t We can rewrite (47.1) in a form more convenient for the
+subsequent analysis:
+~ 3.
+_ 2 _ _ » Kakg d?k dw
+Bap = 2(ee’) E fo. (wa —k. v)8(w —k. v’) k leo, Ke’ (47.4)
+“The formal derivation of this integral will be given at the end of § 51.

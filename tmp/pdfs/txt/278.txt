@@ -1,0 +1,46 @@
+unable to develop before the packet is carried out of the system (tor example, by
+the flow of liquid in a pipe).
+
+The theory below, which leads to criteria distinguishing the two types of
+instability, is a very general one.t The system may be any that is homogeneous and
+infinite in at least one (the x) direction. We shall therefore not specify here the
+nature of the medium and the perturbation in it, denoting the latter by some q(t, r)
+and considering only the case of a one-dimensional packet. For a three-dimensional
+system, this means that the perturbations considered have the form
+
+W(t, r) = W(t, x)eoy ts)
+with given k, and hk.
+
+Let us express f(t, x) as a one-sided Fourier expansion with respect to the time
+from t = 0 (the instant when the perturbation arises) to t =~. The components will
+be denoted by ela, x):
+
+g(a, x) = { w(t, xje" dt. (62.1)
+
+0
+
+We shall have to consider perturbations which increase as t > %. We shall assume,
+what is in fact true, that this increase is not more rapid than an exponential
+exp(cot). Then the integral (62.1) can be made to converge by regarding w as a
+complex quantity with im w = o > ap. In this region, p(w, x) has no singularity as a
+function of. the complex variable «w. In the region im w < ao, however, ~(w, x) is to
+be treated as an analytical continuation, and here it has singularities, of course.
+
+The inverse expression for ¢(t, x) in terms of its Fourier transform is
+
+Wt, x) = J tga, xy 2 (62.2)
+, xt Pee a? .
+with o > o, so that the contour of integration (which we shall call the w-contour)
+passes above all singularities of g(w, x) in the upper half-plane of o.
+The function ¢(, x) in turn can be expanded as a Fourier integral with respect
+to the coordinate x:
+= dk
+e(o, ) = [. wer e™ 5 (€2.3)
+for brevity, the suffix in k, is omitted.
+
+The function w%? is obtained in each specific case by solving the linearized
+“equations of motion” of the system concerned:
+
+Woe = Burl A(w, k), (62.4)
+tSuch a criterion was first established by P. A. Sturrock (1958). The formulation given below is due to
+R. J. Briggs (1964), whose analysis we shall largely follow in §§62-64.

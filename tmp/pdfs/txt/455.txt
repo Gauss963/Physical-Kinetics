@@ -1,0 +1,44 @@
+446 Kinetics of Phase Transitions
+
+the condition kr, <1: the wavelength must be much greater than the correlation
+radius, since otherwise the macroscopic equations on which these relations are
+based cease to be valid.
+
+Let us first consider temperatures below the transition point. The requirement
+that for kr, < | the dispersion relation be linear in k determines the limiting form of
+f(€) in (103.8):
+
+f() « (-&"" as Erm.
+The temperature dependence of the dispersion relation is found similarly:
+w « k(T, - TyY®”. (103.9)
+Comparison of this with (103.6) gives
+v(z— 1) =(2-a)/6.
+The critical indices v and @ are related by 3v = 2— a (see SP | (149.2)); hencet
+z = 3/2. (103. 10)
+
+As T— T,, the frequency must tend to a finite limit, and therefore f(0)=
+
+constant. Thus the dispersion relation for second sound at the A-point itself is
+
+w & k*, (103.11)
+The imaginary part of w is of the same order of magnitude as the real part. When
+T # JT), the dispersion relation (103.11) is valid for short waves such that kr, > 1.
+
+Lastly, let us consider the tempcrature range T > T,. Here, when kr, <1, w must
+
+be a quadratic function of k. This implies that
+fe EM as E> te,
+
+Then
+
+w « k*(T - Ty.
+Comparison with (103.7), expressing v in terms of a, gives the temperature
+dependence of the thermal conductivity:
+
+k «x (T-—T,)y eo, (103.12)
+This tends to infinity as T > T,, approximately as (T — T,)'”.
+
+Second sound involves oscillations of the phase ® of the condensate wave
+function. Hence 1/im w also represents a phase relaxation time. When k > 0 it of
+
+Wf a <0, z=3/(2-a).

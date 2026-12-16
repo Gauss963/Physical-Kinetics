@@ -1,0 +1,44 @@
+58 Kinetic Theory of Gase
+
+cannot, by symmetry, contain terms linear in the vector V;. For the same reason,
+the expansion of the vector F, does not contain terms linear in the “scalars” 7 and
+Vie
+
+The quantities a,6& and @ are positive. For example, if the gas temperature
+exceeds the body temperature (7 >0), heat will pass from the gas to the body, and
+the corresponding part of the flux q will be positive; hence a >0. Next, the forces
+F, and F, due to the gas flow relative to the body must be in the same direction as
+V, and V,; hence 6>0 and @>0. The sign of the coefficients B and y does not
+follow from general thermodynamic considerations, although in practice they seem
+to be usually positive. There is a simple relation between them which is a
+consequence of the symmetry of the kinetic coefficients.
+
+To derive this relation, we calculate the time derivative of the total entropy of
+the system comprising the gas and the body in it. A quantity of heat q df is gained
+by the body from the gas in unit time through each surface element df. The
+increment in the entropy S, of the body is
+
+S.= 9 (aT) df,
+where the integration is over the whole surface of the body.
+
+To calculate the increase in the entropy of the gas, we take coordinates such that
+the gas is at rest at the position of the body; then the velocity of each point on the
+surface is —V. In order to demonstrate the required relation, we shall suppose that
+the shape of the body may vary during its motion; then the velocities V of various
+points on its surface are arbitrary independent variables. From the thermodynamic
+relation dE = TdS — P dV, the change in the entropy of the gas per unit time is
+
+So = (Ep + P2V2)/T2,
+quantities with the suffix 2 relating to the gas. The derivative E2 is, by the
+conservation of the total energy of the system, minus the change in the energy of
+the body. This change is made up of the quantity of heat ¢qdf and the work
+¢—V.(F — Pn) df done on the body. Thus we find as the change in the energy of the
+gas
+
+E,= f (-q+ FaVn+F, Vi — P2V,) af.
+The change in the gas volume is equal to minus the change in the volume of the
+body:
+%.= f V, df.
+The change in the entropy of the gas is therefore
+S=* 4b (-4 +F,V,+F,.V;) df.
+2

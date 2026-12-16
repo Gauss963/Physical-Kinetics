@@ -1,0 +1,22 @@
+§103 “elaxation in Liquid Helium Near the \-point 447
+course tends to infinity: in a homogeneous liquid, the change in phase does not lead
+to a change in energy, and phase relaxation is therefore not possible.
+
+The relaxation time for |=|=Vno, the condensate density, is not in general the
+same as the phase relaxation time. However, from the sense of scale invariance we
+can say that the two times agree in order of magnitude when kr, ~ |. According to
+(103.9), this time is
+
+I ee .
+~~ (7, —T v2-l) & T,~-~T vz
+T collin) © ) (T, )
+With z from (103.10),
+7x (T,- Ty, (103.13)
+The relaxation time for the condensate density remains finite as k > 0, and does
+not tend to infinity like the phase relaxation time. The temperature dependence
+(103.13) of the condensate density relaxation therefore remains valid when k = 0
+(V. L. Pokrovskii and I. M. Khalatnikov 1969).+
+
+tIf « >0, we should obtain 7 « (T,—T)"', in exact agreement with the result (101.6) of the Landau
+
+theory. This agreement, however, is to some extent accidental.

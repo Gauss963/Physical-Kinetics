@@ -1,0 +1,43 @@
+332 Metals
+The integral
+{ * qdy _ 7 72,
+0 em’ +1 12 ,
+using also (78.10), we find
+2
+aT dlogJ
+= 71 dlogs (78.12
+a 3e der )
+In order of magnitude, |a| ~ T/ee,.
+Let us now put E = Oand calculate the energy flux. Again using the cubic symmetry,
+we find
+, 2VT {* , 2dno
+1 °3T [mn an
+Here it is sufficient to put J = J, which gives
+2
+= -22 Ty,VT.
+Comparison with (78.3) and (78.10) shows that
+k + Toa? = w’oT/3e?.
+From the estimate of a given above, the term Toa’ on the left is small compared
+with the right-hand side, in the ratio (T/e-)’. Neglecting this term, we have finally
+the following relation between the thermal and electrical conductivities:
+k = (7° T/3e’)o, (78.13)
+the Wiedemann—Franz law.
+
+We must again emphasize that the proof of this relation uses only the fact that
+the scattering of conduction electrons is elastic. An examination of the proof also
+readily shows that the assumption of cubic symmetry merely simplifies the for-
+mulae. In the general case where the crystal has any symmetry, a similar relation
+(78.13) exists between the tensors Kap and Gap.
+
+To find the temperature dependence of the coefficients x and o separately, the
+collision integral is needed. For collisions with impurity atoms, its form is exactly
+analogous to the integral (70.3) for phonon scattering by impurities:
+
+C(n)= Niny | w(p, pIn'(i— n)— n(l— n’)8(e- €'). 2d’ p'|(2ah)*. (78.14)
+
++A formula of the type (78.13) was derived qualitatively by P. Drude (1900), who first formulated the
+
+concept of conduction electrons participating in the thermal equilibrium of the metal. The quantitative
+
+result in classical statistics was given by H. A. Lorentz (1905), and in Fermi statistics by A. Sommerfeld
+(1928).

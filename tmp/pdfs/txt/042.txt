@@ -1,0 +1,42 @@
+§10 Approximate Solution of the Transport Equation 33
+The viscosity is found from (8.9) as
+1 = imBo. (10.16)
+
+The infinite set of equations (10.9) or (10.14) is approximately solved by retaining
+only the first few terms im the expansion (10.7) or (10.13), ie. by artificially
+terminating the set. The approximation converges extremely rapidly as the number
+of terms increases: in general, retaining just one term gives the value of k or y with
+an accuracy of !-2%.T
+
+We shall show that the approximate solution of the linearized transport equation
+for monatomic gases by the above method gives values of the kinetic coefficients
+that are certainly less than would follow from the exact solution of the equation.
+
+The transport equation may be written in the symbolic form
+
+I(g)=L, (10.17)
+where the functions g and L are vectors in the thermal conduction problem, and
+tensors of rank two in the viscosity problem. The corresponding kinetic coefficient
+is determined from the function g as a quantity proportional to the integral
+
+- [ fuerte) d’p; (10.18)
+see §9. The approximate function g, however, satisfies not equation (10.17) itself
+but only the integral relation
+[ fost (e) ’p = | fole ep, (10.19)
+as is evident from the way in which the Coefficients in the expansions of g are
+determined.
+
+The statement made above follows immediately from the “variational principle”
+whereby the solution of (10.17) gives a maximum of the functional (10.18) within
+the class of functions that satisfy the condition (10.19). The validity of this
+principle is easily shown by considering the integral
+
+- { folg — p L(g — @) d’p,
+where g is the solution of (10.17), and ¢ any trial function that satisfies the
+Condition (10.19). This integral is positive, by the general property (9.13) of the
+operator I. Expanding the parentheses, we write
+- [ foter(e) + pI (@)— gl (g) — gl (g)} a’p.
+
+_tThe Convergence is, however, somewhat less good in problems of diffusion. and especially of thermal
+
+diffusion,

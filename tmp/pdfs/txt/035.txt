@@ -1,0 +1,56 @@
+26 Kinetic Theory of Gs
+and obtain for g the equation |
+imu? — e(T)/c, = I(g). (8.16)
+
+Calculation of the stress tensor and comparison with the expression £6, div V
+
+gives the viscosity coefficient as
+£=—(m/3T) | o%efo ar (8.17)
+
+In monatomic gases e(I') = 4mv’, c, = 3/2, and the left-hand side of (8.16) is zero.
+The equation I[(g)=0 then shows that g=0, and therefore {=0. We reach,
+therefore, the interesting conclusion that the second viscosity of monatomic gases
+is zero.
+
+PROBLEM
+
+Show that a gas of ultra-relativistic particles has zero second viscosity ([. M. Khalatnikov, 1955).
+
+SOLUTION. The energy € of a relativistic particle in a frame of reference K in which the gas moves
+with a (non-relativistic) velocity V is related to its energy €’ in the frame K’ in which the gas is at rest by
+e’=e-p.V, where p is the momentum of the particle in the frame K; this is the Lorentz trans-
+formation formula with the terms above the first order in V omitted. The distribution function in the
+frame K is fo(e — p. V), where fo(e’) is the Boltzmann distribution.
+
+Considering only the viscosity, we can immediately assume that the gradients of all macroscopic
+quantities are zero except that of the velocity V; then @V/at = 0, and the last term in (6.10) vanishes.¢ In
+(6.11), the first two terms are also absent, and the third becomes
+
+v.V(p. V) = vapp OV pl dxa = vappVaps
+
+the directions of v and p are the same, and so pup = ppva. The equations of continuity and entropy
+conservation in the form used in §6 remain valid in the motion of a relativistic gas (with small velocities
+V). The formulae (6.16) therefore remain valid also. The transport equation thus becomes
+
+(vopp ~ Sape!Cr)Vap = I(x).
+In the second-viscosity problem, we must put Vag = \8op div V, and then
+
+(up — elce) div V = I(x).
+
+In an ultra-rclativistic gas, v +c, € =cp, and the specific heal c.=3 (see SP 1, §44, Problem), the
+left-hand side of the equation, and therefore x, are then zero.
+§9. Symmetry of the kinetic coefficients
+
+The thermal conductivity and the viscosity are among the quantities which
+govern relaxation processes in systems slightly departing from equilibrium. These
+kinetic coefficients satisfy Onsager’s symmetry principle, which may be established
+
+tit must be emphasized that these gases are being treated in the approximation with respect to the
+gaseousness parameter Nd? which corresponds to the Boltzmann equation (and in which 7 is in-
+dependent of the density). In higher approximations (the subsequent terms in the “virial expansion”; see
+§18), a non-zero viscosity ¢ does appear. Another important point is the quadratic dependence of the
+particle energy on the momentum; in a relativistic “monatomic” gas, the second viscosily is not zero
+(although it vanishes in another limiting case, the ullra-relativistic case; see the Problem). i
+
+tTo avoid misunderstandings, it may be mentioned that in a relativistic gas the pressure gradient
+makes a contribution to the thermal-conduction energy flux; see FM, § 126.

@@ -1,0 +1,56 @@
+§39 Solitons in a Weakly Dispersing Medium 157
+We shall be concerned only with solutions of (39.10) such that |a(€)] is bounded;
+an unlimited increase of |a| would contradict the assumption of slight non-linearity.
+It is easy to see that this condition is not satisfied if the roots a,, a2, a3 are not all
+real. For, let ai and az (=a) be complex; then the right-hand side of (39.10)
+becomes la — a,|'(a3— a) and there is nothing to prevent a from tending to —~.
+
+Thus the constants a:, a2, @; must be real; let them be ordered so that
+a,>a,>a;. Since the expression on the right of (39.10) must be positive, the
+function a(é) can vary only in the range a, > a > a). We can put a;= 0 without loss
+of generality; this may always be achieved by a transformation of the type (39.8).
+With this choice, we rewrite (39.10) as
+
+Ba” = 3(a,—a)(a — an)a. (39.12)
+
+The nature of the solution depends on whether a2 is zero. If a.=0, a,>0,
+
+integration gives
+
+a(€) = a, cosh"GEV (a,/3B)); (39.13)
+the zero of € is taken at the maximum of the function. (Here and henceforward, to
+simplify the notation, we write the wave profile as a function of €=x at some
+given instant t = 0.) This solution describes a solitary wave, or soliton: as >+,
+the function a(€) vanishes, together with its derivatives. The constant a, gives the
+soliton amplitude, and the width decreases as a,’ with increasing amplitude.
+According to (39.11), vo = 4a), and the speed of the soliton is therefore
+
+u=uptday. (39.14)
+
+This exceeds uo, and increases with the amplitude.
+
+The non-linearity, it will be remembered, is assumed slight for processes des-
+cribed by the Korteweg-de Vries equation. The condition has an obvious meaning:
+for example, if a is the change in the density of the medium, this change must be
+small in comparison with the unperturbed density. At the same time, the degree of
+non-linearity of these processes is expressed by a further dimensionless parameter
+L(a,/B)'?, where L is a characteristic length and a, the amplitude of the
+perturbation. This parameter defines the relative importance of non-linearity and
+dispersion, and may be either small (if dispersion predominates) or large (if
+non-linearity predominates). For a soliton, whose width L ~ (f/a,)"”, the parameter
+is of the order of unity.
+
+Let us now take the case where a2 #0. The solution of (39.12) then describes a
+wave of infinite extent, periodic in space. Integration of the equation gives
+
+f= in V (3B) da
+
+=/{ ——-Seo __.
+
+a [a(a,—a)(a —ay)}'
+= (12B/a,)'"F(s, ¢), (39.15)
+where F(s, ~) is an elliptic integral of the first kind:
+e dg
+> = . > .
+
+Fs, @)= | Gat (39.16)

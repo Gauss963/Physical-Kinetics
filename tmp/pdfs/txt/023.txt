@@ -1,0 +1,38 @@
+14 Kinetic Theory of Gases
+denoted by V (in contrast to the microscopic velocities v of the molecules); it is
+defined as the mean
+Va¥=5 | rar (5.2)
+N .
+
+Collisions do not alter either the number of colliding particles or their total
+energy and momentum. It is therefore clear that the collisional part of the change in
+the distribution function also cannot affect the macroscopic quantities in each
+volume element of the gas—its density, internal energy, and macroscopic velocity
+V: the collisional parts of the change in the total number, energy and momentum of
+the molecules in unit volume of the gas are given by the zero integrals
+
+[ car=o, Jecu dl =0, [ecu dT =0. (5.3)
+These equations are easily derived by applying to the integrals the transformation
+(4.4) with g = 1, € and p respectively; the first integral is zero identically, the other
+two are zero by virtue of the conservation of energy and momentum in collisions.
+
+Let us now take the transport equation
+
+af, a
+—_ + — =
+att ax, (vf) = C(f) (5.4)
+and integrate over dT after first multiplying by m, pg or e. In every case, the right-hand
+side is zero, and we have the equations
+dp|at + div pV =0, (5.5)
+A(pV.)/at + Aap] dxg = 0, (5.6)
+a(Ne)/dt + div q = 0. (5.7)
+The first of these is the usual continuity equation of Auid mechanics, expressing the
+conservation of mass of the gas. The second equation expresses the conservation
+of momentum; the tensor II,g is defined as
+Top = | moavaf dT (5.8)
+and is the momentum flux tensor; its component I1,, is the a-component of the
+momentum transferred in unit time by molecules across unit area perpendicular to
+the xg-axis. Lastly, (5.7) is the equation of conservation of energy; the vector q 1s
+defined as
+g= | evf dT, (5.9)
+and is the energy flux in the gas.

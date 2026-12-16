@@ -1,0 +1,30 @@
+§49 '  asi-linear Theory of Landau Damping 199
+quasi-classical case the effective emission at the frequencies (48.10) in a collision
+between an electron and an ion at rest is given by
+Ky = (162z7e°/307c? m’) log (2mv3}-ywze’), (48.11)
+where y = e© = 1.78..., and C is Euler’s constant; see Fields (70.21). Substituting
+in (48.8) and carrying out the averaging we obtaint
+« _4V(Qqr) ze*N, Qe 292 73? (48.12
+In the Born case, i.e. when ze?/hv <1, the effective emission at frequencies
+hw < T is given byt
+Ky = (1627e°/3 v?c'm?) log (2mv"/hw). (48.13)
+A calculation with (48.8) gives
+» _4V(2r) ze*N, O2, 4T
+CA mT gt OB he” C814)
+which differs from (44.9) only in the argument of the logarithm.
+§49. Quasi-linear theory of Landau damping
+The theory of plasma oscillations in §§29-32 is based on solving the transport
+equation in the linear approximation of perturbation theory. The condition for its
+validity is that the correction 6f (29.2) to the distribution function be small in
+comparison with the unperturbed function fo:
+cE of
+|k.v~o| ap fo (49.1)
+For only slightly damped plasma oscillations with frequency ~Q, and wave
+number k <O./vy,, it is thus necessary that
+(eF/Q.)ofol dp < fo.
+For a Maxwellian plasma, this condition (with both sides squared) can be written
+E*/4a <N.T.. (49.2)
+tUsing the result that
+[re *Jogxdx =—C.
+See RQT (92.16). In going from this formula to (48.14), we have also used the fact that when
+hw <T = mv‘. the electron Ioses only a small part of its energy by radiation.

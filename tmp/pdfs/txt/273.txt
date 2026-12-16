@@ -1,0 +1,27 @@
+264 Plasmas in Magnetic Fields
+Similarly, taking ((AR,)*) from (60.27), we find the contribution to the diffusion coefficient from range |:
+Di = (42am)? 22e?CFN,BT'’ B? Hog(inv tel Ze whe) - (3)
+
+If the inequality (59.10) opposite to (60.1) is assumed to be satisfied, then range If does not exist. and
+the logarithm in (3) is replaced by its ordinary Coulomb value (41.10). Then substitution of (3) in (1)
+gives formula (59.15) for a..
+
+PROBLEM 2. Determine the transverse diffusion coefficient D, for collisions between electrons and
+neutral atoms.
+
+SOLUTION. Because the electron-atom interaction is short-range, there is only range I, in which a is to
+be taken as the size of the atom.t Formula (60.26) also remains valid, but we must now substitute in it
+the cross-section for electron scattering by a neutral atom. After integration over angles, Dis
+expressed in terms of the transport cross-section a: for this scattering:
+
+D, = SNA(ARiY) = (Nal 2c he) UO,
+where N, is the nuinber density of atoms. With the cross-section oi independent of the electron speed,
+we have on averaging over the Maxwellian distribution
+pb =53- 2L)" et
+3V a \m Whe”
+
+tThere may be some doubt as to the applicability of the collision integral (60-12) for scattering by 2
+short-range potential, which of course occurs with angles of the order of unity. It is easy to see.
+however. that in this problem only the change in position of the orbit centre, AR, ~ rpe, need be small in
+comparison with the characteristic distances over which the electron density varies; this corresponds to
+the condition for the equation of transverse diffusion to be applicable (cf. the end of §59).

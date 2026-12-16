@@ -1,0 +1,40 @@
+CHAPTER V
+PLASMAS IN MAGNETIC FIELDS
+§52. Permittivity of a collisionless cold plasma
+TuHIs chapter deals with the properties of plasmas in an external magnetic field,
+which are said to be magnetoactive. By forcing the charged particles to move in
+helical paths along the lines of force, the magnetic field exerts a profound influence
+on the behaviour of the plasma. In particular, it affects the dielectric properties.
+
+Let us first recall some general properties of the permittivity tensor in the
+presence of a magnetic field with induction B (see ECM, § 82). As when the field is
+absent, equation (28.6) is valid:
+
+€ug(—o, —k; B) = €% (a, k; B). (52.1)
+According to Onsager’s principle, this tensor is symmetrical when the signs of the
+field and the wave vector are simultaneously changed:
+
+€ap(w, k; B) = ega(w, — k; ~ B). (52.2)
+If the medium is invariant under spatial inversion (as is an equilibrium plasma), the e.g
+are even functions of k, and (52.2) becomes
+
+€ap(w, k; B) = €g,(w, k; —B). (52.2a)
+
+It must be emphasized, however, that this property occurs only in a medium in
+thermodynamic equilibrium, unlike (52.1), which follows from the definition of €,,.
+
+In the general case, the tensor €4g may be divided into an Hermitian part
+Ca +e%,) and an anti-Hermitian part eng — €%a)- The latter determines the
+dissipation of the field energy in the medium, cf. (30.3).
+
+We shall begin the study of magnetoactive plasmas with the simple case of a
+“cold” collisionless plasma. The temperature of such a plasma is assumed to be so
+low that the thermal motion of the particles is negligible; the conditions for this will
+be formulated below. In this approximation, there is no spatial dispersion, and the
+permittivity depends only on the frequency of the electric field. There is also no
+dissipation, and the tensor éag is therefore Hermitian:
+
+€.p(w; B) = €f.(w; B). (52.3)
+From this and (52.1), it follows that
+€op(w; B) = ega(—w; B). (52.4)
+217

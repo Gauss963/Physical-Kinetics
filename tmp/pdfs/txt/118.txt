@@ -1,0 +1,49 @@
+§26 Ion Mobility in Solutions of Strong Electrolytes 109
+
+The theory given below is based on the same ideas as that of the thermodynamic
+properties of plasmas and strong electrolytes, namely that around each ion there is
+formed an inhomogeneous distribution of charges (an ion cloud), which screens the
+field of the ion. The corresponding formulae have been derived for a plasma in SP
+1, 8878 and 79. The formtilae for a solution of a strong electrolyte differ only in the
+presence of a permittivity e# | of the solvent, and will be given below.
+
+The screening cloud alters the mobility of the ion because of two different
+effects. First. the movement of the ion in the external electric field changes the
+charge distribution in the cloud, and this causes an additional field on the ion.
+Second, the movement of the cloud causes a movement of the liquid and hence a
+“drift” of the ion. The two corrections are called respectively relaxation and
+electrophoretic corrections.
+
+RELAXATION CORRECTION
+
+Let us first calculate the corrections of the first kind. Since the screening cloud
+results from the existence of a correlation between the positions of different ions, it
+is a question of the influence of the external field E on the correlation functions.
+
+We shall define the pair correlation function wa, so that NaWap(Fa Pp) dV, is the
+number of ions of type a in a volume dV, around the point r,, if there is one ion of
+type b at the point r,; the types a and b may be the same or different. Evidently
+
+Wab (ra, rp) = WoalFo, Ya), (26.3)
+and Wa! as [ra—r,|>. In equilibrium, the functions wa, depend only on
+the distances |r, — r,|; in an external field, this is not so.t
+
+The correlation functions, like any distribution functions, satisfy equations in the
+form of continuity equations in the appropriate space—here, the configuration
+space of the two particles:
+
+OWapl Ot + divy ja + div, jp = 9, (26.4)
+where j, and j, are the probability fluxes for the a and b particles, and the
+suffixes to div show the variables (ra or r,) with respect to which the differentiation
+1S performed.
+
+The flux j, is
+
+jo = — TOV Wan + bz, eWan (E — Vas), (26.5)
+and j, is the same with the suffixes a and b interchanged. The first term in (26.5)
+describes the diffusional motion of the type a ions, which occurs even in the
+absence of an external field. The second term is the ion flux density due to the
+forces exerted by the external field E and by the field ~V,g, at the point rz
+resulting from the modified cloud, with the condition that a type b ion is at the
+_ tThe method of correlation functions as applied to the equilibrium state of a plasma (or an electrolyte)
+Is described in SP 1. §79.

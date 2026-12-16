@@ -1,0 +1,45 @@
+§34 Relaxation of the Initial Perturbation 141
+uw,
+oe
+{
+Fic, 9.
+
+For long-wavelength perturbations (ka, <1), the frequency w; and the damping
+rate y, are the same as for plasma waves, and are given by (32.5) and (32.6). The
+damping rate for such perturbations is exponentially small. In the opposite case of
+short-wavelength perturbations, when ka, ~ 1, the damping is very strong, and y;
+may even be much larger than w,.7
+
+Lastly, let us consider the properties of the electron distribution function itself.
+The required function f(t, p) is found by substituting (34.10) in the integral (34.9).
+Besides the poles in the lower half-plane that arise from ¢.., the integrand has a
+pole at the point w =k.v on the real axis. This pole determines the asymptotic
+behaviour of the integral for large t. The residue there gives
+
+f(t. p) « een (34.16)
+
+Thus the perturbation of the distribution function is not damped in the course of
+time, but the distribution becomes a more and more rapidly oscillating function of
+the velocity, the period of oscillation being ~ I/kt. Hence the density perturbation,
+ie. the integral f f, d3p, is damped, like the potential +
+
+The variation of the distribution function in accordance with (34.16) pertains to
+times when the field may be regarded as damped; this formula corresponds simply
+to the free dispersal of the particles, each with its constant velocity. A function of
+the form
+
+f(t,r, p) =g(ppe’ re) (34.17)
+
+tThe question may be raised of the source of the large damping when the “phase velocity” wi/k lies
+
+outside the main range of thermal speeds. In fact, however, the ratio w‘/k cannot be called the phase
+
+velocity when y >’. If we again expand a function of the form e~“’'e™ as a Fourier integral, it will
+
+al components with all frequencies from 0 to y, and accordingly with “phase velocities” from 0 to
+~yk,
+
+#We may anticipate, however, by noting that the oscillatory nature of the distribution function for
+
+large 1 causes a large increase in the effective number of Coulomb collisions and thus accelerates the
+ultimate damping of the perturbation; see §41, Problem.

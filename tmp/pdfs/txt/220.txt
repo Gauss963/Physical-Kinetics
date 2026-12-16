@@ -1,0 +1,41 @@
+§51 Fluctuations in Plasmas 211
+Subtracting (51.4) and (51.5) from the exact equations (51.1) and (51.2), we obtain
+equations for the fluctuating parts of the distribution functions and the potential.
+The terms in the transport equation that are quadratic in 5¢ and df, describe the
+influence of collisions on the fluctuations. Neglecting these terms and considering
+the case of spatial homogeneity, i.e. putting
+fa=filp), ¢=0, (51.6)
+we obtain the equations
+d6fa d6f ado afa
+#844. 2a _ —r.-f = 5 .
+at ’’ or “ar ap” @1.7)
+A dp =-42 Se | Sf. dp. (51.8)
+
+These equations enable us to express the functions 5f,(t, r, p) at any instant ¢ in
+terms of their values at some initial instant t=0, and hence to express the
+correlation function
+
+(5fa(ti, ri, pi) Sf (to, Ta ps) (51.9)
+in terms of its value for t)=t.=0. This initial value of the correlation function,
+which we denote by gus (ri — rz, pi, P2), iS a largely (see below) arbitrary function. It
+must be emphasized immediately that this is not the single-time correlation func-
+tion which (together with the complete different-time correlation function) we are
+trying to find. The central point which ensures the effectiveness of the method
+under discussion is that with an arbitrary choice of the function g the correlation
+function (51.9) thus calculated reduces in the course of time (when ft, and ft, are of
+the order of the Landau damping time) to a function only of the difference
+t=1,—t., independent of the choice of g. The problem is thereby solved: this
+limiting function is the required different-time correlation function, and its value
+for t;— t. =O is the single-time correlation function.
+
+To carry out the above programme, we use the components of a Fourier
+expansion with respect to the coordinates and a one-sided Fourier expansion with
+respect to the time:
+
+sftp) = f ax [ate 5/00 rp) (51.10)
+0
+and similarly for g¢?. Multiplying equations (51.7) and (51.8) by e“*"™") and
+integrating over dt from 0 to © and over d°x, we obtain
+i(k. v— w)8f, — ieak . (Afal Ap)5G LL = 5fax(0, p),
+—k 60%) = 4a 3 e, { of. dp. (51 11)
+a

@@ -1,0 +1,44 @@
+196 Collisions in Plasmas
+which gives simply 1/L,.t The final result is therefore
+2V (2r)etzur’T.
+Be = Te La .
+aB naNg lv x viTL, (47 II)
+The total value of the B'S) in the electron—electron collision integral is found by
+adding (47.11) to the ordinary Coulomb expression (41.8), with the Debye length
+a =(avtapy"~ Gj
+in the argument of the Coulomb logarithm L. The contribution (47.11) of the plasma
+waves becomes predominant when
+zT.IT;LL, > 1. (47.12)
+$48. Plasma absorption in the high-frequency linit
+
+The frequency range in which the formula (44.9) is valid for the imaginary part of
+the plasma permittivity is limited by the inequalities 0, >>», The first in-
+equality is the general condition for the collision integral with screened Coulomb
+interaction to be applicable. Let us now consider the limit opposite to this, for
+which
+
+o>, (48.1)
+We can note immediately that here the real part e’ of the permittivity is certainly
+close to unity, and the imaginary part e” is small.
+
+Dissipation of the energy of the variable external field is caused by ei collisions,
+whose duration is of the order of, or less than, the period of the field. This means
+that, for w > ,, collisions will be important which occur at distances ~ vz,/w <
+t,/O, = a. At such distances the Coulomb field of the ions is not screened, and the
+collisions are therefore purely two-particle ones, not multi-particle as they essen-
+tially are when the interaction is screened. Under these conditions, the individual
+field energy absorption events become processes inverse to bremsstrahlung in pair
+collisions of charged particles. This enables us to use the principle of detailed
+balancing to express e” in terms of the bremsstrahlung cross-section (V. L.
+Ginzburg 1949).
+
+The dissipation Q of the electromagnetic field energy per unit volume of the
+medium and per unit time is expressed in terms of e” by (30.5). In order to relate
+this quantity to the bremsstrahlung cross-section, we assume that the field is
+created by a monochromatic plane wave in which the energy density is
+
+6 =(E°+ H)/87 = |EP/87;
+
+*In ihe range that is important in the integral, €~ I/Li, Le. x ~ Vad}? Then xa. ~ adaLt? ~
+
+(TAT.Ly)"? > 1, in accordance with the assumption made above.

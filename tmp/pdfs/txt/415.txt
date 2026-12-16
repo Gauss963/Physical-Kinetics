@@ -1,0 +1,40 @@
+406 The Diagram Technique for Non-equilibri”- Systems
+wheret
+=() +1)
+or=\y _4)}-
+
+Let us now return to (94.4) and apply the operator Gol to each side. Using (94.5),
+we obtain a set of four integro-differential equations written jointly as one matrix
+equation:
+
+! is
+
+GilGy = 0,6(X, — X2) +f 072 3G32 d'X;. (94.6)
+This equation may be written in an equivalent alternative way, by noting that in the .
+diagram form (94.1) the thick lines may just as well be on the left instead of on the
+right. In (94.2), therefore, the factors in each term of the integrand may be written
+in the order Gyg=3G 9. By applying the operator Goi* (see the last footnote to § 92)
+to the resulting equations, we find
+
+Gil*Ga= 0,6(%i— XI) + [ Gono d'Xy, 94.7
+
+The self-energy functions themselves can be expressed as a series of skeleton
+diagrams whose graphical elements are thick continuous lines corresponding to
+exact G functions. For example, in a system of particles with pair interaction,
+Ee ty oo + ' + 4 bons (94.8)
+
+t a oa a lg _ NS uw
+“Ete | a ae (94.9)
+_ t t + inate
+and similarly for =** and =* ; the further terms of the series contain diagrams with
+a larger number of broken lines. Thus the equation (94.4) or (94.7) constitutes a
+complete (though very complicated) set of equations for the exact G functions.
+
+Equations (94.6) do not involve the functions G® which depend on the choice of
+the “zero” state of a system of non-interacting particles. Thus there is no depend-
+
++The symbol o;, taken from the standard notation for the Pauli matrices, has of course no reference to
+spin here.
+
+Cf. SP 2 (14.9), (14.10); all the diagrams of the first or second order listed there are among the
+skeleton diagrams (94.8).

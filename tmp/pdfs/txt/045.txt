@@ -1,0 +1,55 @@
+36 Kinetic Theory of Gases
+§11. Diffusion of a light gas in a heavy gas
+
+The phenomenon of diffusion in a mixture of two gases will be studied here for
+some particular cases which allow a fairly extensive theoretical analysis.
+
+Let N, and N; denote the particle number densities of the two components of the
+mixture, and let the concentration of the mixture be expressed by c = N,/N, where
+N=N,+N),. The total number density of particles is related to the pressure and
+temperature by N = P/T. The gas pressure is constant throughout the volume; let
+the concentration and the temperature vary along the x-axis (by allowing a
+temperature variation, we include thermal diffusion in the problem).
+
+Let us consider diffusion in a mixture of gases of which one (the “heavy” gas)
+consists of molecules whose mass is much larger than that of the particles of the
+other (the “light” gas). The latter will be assumed monatomic. Since the mean
+thermal energy of translational motion is the same for all particles (at a given
+temperature), the mean speed of the heavy molecules is much less than that of the
+light ones, and they can be approximately regarded as being at rest. When a light
+and a heavy particle collide, the latter may be assumed to remain fixed, while the
+velocity of the light particle changes direction but remains unaltered in magnitude.
+
+In this section we shall take the case where the concentration of the light gas (gas 1)
+in the mixture is small. Then collisions between its atoms are relatively rare and we
+may suppose that the light particles collide only with the heavy ones.t
+
+In the general case of an arbitrary gas mixture, a separate transport equation has
+to be set up for the distribution function of the particles of each component, the
+right-hand side containing the sum of the collision integrals between the particles of
+each component and those of that and every other component. In the particular
+case under discussion, however, it is convenient to derive the simplified transport
+equation ab initio.
+
+The required equation is to determine the distribution function for the particles
+of the light gas, which we denote by f(p, x). With the assumptions made, collisions
+between light and heavy particles do not affect the distribution of the latter, and in
+
+: the diffusion problem this distribution can be taken as given.
+
+Let @ be the angle between the direction of the momentum p = my of a light
+particle and the x-axis. It is evident from the symmetry of the conditions of the
+problem that the distribution function will depend only on @ (and on the variables p
+and x). Let do = F(p, a) do’ denote the cross-section for collisions in which a light
+particle with momentum p acquires a momentum p’= mv’ directed into the solid-
+angle element do’; a is the angle between the vectors p and p’ (whose magnitudes
+are equal). The probability per unit path length that the particle undergoes such a
+collision is N2do, where N2 is the number density of heavy particles; the prob-
+ability per unit time is found by multiplying by the speed of the particle: Nv do.
+
+Let us consider particles in a given unit of volume having momenta in a given
+range dp of magnitudes and directed into the solid-angle element do. The
+number of such particles is f d’p = f(p, @,x)p” dp do. Of these,
+
+f(p, 0, x)p? dp do. NF (p, a) do'
+tThe kinetic theory of this model was first developed by H. A. Lorentz (1905).

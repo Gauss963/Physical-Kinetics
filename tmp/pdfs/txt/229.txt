@@ -1,0 +1,49 @@
+220 Plasmas in Magnetic Fields
+The ion contribution is negligible here only if
+@ > (wpitape)'” . (52.15)
+
+Lastly, in the longitudinal permittivity e (which contains the sum of 0¢ and 07)
+the ion part is always negligible. Incidentally, «; is independent of By because the
+field E has been assumed uniform: in crossed uniform fields, the magnetic field
+does not affect the motion of particles parallel to Bo.
+
+Let us finally consider the conditions for the above formulae to be applicable. In
+applying equation (52.9) to the motion of particles, we have neglected the spatial
+variation of E in the region where the particles are. The size of this region in the
+direction of the constant field By is given by the distance v;/w traversed by a
+particle moving with the mean thermal speed v; during the period of the variable
+field. In the directions perpendicular to Bo, the size of the region when w < wz is
+determined by
+
+rp ~ vqlws, (52.16)
+the radius of the circular orbits of particles moving with speed v; in the magnetic
+field By, called the Larmor radius of the particles. The approximation described
+above requires that these distances be small in comparison with those over which
+the field E varies in the relevant directions:
+
+trlk.|/o < I, ork, /wp <1 , (52. 17)
+where k. = ky, and k,, are the components of the wave vector along and across the
+field By. These inequalities must be satisfied for each type of particle in the plasma.
+
+We shall see below that the frequency w must also not be too close to wg, wp: OF
+a multiple of these (the con.litions (53.17)). Near such frequencies, the spatial
+dispersion has to be taken into account even if the conditions (52.17) are satisfied.
+As we shall see in §55, this eliminates the poles of the expressions (52.11) at
+WO" = Wie, WBi-
+
+§53. The distribution function in a magnetic field
+
+The permittivity tensor in a collisionless magnetoactive plasma, with allowance
+for spatial dispersion, is calculated from the electron and ion distribution functions
+which are determined by the transport equation.
+
+All formulae will be written for the particular case of electrons. The transport
+equations for a collisionless plasma have been given in §27. For electrons, the
+equation is
+
+of of of
+
+ty +yx -—-=0. 53.1
+
+ot’ or e(E+vXB/c) ap 0 (53.1)
+Let the plasma be in a constant and uniform magnetic field Bo of any strength,

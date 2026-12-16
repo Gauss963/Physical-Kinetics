@@ -1,0 +1,52 @@
+§51 Fluctuations in Plasmas 213
+§ 34) to a function of the times t, and t= t,+t is made by means of the formula
+
+(5p(t1) 5ee(t2)) = | eet" S050 GL) dw dw'[(21)’, (51.16)
+where the integration is taken along contours in the complex w and w’ planes which
+pass above all singularities of the integrand. We are interested in the asymptotic
+form of (51.16) as t), tp. To find this, we must lower the contours of integration
+until they “catch” on the singularities; for instance, a singularity at w = a, gives an
+asymptotic time dependence exp(— iw,t) of the integral with respect to w. It is easy
+to see that (51.15) has singularities only in the lower half-planes of w and w‘ (and
+not on the real axes), and therefore the asymptotic form of the integral (51.16), with
+(51.15) as (89 5062.), contains only damped terms.
+
+Let us consider, for example, the integral with respect to w. The factor 1/e,(w, k)
+in (51.15) has poles at the zeros of «(@, k), which are all in the lower half of the
+w-plane.t The integral over d*p in (51.15) has a similar property: it has the form
+
+i(z) dz
+z—alk—i0
+with z =v, the component of v along k, and the factor #(z) can (according to the
+assumed properties of j(p, p’)) have singularities only for complex z; an integral
+of this form has already been discussed at the end of §29, and shown to have poles
+only in the lower half of the w-plane.
+
+Thus the undamped part of the correlation function, which we wish to determine,
+arises only from the contribution of the first term in (51.14) to the ir tegral (51.13):
+
+4(277)°5(k +k’) { fu(p) d°p
+
+(Fy) my = — Ed 2 a
+
+(PSP) = — ele, Dela’, | @akvtiQw'+kveiy FID
+The integrand is transformed by putting
+
+1 _ 1 [ 1 + 1 |
+
+(w—k.vt+i0)\(o't+k.vt+i0) wtw'tid0lLw-k.vt+i0 w'tk.vtiO]’
+
+On the further integration with respect to w’ in (51.16), a contribution not damped
+as to comes from the residue at the pole w' = — w —i0, which is avoided by the
+contour of integration in the way shown in Fig. 14. In this sense, the factor
+1/(w + w') ts to be interpreted as — 27i5(w + w’). The significance of the factors
+1/( +k.v) in the subsequent integration with respect to w is given by (29.8),
+according to which
+
+ee
+
+@-k.v+i0 anak.v—io  775(@—K.¥);
+
+Tt is assumed that the distribution f(p) corresponds to a stable state of the plasma, so that the plasma
+waves are damped. It is evident that only in this case is there any meaning in the problem of stationary
+fluctuations.

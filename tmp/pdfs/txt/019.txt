@@ -1,0 +1,50 @@
+10 Kinetic Theory of Gases
+
+identically zero for any function f that depends only on integrals of the motion;
+and the equilibrium distribution is expressed solely in terms of the total energy e(I)
+of the molecule, which is an integral of the motion.
+
+In the above derivation of the transport equation, collisions were regarded as
+essentially instantaneous and occurring at a particular point in space. It is therefore
+clear that the equation allows us in principle to follow the variation of the
+distribution function only over times long compared with the duration of collisions,
+and over distances large compared with the size of the region in which a collision
+takes place. These distances are of the order of the range of action d of the
+molecular forces (and for neutral molecules, this is equal to their dimensions); the
+collision time is of the order of d/v. Such values give the lower limit of distances
+and times that can be dealt with by means of the transport equation; the origin of
+these limitations will be considered in 8 16. In practice, however, there is usually no
+need (and no possibility) for such a detailed account of the behaviour of the
+system, which would require, in particular, the specification of the initial conditions
+(coordinates and velocities of the gas molecules) with the same accuracy, which is
+impracticable. In actual physical problems, there are characteristic lengths L and
+times T imposed on the system by the conditions of the problem (characteristic
+gradient lengths for the macroscopic properties of the gas, wavelengths and periods
+of sound waves propagated in it, and so on). It is then sufficient to follow the
+behaviour of the system over distances and times small compared with these L and
+T. That is, the physically infinitesimal volume and time elements need be small only
+in comparison with L and T. The initial conditions of the problem are also averaged
+over such elements.
+
+For a monatomic gas, the quantities reduce to the three components of the
+Momentum p, and from (2.8) the functions w’ in the collision integral can be
+replaced by w= w'(p’, pi; p, pi). Then. expressing this function in terms of the
+differential collision cross-section do by wd'p' dp = v, do (where re = |v— vil;
+see (2.2)), we find
+
+CO) = | oalf'fi— ff) do-d'ps. 3.9)
+The function w, and therefore the cross-section do defined by (2.2), contain
+delta-function factors which express the conservation laws for momentum and
+energy, as a result of which the variables p,, p’ and p; (for a given p) are not in fact
+independent. However, when the collision integral is expressed in the form (3.9),
+we can suppose that these delta functions have been removed by appropriate
+integrations; then do will be the ordinary scattering cross-section, depending (for a
+given v,1) only on the scattering angle.
+
+For a qualitative treatment of transport phenomena in gases, the collision integral
+is roughly estimated by means of the mean free path I, an average distance
+traversed by a molecule between two successive collisions.t It has, of course, only
+qualitative significance; even its definition varies according to which transport
+phenomenon is under consideration.
+
+This concept is due to R. Clausius (1858).

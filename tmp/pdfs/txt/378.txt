@@ -1,0 +1,40 @@
+§86 Anomalous Skin Effect 369
+
+Eliminating B from the first two equations (86.3), we find
+
+curl curl E = grad div E— AE= 4ziwoE/c?.
+For the tangential field, which depends only on x, div E=0, and this equation
+becomes
+E” = —47iwoE/c’, (86.4)
+the prime denoting differentiation with respect to x. The solution which tends to
+zero as X > x is
+E = Eye inte’ D8 (86.5)
+where E,j is the field amplitude at the surface of the metal, and
+8 = clV(2Qr00). (86.6)
+The quantity 6 is called the field penetration depth; it decreases with increasing
+frequency of the field. The magnetic field in the metal decreases according to the
+same law; it follows from (86.3) that E and B are every where related by E= £B Xn,
+where nis a unit vector normal to the surface and into the metal, i.e. in the positive
+x-direction, with
+{= (1 i)wS/2c = (1 -i)V(@/870). (86.7)
+In particular, this relation exists between the values of the fields at the surface of
+the metal:
+Eo = {Bo X n. (86.8)
+The quantity ¢ is called the surface impedance of the metal. Its real part governs
+the field energy dissipation in the metal (ECM, §67).
+
+In order that the relation j= cE should hold between the current and the field at
+the same point and the same time, the electron mean free path | and mean free time
+7~l/ve must satisfy the conditions [<6 and tw <1, i.e. | must be small in
+comparison with the characteristic distance 6 over which the field varies, and 7 small
+in comparison with the field period. When the first of these conditions is not satisfied,
+the relation between the field and the current is no longer local and there is a spatial
+dispersion of the conductivity. When the second condition is not satisfied, there is a
+frequency dispersion of the conductivity. The transport equation is then needed to
+determine the relation between the current and the field.
+
+The nature of the skin effect thus depends on the relative magnitude of the three
+characteristic dimensions 6, [, and v;/w. The normal skin effect described by
+(86.5)-(86.8) corresponds to the lowest range of frequencies, such that
+
+1<6, | <vp/w. (86.9)

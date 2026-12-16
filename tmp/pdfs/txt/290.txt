@@ -1,0 +1,40 @@
+§65 Instability in Finite Systems 281
+Ww
+Be
+_—_—__—
+| k
+Fig, 25,
+§65. Instability in finite systems
+
+The whole of the theory in §§61-63 related to homogeneous media of unlimited
+extent in at least one direction (the x-axis). For applications to actual bounded
+systems, this means that effects due to the reflection of waves from the boundaries
+are neglected; that is, such a theory is limited to times of the order of the time
+taken by the perturbation to propagate the length of the system.
+
+Let us now consider stability in the opposite situation where the finiteness of the
+system is important and the spectrum of its characteristic oscillations is governed
+by the boundary conditions at the ends; as before, we shall investigate only the
+one-dimensional case, and the length of the system in the x-direction will be
+denoted by L. The frequency spectrum of a finite system is discrete, and if one or
+more of the characteristic frequencies has a positive imaginary part the system 1s
+unstable. The distinction between absolute and convective instability has no
+meaning in this case.
+
+Thus the problem of determining the stability or instability of a fimte system is
+equivalent to that of finding its (complex) eigenfrequencies. The dispersion relation
+which gives these frequencies can be derived in a general form for a system with
+finite but sufficiently large dimensions L, such that im|k|. L> 1 (A. G. Kulikovskii,
+1966).
+
+Let k(w) be solutions of the dispersion relation for an infinite medium. We again
+divide the branches of this many-valued function into two groups, k,(w) and k-(w),
+as defined in §63. The characteristic oscillations of a finite system may be regarded
+as resulting from the superposition of travelling waves reflected by the two
+boundaries (in a medium without absorption and amplification, they would be
+ordinary stationary waves). The reflection is in general accompanied by a mutual
+transformation of waves belonging to different branches of the spectrum. The
+travelling wave of a given frequency is therefore a superposition of all branches.
+Far from the boundaries, however, the main contribution to each wave comes from
+Only one term in the superposition. For example, in a wave propagating {rom '
+left-hand boundary x=0 (Fig. 26) in the positive x-direction, the asyinpiouc

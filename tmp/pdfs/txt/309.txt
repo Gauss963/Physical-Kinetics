@@ -1,0 +1,34 @@
+300 Insulators
+The integrals 8, and 82 are governed by the frequency range w~ T, which
+contains the majority of the phonons. They depend on T only by a power law.
+Since only acoustic phonons can have low energies, 8; and £2 need in practice be
+summed only over the three acoustic branches of the spectrum. It is easy to see
+that we then have
+Bi, By & T°. (69.10)
+The exponential dependence is contained in the integral vy. Its specific form can
+be obtained by means of (67 17). For Umklapp processes,
+Xn, + Xn 7 XN =V.(k,+k—-k)= V .b.
+For the majority of phonons, w ~T and the distribution function No~ 1; for
+phonons with w > T, however, No <1. The factors No+ 1 ~ | therefore need not be
+considered in estimating the integral. The functions
+No =e (Not ID
+contain factors e “7, which may be exponentially small, and which have a decisive
+effect on the estimate of the integral.
+Thus, if we consider only the exponential temperature dependence of vy, we
+have
+vy & > e"TS(w — wy — 2) dk ky; (69.11)
+tg.b)
+the summation is over all branches g, g:, g2 of the spectrum and over all non-zero
+values of b occurring in Umklapp processes. The equation
+cog (k) = Wg,(ky) + @4,(k — ki) (69.12)
+defines a five-dimensional surface in six-dimensional kk,-space. Let A(g, 21, g2) be
+the minimum value of w,(k) on this hypersurface; since the energies of phonons
+involved in Umklapp processes are large, these values are ~©. Each of the
+integrals in the sum over (g) in (69.11) is proportional to exp[— A(g, g:, g2)/T]-
+Retaining only the largest of them, we have
+vy & exp(— Anil T), (69.13)
+where Amin is the smallest of the A(g, g:, 22).
+- We thus conclude that the thermal conductivity depends on the temperature
+essentially according to the exponential relation
+Kx exp(Amin/ T), (69. 14)
+with Amin ~ © (R. E. Peierls, 1929).

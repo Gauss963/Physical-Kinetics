@@ -1,0 +1,44 @@
+360 Metals
+
+the magnetic field does not appear, since it does no work on the charge. For a field
+B in the z-direction we have p, = —eE,. Lastly, a comparison of (84.2) and (84.6)
+shows that the derivative dz/dt differs from unity only because of the field E; and
+this difference need not be taken into account.
+
+Since the equilibrium distribution function no depends only on e, and e€, p, and 7
+are independent variables, we have @no/dp, =0, Ano/dt =0. The electric field is
+regarded as being extremely weak, and in linearizing the transport equation the
+terms which contain both the small quantities 6 and E are to be omitted. The
+expression (84.4) then reduces to
+
+dn ___ an bn
+dt ae VET
+We write
+dh =(dnfde)eE.g, g=eg(e, p-7); (84.7)
+cf. (78.6). The left-hand side of the transport equation then becomes finally
+or = St ox. (—v +28) (84.8)
+dt de at} .
+
+The collision integral on the right of the transport equation, after linearization, is
+
+written in the form
+
+C(n) = (dno/de)eE . I(g); (84.9)
+in the collision integral for elastic scattering by impurity atoms, any factor in 5f/
+that depends only on e can be taken outside the integral. The specific form of the
+linear integral Operator I(g) need not be stated.
+
+Equating (84.8) and (84.9), we have fiually the transport equation determining the
+function g:
+
+dg/d7r — I(g) =v. (84.10)
+
+The conductivity tensor is given by the integral (78.9):
+
+__,2fdmo, , 2d'p
+Oop e | Je Vo8p (20h)
+In this integral, the change to the new variables is made by the substitution
+dp >|J| de dp, dz, where
+J = A(Dx, Py, Pz)! 4(7, €, Pz)
+is the Jacobian of the transformation, which is easily found directly from the
+equations (84.2) which define the variable 7. Writing both sides of the first equation

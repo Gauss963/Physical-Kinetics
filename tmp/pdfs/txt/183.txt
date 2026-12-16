@@ -1,0 +1,35 @@
+174 Collisions in Plasmas
+volume and unit time is given by the integral
+dE/dt = | eC(f) dp =- | e div,s d’p,
+or, integrating by parts,
+dE|dt = | s.@eap) dp =[s.va'; (42.1)
+the integral over an infinite surface in momentum space is, as usual, zero.
+
+In the sums (41.3) which determine the electron and ion fluxes in momentum
+space, the only terms remaining are those which correspond to electron-ion
+collisions; the electron~electron and ion-ion terms are zero for Maxwellian dts-
+tributions. Substituting in these remaining terms the Maxwellian distributions with
+temperatures T' and T, we obtain for the ion flux
+
+= ' ty 34) 3U7
+Sa [a (¢ T' Bop d p.
+From (41.5), Bagvg= Bugvg; making this change and substituting the flux in (42.1),
+we find
+dE_(i_ 1 ee 3 ade
+i (= 7) | | ff' vat pBop @p ap’. (42.2)
+
+Since the electrons have small masses, their mean speeds are large compared
+with those of the ions. We can therefore put v,—v, ~ v4 in B,g. Then the quantities
+Bp No longer depend on the v,, and in (42.2) we can carry out the integration over
+dp:
+
+| fvavg dp =48.gNv* = SgNTIM.
+Thus
+dE _NT(1_1)[ pp gry!
+dt M G 7) [rea Pe (42.3)
+Finally, substituting here from (41.8) B = 4ze‘z’L/v’ (where ze is the ion charge),
+and noting that for a Maxwellian distribution
+[r dp'[v' = N'V(2m/nT'),
+we obtain
+dE _4NN'z’e*V(2am)L ,_,
+dt hppa ~T). (42 4)

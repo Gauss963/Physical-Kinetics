@@ -1,0 +1,42 @@
+§19 Fluctuat’ + of the Distribution Function in an Equilibrium Gas 79
+} 2 3 4
+Yh
+\
+Ne)
+} 2 3 4
+Fic. 6.
+f® which contains the large logarithm log(A/d). This logarithm appears cor-
+respondingly in the correction to the transport coefficients, which is proportional not
+to (Nd’Y but to (Nad’Y log(A/d).
+
+The presence of divergent terms signifies that the four-body collisions cannot be
+ueated separately from those of all higher orders (five-body, etc.). For the diver-
+gence shows that large r, are important, but even when r,~ I particle 4 can collide
+with some particle 5, and so on. The way to remove the divergence is thus clear: in
+the expression for f(t, 7, 72) we must take account of terms relating to collisions
+of all orders, retaining in each order the most rapidly divergent integrals. Such a
+summation can be carried out, and has a foreseeable result: the arbitrarily large
+parameter A in the logarithm is replaced by the order of magnitude of the mean
+free path, | ~ I/Nd?.+
+
+Thus the expansion of the transport Coefficients has the form
+
+K = Koll + a; Nd? + a,(Nd?¥ log(I/Nd?)+...], (18.3)
+and similarly for 7.
+§19. Fluctuations of the distribution function in an equilibrium gas
+
+The distribution function determined by the transport equation, denoted in §§ 19
+and 20 by f, gives the mean numbers of molecules in the phase volume element
+dx dV; for a gas in statistical equilibrium, f(T) is the Boltzmann distribution
+function fy (6.7), independent of time and (if there is no external field) of the
+Coordinates r. It is natural to consider the fluctuations of the exact microscopic
+distribution function f(t,r,T) as it varies with time in the motion of the gas
+particles under their exact equations of motion.+
+
+We define the correlation function of the fluctuations as
+
+(8f (6, nm. Pi 8f (tb, re, T2)), (19.1)
+
+tSee K. Kawasaki and I. Oppenheim, Physical Review 139, A1763, (965.
+
+This topic was firs! discussed by B. B. Kadomtsev (1957).

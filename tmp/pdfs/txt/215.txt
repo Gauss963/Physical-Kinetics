@@ -1,0 +1,37 @@
+206 Collisions in Plasmas {
+where p* =(e/c, p) is the 4-momentum. The expression d’p/e is a 4-scalar (see
+Fields, § 10). It is therefore clear, since the integral (50.1) is a 4-vector, that f is a
+4-scalar.t
+Going on now to derive the transport equation, we note that the calculations in
+§41 remain valid in the relativistic case as far as the expression (41.3), (41.4) for the
+flux in momentum space. We need only recalculate the quantities
+Bap =3 | dads do: (50.2)
+The quantity v,. is, as before, the relative velocity of the two particles. In
+relativistic mechanics, however, it is defined as the velocity of one particle in the
+rest frame of the other, and does not in general reduce to the difference v—v' (see
+Fields, § 12).
+Let us first ascertain the transformation properties of these quantities. The
+product
+143 3,7 43
+via do. ff d’p d’p' d°x dt
+is the number of scattering events in the volume d°x and the time dt, between two
+particles with momenta in given ranges d°’p and dp‘; this number is, by definition,
+invariant. Writing it in the form
+€€' vrei do. ff’. (d’ple). (d?p'fe') . d?x dt
+and noting that the last five factors (between points) are invariant, we conclude that
+the first factor €€'v,. do is also invariant. Hence it follows in turn that the integrals
+Wi =4 ee! | q*q'ty do (50.3)
+form a symmetric 4-tensor. The quantities (50.2) are related to the space com-
+ponents of this 4-tensor by
+Bug = Wee’. (50.4)
+We first calculate the 4-tensor (50.3) in a frame of reference where one particle,
+say e, is at rest. The relativistic cross-section for Rutherford scattering of particles
+e' by particles e at rest (before the collision) with small scattering angles y ist
+4 ee’ ze?
+do = Atec ye" 2ay dy. (50.5)
+px
++The distribution function with respect to momenta only, ie. f(t, p)= f f(i.r, p) d°x, is not a 4-scalar,
+however; such a function is discussed in Fields, § 10.
+#This expression applies to the scattering of electrons by either electrons or ions. In the first case it
+follows from RQT (81.7); in the second case, from the cross-section for scattering by a fixed Coulomb
+centre, RQT (80.7).

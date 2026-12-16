@@ -1,0 +1,52 @@
+194 Collisions in Plasmas
+
+where the integration is now over three-dimensional (instead of two-dimensional)
+vectors k. The two delta functions in the integrand ensure the equality k. v=k.v’,
+i.e. that k is transverse to y— v’. The integration over w replaces the argument w in
+e(w, k) by the necessary value w=k.v=k.v'=k.V.
+
+Note that the factor |e(w,k)|? in the integrand in (47.4) becomes infinite for
+values of w =k. V and k such that e(w, k) = 0, i.e. for values corresponding to the
+dispersion relation for longitudinal plasma waves. These values of k may make a
+large contribution to the collision integral. This contribution may be physically
+described as the result of interaction between particles by their emission and
+absorptiva of plasma waves. The effect will be considerable, however, only if the
+plasma contains sufficiently many particles whose speeds are comparable with or
+greater than the phase velocity v,, = w/k of the waves, Since only such particles can
+satisfy the necessary relation w =k. V.
+
+Let us consider a plasma in which the electrons and ions have different
+temperatures T, and T;, When T, ~ T;, only electron plasma waves with phase
+velocity v,,> v7e Can propagate in the plasma without appreciable damping; the
+number of electrons that can ‘“exchange”’ waves in this case is therefore exponen-
+tially small.
+
+If I, > T;,, however, ion-sound waves also are able to propagate in the plasma;
+their phase velocity satisfies the inequalities
+
+vn < alk < vt. (47.5)
+These waves can make an important contribution to the collision integral between
+electrons (V. P. Silin 1962).
+
+Let B‘# denote the part due to this effect in the electron-electron quantities B‘&?.
+It arises from the range of integration in (47.4) that lies near the root of e(w, k)=0
+corresponding to the dispersion relation for ion-sound waves. This root w(k) has a
+small imaginary part (the damping ratio of the wave); when w has real values in the
+range of integration, the real part of the function € = e’ + ie” passes through zero,
+while the imaginary part remains small. Using formula (30.9), we write the factor
+Je]? in the integrand in (47.4) as
+
+I I 7 '
+
+jeP e? +e” = fei Ole ).
+
+For the electron-electron collision integral, the velocities v and y' in (47.4) relate to
+electrons, and because of the inequality w <kv;, the terms w may be omitted from
+the arguments of the two delta functions. Thus the relevant part of B“ is
+
+x . 3p
+
+B® = 27e4 Lf 6(k. v)d(k. v')S(e') eT (47.6)
+the integration over d’k being over the range (47.5) for a given w.
+We can transform the integral over d?k to new variables
+k=k.n, kj=k.v, k=k.v’,

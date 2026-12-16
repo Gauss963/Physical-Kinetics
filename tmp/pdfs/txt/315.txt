@@ -1,0 +1,46 @@
+306 Insulators
+
+« « 1/T, while C and @ are independent of the temperature: see SP 1, §§ 65,
+67. In this range, therefore, y, is independent of the temperature. At low tem-
+peratures, its temperature dependence is governed mainly (in an ideal lattice) by
+the thermal conductivity, which increases exponentially as T decreases.
+
+Let us now determine the viscosity part of the sound absorption coefficient (A. I.
+Akhiezer 1938). The external sound field alters the phonon dispersion relation by
+causing a macroscopic deformation of the crystal lattice. The wavelength of
+thermal phonons is small in comparison with the wavelength of sound; hence the
+deformation may be regarded as uniform in relation to a thermal phonon, ie. the
+latter may be regarded as being in a lattice that is still regular but has slightly
+altered periods. In the first approximation with respect to the small deformation,
+the phonon frequency w(k) in such a lattice is related to its value w(k) in the
+undeformed lattice by
+
+w(k) = o™(K)C + Ag Ung), (72.2)
+where
+1/au, , au,
+e955 ae)
+is the strain tensor and U the displacement vector. The characteristic tensor Agg of
+the crystal in general depends on k; for long-wavelength acoustic phonons with a
+linear dispersion relation, however, it does not depend on the magnitude of k.
+
+The parentheses in (72.2) should also contain a term of the form A curl U
+expressing the trivial fact that, if the deformation causes rotation of a lattice
+volume element (curl U # 0), this changes the direction of the axes (of the recipro-
+cal lattice) with respect to which the quasi-momentum of a phonon in the dis-
+persion relation is to be defined; the term A curl U would represent the correspond-
+ing change in k. We have not written this term in (72.2), since it is evident a priori
+that it cannot influence the energy dissipation in the sound wave, which concerns
+us here: the actual physical effect (dissipation) cannot depend on the vector curl U,
+which differs from zero even for a mere rotation of the body as a whole.
+
+The change in the phonon distribution function due to the lattice deformation is
+given by the transport equation
+
+(AN/dw)a + (@N/AT)T = C(N), (72.3)
+where C(N) is the phonon-phonon collision integral (67.6), and T the rate of
+variation of the temperature at a given point in the crystal that necessarily results
+from the deformation. Linearizing this equation in the usual way, and using the
+function x defined by (67.15), we can reduce it to the form
+
+w oNe reson — TIT) = 10), (72.4)
+where I(x) is the linearized collision integral (67.17). On the left-hand side, the

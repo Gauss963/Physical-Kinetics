@@ -1,0 +1,46 @@
+338 Metals
+The collision integrals (79.9) and (79.10) are identically zero for the functions
+
+~ =constant Xe, y =constant X a, (79.13)
+with the same constant. This “spurious” solution of the transport equation cor-
+responds, like the solution (67.18) in the phonon-phonon equation, to a change in
+the temperature of the system by a small constant amount. The integrals (79.9) and
+(79.10) are, however, also zero when
+
+g = constant (79.14)
+
+and y = 0. This solution is due to the constancy of the total number of electrons
+(unlike the total number of phonons); formally, it corresponds to a change in the
+chemical potential of the electrons by a small constant amount.
+
+To proceed to quantitative estimates, we note that the orders of magnitude of the
+parameters of the electron spectrum in a metal can be expressed in terms of the
+lattice constant d and the electron effective mass m* only; for example, the Fermi
+momentum (in ordinary units) is pp ~ h/d, the speed vp ~ pp{m* ~ h/m*d, and the
+energy €¢ ~ vgpp ~h?/m*d’. The parameters of the phonon spectrum and the
+electron-phonon interaction also contain the mass M of the atoms. The density of
+the substance p x M, and the speed of sound u « p"'? « M~'?: making the dimen-
+sions right by means of f, d and m* (which can be done in only one way), we
+obtain the estimate
+
+u~ ve(m*{M) (79.15)
+
+Hence the Debye temperature is
+© ~ hemax ~ huld ~ eg(m*/M)'”. (79.16)
+The mass M appears in the electron-phonon interaction operator only through the
+displacement operators U, (66.2) of the atoms; this interaction involves no other small
+terms in 1/M, its energy being ~e- when U,~d. The matrix elements of the
+operators U,, and therefore those of the electron-phonon interaction operator, are
+%(Mw) | « M~"*; for a given quasi-cmomentum k, the frequency w ~ uk « M7",
+The scattering probability is given by the square of the matrix element. Hence the
+function w in the collision integral is proportional to M7", or, making the
+
+dimensions right,
+
+w~ Ov-d?, (79.17)
+
+This estimate needs modification in relation to the emission or absorption of a
+long-wavelength acoustic phonon. The fact that w is then proportional to k means
+that the estimate must include an extra factor k/kmax~ kd:
+
+w ~ Ovekd?. (79.18)

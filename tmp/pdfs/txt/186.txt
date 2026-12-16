@@ -1,0 +1,48 @@
+§44 Lorentzian Plasmas 177
+The calculation of the coefficients for the expressions (43.8)-(43.10) requires the
+
+solution of the linearized transport equation with the Landau colliston integral,
+
+which can be done only by approximate numerical methods. As an example, in a
+
+hydrogen plasma (z = 1) the coefficients in the expressions for o, x and 7 are
+
+respectively 0.6, 0.9 and 0.4.
+
+§44. Lorentzian plasmas
+
+In calculating the electron contribution to the transport coefficients in a plasma, it is
+in general necessary to take account of both ei and ee collisions. However, if the
+ion charge is sufficiently large, ei collisions may have a predominant effect: the ee
+collision cross-section is proportional to (e”)* and the frequency v, of such
+collisions is proportional also to the electron density N,; similarly, the frequency of
+ei collisions is proportional to (ze”)"N, = e“z,N,, SO that vi > vee if z > 1. A plasma in
+which ee collistons may be neglected in comparison with ei collisions is called a
+Lorentzian plasma. Although this is not a very realistic case, it is interesting both
+methodologically and for possible application to other systems.t
+
+Since the ion speeds are small compared with the electron speeds, they may be
+neglected in the first approximation, i.e. the ions may be regarded as at rest with a
+given distribution. In the problem of the behaviour of the plasma in an external
+electric field there is a preferred direction, that of the field E. If the electron
+distribution function differs only slightly from the equilibrium form, f = fo(p) + 5f,
+the small correction 8f is linear in the field, i.e. has the form 5f = p- Eg(p). Under
+these conditions, the electron-ion collision integral has the same form as that of the
+collision integral in § 11 for the problem of diffusion of a light gas in a heavy gas:
+
+Cf) = — valv sf, (44.1)
+with the speed-dependent effective collision frequency
+va(v) = Nwol, (44.2)
+and o® the transport cross-section for scattering of electrons by ions. With this
+quantity given by (41.7), and zN; = N,, we find
+Vei(v) = 4arze*N, Li mv’. (44.3)
+In the rest of this section we shall write v(v) simply, omitting the suffixes ei.
+
+Let us now calculate the permittivity of a Lorentzian plasma in a spatially
+uniform (wave vector k= 0) but periodically varying (« e™’) electric field. The
+correction 5f to the equilibrium distribution depends on the time in the same
+manner, and the transport equation for it is
+
+—iw5f —eE. dfofapt v(v)df =0. (44.4)
++For example, a weakly ionized gas, where ei collisions are replaced by collisions between electrons
+and neutral atoms.

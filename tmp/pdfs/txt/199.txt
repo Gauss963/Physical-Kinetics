@@ -1,0 +1,47 @@
+190 Collisions in Plasmas
+Using the familiar integral representation of the Bessel functions, and the equation
+Ji(x) = — Ji(x), we can rewrite this integral as
+
+Pi qh 2
+
+L={ pdol { Ji(kp) ak|
+0 0
+eiqith a dx
+=[" va PS,
+
+0
+
+or, integrating by parts,
+L = logtaypslh) +2 [Ja Ela) — H tog x dx
+Here we have used the fact that the parameter p,q,/fi (which does not involve the
+auxiliary quantity y,) is large; accordingly, the upper limit is replaced by infinity in the
+remaining integral, and in the first term we put Jo(qpi/h) ~ 0. With the values
+{ Ji(x) log x dx = — C + log 2,
+0
+{ Jo(x) I(x) log x dx = (log 2— C),
+0
+where C = 0.577... is Euler’s constant (y = e© = 1.78...), and with (46.20), we have
+finally
+= ylee’
+L=log ily vy (46 22)
+
+The total result of these calculations is that in the quasi-classical case the
+collision integral without divergence may be expressed as
+
+Calf) = Caf) ~ Cif), (46.23)
+where Cp is given by (46.7), and C, is the Landau collision integral with the
+Coulomb logarithm (46.22). It must be emphasized that, in the latter, |v—y'| is the
+exact variable, not the mean value d,e.
+
+Because of the approximations made in the derivation, this result is of course
+valid only with “improved logarithmic” accuracy: the transport equation with the
+collision integral (46.23) enables us to improve the accuracy of the calculations only
+as regards determining the exact coefficient in the argument of the large logarithm.
+To this accuracy, the quantity f naturally drops out of all the results; in (46.23) it
+acts only as an auxiliary parameter.
+
+PROBLEMS
+
+PROBLEM I. In the Born case with improved logarithmic accuracy. calculate the imaginary part of
+
+the permittivity of a singly charged (z = 1) equilibrium (7; = T.) plasma for frequencies w > va.

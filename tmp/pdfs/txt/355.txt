@@ -1,0 +1,43 @@
+346 Metals
+§82. Transport coefficients in metals. Low temperatures
+
+In the quantitative study of transport phenomena at low temperatures, we shall
+have in mind the case of open Fermi surfaces, and therefore pay no special
+attention to Umklapp processes.
+
+First of all, we shall show that relaxation in the phonon system takes place (when
+T <®) mainly by phonon-electron (not phonon-phonon) collisions.
+
+To estimate the phonon-electron collision integral (79.10), we note that at low
+temperatures w ~ T, e— 1 ~ T, and therefore No~ mo~ 1, @Nofdw ~ 1/T. The in-
+tegration over d’p is taken over the volume of a layer with thickness ~ T/ve along
+the Fermi surface. Since k/p is small, the argument of the delta function can be
+expressed as
+
+€(p) — e(p —k) — w(k) =k. defap—w ~ vp. k—w. (82.1)
+The delta function is removed by integration over the directions of p (or,
+equivalently, over those of v;) for a given k, adding a factor I/urk to the integrand.
+Lastly, w is estimated by means of (79.18). The result is
+Tpne(x) ~ —x(m*]M)!? ~ —T(m*|My'"n,
+so that the effective collision frequency is
+Vone ~ TV (m*/M). (82.2)
+
+The effective frequency of phonon-phonon collisions at low temperatures is,
+according to the estimate (69.15),
+
+Vonpn ~ TV (m*|/M)(TIOY < votes (82.3)
+and this proves the above statement.
+
+We shall henceforward neglect phonon—phonon collisions, The phonon transport
+equation is then
+
+BNo _ _@4No -
+u: or T dw u -VT ~ Ton e(Xs ¢)- (82.4)
+This equation can be solved explicitly for the phonon function y. Since k in this
+equation is given, x, can be taken outside the integral, and we find
+w 1 2d°p
+=~———u. +—— ro eh —~p')t-h= .
+Xe aA VT sh J wens no)d(e — €'~ oy —@ ony Xt x2,
+(82.5)
+where
+Vphe = | w(Nng~ no) S(e — €'— w) . 2d? pl(2ay. (82.6)

@@ -1,0 +1,53 @@
+§63 Amplification and Non-transparency 275
+
+To find the asymptotic form of P(wo, x) as |x| >, we must now move the path
+of integration with respect to k upwards for x > 0 or downwards for x <0, until it
+catches on the pole of the integrand in (63.5), i.e. the root of the equation
+A(wo, k) = 0.
+
+Let k.(w) and k_(w) denote the poles which as imw > © are respectively in the
+upper and lower half-planes of k. As im w decreases, the poles move, and for a real
+® =, they may either remain in their original half-plane or enter the other
+half-plane. In the first case, the contour of integration in ®(wo, x) remains on the
+real axis as in Fig. 22a; in the second case, it is deformed as shown in Fig. 22b, so
+as to embrace the poles k,(wo) and k_(wo) (points A and C) that have ‘“‘escaped”
+into the other half-plane. In either case, when the contour is moved up or down, it
+catches on the poles k, and k. respectively. The asymptotic form of (t,x) as
+x— + is determined by the contribution from the lowest pole k,(wo); that as
+x—> — is determined by the highest pole k_(wo). The pole concerned is thus the
+closest to the real axis (if all poles of a given class are still in their original
+half-planes), or the farthest from the real axis among those which have moved into
+the other half-plane. With these values of k, and k_, we have
+
+wt, x) & expf{ik,(wo)X —iwot} for x cof (63.7)
+exp{ik(wo)x —iwot} for x <0. ,
+
+For a stable system, all poles remain in their original half-planes when w = w»,
+since the absence of oscillation branches with im w(k) > 0 (for real k) means that a
+pole k(w) can cross the real axis only with im w <0. Hence, in (63.7),
+
+im k,(wo) > 0, im k_(wo) <0,
+so that the waves are damped in both directions from the source.
+
+In the case of convective instability, the poles k(w) reach the real axis with
+im w >0. There are therefore certainly poles k, or k_ which have entered the other
+half-plane for w = wo, i.e. which have im k,(wo) <0 or im k_(w) >0. The presence
+of such a pole k,(@o) or k (wo) amplifies the wave to the right or left of the source
+respectively.
+
+From the preceding arguments, we arrive at the following criterion for dis-
+tinguishing cases of non-transparency and amplification for waves from a source
+with frequency wo in a convectively unstable system: a wave with complex k(wo)
+and real wo is amplified if im k(w) changes sign when imw varies from +< to 0
+with a given re w = wo; if im k(w) does not change sign, there is non-transparency.
+
+The criterion has its origin in the requirements of causality. When the source
+comes into action instantaneously, the perturbation must always decrease as
+x — +, simply because it cannot propagate to an infinite distance in a finite time. On
+the other hand, this “infinitely rapid” onset of the source can take place as e~* with
+imw—+~, It is therefore clear that waves that are amplified (for real w) in one or
+other direction from the source must be damped in that direction when im w ><. and
+this leads to the criterion formulated above.
+
+The results obtained have a further facet which allows us to determine the
+direction of wave propagation in a medium with absorption or amplification. In a

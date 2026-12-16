@@ -1,0 +1,47 @@
+§44 Lorentzian Plasmas 179
+The same result could, of course, also be reached by a direct calculation of the
+electric Current density
+
+j= —e | vf a’p,
+with &f from (44.5) (with w = 0).
+
+We shall also calculate the other transport coefficients for a Lorentzian plasma,
+which are related to its behaviour in a constant (w =0) electric field and a
+temperature gradient. Let us first recall the definition of these coefficients (see
+ECM, 825).
+
+The conditions of thermal equilibrium require, as we know, not only the constancy
+of temperature but also that of ». + U throughout the medium, where p is the chemical
+potential of the particles and U their energy in the external field. In the present case,
+we are concerned with equilibrium with respect to the electrons, so that py: is to be
+taken as their chemical potential, and U = — eg, where ¢g is the electric field potential.
+Accordingly, the electric current j and the dissipative energy flux q' are simultaneously
+zero only if T =constant and pw — ey = constant, i.e. VT =0, VuteE=0. The
+expressions for j and q' are written as follows, satisfying the condition stated:
+
+1 1.
+E+ Vu =—j+avT, (44.12)
+q’ =q-—(¢ — ple)j= aTj—KVT. (44.13)
+Here o is the electrical conductivity of the medium, « the thermal conductivity, a the
+thermoelectric coefficient; the relation between the coefficients of VT in (44.12) and j
+in (44.13) follows from Onsager’s principle. The quantity (g—p/e)j which is
+subtracted from the total energy flux is the convective energy fiux.t
+To calculate the transport coefficients, we start from the transport equation
+afo of
+_ ~t+y.- Y= - Sf. .
+eE ap veo v(v of. (44.14)
+Substituting the equilibrium distribution in the form#
+fo= expl(u — €)/T}], (44.15)
+we find
+fo pre
+6f =-=—— (eE+ Vp). vt VT. .
+f Tv(v) ( HL). V+ fo Tv)” VT. (44.16)
+
+The thermoelectric coefficient is calculated from the coefficient in the equation
+
+tThe relations (44.12) and (44.13) are written with a different notation in ECM, §25, where ¢ and E stood
+for o—ple and E+Vp/e. That definition is permissible in the phenomenological approach, but not
+appropriate in the kinetic theory. where — eE must be the force acting on the electron.
+
+The use of the same letter € to denote both the permittivity and the electron energy }mv’ is unlikely to
+cause any misunderstanding.

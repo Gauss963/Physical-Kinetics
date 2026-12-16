@@ -1,0 +1,40 @@
+202 Collisions in Plasmas !
+The time variation of the perturbation (49.9) is represented by
+E -{ ef-t-OOR (t) Hk, +c.c. (49.12)
+k=ky (27) ,
+where w(k)~©, is the plasma wave frequency, and the coefficients E,(t) vary
+slowly on account of Landau damping. The electron distribution function is
+expressed similarly:
+f =folt, p)+ {{ fit, pee? ak + cc}. (49.13)
+k=ko (27)
+The expression in the braces is the “random” part of the variation of the
+distribution function, oscillating rapidly in space and time; it vanishes on statistical
+averaging of the waves. The term fo(t,p) is the slowly varying averaged dis-
+tribution.t
+Our object is to derive a set of equations to determine the time variation of
+averaged characteristics of the state of the plasma, namely the functions (E”), and
+fo(t, p). For such a set of equations to be closed, these characteristics must embrace
+all electrons participating in the non-linear effects concerned. In turn, the velocity
+range (49.3) corresponding to the spread of wave vectors Ak must then always
+widely overlap the amplitude of the electron velocity oscillations due to the field of
+the waves in resonance with the electrons. This is the condition expressed by the
+inequality (49.5); (el@ol/m)"” is the order of magnitude of the amplitude in question.
+For, in coordinates moving with the phase velocity of the wave, the wave field is
+static and consists of a sequence of potential humps with height |g. In these
+coordinates, a resonant electron oscillates between two humps, and its speed varies
+in the range between + (2e|pq|/m)'”.
+One of the equations relating (E°), and fo expresses the Landau damping of each
+Fourier component of the field:
+d(E2),/dt = — 2) (Ek, (49.14)
+where
+2 0 k
+Yc = 2777’, iE gz lo —k.v) dp (49.15)
+is, from (32.6) and (30.1), the wave amplitude damping ratio; the factor 2 on the
+right of (49.14) appears because (E’), is quadratic.
+The second equation is derived from the transport equation for a collisionless
+plasma:
+of of of _
+att gr CE op 7° (49.16)
+Let us first apply this in the linear approximation to an individual Fourier com-
+ponent of the perturbation. In the last term in the equation, which already contains
+tNot to be confused with the Maxwellian equilibrium distribulion.

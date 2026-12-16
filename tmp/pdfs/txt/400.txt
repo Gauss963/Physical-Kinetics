@@ -1,0 +1,37 @@
+CHAPTER X
+THE DIAGRAM TECHNIQUE FOR
+NON- EQUILIBRIUM SYSTEMS
+
+§91. The Matsubara susceptibility
+
+THE study of the behaviour of various systems in a weak alternating external field
+usually amounts to the calculation of the appropriate generalized susceptibilities. In
+this section we shall derive expressions relating the generalized susceptibility to an
+auxiliary quantity which may be calculated by means of the Matsubara diagram
+technique; this opens the way to the use of such a technique to study the transport
+properties of various systems (A. A. Abrikosov, I. E. Dzyaloshinskii and L. P.
+Gor’kov, 1962).
+
+The generalized susceptibility a(w) is defined as follows (SP I, §123). Let the
+external action on the system be described by the inclusion in the Hamiltonian of a
+perturbing operator
+
+V(t) = — Sf (0), (91.1)
+where X is the Schrédinger (time-independent) operator of some physical quantity
+describing the system. and the perturbing generalized force f(t) is a given function
+of time; we assume that the mean value of x is zero in the absence of the external
+action. Then, in the first approximation with respect to f, there is a linear relation
+between the Fourier components of the mean value X(t) and the force f(t), and the
+generalized susceptibility is the coefficient in this relation:
+
+X,, = a(w)fu. (91.2)
+According to the Kubo formula (SP _ 1, § 126), the function a(w) can be expressed
+in the operator form
+a(w)=i | eo" (Xo(t)Xp(O) — LalO)Xo(t)) dt, (91.3)
+0
+where X(t) is the Heisenberg operator defined in terms of the unperturbed
+Hamiltonian of the system (indicated by the subscript 0), and the averaging is over
+the specified unperturbed stationary state of the system, or over the Gibbs
+distribution with the unperturbed Hamiltonian.t
++Throughout this chapter we take h = 1.
+391

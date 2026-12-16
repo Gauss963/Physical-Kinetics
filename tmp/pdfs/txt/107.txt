@@ -1,0 +1,44 @@
+98 The Diffusion Approxime
+
+Only the time correlation of the fluctuations, and not their spatial correlation, will
+be considered. Then it is appropriate to use, in place of the exact (fluctuating)
+space-varying distribution function f(t, r, p), the function averaged over the whole
+volume of the gas,
+
+1 3
+f(t, P=7 f(t, r, P) d x, (23.1)
+denoted im this section by the same letter f but without the argument r; it fluctuates
+only with time. The function f(p) with respect to which f fluctuates is the
+distribution (22.8) found in the preceding section.
+
+For the system in question, it is of most interest to find not the fluctuations of the
+distribution function itself but the related fluctuations of the electric current
+density j. The correlation functions for these quantities are related by the obvious
+formula
+
+(Bin(1)i5(0)) = ©? | (8F(t, PIOF(O, p)VAD§ d°p dp’, (23.2)
+where of course 6j is the current density fluctuation averaged over the gas
+volume.t
+
+The solution of the problem for a non-equilibrrum gas is based on the general
+method given in §20.£ The correlation function (f(t, p)6f(0, p')) satisfies (with
+respect to the variables t and p) the transport equation (22.1), which here cor-
+responds to the equation (20.13) in the general method. A similar equation is
+satished by the function
+
+act, p) = | (5f(e, PSF CO, PI)v' d°p' (23.3)
+and the required current correlation function can be expressed in terms of this:
+(Bin(1)8i5(0) = €? [Rpts P)¥» dp. (23.4)
+Thus we arrive at the equation
+a (Esp )B~ pap (PB (Fe Sp) | NO]
+-— -—)|g=>3— |p Blaegt+—-)/-N _ '
+at ONE ap)" = p2ap pB\ Fs ap v | [a(t, p, 6) — gt, p, 6’) do,
+(23.5)
+with B given by (22.3).
+
++This averaging corresponds to an experiment in which the fluctuations of the total current in the gas
+are measured: such a fluctuation is equal to that of the averaged current density in a given direction,
+multiplied by the cross-section of the sample.
+
+iThe study of this problem by P. J. Price (1959) was the first instance of a calculation of fluctuations
+in a non-equilibrium system. Here we shall follow the analysis by V. L. Gurevich and R. Katilyus (1965).

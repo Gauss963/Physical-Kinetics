@@ -1,0 +1,45 @@
+56 Kinetic Theory of Gases
+their values are
+a = bIR* = — 3«2Rp/2(«1 + 2K2).
+The force on the sphere is
+F=8nanA *— 12anpR«2VT](K1 + 2«2).
+
+For the surface effects considered in these Problems to be in fact small compared with the volume
+effects. the temperature must vary only slightly over the radius of the tube in Problems | and 2. and
+over the radius of the sphere in Problem 3.
+
+PROBLEM 4. Two vessels Joined by a long tube contain gas at the same temperature and at pressures
+P, and P>. Determine the heat flux between the vessels which accompanies Poiseuille flow in the tube
+(the mechano-caloric effect).
+
+SOLUTION. According to (14.14) and (14.16), the heat flux along the walls of the tube is
+
+q’ = 2nRq ion = 27RT hp dV dr.
+From the condition of mechanical equilibrium of the liquid in a steady flow. we have
+2aRndVidr = aR’ dP/dx = 7R*(P:— PIL.
+Hence, finally.
+q’'=aR’Tp(P2- PL.
+§ 15. Phenomena in highly rarefied gases
+
+The phenomena discussed in §14 are no more than correction effects associated
+with higher powers of the ratio of the mean free path | to the characteristic
+dimensions L of the problem; this ratio was supposed still small. If the gas is so
+rarefied, or the dimensions L are so small, that 1/L2=1, the equations of fiuid
+dynamics become completely inapplicable, even with corrected boundary con-
+ditions.
+
+In the general case of any i/L, it is in principle necessary to solve the transport
+equation with specified boundary conditions on solid surfaces in contact with the
+gas. These conditions depend on the interaction between the gas molecules and the
+surface, and relate the distribution function for particles incident on the surface to
+that for particles leaving it. If this interaction amounts to scattering of molecules
+without chemical transformation, ionization, or absorption by the surface, it ts
+described by the probability w(I’, Pdf’ that a molecule with given values of F
+strikes the surface and is reflected into a given range d¥’; the function w is
+normalized by the condition
+
+[ wer, taf’ =1. (15.1)
+With this function, the boundary condition for the distribution function f(f)
+becomes
+I w(f’", Pn. vf(P)dP=—-n.v' f(P) with n.v'>0. (15.2)
+n.vws0

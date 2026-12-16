@@ -1,0 +1,51 @@
+80 Kinetic Theory of Gases
+where Sf =f -f. In an equilibrium gas, this function depends only on the time
+difference t = t,— ty; the averaging is taken with respect to one of the times t, and
+to, with a fixed value of their difference. Since the gas is homogeneous, the
+coordinates r; and r> also occur in the correlation function as the difference
+r=r)—%. We can therefore arbitrarily take t, and r, as zero, and write the
+correlation function as
+
+(df(t, vr, Ps)SF(O, 9, 12). (19.2)
+Since the gas is isotropic, the dependence of this function on r in fact reduces to a
+dependence on the magnitude r.
+
+If the function (19.2) is known, integration of it gives the correlation function of
+the particle number density:
+
+(8N (t, r)5N (0, 0)) = | (Sf (t, 1, Pi)Sf0, 0, 12)) dP) dT 2. (19.3)
+
+For distances r that are large compared with the mean free path I, the density
+
+correlation function may be calculated by the hydrodynamic theory of fluctuations
+
+(see SP 2, §88), but at distances <I a kinetic treatment is needed.
+It is immediately evident from the definition (19.1) that
+
+(Sf (t, , Pdf, 0, T2)) = (Sf (—t, 4, P2)5f (0, 0, Ty)). (19.4)
+
+The correlation function also has a more profound symmetry which corresponds to
+
+that of the equilibrium state of the system under time reversal. The latter process
+
+replaces a later time t by an earlier one —t, and also replaces the values of T by the
+time-reversed ones 7. The symmetry in question is therefore expressed by
+
+(8f(t, r, PSF, 0, P2)) = (f(t, x, 117) 6F (0, 0, F2")). (19.5)
+
+When t = 0, the function (19.2) relates the fluctuations at different points in phase
+space at the same instant. But the correlations between simultaneous fluctuations
+are propagated only to distances of the order of the range of molecular forces,
+whereas in the theory under consideration such distances are regarded as zero, so
+that the simultaneous-correlation function vanishes. It should be emphasized that
+this result is due to the equilibrium nature of the state relative to which the
+fluctuations are considered. We shall see in §20 that simultaneous fluctuations also
+are correlated in the non-equilibrium case.
+
+In the absence of correlation at non-zero distances, the simultaneous-correlation
+function reduces to delta functions, whose coefficient is the mean square fluctua-
+tion at one point in phase space; cf. SP 2, §88. In an ideal equilibrium gas, the
+mean square fluctuation of the distribution function is equal to the mean value of
+the function itself (see SP 1, § 113); thus
+
+(8f(0, x, PSF (0, 0, To)) = FSS — Tr). (19.6)

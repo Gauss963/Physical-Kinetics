@@ -1,0 +1,48 @@
+§9 Symmetry of the Kinetic Coefficients 27
+in a general form without discussing specific mechanisms of relaxation. However,
+in a specific calculation of kinetic coefficients from the transport equations, the
+symmetry principle does not yield any extra conditions to be imposed on the
+solution of the equations. In such a calculation the requirements of the principle
+are necessarily satisfied. It is useful to see how this occurs.
+
+In the general formulation of Onsager’s principle (see SP 1, 8120), there appears
+a set of quantities x, which describe the deviation of the system from equilibrium,
+and a set of quantities “thermodynamically conjugate” to these, X, = — dS/dXq
+(where S is the entropy of the system). The relaxation process of a system slightly
+departing from equilibrium is described by equations which determine the rates of
+change of the x, as linear functions of the X,:
+
+Xa = 2 YarX bs (9. 1)
+where the y,, are the kinetic coefficients. According to Onsager’s principle, if x,
+and x, behave in the same way under time reversal, then
+Yab = ‘Yba- (9.2)
+The rate of change of the entropy is given by the quadratic form
+S=~-D> Xika = py Yar XaXv- (9.3)
+a a,
+The first of these expressions is often convenient for establishing the cor-
+respondence between the X, and the X,.
+
+For thermal conductivity, we take as the rates x, the components qi of the
+dissipative heat flux vector (at any given point in the medium), the suffix a is then
+the same as the vector suffix a. The corresponding quantities X, are the derivatives
+T *aT/ax,; cf. SP 2, §88. Equations (9.1) correspond to qi=— KapgdT/ xp, So that
+the kinetic coefficients y.» are the quantities T*k,g. According to Onsager’s prin-
+ciple, we should have kop = Kgo-
+
+Similarly, for the viscosity, we take as the X, the components o%g of the viscous
+momentum flux tensor; the corresponding X, are — V.g/T (the suffix a here
+answering to the pair of tensor suffixes aB). Equations (9.1) correspond to oig =
+NopysVys, and the kinetic coefficients are Tyag,s. According to Onsager’s principle,
+we must have 7.pys = Nysap-
+
+In the problems of thermal conduction and viscosity of gases, considered in §87
+and 8, the symmetry of the tensors kag and yopys WaS a Necessary Consequence of
+the isotropy of the medium, independent of the solution of the transport equation.
+We shall show, however, that it would also follow from this solution, independently
+of the isotropy of the gas.
+
+The procedure for problems of thermal conduction and viscosity in a slightly
+
++ inhomogeneous gas was to seek the correction to the equilibrium distribution
+function in the form
+x= Dy gal )Xe (9.4)

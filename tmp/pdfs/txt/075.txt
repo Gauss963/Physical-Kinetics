@@ -1,0 +1,53 @@
+66 Kinetic Theory of Gase
+where N, and N; are the corresponding number densities of particles; the total density N = Ni+ N2.
+The condition of zero total flux in the y-direction gives
+NWT = NV T2.
+A pressure P = Ni Ti + N2T2 acts on each plane, and the frictional force per unit area is
+F)=—F\= av [ vf dp
+v,>0
+
+= VN2V (2m Tal)
+
+= VNV (2enfar)( TT) (Ti? + T2'”).
+If Ti = T2=T, then
+
+F,=- Fi= VPV(mi2nT).
+in agreement with (15.15) and (15.16).
+
+PROBLEM 10. Assuming complete accommodation, determine the heat transfer coefficient x between
+two plates with almost equal temperatures Ti and T2.
+
+SOLUTION. With complete accommodation, the molecules incident on plate | have an equilibrium
+distribution with temperature T2. The energy flux from plate | to plate 2 is therefore g = a0o(T2— T)).
+Taking ao from Problem 4 and determining « from (15.13), we find
+
+PL 1
+= aol = +2),
+«= ol. V(2mmT) (ce +2)
+in accordance with the estimate (15.14).
+
+PROBLEM I], Determine the gas density on the axis behind a circular disc of radius R <{, moving in
+a gas with a velocity —V much greater than the mean thermal speed vr of the atoms.
+
+SOLUTION. When V > ur, the particles reflected from the rear surface of the disc are unimportant
+(except for a narrow region near that surface; see below). The problem is a matter of the “shadow” of
+the disc in the incident flow. In coordinates for which the disc is at rest (and the gas is moving with
+velocity V), in the absence of the disc the distribution function would be
+
+folv) = Ne exp{- Y=) wy
+ON) OnmTy = rP 27 Ss
+In the presence of the disc, the number density of gas particles on the z-axis (Fig. 4) is
+N(z)=20 if f fov)p’ sin 0 d8 dp.
+%
+where @ is the angle between v and the z-axis, and 8 the angle subtended by the radius of the disc at
+the point of observation on the z-axis (tan 80 = R/z; particles with &< & are cut off by the disc).
+Integration, with the condition V > vr, gives
+N(z) = (2) i ex {-FRlwe- V cos 9u)?-+ V? sin? oul} dv
+V\2nT) Jo PL OT °
+Vv?
+= No cos 3o exp{—F sin? 2]
+=N z ex {-2¥" R? |
+SNORE Z) OP OF R427)"
+where Np is the gas density far from the disc. The integration over dp is carried out with the assumption
+that cos 80> vi/V; it can be shown that this inequality is also the condition for particles reflected from
+the rear face to be negligible.

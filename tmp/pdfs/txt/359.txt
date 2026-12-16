@@ -1,0 +1,49 @@
+350 Metals
+
+The electrical conductivity is obtained by solving the equation (82.18), which
+contains only the operator L,: as is to be expected, the electric current depends on
+tie processes of relaxation with respect to directions of the electron quasi-
+momentuin. It has been noted at the beginning of §81 that these processes are of
+the nature of diffusion along the Fermi surface. We shall show in §83 how the
+transport equation (82.18) can in fact be put into the form of a diffusion equation.
+The temperature dependence of the electrical conductivity, however, can be
+ascertained from the following simple arguments.
+
+The movement along the Fermi surface takes place in small jumps k ~ T/u; this
+acls as the “mean free path” I, in momentum space, and the frequency of
+“scattering events” is the same as the electron-phonon collision frequency »,,.
+The diffusion coefficient along the Fermi surface can be estimated by the formula
+D~ li ~ I’v from the kinetic theory of gases, with | and v replaced by [, and veg.
+We thus have (in ordinary units)
+
+D, ~ (pPO/RMTIOY. (82.21)
+
+From this we can find the relaxation time which is to appear in the estimate of
+the electrical conductivity according to (78.16): o ~ e?Nur7/pr. It is the time in
+which the electron quasi-momentum changes by an amount of the order of itself.
+That is, in the time 7 the electron must diffuse a distance ~ pr along the Fermi
+surface. Ina diffusional motion. the mean square of the displacement is proportional to
+the time (and to the diffusion coefficient). We thus find p2~ D,z, and for the
+conductivity (in ordinary units)
+
+o ~ (he’Nim*O\(O/TY. (82.22)
+At low temperatures, therefore, the conductivity is proportional to T~>.t
+
+Let us now consider the thermoelectric coefficient. Here the position is similar to
+that at high temperatures. If the current j is calculated from the function b,, the
+solution of (82.16), then, since this is an odd function of 7, the integral is zero in the
+first approximation, and a non-zero result is obtained only when we include the
+next term in 7/ér in the expansion of the integrand. As when T > @, this gives the
+thermoelectric coefficient (in ordinary units)
+
+a'~ Tleep, (82.23)
+instead of the “normal’’ order of magnitude a ~ I/e.t
+
+Another contribution to the thermoelectric coefficient arises from the term x1,
+neglected in (82.5), in the phonon function y: this contribution is due to the phonon
+drag acting on the electrons. If this term is retained, the collision integral (82.9)
+
+*This result was first derived by F. Bloch (1929),
+
++From the estimates (82.20)}4{82.23) we see that Ta’o/x ~(@/er)’ <1, and this justifies the ap-
+proximation used in deriving (82.21).

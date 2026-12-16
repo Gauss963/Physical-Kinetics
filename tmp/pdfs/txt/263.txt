@@ -1,0 +1,43 @@
+254 Plasmas in Magnetic Fields
+where the V are linear combinations of the components ot the tensor Vag, which
+appear in the expression
+4
+oop =D mVep (59 36)
+nol
+for the viscous stress tensor, according to the definitions (13.18) and (58.15); it will
+be recalled that all the V“%)= 0. The stress tensor is calculated as the integral
+—-Oip = | Mugup fi d‘p.
+Substituting (59.35), averaging over the direction of v by means of the formula
+(vadgv ys) = B0(Sep 5y5 + Say 5g + Sas 5ey) ,
+and comparing with (59.36), we find
+Mn = emits) { v*e(v) d’p. (59.37)
+
+The equations which determine the functions g, are obtained by substituting
+(59.35) in (59.34) and equating the coefficients of the various tensors V{ on the two
+sides of the equation. We shall omit the details of these fairly laborious cal-
+culations, and give only the final results.
+
+Non-zero viscosity coefficients n3 and n4 arise even when the collision integral is
+neglected, and are therefore proportional to 1/wy;. The coefficicnts n, and 72 arise
+only in the next approximation, when collisions are taken into account, and are
+therefore proportional to 1/@ 321
+
+m= ane = 20'"(zeLNZIS(MT) wi,
+1 (59.38)
+N3 = 24 = N,T/2upi.
+
+Lastly, it may be noted that all the expressions derived in this section for the
+“transverse” transport coefficients remain meaningful even under conditions less
+stringent than the general formula (58.1). It is easy to see that the correction to the
+distribution function is small provided that the characteristic dimensions of the
+problem are large in comparison with the Larmor radius rg of the corresponding
+particles: this ensures that the above expressions are applicable. The condition is
+sufficient also for the applicability of the equations of fluid dynamics themselves,
+if the pressure and temperature gradients are everywhere transverse to the mag-
+netic field.
+
+In this discussion, we have everywhere considered a plasma in which the
+electron and ion temperatures are equal. However, “two-temperature” conditions
+
++The suitability of defining the viscosity no for a magnetoactive plasma as in (58.15) is due to the fact
+that all the other coefficients n then tend to zero as B> =,

@@ -1,0 +1,29 @@
+362 Metals
+periodic, the mean value over the period,
+ag_ 1 [728 ar = 22
+dr T Jo Or T ,
+is zero, since g(T) = g(0). If they are not periodic, the averaging is over an infinite
+range of 7. and the mean value Is zero since g is finite. In all cases, therefore, averaging
+the cquations gives
+I(g®) = 1(C®) = ~¥, Tg) =0,...; (84.15)
+these relations determine in principle the functions C®, C™,...
+In going on to calculate the conductivity tensor, let us first recall some general
+properties of it which follow from the phenomenological theory (ECM, §21).
+The principle of the symmetry of the kinetic coefficients gives
+Oop (B) = o;.,(—B). (84. 16)
+The tensor ogg may be separated into symmetric and antisymmetric parts:
+Cag = Ofh + of. (84.17)
+For these we have, with (84.16),
+ona(B) = ofa(B) = of}(-B), | (84.18)
+o12(B) = - 0 2B) = — o(—B). .
+The components of and o are therefore even and odd functions of B respectively.
+Instead of the antisymmetric tensor 01%, we can usc its dual axial vector a, defined by
+Oy = Ary Ax = ay, Qy, = Ay.
+The components of the current density vector are then
+ja = CopEp = ORE, + (EX ada. (84.19)
+The dissipation of energy when the current flows is determined only by the symmetric
+part of the conductivity tensor: §. E= oG}E,E,. The inverse tensor pag = o'ug can
+thus also be Separated into symmetric and antisymmetric parts, the latter having a dual
+axial vector b. Then E is expressed in terms of j by
+E. = potis + JX b)o- (84.20)
+The terms EX a in the current and j Xb in the field represent the Hall effect.

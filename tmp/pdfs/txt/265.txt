@@ -1,0 +1,40 @@
+256 Plasmas in Magnetic Fields
+it. The drift approximation is valid if the magnetic and electric fields vary
+sufficiently slowly in space and time: the field frequency w and the effective
+collision frequency v must be small in comparison with the Larmor frequency, and
+the characteristic distance 1/k over which the fields vary must be large compared
+with the Larmor radius. These conditions must be satisfied for each type of particle
+to which the drift approximation is applied. In the present section, we shall write all
+formulae for the particular case of electrons; the corresponding formulae for ions
+are obtained, as usual, by making the changes e > —ze, wee > —wg;, m > M, Thus we
+shall assume that
+W, Vej < Wee, Wk > Be. (60.2)
+The method in question is based on approximately solving the equations of
+motion of charged particles in specified fields E(t, r) and B(t,r), taking account of
+the slowness of variation of these with t and r. The motion of particles in such
+fields is a combination of a rapid rotation (with frequency w,,) in circular Larmor
+oibits and a slow movement of the guiding centres, i.e. the centres of these orbits.
+The method of solution is to separate the rapidly oscillating component of the
+motion and average over it.
+The position vector and the velocity of the electron may be written as
+r=R(1) +01), v=V+EZ, VER, (60.3)
+where R is the position vector of the guiding centre, and £ the oscillatory position
+vector of the electron relative to it.{ In the zero-order approximation, where the
+space and time variations of the field, and collisions, are entirely neglected, we
+have simply a motion in crossed uniform and constant fields E and B. As we know
+(see Fields, § 22), the vector ¢ in this case is exactly in the plane perpendicular to B,
+and rotates in that plane with a constant angular velocity wge = eB/mc, remaining
+constant in magnitude. The radius |{| of the circle is related to the constant speed
+\f| = v, by [Z| = v_fws,; the vector relation between and ¢ is
+£=-b x Yue, (60.4)
+where b= B/B. The centre of the orbit moves with velocity
+R = Vo = Dob + Wo,
+where vq is the speed of the uniformly accelerated motion along the magnetic field,
+which satisfies the equation
+Mig = —eb.E (60.5)
+and
+Wo = R, = (c/B)E Xb (60.6)
+is the electric drift velocity in the plane perpendicular to B.t
++The quantity V in this section is not to be confused with the macroscopic velocity denoted by V in
+§59.
+tHere we assume. of course, that E/B <1, so that w <c and relativistic effects may be neglected.

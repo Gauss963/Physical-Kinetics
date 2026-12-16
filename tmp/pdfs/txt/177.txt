@@ -1,0 +1,39 @@
+CHAPTER IV
+COLLISIONS IN PLASMAS
+§41. The Landau Collision Integral
+THE study of the properties of plasmas, with collisions between particles taken into
+account, must start with the derivation of the transport equation for the electron
+and ion distribution functions.
+
+The specific feature of this case is the slow decrease of the Coulomb interaction
+forces between charged particles. !f the Boltzmann collision integral is used as it
+stands, the result is that the integrals diverge for large distances between the
+colliding particles. This means that distant encounters are important. At large
+distances, the particles are deflected with only a slight change in their mpmenta.
+The collision integral can consequently be put in a form similar to that which it has
+in the Fokker—Planck equation. In contrast to this, however, the collision integral is
+no longer linear in the required distribution functions. But the relative smallness of
+the changes of momentum in collisions certainly means that the process described
+by the collision integral may be treated as diffusion in momentum space. Accord-
+ingly, it may be written as
+
+C(f) = — div, s = — dsqf Apa,
+where s is the particle flux in momentum space. The problem is to express this flux
+in terms of the distribution functions.
+
+We write as
+
+wf(p)f'(p’) d?q d’p"
+the number of collisions occurring per unit time between a particle with momen-
+tum p and particles with momentum p’ in the range d’p’; in a collision, p and p’
+become respectively p+q and p’—q. The conservation of momentum in collisions
+has been taken into account here. The arguments t and r of the distribution
+functions are omitted, for brevity. The particles p and p’ may be of the same or
+different types (electrons, ions). We shall take w to be expressed as a function of
+half the sum of the momenta of each particle before and after the collision, and of
+the momentum transfer q:
+
+w(p + 2q, p’ 245 q);
+it depends, of course, also on the types of particle involved. By virtue of the
+
+168

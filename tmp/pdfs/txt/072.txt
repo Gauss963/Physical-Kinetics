@@ -1,0 +1,69 @@
+§15 Phenomena in Highly Rarefied Gases 63
+PROBLEM 4. Calculate the value ao of the coefficient « Corresponding to complete accommodation.
+SOLUTION. The amount of energy contributed per unit time by molecules colliding with unit area of
+
+the surface of a body is f fotxe dP’, where f2 is the Boltzmann distribution function with the temperature
+
+Tz of the gas, € is the energy of a molecule and the x-axis is perpendicular to the surface. The amount of
+
+energy carried away by the same molecules is found (in the case of complete accommodation) simply by
+
+replacing T2 by the temperature T; of the body. The heat fiux is
+q= [ -fe af,
+
+the integration over vx being from 0 to ~. The energy of the molecule is written aS € = €in +5mv’, where
+
+éim iS the internal energy. The value given by calculation for each integral is
+
+| feo dD = v(ém + 2T) = v(€ +37) = vT(c. +9),
+
+where € = CeT is the mean energy of a molecule and vy = P{/V(2amT) the number of molecules striking
+
+unit area of the surface per unit time. The heat g is equal to the difference between the energies of the
+
+molecules arriving and leaving in equal numbers, i.e. for the same v. The value obtained for the
+coefficient in g = a(T2— Ti) is
+=oah em (a +4);
+= 2
+oo (QamT)°*  ~*
+
+the difference T2— 1 is assumed small, and so we put Ti = T2= T.
+
+PROBLEM 5. The same as Problem 4, but for the coefficients B and y.
+
+SOLUTION. The normal component of the momentum contributed per unit time by the molecules
+striking unit area of the surface of the body is half the gas pressure. Expressing the pressure in terms of
+vy, we have
+
+SP = vV(3amT).
+
+The difference between the values of this quantity at the temperature T, and T> for the same pv gives the
+
+additional force F, caused by the temperature difference. If T:— T, is small, we find
+
+yo= P/4T.
+
+For £, in accordance with (15.6), Bo = P/4.
+
+PROBLEM 6. The same as Problem 4, but for the coefficients & and @.
+
+SOLUTION. We take coordinates in which the body is at rest and the gas moves with velocity Y. the
+x-axis being normal to the surface and the xy-plane containing V The distribution function in these
+coordinates is
+
+€u m 2 2 2
+f = constant x exp|- Ste [(v. — Vi + (uy — VyY +b: if.
+
+With complete accommodstion, the reflected molecules have a distribution function with V =0: 7 is
+
+assumed to be zero.
+
+To calculate the tangential force F,, we put Vx =0. The total y-component of momentum contributed
+by molecules reaching the surface of the body is
+
+moyv,.f dP = mVy fos dT =mVyp»,
+the integration over v, being always from 0 to «. The y-component of momentum carried away by these
+molecules is zero. Thus Fy = mvVy, and so
+Go= vm = PV (mi2aT).
+Now let V.#0, V, =0. As far as the first order in V; we have
+f=fort V;(mo, T fo,

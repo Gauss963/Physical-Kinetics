@@ -1,0 +1,45 @@
+436 Kinetics of Phase Transitions
+
+Since 7 = log x’, the condition for (100.14) to be applicable, expressed in terms of
+the actual time t, is log? t > 1. [t is noteworthy that, although the relative magnitude
+of the corrections to yo decreases rapidly with increasing + and the first ap-
+proximation (100.14) becomes more and more nearly exact, the behaviour of the
+solution near the hold-up point is governed by just these corrections.
+
+Let us now calculate the grain size distribution function. The distribution
+function in the variables u and 7 is related to that in t and a by
+
+o(7,u) du =f(t,a)da, f =glde. (100.15)
+The continuity equation for this function is
+90 5 8 yg) =0, vy = dufdr. (100.16)
+or au" > . .
+The rate v, is given by (100.9), with y = 27/4, everywhere except in a neighbour-
+hood (~ e) of tg:
+~du_ _ il | ap
+vy = dr 342 u ) (u + 3). (100.17)
+The solution of equation (100.16) has the form
+o(7,uy=x[r—-7(u)—v., T(t) =[ dulv,, (100.18)
+0
+where x is a function to be determined.
+
+We have seen that all points representing grains move from right to left on the
+u-axis, pass through the neighbourhood of the hold-up point, and spend a longer
+time there if they arrive later. This neighbourhood thus acts as a sink for points
+with u > ug and as a source for the range u < Us.
+
+The distribution function to the right of uo, as 7 > ©, is determined by the points
+arriving from infinity, which correspond to grains in the “tail” of their initial (7 = 0)
+distribution. Since the number of grains in that distribution of course decreases
+rapidly (in practice exponentially) with increasing size, the distribution function in
+the range u > uy (outside the immediate neighbourhood of up) tends to zero as
+TO,
+
+In the equation of conservation of matter (100.5), the term A(7) > 0 as 7 >.
+Expressing the integral g in terms of the variables 7 and u, with a’ = u*x*a3,(0) =
+we7a*{0), we find
+
+Ke’ | wWo(7,u)du=1, « =47ai(0)/3Q; (100. 19)
+0
+here ¢ is to be substituted from (100.18), with v, from (100.17).t It is immediately
++We shall not pause to prove that the relative contribution to the integral from the neighbourhood of
+uo, Where (100.17) is not valid, tends to zero as 7 > %,

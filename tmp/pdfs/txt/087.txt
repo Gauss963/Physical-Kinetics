@@ -1,0 +1,53 @@
+78 Kinetic Theory of Gase
+
+For reference, the results of solving the more accurate transport equation for the
+thermal conductivity and the viscosity of the gas, with the model of hard spheres
+(diameter d) are
+
+k = ko(1+1.2Nd), 7 = no(1+0.35Nd), (18.2)
+where ky and x are the values obtained in 810, Problem 3 (J. V. Sengers 1966).7
+
+By making further corrections to the transport equation (arising from four-body
+collisions, etc.), it would in principle be possible to determine also the subsequent
+terms in the virial expansion of the kinetic coefficients. It is important to note,
+however, that these terms will involve non-integral powers of N; the functions
+«k(N) and 7(N) are found to be non-analytic at the point N = 0. To elucidate the
+origin of this behaviour, let us consider the Convergence of the integrals occurring
+in the theory (E. G. D. Cohen, J. R. Dorfman and J. Weinstock 1963).
+
+We take first the integral in (17.10), which determines the contribution of
+three-body collisions to the two-particle distribution function. The type of con-
+vergence of the integral is different for the different kinds of collision process
+covered by the operator Rj2;. Let us use as an example the process as in Fig. 5b.
+
+The integration is over the phase volume dz; with given phase points 7, and 7.
+As the variable in the last integration we leave the distance r; of particle 3 (at time
+t) from the point where the collision 2—3 occurred. Before this last integration, the
+integrand will contain the following factors: (1) the volume element r;’ dr; for the
+variable r3; (2) if we follow the motion of particle 3 backwards in time, it will be
+clear that the direction of its momentum p; must lie in a certain solid-angle element
+for the collision 3-2 to occur, namely the angle subtended by the region of collision
+at the distance r3, giving a factor d7/r;?; (3) another such factor arises from the
+further limitation on the possible directions of the momentum p; imposed by the
+condition that the ‘“‘recoiling’’ particle 2 enters the sphere of collision with particle
+1. Thus we get an integral of the form f dr3/r3’?, which is to be taken from r;~ d to
+ox, and we see that it converges. Similarly, it can be shown that for collision
+processes of other types the convergence of the integral is even more rapid.
+
+The contribution of four-body collisions would be expressed in (17.10) by an
+integral of similar form, taken over the phase space of particles 3 and 4, again for
+given 7, and 7.
+
+Let us consider a four-body collision of the kind shown in Fig. 6. We leave as the
+last variable of integration the distance r; from particle 4 (at time t) to the 4-3
+collision point. The difference from the preceding estimate arises because the phase
+point 7; (at time t) is not specified, unlike the point 7, in the integral corresponding
+to Fig. 5b. The position of the collision 4—3 is therefore also not fixed; it may occur
+anywhere in a cylindrical region with diameter ~d and axis along p; (shown by the
+broken lines in Fig. 6). Accordingly, the solid angle subtended by this region at a
+distance r; is ~d/rs, instead of d?/r;? as in the previous case. The integral is
+therefore of the form f dr4/rs, and so diverges logarithmically at the upper limit.
+Cutting off the integral at some distance A, we obtain a contribution to the function
+
+{The calculations, which are exceedingly laborious, are given by Sengers in Lectures in Theoretical
+Physics, Vol. IXC, Kinetic Theory (ed. by W. E. Brittin), Gordon & Breach, New York, 1967.

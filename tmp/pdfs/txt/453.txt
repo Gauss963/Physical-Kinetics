@@ -1,0 +1,48 @@
+444 Kinetics of Phase Transitions
+
+only on the sum of the squares of these components. That is. if the set of the 7; is
+regarded as an n-dimensional vector, the effective Hamiltonian is independent of
+the direction of the vector.
+
+A typical example is a purely exchange ferromagnet, whose energy is in-
+dependent of the direction of the magnetization vector. Another example is a
+superfluid (liquid helium), in which the order parameter is represented by the
+condensate wave function
+
+B=Vnoe': (103.1)
+see SP 2, §§26 and 27. This complex quantity is a set of two independent
+quantities, but the energy of a homogencous liquid depends only on the squared
+modulus |? = no, the density of the condensate.
+
+The specific properties of degenerate systems are due to the presence in their
+vibrational spectra of a soft mode, a branch which results from variations in the
+direction of the “order parameter vector”; the frequency of these is zero at the
+phase transition point. Their dispersion relation can be found from the macroscopic
+equations of motion, and must satisfy the requirements of scale invariance. As we
+shall see, this allows the kinetic critical indices to be expressed entirely in terms of
+the thermodynamic ones. We shall do this for the case of liquid helium (R. A.
+Ferrell, N. Menyhard, H. Schmidt. F. Schwabl and P. Szépfalusy 1967).
+
+In this case, the soft mode is second sound. Near the transition point, it Consists
+of combined oscillations of the superfluid velocity v, and the entropy; the normal .
+velocity oscillation amplitude in second sound is v, ~ v.p/pn, and near the phase
+transition point (the A-point) it is small, like p,. The superfluid velocity is related to
+the phase of the condensate wave function, v, = fiV®/m, so that oscillations of y,
+imply oscillations of the phase, i.e. of the direction of the order parameter vector.
+The dispersion relation for these oscillations is
+
+o> Uok, (103.2)
+where
+uy = V(TS’ ped Copn) ~ V (Tr Sip, Cop) (103.3)
+is the speed of second sound (S being the entropy and C, the specific heat per unit
+mass of the liquid): near the A-point, T and S may be replaced by their values T,
+and S, at that point, and p, (the density of the normal component of the liquid) by
+the total density p.*
+iThe speeds of first and second sound in liquid helium are calculated (see FM, § 130) as the roots of
+the dispersion relation
+a2 éP) ers) psTS? (22)
+— — + —— oo | — =.
+woe ((< spay + poCp \dp/s 0
+Outside the immediate neighbourhood of the A-point. the thermal expansion coefficient is small, and
+therefore so is the difference C,—(C,, so that we can put C, ~ C.. As T > Ti, Cp becomes noticeably
+different from C., but p, > 0, and we then arrive at (103.3).

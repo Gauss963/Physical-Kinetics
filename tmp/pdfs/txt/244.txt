@@ -1,0 +1,45 @@
+§56 Elec nagnetic Waves in a Magnetoactive Cold Plasma 235
+Figure 18 shows diagrammatically the dependence of the frequencies w, w, @;
+on the angle 6.t The curves of w,(6) and w@) nowhere intersect. They respectively
+begin at 6 = 0 from the higher and lower of the frequencies 0, and wa,. At 6 =a,
+they reach the respective values
+orn = (0,2 + whe)? (56.16)
+ca bed
+max ( Qe, wee)
+min{ Qe, wy,
+Wan
+8-0 §= 1/2
+Fic. 18.
+and w. The frequencies @, and 2, are called respectively the upper and lower
+hybrid frequencies. When 0.2 > w3.(and so certainly 07 > wii), @2, = (wpe@gi)!”.
+The position of the frequencies w,, w2, w3 largely determines the configuration of the
+various branches of the spectrum governed by the dispersion relation (56.5). Being
+quadratic in (ck/w)’, ithas two roots for given w and 6. If we follow the variation and the
+infinities of these roots as functions of w fora fixed 6, we easily obtain Fig. 19, which
+shows the functions diagrammatically. The points of intersection with the abscissa
+ne
+rf! | {
+| |
+; l TH fy
+| ! |
+| | I
+| | |
+( | |
+| |
+| { |
+{| pop
+| | Bard
+t ws lw, y
+j 74 a jv /. w
+I / | vy { /
+1 | 7 lu
+| | fy i7¢ 1/
+| / | f li
+I / i; if
+lv \/ i
+| / I! h
+lt | l
+Fic. 19.
+tit may be noted immediately that oscillations wiih the frequency w3 exist in practice only in a narrow
+range of angles close to Sar. At other angles, they are strongly damped by the cyclotron absorption at
+simple ion resonance.

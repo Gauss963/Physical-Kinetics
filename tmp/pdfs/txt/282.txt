@@ -1,0 +1,50 @@
+863 Amplification and Non-transparency 273
+(for real k), we find two equations:
+dw"/dk = 0, (62.13)
+V = dw'/dk. (62.14)
+
+Thus the greatest growth rate of the instability is given by the maximum value of
+w"(k) as a function of real k. The speed of the frame of reference in which such an
+instability occurs is determined by the corresponding value of dw'/dk. This vale of
+V may naturally be taken to define the group velocity of the wave packet in a
+convectively unstable medium.
+
+§63. Amplification and non-transparency
+
+So far, we have considered instability problems as regards the development with
+time of a perturbation specified in space at some initial instant. The Fourier
+expansion of such a perturbation includes components with real values of the wave
+veetors k, and their time dcpendence is governed by the frequencies w(K), the
+complex roots of the dispersion relation.
+
+There is, however, another possible formulation of the instability proble 1, in
+which we consider a perturbation set up with a specified time variation in some
+region of space. The Fourier expansion of such a perturbation contains com-
+ponents with real frequencies w, and their propagation in space is governed by the
+wave numbers k(w) found by solving the dispersion relation, this time for k;
+correspondingly, the wave numbers, not the frequencies, are complex. (As in §62,
+we are considering a one-dimensional problem, and therefore write k = k, in place
+of the vector k.)
+
+The fact that the wave numbers are complex may have various meanings. In
+some cases it may simply mean that the relevant waves cannot propagate in the
+medium (non-transparency): in other cases it may signify amplification of the
+waves by the medium as they propagate from the source. We must emphasize at
+once that the sign of imk certainly cannot be the criterion for distmguishing
+between these two possibilities: the waves can propagate in the positive and the
+negative x-direction, and a change in the direction of propagation is equivalent to a
+change in the sign of k.
+
+It is physically obvious that only an unstable medium can amplify. Heav., for
+example, it is clear immediately that there is non-transparency for transverse
+electromagnetic waves in a plasma with dispersion relation w? = 02 + c’k? (see §32,
+Problem 1) at frequencies w <,, for which k(w) is imaginary: the function w(k)
+given by this equation is real for all real k, so that the system is certainly stable.
+
+For an exact formulation of the problem let us consider a point source as regards
+the coordinate x, called a signal, which starts at t=0 and thereafter creates a
+monochromatic perturbation y (with some frequency wo), called the response of
+the system to the signal. The source strength is then
+
+g(t,x)=0 ; for sol (63.1)
+= constant xX &(x)e"™ for t>0.

@@ -1,0 +1,47 @@
+§ 45 Phenomena in Highly Rarefied Gases 61
+Let us consider the outflow of a highly rarefied gas from a small orifice with
+linear dimensions L. In the limit I/L> 1, this process is a very simple one. The
+molecules will leave the vessel independently, forming a molecular beam in which
+each molecule moves at the speed with which it reached the orifice. The number of
+molecules leaving the orifice per unit time is equal to the number of collisions per
+unit time between molecules and a surface with area s equal to that of the orifice.
+The number of collisions per unit wall area is P/(2amT)'", where P is the gas
+pressure and m the mass of a molecule; see SP 1, §39. Thus the mass of gas
+
+leaving per unit time is
+Q=sPV(m/27T). (15.14)
+
+If two vessels containing gas are joined by an orifice, for 1 <L in mechanical
+equilibrium the pressures P, and P, of the gases in the two vessels are equal,
+whatever their temperatures T, and T,. If |1>L, the condition of n-echanical
+equilibrium is that the numbers of molecules passing through the onifice in each
+direction are equal. By (15.11), this gives
+
+PVT, = PalV To. (15.12)
+Thus the pressures of rarefied gases in two communicating vessels will be different,
+and proportional to the square roots of the temperatures (the Knudsen effect).
+
+So far we have discussed phenomena in a large mass of highly rarefied gas in
+equilibrium by itself. Let us now briefly consider phenomena of another type,
+where the gas itself is not in equilibrium, for instance in heat transfer between two
+solid plates heated to different temperatures and immersed in a rarefied gas, the
+distance between them being small compared with the mean free path. Molecules
+moving in the space between the plates undergo almost no collisions with one
+another; after reflection from one plate, they move freely until they strike the
+other. When scattered by the hotter plate, the molecules gain some energy from it,
+and then transfer some of their energy to the cooler plate when they reach it. The
+heat transfer mechanism in this case thus differs essentially from that of ordinary
+conduction in a non-rarefied gas. It may be described by a heat transfer coefficient
+x, defined (by analogy with the ordinary conductivity) so that
+
+q=«(Tr— T)IL, (15.13)
+where q is the amount of heat transferred per unit area of the plates per unit time,
+T, and T, the temperatures of the plates and L the distance between them. The
+value of «x may be estimated in order of magnitude by means of (7.10). Since
+collisions between molecules are now replaced by collisions of molecules with the
+Plates, the mean free path | must be replaced by the distance L between the plates.
+Thus
+
+k ~ LiN ~ PL/V(mT). (15.14)
+The heat transfer coefficient in a highly rarefied gas is proportional to the pressure,
+mM Contrast to the conductivity of a non-rarefied gas, which is independent of the

@@ -1,0 +1,50 @@
+§15 Phenomena in Highly Rarefied Gases 65
+The integral containing v(0) is evidently zero, and so
+Q =2nR[dvfdz]:~0 { zcos 0 do dz.
+To carry out the integration, we take coordinates r and ¢ in the plane of the cross-section considered,
+r being the distance of a variable point A‘ from a fixed point O on the circumference of the
+cross-section, and y the angle between OA‘ and the radius of the cross-section (Fig. 3). A molecule
+ee ee ae
+7 \
+/ \ /\
+/ \ fl \
+tN i, 4
+H l |
+Jo
+if TH |
+\ | } “7 \n ]
+V/s 2-7 VW
+\ L/ “7 xls
+NI /\- WwW
+A oO
+Fic. 3.
+reflected from the wall at a point A on the same generator as O and then passing through A’ must have a
+velocity at an angle 9 to the normal to the tube surface at A such that
+cos f= r cos p
+am Vire zy
+The solid-angle element may be written
+do = rdrdp z
+rez Vrtrzy
+the area r dr dg is projected on the plane perpendicular to the line AA’, and the result is divided by the
+Square of the length of that line. The integration is carried over the region —27 Sy <27, OSr<
+2R cosy, —~™<z <, and the result is
+Q = (8aR’/3)dvf dz.
+Finally, putting »y = P/V(2amT). we obtain
+_ 4nR? P2 Pi )
+O= Sr Ven (75: VTP
+where the difference in parentheses is between the values of P/V T over a length L of the tube; the
+Teplacement of the derivative by the difference is allowable because Q, and therefore this derivative, are
+constant along the tube.
+
+PROBLEM 9. Assuming complete accommodation, find the frictional force between two Solid planes at
+a distance apart L<{, moving at relative speed V and having temperatures Ti and T2.
+
+SOLUTION. Let plane | (at temperature T,) be at rest, and plane 2 be moving at speed V in the
+x-direction, and let the y-direction be from plane | to plane 2. Molecules with speeds vy >0 and vy <0
+are reflected from planes | and 2 respectively; with complete accommodation, their distribution functions
+are
+
+f= 2Ni ex (-2¢) for >0
+QamTy PL 27, byes
+___2N2 m(v~ Vy
+f~ GamTy™ 2 exp( Is ) for v, <0,

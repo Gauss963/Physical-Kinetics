@@ -1,0 +1,49 @@
+§20 Fluctuations of the Distribution Function in a Non-equilibrium Gas 85
+be established by using the relation between the correlation function and the
+two-particle distribution function f ' defined in $16. In a steady state the function
+Fr. l\; m2, 2), like f(r, T), does not depend explicitly on the time.
+
+To derive this relation, we note that, since the volume dz = d*x dT is infinitesi-
+mal, it cannot contain more than one particle at a time.t Hence the mean number
+f dz is also the probability that a particle is in the element dz (the probability that
+there are two particles in it at once being a quantity of a higher order of smallness).
+It follows that the mean value of the product of the numbers of particles in the two
+elements dz, and dz, is equal to the probability of simultaneously finding one
+particle in each of them. For a given pair of particles this is the product fi? dz, dt,
+by the definition of the two-particle distribution function. Since a pair of particles
+can be chosen from the (very large) total number of particles in W(V - 1) ~ N?
+ways, we have
+
+(fidr . fades) = NFR dry daa,
+
+The equation (fifo) =.4°f@ thus obtained relates, however, only to different points
+in phase space. The passage to the limit mr, ')->r, 1 makes it necessary to take
+into account that, if dz; and dz. coincide, an atom in dz, is also in dz. A relation
+which allows for this is
+
+(fifa) = NFR + fid(r — r5(P1 — Ua): (20.4)
+when it is multiplied by dz,dz, and integrated over some small volume Ar, the first
+term on the right gives a small quantity of the second order, « (Ar)’, and the term
+containing the delta functions gives f Az, a first-order quantity. Thus we have
+
+((f far)) = fdr,
+Ar
+
+as it should be, since as far as first-order quantities there can only be either no
+particle or one particle in the small volume Az.
+
+Substituting (20.4) in the definition of the single-time correlation function
+
+(8f (O)5F2(0)) = (f:(0)F2(0)) — fifa,
+we obtain the required relation between it and the two-particle distribution func-
+tion:
+
+(f (0)5f.(0)) = N?FP — fifa + fidOn — (11 - TY). (20.5)
+
+In an ideal gas in equilibrium, the two-particle distribution function reduces to the
+Product f? = fifo/N?, and (20.5) reduces to (19.6). In any case, ff? tends to this
+Product as the distance between the points 1 and 2 increases, so that
+
+(8f,(0)8f.(0)) +0 as [ry —1| >. (20.6)
+
+tThe derivation which follows is a paraphrase of the argument in SP 1, §116,

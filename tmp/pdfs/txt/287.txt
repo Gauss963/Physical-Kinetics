@@ -1,0 +1,46 @@
+278 Instability Theory
+W~ Wo W=~ Wo
+| /
+/ /
+| /
+I = /
+/ oo oo /
+eo ~.|/
+a tho / oN hho
+/ NL
+, / ~~
+' /
+' ij
+! /
+(A) (B)
+W- Wo W- Wo
+/ /
+| | /
+H ! a /
+ee Se f/
+ad k= Ko j\ >~~2 k-Ko
+am ! / ~ = S
+_— H /
+/
+-— . | /
+/
+i | /
+(C) (D)
+Fic. 23.
+v2. These functions are shown in Fig. 23 for four cases:
+(A) € >0, v,v2>0,
+(B)e>0, vw2<0,
+) 102 (64.6)
+(C) € <0, v,v2.>0,
+(D) e<0, v,b2< 0,
+which we shall consider in turn.
+
+(A) Here the functions w(k) are real for all (real) k, and the system is therefore
+stable. The functions k(w) are also real for all w, so that the waves propagate
+without amplification for all w.
+
+(B) The functions w(k) are real for all k, and the system is therefore stable. The
+functions k(w) are complex in the frequency range
+
+(w — wo)’ < 4levrv2|[(v;— 02). (64.7)
+Since the system is stable, there is non-transparency in this range.

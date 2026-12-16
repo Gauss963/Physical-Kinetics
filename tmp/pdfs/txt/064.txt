@@ -1,0 +1,52 @@
+§14 Phenomena tn Slightly Rarefied Gases 55
+The velocity distribution over the tube cross-section when Q = 0 is
+v= n(Zea1)
+PVR dx”
+The gas flows along the walls in the direction of the temperature gradient (v > 0), and near the axis of
+the tube it flows in the opposite direction (v <0).
+
+PROBLEM 2. Two tubes of length L and different radii (Ri<R2) are joined at their ends; the
+junctions are maintained at different temperatures (T2 > T,), the difference being small. As a result of
+thermal slip, a circulatory motion of gas is established in the tubes. Find the total gas flow through the
+tube cross-sections. ‘
+
+SOLUTION. Dividing (1) in Problem 1 by R° and integrating along a closed contour formed by the two
+tubes, we have
+
+pyr 2 x RrRr
+= PPT iT, —T (RZ -R .
+Q L (Ta -— TiRz I YRAFRS
+The flow takes place in the direction shown in Fig. 2.
+q
+.
+h
+Fic. 2.
+
+PROBLEM 3. Determine the force F acting on a sphere of radius R immersed in a gas where a
+constant temperature gradient VT = A is maintained.
+
+SOLUTION. The temperature distribution within the sphere is given by
+
+3x:
+= 6,
+T K+ Des Arcos
+
+where «i and «2 are the thermal conductivities of the sphere and the gas; r and @ are spherical! polar
+coordinates with the origin at the centre of the sphere and the polar axis along A (see FM, §50, Problem
+2). Hence we find for the temperature gradient along the surface of the sphere
+
+1 aT 3K2 .
+
+—- = -_="2_ sina.
+
+R 2é kK, + 2K2 Asi
+
+The laminar flow of the gas resulting from the thermal slip is determined only by the one vector A
+
+The corresponding solution of the Navicr-Stokes equation may therefore be sought in the same form as
+in the problem of liquid flow past a sphere moving in it (see FM, §20):
+A+n(A.n) 3n(A.n)-A
+yv=~-a —, b a
+where n= rjr; the additive constant in v is omitted, since we must have v = 0 as r>=. The constants a
+and b are found from the conditions
+t}=0, ve=(piR)eT/ae at r=R;

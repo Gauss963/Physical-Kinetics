@@ -1,0 +1,52 @@
+e108 the Virial Expansion of the Kinetic Coefficients 77
+where the Collision 1-3 would occur only if the path of particle 3 were unaffected
+by its collision with particle 2;+ for this process, S13 = $Sz but S,;% 1, so that
+Ris = — S2813+ Sp.
+
+In the same kind of way as the integral Co”) was transformed in 816, one of the
+six integrations with respect to coordinates in the three-body collision integral can
+be carried out; the interaction potential U,. then no longer appears explicitly in the
+formulae.t
+§18. The virial eapansion of the kinetic coefficients
+
+It was shown in §§7 and 8 that the thermal conductivity and the viscosity were
+independent of the gas density (or pressure) because only pair collisions of
+molecules were taken into account. For such collisions, the collision frequency, i.e.
+the number of collisions undergone by a given molecule per unit time, is propor-
+tional to the density N, the mean free path |x I/N, and since y and « are
+proportional to Ni they are independent of N. The values no and x thus obtained
+are, of course, only the first terms in expansions of these quantities in powers of the
+density, called virial expansions. In the next approximation, there is already a
+density dependence in the form
+
+k = Ko(1+ aNd), 1 = nol + BNd’), (18.1)
+where d is a parameter of the order of molecular dimensions, and a and B are
+dimensionless constants. These first corrections have a twofold origin reflected in
+the correction terms C™ and C, in the transport equation. Three-body collisions
+(whose frequency is proportional to N) decrease the mean free path. The non-
+localness of the pair collisions makes possible a transfer of momentum and energy
+across a Certain surface without its actually being crossed by the colliding particles:
+the particles approach to a distance ~ d and then separate, remaining on opposite
+sides of the surface. This effect increases the momentum and energy fluxes.
+
+The solution of the problem of thermal conduction or viscosity with the more
+accurate transport equation (17.12) is to be based on the procedure as already
+described in §§6-8. We seek the distribution function in the form f = fo(l + x/T),
+where fo is the local-equilibrium function, and x/T ~ I/L is a small correction. The
+three-body collision integral C®, like Co™, is zero for the function fo. We must
+therefore retain the x term in it, and so the integral C® is, relative to the
+Boltzmann integral C®, a correction of relative order ~(d/r)°. In the integral C,®,
+however, which contains spatial derivatives of the distribution function, it is
+Sufficient to take f =f», and in this sense the term C,” should be taken to the
+left-hand side of the equation, where it gives a correction of the same relative order
+~(d/F. Thus the two additional terms C® and C,® in the transport equation give
+Contributions of the same order.§
+
+tHaving regard to the sense of action of the S operators, we must follow the paths of the particles
+backwards in time. .
+
++The transformation is carried oul in a paper by M. S. Green (Physical Review 136, A905, 1964).
+derntis wreument clears up any misapprehension which mighl arise because the integral uy? contains
+
+ives af/ar ~ fJL, which are not found in C™, as a resull of which the two terms might appear lo give
+Corrections of different orders of magnitude.

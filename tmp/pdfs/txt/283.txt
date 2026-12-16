@@ -1,0 +1,46 @@
+274 Instability Theory
+
+We shall not specify the physical nature of the perturbation y, nor therefore that
+of the source strength g. The only important point is that the wk-components of the
+perturbation are determined from the source by
+
+Yuk = Burl A(a, k). (63.2)
+This expression is derived from the inhomogeneous linearized “equation of
+motion” of the system, in which g(t, x) acts as the “right-hand side’, just as (62.4)
+was the solution of the homogeneous equation with the initial condition specified
+by the function g(0, x). The source (63.1) ist
+Lux = constant/i(w — wo). (63.3)
+fhe function f(t, x) is then found from the inversion formula
+otic eit dw
+= x — -
+W(t, x) = constant [.. Po) 7 Ses (63.4)
+eo eit
+P(w, xX) = sam dk. 63.5
+=] Xow (63.5)
+This expression necessarily satisfies the equation q(t, x) = 0 for t<0 in accordance
+with the conditions of the problem: the perturbation occurs only after the source
+comes in at t= 0.
+
+The problem is now to find the asymptotic expression for W(t, x) far from the
+source {|x| > ~) in steady conditions, i.e. at a long time after the source begins to
+operate (1). If the perturbation then tends to zero as x > +, we have
+non-transparency: if it increases in one or other direction from the source, there is
+amplification. In either case, we can evidently speak of only a convectively
+unstable (or a stable) system. With absolute instability, the perturbation increases
+without limit in the course of time at every point in space, so that no steady
+conditions can possibly be reached.
+
+To find the required asymptotic form, we note first of all that the asymptotic limit
+t->< must be taken before |x|: since the perturbation cannot propagate to
+infinity in a finite time, y > 0 as |x| > & for finite t.
+
+As in §62, we move the contour of integration with respect to w in (63.4)
+downwards in order to get the asymptotic expression as t> ©. The analytical
+properties of D(w, x) are similar to those of p(w, x) in §62. Since the system is
+assumed only convectively unstable, ®(w,x) has no singularity in the upper
+half-plane of w, and the highest singularity of the integrand in (63.4) is the pole
+@ = wo on the real axis. Hence the asymptotic form as t > © is
+
+H(t, x) & eM D(wo, x). (63.6)
+tIn calculating g.4, it must be remembered that the integration in the inverse Iransformation formula is
+taken along a Contour with im w > 0; hence e“' +0 as I> ™,

@@ -1,0 +1,35 @@
+§53 The Distribution Function in a Magnetic Field 221
+and a weak variable electromagnetic field in which
+E, B’ « eltker-at) (53.2)
+From Maxwell's equations,
+wB'[c =kxXE. (53.3)
+We substitute in (53.1) B= Bo+B’, and express the distribution function as
+f =fot 5f, where fo is the stationary uniform distribution in the absence of the
+variable field; the small correction 6f depends on f and r in the same way (53.2) as
+the fields E and B' to which it is proportional. Separating the zero-order and
+first-order terms (relative to the weak field) in the equation, we obtaint
+0
+ot vx B, = 0, (53.4)
+(kv —o)af-<  28f _ , afo { J }
+i(k .v— w)df aX Bo dp ° op E+ ~vx(kx E) ‘ (53.5)
+Let v, and k, denote the components of the vectors v and k along the field Bo; v,
+and k,, the components in the plane perpendicular to Bo; g, the angle between v,
+and the plane of k, and Bo, measured in the direction of rotation of a coikscrew
+driven along By. The variables v,, v, and g are cylindrical polar coordinates in
+y-space. In these variables, (53.5) becomes
+i(k,v, +k,v, cos p ~ w)5f + wed5flap = efE + t vx (kx E)} « Ofoldp. (53.6)
+From (53.4) it follows that dfo/de =, i.e. fo can be any function of p. and p, only:
+fo=folPz p.), (53.7)
+a result that is obvious for a collisionless plasma, since p, and p, are the variables
+not affected by the magnetic field.
+To simplify the formulae, we use the notation
+a =(k,v,—w)/oge, B= ki v lose, (53.8)
+ea 1
+Q(v., v9) = 2 OE. fee vx (kx B)} (53.9)
+If fy depends only on the electron energy ¢€ = p’/2m, the derivative dfo/dp=
+v dfo/de, and its product with the second term in the braces is zero, so that
+= Af
+Q=ar ae E (53.10)
+Hn a Cold plasma, there was no need to take account of the Lorentz force exerted by the weak field
+B’, since it is of the second order of smallness when the intrinsic movement of the particles (in the
+absence of the field) is neglected.

@@ -1,0 +1,44 @@
+288 Insulators
+
+the operator U analogous to (66.2). The differentiation of O with respect to the
+coordinates to obtain the operators U,, gives the additional factor k which leads to
+the results (66.13) and (66.14).
+
+$67. The transport equation for phonons in an insulator
+
+{In a solid crystal, the phonons form a rarefied gas, and their transport equation
+is obtained in a similar way to that for an ordinary gas.
+
+Let N =N,(t,r,k) be the distribution function for phonons of type g. The
+transport equation for each type of phonon is written as
+
+oN oN
+a te op = CIN), (67.1)
+where u = da/dk is the phonon velocity.
+
+An import .nt difference from the case of ordinary gases, however, is that in
+collisions in the phonon gas neither the number of phonons nor (because of
+Umklapp processes) their total quasi-momentum is in general conserved The only
+remaining conservation law is that of energy, expressed by
+
+> | wC(N)@Pki(27)' = 0. (67.2)
+x
+Multiplying (67.1) by w, integrating over d’k, and summing over g, we obtain the
+law of conservation of energy in the form
+dE/ot + div q=0, (67.3)
+where the thermal energy density E of the crystal and the energy flux q are given
+by the obvious expressions
+E=> | oNd@kil(2ny, q=> | wuN @ki{(2r)’. (67.4)
+& g
+
+The collision integral in (67.1) must in principle include all processes that can
+occur as a result of the interaction of phonons of type g with all other phonons. In
+practice, however, the chief contribution to it comes from the three-phonon
+processes discussed in §66. Processes involving a greater number of phonons arise
+from subsequent terms in the expansion of the Hamiltonian in powers of the
+displacements of the atoms: these terms decrease rapidly as their order increases.
+The reason for the decrease is that the ratio of the vibration amplitude £¢ to the
+lattice constant d is small; in solid crystals, it remains small at all temperatures up
+to the melting-point.t For a rough estimate, we can begin from the classical relation
+
+tExcept in the “quantum cryslaI”, solid helium.

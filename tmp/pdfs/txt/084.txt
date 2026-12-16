@@ -1,0 +1,50 @@
+§17 The TI — sport Equation Including Three-particle Collisions 75
+
+Next, substituting (17.10) in (16.7) and changing everywhere from the functions
+fOtof= Nf™, we have the transport equation in the formt
+
+ft) yy, Aft) Cary 4 COY), (17.12)
+ot to) 5 is
+where
+a _faUn a ce 17.13
+CO~F(t, 71) = | = 5 (Siof(t, F(t, 72)} do, (17.13)
+ori a Pi
+1 (aU Ca
+
+COEF (t, 71) = W | Ore . ap, {Riosf (t, TF (t, 2) (t, 73)} dt drs. (17.14)
+The first of these is the pair collision integral, and the second is the three-body
+
+collision integral. Let us consider their structure in more detail.
+
+In both integrals, the integrands involve functions f taken at different points in
+space. In the pair collision integral, the effect of this “non-localness” is to be
+separated as a correction to the ordinary (Boltzmann) integral. To do so, we expand
+the functions f, which vary only slowly (over distances ~d), in powers of r.—1r1.
+
+Since these functions in the integrand are preceded by the operator Sy, let us
+first consider the quantities Spr and Spr. into which that operator transforms the
+variables r; and ro. The centre of mass 3(r +42) of the two particles moves
+uniformly in the two-body problem; the operator S,. therefore leaves this sum
+unchanged. We can thus write
+
+Spry = Sor +m) +30 - 12)
+= ry +r - 11) — 382-1),
+Siang = 0) +402 — 11) +4820 — 1).
+Now, expanding the functions
+Snf(t, ry, pi) = f(t, Sur, Pio),
+Sof (t, rs, p2) = f(t, Sar, P20)
+in powers of r)—r, as far as the first-order terms, we obtain
+CO%) = CMF) + CMG), (17.15)
+where
+fea) aUpn 9a
+Co "(GF (t, m1, pi) = an ap lt Yr, prof (t, r2, pro} d72, (17.16)
+Lfaupn a a
+CPC (Gr, pd) = 5 | on ap {te 1) ZFC ry pw) f (6 82, Pro)
++ a a .
+F(t, r1, pio) ar, fit ¥1, pro) — f(t, ri, pro) arth Mn, pw) | - Spr - 1} dt;
+(17.17)
+the differentiation with respect to r, is taken at Constant pjo OF poo.
+
+tThe way to derive the correction tcrms to the Boltzmann equation was pointed oul by N. N.
+
+Bogolyubov (1946). These terms were first brought to their final form by M. S. Green (1956).

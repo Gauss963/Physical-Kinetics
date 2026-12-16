@@ -1,0 +1,51 @@
+§70 Phonon Scattering by Impurities 301
+
+The higher-order processes, involving a larger number of phonons, lead to a
+temperature dependence of a similar type, with A the lowest possible value of the
+energy of the initial phonons in each process (or, equivalently, half the least total
+energy of all phonons, initial and final, taking part in the process). In principle, it
+may happen that this value is less than for three-phonon processes, in which case
+the contribution of higher-order processes to the thermal conductivity may become
+predominant, despite the fact that the coefficient of the exponential decreases, of
+course, as the order of the process increases.
+
+Unlike the Umklapp process frequency vy, the effective frequency vy of normal
+collisions decreases as a power of the temperature; we shall determine the
+relationship, in order to use it in 871.
+
+Normal collisions take place between acoustic phonons with w ~ T, which form
+the majority. Their quasi-momenta k ~ w/u ~ T/u. In the collision integral (67.17).
+the integration is over a surface with area -~ k’ distinguished by the delta function
+in a volume ~k’. In this region, the functions No~ 1 and w & k’, according to
+(66.14). Hence vy « T°. The proportionality coefficient is most simply determined
+from the condition that when T ~ © this expression and the estimate (68.3) must
+give the same result, so that
+
+vy ~ T'/O* Mud. (69.15)
+§70. Phonon scattering by impurities
+
+In §§68 and 69 we have assumed that the crystal lattice is ideal and free from
+defects. Let us now consider the possible significance of phonon scattering by
+impurity atoms as regards thermal conduction in insulators.
+
+In relation to the long-wavelength acoustic phonons, the impurity atom is a point
+defect in the lattice. A characteristic property of scattering by such defects is that
+it is elastic (the phonon frequency is unchanged), and the scattering cross-section
+decreases rapidly with the frequency, i.e. with the wave number, as k*.t
+
+The collision integral for phonon scattering by impurities is
+
+C(N,) = Nine { wk, k {Nel + Ni) — NCL + ND }6(e' — w) AR 2czP. (79.1)
+As usual, the first term in the braces gives the number of scattering events per unit
+time which bring a phonon into a state with a given quasi-momentum k from states
+with any other values k’ that correspond to the same energy. Similarly, the secund
+term gives the number of scattering events that take phonons from that state into
+any other. If the impurity atoms are arranged randomly, and the mean dis ‘nce
+between them is much greater than the scattering amplitude, then different atoms
+scatter independently and the probabilities are additive. Under these conditions,
+which have been assumed in (70.1), the total number of scattering events is
+
+*This is a general property of sound wave scattering by obstacles small compared with the
+
+wavelength; cf. FM, §76. Compare also the corresponding case in the scattering of Iong electromagnetic
+waves (Fields, §79).

@@ -1,0 +1,43 @@
+90 The Diffusion Approximat
+where
+
+x 1
+
+Aa =| qaw(p,a) 44, Bos =5{ aoasw(,a) Aa (21.3)
+Thus the transport equation is now a differential (not integro-differential) equation.
+The quantities A, and B,g may be symbolically written as follows to show their
+significance more clearly:
+
+Aa => aelbt, Bag =D Gael 28t, (21.4)
+where the summations are over the (large) number of collisions that occur in the
+time &t.
+
+The expression on the right of (21.2) is the divergence in momentum space,
+— 0S,/0Pe, of the vector
+
+S.= Af —5>-(Busf)
+“ app
+=—A.f—- Bupofl ape, (21.5)
+Aa = Ag + 8Bagl ap.
+Thus equation (21.2) is, as it should be, an equation of continuity in momentum
+space, and so the number of particles is automatically conserved in the process.
+The vector s is the particle flux density in momentum space.
+
+According to equations (21.4), the coefficients in the transport equation are
+expressible in terms of the average characteristics of the collisions, and in this
+sense their calculation is a purely mechanical problem. In fact, however, there is no
+need to calculate the A, and Bag individually; they can be expressed in terms of
+one another by means of the condition for the flux to be zero im statistical
+equilibrium. In the present case, the equilibrium distribution function is
+
+f = constant x exp(—p?/2MT),
+where M is the mass of the heavy gas particles and T the temperature of the light
+gas. Substitution of this expression in the equation s = 0 gives
+MTA, = BagPgz.- (21.6)
+Thus the transport equation becomes
+aft.p) 2 f (88 #f
+ry ape Bog mTit ape) | (21.7)
+
+The coefficients in the first two terms of the expansion of the collision integral
+are of the same order of magnitude; the reason is that the averaging of the first
+powers of the quantities q, in (21.4), whose sign is variable, involves a greater

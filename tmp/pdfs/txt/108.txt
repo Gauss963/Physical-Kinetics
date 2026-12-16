@@ -1,0 +1,45 @@
+§23 Flu ations in a Weakly Ionized Non-equilibrium Gas 99
+
+The transport equation (22.1) takes account of the collisions of electrons only
+with molecules, not with other electrons. There is therefore no mechanism here to
+establish a single-time correlation between electrons with different momenta, and
+the “initial”? condition for the function g(t, p) is the same as in the equilibrium state.
+Since we are concerned with the fluctuation of the distribution function averaged
+over the whole volume of the gas, the constancy of the number of particles
+electrons) has to be taken into account.T According to (20.17), we then have
+(
+
+ny — Liz r I; Fin!
+(8f (0, p)dfO, p’) = a Lf (P)S(P— PD — 77 FPF
+e
+(where N, is the electron density), and hence for the initial function
+l1-
+
+200, p) = | f@)\v—V), (23.6)
+where V is the mean electron velocity in the state having the distribution f(p). This
+velocity is, of course, parallel to the field E; we may write it as
+
+V=-—ebE, (23.7)
+where b is the mobility. The constancy of the total number of electrons signifies
+that f 5f d’p = 0, and so
+
+| g(t, p) d°p =0. (23.8)
+Following the method described in § 19, we take the one-sided Fourier transform
+of (23.5), multiplying by e““ and integrating with respect to t from 0 to ». The term
+e“ag/at is integrated by parts with the initial condition (23.6) and the condition
+g(~, p) = 0. The result is
+. 1 a [mTp? (v ag
+ing? — et. alapye?— 2 [mTP* (2 gn 4 28°)
+iop™—e(E. apie —Fr55 | i Te tap
+I<
++ Noo f tgp) 2) do = 5 Fv V), (23.9)
+where
+2°, p) = [ e™ p(t, p) dt. (23.10)
+TAs we are concerned only with the influence on fluctuations of the departure from equilibrium
+caused by the presence of the field, we neglect fluctuations of the total number of electrons resulting
+from ionization and recombination processes. These fluctuations may be strictly absent when all the
+electrons are formed by impurities with low ionization potential; the total number of electrons is then
+simply equal to the total number of impurity atoms. We also neglect fluctuations in the concentration of
+neutral molecules. The relative fluctuation of this concentration is certainly small in comparison with the
+corresponding quantity for electrons, since the electron density is much less than the molecular
+concentration.

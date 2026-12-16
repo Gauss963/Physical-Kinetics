@@ -1,0 +1,51 @@
+430 Kinetics of Phase Transitions
+The integrand has a sharp maximum at a =a,,. Using the expression (99.3) near
+that point, we can extend the integration with respect to a — a, in (99.9) from — to
+2%, regardless of precisely where (outside the critical range) the upper limit in (99.8)
+and (99.9) is taken, i.e. precisely where the boundary condition is imposed. The
+result is
+
+s =2V (alT)B(ac)folacr)- (99.10)
+This is the number of “viable” nuclei (i.e. those that have passed through the
+critical range) formed in stationary conditions per unit time and per unit volume of
+the metastable phase, expressed in terms of the equilibrium number of critical
+nuclei given by the thermodynamic theory.
+
+For the distribution function f(a) itself, formula (99.8) in the subcritical range
+gives simply f(a) ~ fo(a). Above the critical range, (99.8) tells us only that f <fo, in
+accordance with the boundary condition stated. It is evident from the physical
+picture of the process that in this range the distribution function is constant: having
+reached that point, the nucleus becomes steadily larger, with practically no change
+in the reverse direction. Accordingly, we can here neglect the term containing the
+derivative éf/da in the flux (99.5), writing s = Af. From the significance of the flux
+s, the coefficient A acts as a velocity in size space, da/dt. The growth of a nucleus
+beyond the critical range, however, takes place in accordance with the macroscopic
+equations, by means of which the derivative da/dt can be independently deter-
+mined:
+
+A = (daldt) macros (99.11)
+the subscript indicating the result of such a calculation.¢
+
+From (99.6), we then find
+
+T da
+
+B(a) R min(a) (a i
+T da
+= grata =a (at na (99.12)
+
+Strictly speaking, the function B(a) thus calculated pertains to the range a > dcr,
+whereas we are interested in the value of B(a.,) for substitution in (99.10).
+However, since B(a) has no singularity at a = a,,, the function just found can be
+used at that point also. As a—a,,, the derivative (da/dt)macro tends to zero (the
+nucleus is in—unstable—equilibrium); division by a — a,, gives a finite result.
+
+Formula (99.12) makes it possible in principle to calculate the coefficient B(a.)
+and hence the rate of formation of nuclei, without using a microscopic treatment.
+
++The question may arise of the correspondence between (99.11) and the “microscopic” definition
+(21.4), according to which the rate Y Sa/S5t (summed over elementary growth events) is not A itself bul
+the sum A= A+ Ba), But the derivative B‘(a) is small (outside the critical range) in comparison with
+the value (99.6), which includes the large factor Rin/T, and must be omitted. Quantities of this order
+have already been neglected in deriving (99.6), when the coefficient of the exponential in (99.1) was
+regarded as constant.

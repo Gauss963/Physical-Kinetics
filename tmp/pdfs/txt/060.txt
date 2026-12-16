@@ -1,0 +1,47 @@
+§14 Phenomena in Slightly Rarefied Gases 51
+in them whose xy-component contains that square. The largest terms in oS) can
+only be those of the form
+
+pl’(aV,Jdy) div V ~ pl?V7/x6.
+Their ratio to 0 is oo ~ 1V/xi ~ (1/5), which is again of the second order.
+
+We shall now show that the correction terms in the conditions at gas-—solid
+boundaries yield effects of the first order in I/L. It follows that appreciable
+consequences of the rarefaction of the gas occur near solid surfaces.
+
+In non-rarefied gases, the boundary condition at the surface of a solid is that the
+temperatures of the gas and the solid are equal. In reality, however, this is an
+approximate condition, and applies only if the mean free path may be regarded as
+infinitesimal. When the finite mean free path at the surface of contact between a
+solid and a non-uniformly heated gas is taken into account, there is a difference of
+temperatures, which falls to zero, in general, only when there is complete thermal
+equilibrium and the gas temperature is constant.
+
+Near a solid surface (at distances from it that are small, but not too small), the
+temperature gradient of the gas may be assumed constant, so that the temperature
+varies linearly with the distance. In the immediate neighbourhood of the wall,
+however, at distances ~l, the temperature variation is in general more complex and
+its gradient is not constant. The continuous curve in Fig. 1 shows the approximate
+form of the gas temperature near the surface.
+
+However, this true form of the temperature in the vicinity of the wall, which
+relates to distances comparable with the mean free path, is not important when
+considering the temperature distribution throughout the gas. As regards the tem-
+perature distribution near a solid wall, we are mainly concerned with only the
+straight part of the curve in Fig. 1, which extends to distances large compared with
+
+Tr
+yi
+7
+Vv
+78T
+4
+I ‘
+<>
+9
+Fic. 1.
+
+tIn referring to the temperature of a gas in regions whose size is of the order of the mean free path, it
+is necessary, strictly speaking, to define what is meant by temperature. In the present case it will be
+defined in terms of the mean energy of the molecules at a given point in the gas, the function which
+determines the temperature from that mean energy being taken as the same as for large volumes of gas.

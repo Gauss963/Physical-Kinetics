@@ -1,0 +1,35 @@
+416 Superconductors
+where
+Ps = (C4 420s, p £k). (96.17)
+With (96.7), (96.11) and (96.12). we obtain for the current density
+ur k= ~228 § { +, py ap _ Ne?
+id= -T DY | peli. P) oa Gg AGW,
+x being given by (96.16). As the vectors j and A are transverse to k, we average in
+the integrand over the directions of the vector p, in the plane perpendicular to k.
+The functions @” and ¥® in (96.16) do not depend on the direction of p,;
+averaging of the factor p,(p_.A) converts it to Ap’ sin?46, where @ is the angle
+between p and k. We thus have the following final expression for the Matsubara
+susceptibility:
+Ne? &’T | oe
+= 4 ; x
+Qu (Zs, k) me + mec » p sin’ 6
+XK [GP ) GOP) + FO(P)FOP_) Cpl2zy. (96.18)
+Let us now make the analytical continuation of this function from the discrete
+series of points £,=2saT to the whole of the right-hand half of the complex
+t-plane, i.e. to the upper half of the w-plane (@ = if). This amounts to the analytical
+continuation of the integrand in (96.18): let us consider its first term, for
+example:
+In(E)= TD GC + 2) GAC Ms)
+=T Y G((2s' + NaT)G (2s' + aT ~ &). (96.19)
+For brevity, we omit the index (0), and replace the arguments p. = p + 3k by suffixes
++. This expression may be written as the integral
+Iu(G) = inf G,(z)G(z — &) tan(2/2T) dz, (96.20)
+taken along the three closed contours C;, C, and C; in Fig. 32, which together
+enclose the infinite set of poles of the factor tan(z/2T) at the points z = (2s'+ l)aT
+(marked by strokes in the diagram). The residues of the integrand at each pole give
+corresponding terms in the sum (96.19); at infinity, G(z) « 1/z, and the integral
+therefore converges. In choosing the contours, we have used the fact that G(z) is
+analytic in each of the two half-planes:
+G¥(iz), rez >0;
+G(z) = >
+42) (oni), rez <0,

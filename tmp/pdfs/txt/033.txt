@@ -1,0 +1,45 @@
+24 Kinetic Theory of Gases
+§8. Viscosity in the gas
+
+The viscosity of a gas is calculated by means of the transport equation in the
+same way as the thermal conductivity. The only difference is that the deviation
+from equilibrium is due not to the temperature gradient but to the non-uniformity
+of the gas flow as regards the macroscopic velocity V. It is again assumed that the
+characteristic dimensions of the problem L >I.
+
+There are, as we know, two kinds of viscosity, the corresponding coefficients
+being usually denoted by n and ¢ They are defined as the coefficients in the
+viscous stress tensor ogg Which forms part of the momentum flux tensor:
+
+Tap = Pé.6 + pVaVp — Caps (8.1)
+
+ong =2n( Vag — s8up div V) + (Sap div V, (8.2)
+
+where V,, is defined by (6.12); see FM, §15. In an incompressible fluid, only the
+
+viscosity n occurs. The “second viscosity” ¢ appears in motion such that div V # 0.
+It is convenient to calculate the two coefficients separately.
+
+Omitting the temperature-gradient term from the general transport equation
+
+(6.19), we can write
+Mvqvp( Vag — s5ag div V) + [hniv? — €(T)/c,] div V = I(x), (8.3)
+where the terms containing the first and second viscosities have been separated on
+the left-hand side. In calculating the first viscosity, we have to assume that
+div V = 0. The resulting equation can be identically rewritten as
+m(vqvg — 38opb7) Vop = E(x), (8.4)
+where the two tensor factors on the left have zero trace.
+
+The solution of this equation is sought in the form
+
+x= Bop V apy (8.5)
+where g.g(T) is a symmetric tensor; since the trace Vo. = 0, by adding a term in dag
+to gag We Can always ensure that g,, = 0, without altering y. The equation for gag is
+
+m(vatg ~ 38ag0) = I(gop)- (8.6)
+The extra conditions (6.3) are necessarily satisfied.
+The momentum flux is calculated from the distribution function as the integral
+(5.8). The required part of this, namely the viscous stress tensor, is
+og = —(m/T) | vevpfox AT = Nopys Vys» (8.7)
+maps = ~ (mT) { forarszys AT. (8.8)
+{

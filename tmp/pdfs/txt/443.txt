@@ -1,0 +1,45 @@
+434 Kinetics of Phase Transitions
+
+Lastly, the conservation of the total quantity of solute is expressed by
+A+q=constant=Q, q(t)=$7 | a*f(t, a) da, (100.5)
+
+where Q is the total initial concentration and g the volume of precipitated grains
+
+per unit volume of the solution.
+
+Equations (100.3)-(100.5) form a complete set of equations for the problem
+concerned. They can be transformed so as to involve variables that are more
+convenient for the analysis.
+
+We use the dimensionless quantity
+
+X(t) = Ger(t)/acr(0). (100.6)
+As t >, the supersaturation A(t) tends to zero, and the critical radius cor-
+respondingly tends to infinity. Hence, as t varies from 0 to ™, the quantity
+7 =3 log x(t) (100.7)
+also varies monotonically from 0 to ©, and we shall take this as a new time
+variable. As the unknown function in (100.3) we take the ratio
+u = ala,(t). (100.8)
+The equation then becomes
+du'fdt = y(u-1)- wu’, (100.9)
+where
+y = y(r) = dt/x? dx > 0. (100.10)
+
+Going on now to analyse the equations, we shall first show that as 7 > © the
+function y(7) must tend to a particular finite limit.
+
+The right-hand side of (100.9) has a maximum at u?=}y, where its value is
+yGy)'? — 1]. Thus, depending on the value of y, the rate du?/dz as a function of u
+may have any of the three forms shown in Fig. 34. When y = yo = 27/4, the curve
+touches the abscissa axis at u = uo = 3/2.
+
+Each point on the abscissa axis representing the state of a grain moves to the
+right or to the left, according to the sign of the derivative du*/dz. When y > yo, all
+points to the left of u,; move to the left and disappear on reaching the origin. The
+points with u > u, move to the point u2, approaching it asymptotically from the
+right or from the left. This means that all grains with u>w, Le. with radius
+a> u,a,,, would reach asymptotically the size a = a,,42, which tends to infinity with
+<r; the total volume q of precipitated grains would thus also tend to infinity, so that
+the equation of conservation of matter (100.5) could not be satisfied. When y < yo,
+all points move to the left and disappear on reaching the origin after a finite time; in
+this case, q(7) > 0, and equation (100.5) again cannot be satisfied.

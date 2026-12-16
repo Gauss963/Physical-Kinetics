@@ -1,0 +1,33 @@
+146 Collisionless Plasmas
+Thus the echo amplitude, before reaching its maximum, increases with a growth
+rate kyy(ki)/k,, and beyond the maximum decreases at a rate y(k3). Figure 10
+illustrates this behaviour. The first two curves show the variation of the potential in
+the two pulses applied at t=0 and t =7; the third curve shows the form of the
+echo. The corresponding growth and decay rates are marked beside the curves.
+\ Vk)
+t
+Vk)
+T t
+Yk, Melk,
+: Vk)
+ATT vy ;
+r
+1
+Fic. 10.
+
+These calculations have neglected collisions. Hence the condition for the quan-
+titative formula (35.20) to be valid is that at a given time ¢ the oscillations of the
+distribution function have not yet been damped out by collisions. By means of the
+results to be obtained in §41, Problem, we may formulate this condition as
+
+v(vz (kop yr < 1,
+where v(v,) is the mean frequency of Coulomb collisions for an electron.
+§36. Adiabatic electron capture
+
+Let us consider the distribution of plasma electrons in a slowly applied potential
+electric field. Let L be the order of magnitude of the extent of the field and 7 the
+characteristic time of variation of the field. We shall suppose that
+
+7> Lio. (36.1)
+and also that 7 is small compared with the electron mean free time, so that the
+plasma is again collisionless.

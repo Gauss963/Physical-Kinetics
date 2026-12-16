@@ -1,0 +1,42 @@
+§69 TY mal Conduction in Insulators. Low Temperatures 299
+two remaining terms on the right are of the same order of magnitude if (69.4) is
+valid.
+
+Let us emphasize first of all that, when Umklapp processes are neglected and the
+temperature gradient is not zero, the transport equation has no solution. For, let us
+multiply equation (69.5) by k, integrate over d°k/(27)’, and sum over all branches of
+the phonon spectrum. Since normal collisions conserve the total quasi-momentum,
+the term Iy(yu) becomes Zero, leaving
+
+ONo d?k { d‘k
+.VTI)— 3 = eae? .
+2 | KUT ET aap & | Kuo aay (69.6)
+When Umklapp processes are neglected, the right-hand side is zero, whereas the
+left-hand side is certainly not zero, the integrand being an even function, since w(k)
+is even and u= d/dk is odd. This contradiction means that the transport equation
+has no Solution.
+
+With Umklapp processes taken into account, however, equation (69.6) determines
+the unknown quantity V in the solution (69.3). To simplify the notation, we shall
+suppose that the crystal has cubic symmetry. The anisotropy of the crystal then
+does not appear? in the integrals in (69.6), and this equation becomes, after
+substitution of yx from (69.3),
+
+BiVT = — vpypBiTV. (69.7)
+with the notation
+_1@ d'k
+im 3ap | k-uNegay
+1 @ kK? dk
+P= 3o7D [Emgss (69.8)
+__! Pk
+Trpi= 3% [kt SA:
+the factor B> is separated in order to siinplify the later formulae.
+Equation (69.7) determines V, and the energy flux is then calculated as the
+integral (67.4), in which N is to be replaced by
+5Nwn =~—k. VaNilaa =k. V(Tlw)dNol aT.
+Then q= TG,V, and together with (69.7) this gives q= —«VT, with the thermal
+conductivity
+k= BY vup>. (69.9)
+It is noteworthy that in this case the calculation of x does not require the transport
+equation (69.5) to be solved, but only the integrals (69.8) to be calculated.
++For cubic symmeiry. any tensor of rank two reduces to a sc#lar: dug = hadap. @ = Ques

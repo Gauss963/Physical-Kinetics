@@ -1,0 +1,31 @@
+§56 Electromagnetic Waves in a Magnetoactive Cold Plasma 237
+The condition w > wy; enables the ion contribution to g to be neglected, and from
+the condition w <wp, we have
+&y = ig = ~10,’/wwge. (56.21)
+With the conditions (56.20), we also have «> g > €,.
+The required solution of the dispersion relation is found more directly by writing
+the latter as
+[kre ag ~ Kakye yp —(@71c7)Sag| = 0, (56.22)
+changing from the tensor €,g in (56.4) to its inverse (i.e. expressing E in terms of D
+in equations (57.3)). The components of the inverse tensor are
+© ex =e! ~—e/e’, et. = He, ely =—e >, = ig,
+and the largest of these is € ',. Neglecting the other components, and taking the
+xz-plane to be that of By and k, we obtain the dispersion relation
+-w'}c? ik? 1g =0
+-ikK'Ig —wJfc| ~~’
+whence
+o> k?c*(wnd 2) |cos 6|
+= cBj|cos 6|k7/4zteNe. (56.23)
+These are called helicon waves ;} they are of purely clectron origin.
+The name of these waves arises from the nature of their polarization. The
+equation k - D = 0 (56.2) gives, with the above choice of coordinate axes,
+D, sin 6+ D, cos 6 =0. (56.24)
+From equations (56.3) written as
+[ke ag ~ Kakye'ypIDg = (w’Ic?)D,, (56.25)
+we find D, =~i|cos 6|D,. In the same approximation (i.e. retaining only € |,
+among all the e7',g), the electric field of the wave lies entirely in the xy plane,
+which is perpendicular to Bo: E, = € | Dp = 0. The other field components are
+E,=e"'yD,, Ey= e',.D, =-e ',D,,
+and from (56.24)
+E, = ilcos 6|F,. (56.26)
+tIn geophysical applications, whistlers.

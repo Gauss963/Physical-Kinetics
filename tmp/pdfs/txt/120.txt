@@ -1,0 +1,40 @@
+§26 n Mobility in Solutions of Strong Electrolytes 111
+Then equation (26.11) is satisfied identically, and from (26.9) we obtain an equation
+for o(r):
+Aor) — wo r)a? = 4re7/eT)8(r), (26.13)
+where
+a? = (4ze"/eT)>, N.z2. (26.14)
+The solution of this is
+2 ,-da
+yy © ©
+wo "(r) 7; (26.15)
+The quantity a is the Debye screening distance in the electrolyte solution.
+In the next approximation, we put
+Ga = 90+ —?, War = wo + w?, (26.16)
+where the superscript (1) marks small corrections to the zero-order values. Being
+scalars, all these corrections have the form E.rf(r), where the f(r) are functions
+only of the magnitude r; hence all the w{? and @{? are odd functions of r. Since,
+from (26.3),
+O(N, F2) = OB(r) = ofA(r2, 1) = ofa(—r),
+it follows also that
+oW(r) = —oP(r), (26.17)
+if we remember that everywhere r=r,—rp. If the ions a and b are of the same
+kind, an interchange of suffixes cannot alter the function w'?(r), and therefore
+(26.17) shows that such w%}=0. Thus the corrections w% occur only for the
+correlation functions of pairs of different ions.
+
+To simplify the subsequent calculations, we shall take the case of an electrolyte
+with ions of only two kinds. Then only one function w{}(r) = —wS?(r) is non-zero,
+and substitution of (26.16) in Poisson’s equation (26.9) gives
+
+n., _ 47 a
+Agr) = Nw i(r), (26.18)
+where r=ri— Fr. With the condition of electrical neutrality of the solution, and the
+above-mentioned symmetry properties of the functions, it is easily seen that the
+potential ¢{"(r) satisfies a similar equation, and therefore f(r) = g(r).
+
+On substituting (26.16) in (26.10), we retain only the term in w on the right,
+obtaining
+Tb + bP) Awi(r) + e(bP21— HPA AGM)
+
+= (bP 2 — bP z)ez2E . Vor). (26.19)

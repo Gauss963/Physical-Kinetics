@@ -1,0 +1,49 @@
+$30 Landau Damping 127
+Substitution of E, 5x and Sw from (30.7) and (30.8) gives, after a simple reduction,
+2
+~ © ipp_d Wd
+9 = Fim ED Give BE (wo ~ a)”
+It now remains to sum q over electrons with all initial momenta p, = mwo:
+Q= [ af (Px) dp.
+Loagpe f- Woo df
+=-y5 E wna
+2e|E| [. 8° + k'(wo- wfk)? dp, dp,
+(with integration by parts). The passage to the limit is made by means of the
+formula
+lim yoy = 78(z) (30.9)
+50 & +z
+and leads directly to (30.6).
+
+In accordance with the reversibility of the collisionless dissipation, the ther-
+modynamic conditions do not require Q to be positive as they do for true
+dissipation. The expression (30.6) is always positive when the distribution f(p) is
+isouopic (see Problem). For anisotropic distributions, however, Q may be nega-
+tive: the electrons then transfer energy to the wave on average, not from it.+ Such
+cases are closely associated with the possible instability of the plasma (see 861);
+the condition Q>0 (and hence e">0) is thus the result of the stability of the
+plasma state only.
+
+From the standpoint of the above-mentioned physical picture of Landau dam-
+ping, the presence of the derivative df/dp, in (30.6) may be intuitively interpreted
+as follows. The energy exchange with the field involves particles with speeds v,
+close to w/k; those with v, <w/k gain energy from the wave, while those with
+v, > w/k lose energy to it. The wave loses energy if the former are rather more
+numerous than the latter.
+
+PROBLEM
+
+Show that the collisionless dissipation Q is always positive in an isotropic plasma.
+
+SOLUTION. In an isotropic plasma, f is a function only of p?= px’ +p.°. where px and p, are the
+longitudinal and transverse (with respect to k) components of p. We write
+
+4G) _ 2 f {p24 p2ynd(p2)
+dpx — dpx Jo
+= 2npx [ f'(pe + p_”) d(p.’),
+and, since f(p’) 0 as p°>~, obtain
+df (ps dps = —2apJS(p-),
+so that df[dpx <0 when px = wfk >0.
+
++The intuitive derivation of (30.6) given above does not depend on the isotropy of the distribution, nor
+
+does the expression (30.2) (see 832).

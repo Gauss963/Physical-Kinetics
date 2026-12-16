@@ -1,0 +1,35 @@
+224 Plasmas in Magnetic Fields
+for the electron distribution function
+af =Q wre expli{ne — (k,v1/wee) sin o}]
+i[k,v, —(w- nope] (53. 19)
+Qn = 5 | expl= nr (ky0s/o,) sin HQ(ve v5 7) dr
+0
+The dependence of the distribution function on the angle ¢ is given explicitly by
+this formula. In particular, when n = 0 and k, 0, the distribution is independent of
+gy. The source of this property is evident from the condition w <w,,, i.e. (53.18)
+with n = 0: the Larmor rotation frequency is much greater than the field variation
+frequency, and this “averages” the distribution frequency over the angle of
+rotation.*
+§54. Perniittivity of a magnetoactive Maxwellian plasma
+The electron contribution to the permittivity tensor is calculated from the
+distribution function by means of the formula
+— €op ~ Fup pp _ & | . afd?
+
+P, ta Eg io | & 5f d‘p (54.1)
+and the ion contribution is similar with —ze instead of e. For a Maxwellian plasma,
+the integration over d’p in this expression can be carried out explicitly.
+
+The function df is given by the integral (53.12), and from the definition (53.10)
+Q =~ (eE. viwaT )fo. (54.2)
+We can rewrite the integral more compactly by using instead of k = (k,,k,) and
+E = (E., E,) the vectors
+
+K = (k,7, 2K, sind7), E=(E,,E,), (54.3)
+where k, is k, turned through 47 in the plane perpendicular to Bo, and E, is E,
+turned through 7. Then &f becomes
+
+e f{* i =
+=o —(wr-K. E -
+f= —qe— | expf£ or—K.w)fatnnit- ver,
+where fo(p) is the Maxwellian distribution function.
++The relevant arguments are given more fully for an analogous situation in § I.

@@ -1,0 +1,41 @@
+370 Metals
+As the field frequency increases, or the mean free path increases (with decreasing
+temperature of the metal), the penetration depth decreases. In metals, the condition
+1<6 is usually the first to be violated, and the current-field relation becomes
+non-local; the skin effect is then said to be anomalous. In this section, we shall
+consider the limiting case where
+
+S8<l, &<p;-lo. (86.10)
+There may be any relation between | and v¢/w.t
+
+The solution of the boundary problem of the skin effect begins from the auxiliary
+
+problem of the relation in an infinite metal between the current and the electric field
+E= E,e-™
+variable in time and space. The wave vector of the field is assumed to satisfy the
+inequalities
+Wk<[, Ik <vpfo, (86.11)
+corresponding to (86.10). The change 6n in the electron distribution varies in the
+same manner as the field.
+
+Since v,k > vpfl ~ |/7, the collision integral C(n) ~ 6n/z in the transport equation
+may be neglected in comparison with the spatial derivative term v. dn/dr ~ v,k6n.
+Since kup > w, we can also neglect the time derivative dn/dt ~ win.
+
+With the latter approximation, the transport equation for the quasi-particles in an
+electron Fermi liquid again reduces to the equation for a gas when the distribution
+function is redefined, 5n being replaced by Sf from (74.13). In the present case,
+these approximations bring the transport equation to the simple form
+
+v. adn/ar — eE. dnoldp = 0.
+Putting
+d6nf/dr = ik6n, ONol Ap = VdNol de.
+we then find
+Sn = —i(eE. v/k . v)ano/ de. (86.12)
+This expression has a pole at k. v= 0. To calculate the current
+j= -e | vor . 2d pi(2ah)’,
+
++The equality 6~1 is reached when w~ c7/ol’, i.e. (with the estimate o ~le’N/pr) when w~
+c*prle*PN. This is compatible with the inequality 6 ~1<vplw if [> c/A, where 2 ~(Ne?/m*)'” is the
+plasma frequency of the metal (m* ~ p;/vp being the effective mass of the conduction electrons). For
+ordinary metals, 9 ~ 10-10" s”’.

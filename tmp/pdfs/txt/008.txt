@@ -1,0 +1,26 @@
+x Preface
+
+Vol. 7 Theory of Elasticity
+
+Vol. 8 Electrodynamics of Continuous Media
+
+Vol. 9 Statistical Physics, Part 2
+
+Vol. 10 Physical Kinetics
+The position of Vol. 9 results from the fact that it makes considerable use of
+material from fluid mechanics and macroscopic electrodynamics.
+
+In the new series of Russian editions begun in 1973, Volumes 1, 2, 3, 5,9 and 10
+have so far appeared. Volume 7 can be reissued with only minor changes. Volume
+4, previously published as Relativistic Quantum Theory, will lose the chapters on
+weak and strong interactions and shortly be reissued as Quantum Electrodynamics.
+Volumes 6 and 8, which have not been reissued for many years, require more
+substantial revision and expansion; we intend to proceed to this in the near future.
+
+We should like to express our sincere thanks to A. F. Andreev, R. N. Gurzhi, V.
+L. Gurevich, Yu. M. Kagan, M. I. Kaganov and I. M. Lifshitz, with whom we have
+discussed matters treated in the book. We are also grateful to L. P.-Gor’kov and A.
+A. Rukhadze, who read the manuscript and made a number of comments.
+November 1978 E. M. Lirsuitz
+
+L. P. PITAEvskii

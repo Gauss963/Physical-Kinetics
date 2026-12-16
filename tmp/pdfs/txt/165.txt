@@ -1,0 +1,40 @@
+156 Collisionless Plasmas
+
+To simplify this equation, we replace x with a new variable ~ and b with a new
+
+unknown function a, defined by
+
+€=x-—Ut, a=ab. (39.3)
+This gives
+
+da da aa
+
+—+aq—H+ = 0, 39.4
+
+at * tag *P ag ae
+the Korteweg-de Vries equation.t We shall take first of all the particular case
+where B > 0.
+
+We shall be interested in solutions which describe waves with a stationary
+profile. In such solutions, the function a(t, €) depends only on the difference & — vot
+with some constant v9:
+
+a = a(&— vt), (39.5)
+and the wave propagation speed is
+H = Uot vo. (39.6)
+Substituting (39.5) in (39.4) and denoting differentiation with respect to é by a
+prime, we obtain the equation
+Ba" + aa'— va’ = 0. (39.7)
+This is invariant under the change
+azat V, Ug > Ug t Vv (39.8)
+with any constant V.
+The first integral of equation (39.7) is
+Ba" + ja?— va =4c,.
+Multiplication by 2a’ and another integration gives
+Ba” = —4a?+ ma? +c,at+c> (39.9)
+Instead of the three constants v9, C1, C2 it is convenient to use the three roots of the
+cubic on the right of (39.9). If these are denoted by ai, a2, a3, then
+Ba” = —j(a — a,)(a — a2)(a — a). (39.10)
+The constant vo is related to the new constants by
+vo = 3(a, + a2 + a3). (39.11)
+tit was derived by D. J. Korteweg and G. de Vries (895) for waves on the surface of shallow water.

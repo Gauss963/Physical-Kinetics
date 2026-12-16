@@ -1,0 +1,35 @@
+§ 73. vound Absorption in Insulators. Short Waves 311
+is determined by the difference of these two probabilities. Since the frequency w is
+small in comparison with w; and w2, we have
+N,(N2+ I) (Ni t+ DN2 = Ni — No = — (AN, /dw,)o.
+The absorption coefficient is therefore
+y of { Akiba] aNs/00|5(01 + 0 ~ 02) Pk (73.5)
+
+We are concerned with the dependence of this quantity on the sound frequency
+w and the crystal temperature T. It is governed entirely by the fact that all the
+frequencies in (73.5) are first-order homogeneous functions of the wave vectors. To
+simplify the discussion, it is sufficient to take w = Uf, w, = uk,, @2 = uk, where U and
+u are speeds independent of direction.
+
+Since f is small, we can put k, ~ kj. For the same reason,
+
+2 — @ * (8w,/0k)) . f = uf cos 0 = w(ulU) cos 6,
+where @ is the angle between f and k. Then
+6(01 + — y=2a(I ~ Fos 6)
+@) @ W2 ow U >
+and the integral (73.5) becomes
+2JaN u
+yoo | Ake| | a(i ~ 5 cos 0k? dk, d cos 6, (73.6)
+or, after removing the delta function,
+y *w | k{]8N,/ dky|dk,.
+Since Ni, is a function only of the ratio w,/T =uki/T (because of the rapid
+convergence, the integration with respect to k, can be extended to infinity), the
+remaining integral is proportional to T*. Thus
+y < wT", (73.7)
+Here, the sound absorption coefficient varies linearly with the frequency.
+
+With the condition (73.2) assumed above, the sound attenuation mechanism in
+question is exactly analogous to Landau damping in a plasma. The “resonance
+electrons” are here represcnted by phonons moving in phase with the sound wave.
+There is therefore naturally a resenblance between (73.6) and the Landau damping
+formula (30.1).

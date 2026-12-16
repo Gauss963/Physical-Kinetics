@@ -1,0 +1,48 @@
+130 Collisionless Plasmas'
+
+{t should be noted that the spatial dispersion eliminates the pole at w =0 of the
+permittivity in an ordinary conducting medium, and that the imaginary part of the
+permittivity is relatively small (though not exponentially small) at low frequencies
+also, in this case because of the smallness of the electron phase volume in which
+the condition k.v = w is Satisfied.
+
+It has been shown in §29 that the function ¢,(w) defined by the integral (29.10)
+has no singularity in the upper half-plane of w, and its singularities in the lower
+half-plane are determined by those of df(p,)/dp, as a function of the complex
+variable p,. For a Maxwellian distribution, however, the function
+
+df(px)ldp, & px exp(— pr /2mT)
+has no singularity at a finite distance anywhere in the complex p,-plane, i.e. it is an
+entire function. Hence the permittivity of a Maxwellian collisionless plasma is also
+an entire function of w, having no singularity for finite w.
+
+So far, we have considered only the contribution to the permittivity from the
+electron component of the plasma. The contribution from the ion component is
+calculated in exactly the same way, and the two contributions to e¢— 1 are simply
+added. We thus have the evident generalization of (31.2):
+
+-1=71.[F( e )ea]+ [F( w )+1] QL.11)
+
+The suffixes e and i denote quantities pertaining to electrons and ions;
+
+tT = (T/MY?, a; = v7 OL = [Ti4aNi(ze)"]"”,
+(31.12)
+0? = 4aNi(zeY/M,
+
+where M and ze are the ion mass and charge. The expression (31.11) pertains to a
+“two-temperature” plasma, in which each component has the equilibrium dis-
+tribution but with a different temperature, so that the electrons and ions are not in
+equilibrium with each other. This occurs naturally, in view of the large difference in
+
+mass which impedes the exchange of energy in electron-ion collisions.
+
+The most usual situation is that where T; = T, and v7; < vz. Since we also always
+have 0; <2, it is easy to deduce that when w > kuz, > kuz; the contribution of the
+ions is negligible and so formula (31.7) is valid. In the opposite limiting case, we
+have
+
+a sive, 4 — (31.13)
+Oe (kay (kai) 2 (kai)’ker;’ ‘
+w< ko; < kote.
+The case where ku <w <kv;z, will be discussed in §32.
+All the calculations in §§30 and 31 have been made for the longitudinal part of

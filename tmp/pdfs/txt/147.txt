@@ -1,0 +1,46 @@
+138 Collisionless Plasmas
+§34. Relaxation of the initial perturbation
+
+Let us consider the problem of solving the transport equation with a self-
+consistent field for given initial conditions (L. D. Landau, 1946). We shall take
+only the case of a purely potential electric field (E = —Vo) and zero magnetic field,
+assuming that only the electron distribution is perturbed (the ion distribution
+remaining unchanged). .
+
+We shall also suppose that the initial perturbation is small: the initial electron
+distribution function is
+
+£0, r, p) = folp) + g(r, p), (34.1)
+where f,(p) is the equilibrium (Maxwellian) distribution, and g <f . The pertur-
+bation remains small at subsequent instants, of course, so that the equations may
+be linearized; we shall seek the distribution function in the form
+
+f(t,r. p) = folp) + df(t, r, p). (34.2)
+For the small correction 5f and the potential g(t,r) of the self-consistent field (a
+quantity of the same order of smallness) we find a set of equations comprising the
+transport equation
+
+Of, 86f . fo _
+
+at + Y ~ +eVo ap =0 (34.3)
+and Poisson’s equation
+
+Ag = 4re { bf d'p (34.4)
+(the equilibrium electron charge is compensated by the ion charge).
+
+Since these equations are linear and do not explicitly involve the coordinates, the
+required functions 5f and » may be expanded as Fourier integrals with respect to
+the coordinates, and equations may be written for each Fourier component
+separately. That is, it suffices to consider solutions having the form
+
+Sf(t,r, p) = fats pe™", |.
+obn=e(he™" | (34.5)
+
+For such solutions, equations (34.3) and (34.4) become
+af./dt +ik. vf, + iegyk - Afo/ap = 0, (34.6)
+k’o, = —47e [n d°p. (34.7)
+
+To solve these equations, it is sufficient to use a one-sided Fourier trans-
+formation, the transform f{2(p) of the function f,(t, p) being defined as
+
+fp) = if e“"f,(t, p) dt. (34.8)

@@ -1,0 +1,53 @@
+8B Tr ort Phenomena in a Gas in an External Field 43
+state of the molecule, so that the magnetic moment is calculated for the un-
+perturbed state. For fairly high temperatures, the case we shall consider, Bis
+small in comparison with T also: this enables us to neglect the influence of the field
+on the equilibrium distribution function of the gas molecules.
+
+The magnetic moment is parallel to the rotational angular momentum M of the
+molecule, and may be written
+
+p= yM. (13.1)
+
+Classical rotation of the molecule corresponds to large rotational quantum num-
+bers; we can then neglect in M the difference between the total angular momentum
+(including spin) and the rotational angular momentum. The value of the constant
+coefficient y depends on the nature of the molecule and the nature of its magnetic
+moment. For example, with a diatomic molecule having non-zero spin S,
+
+y ~ Qo/M)us, (13.2)
+where pip is the Bohr magneton, and the number o=J-—K is the difference
+between the quantum numbers J of the total angular momentum and K of the
+rotational angular momentum (co takes the values S, S~1,...,—S); in the
+denominator, the difference between J and K is not significant: M ~hJ ~ hK. In
+(13.2) it is assumed that the spin-axis interaction in the molecule is small in
+comparison with the intervals in the rotational structure of the levels (Hund’s case
+b).t
+
+In a magnetic field B, the molecule is subjected to a torque yu X B. The vector M
+is then no longer constant during the ‘free’? motion of the molecule, but varies
+according to
+
+dM/dt =» xB=-yBXM: (13.3)
+
+the vector M precesses about the direction of the field with angular velocity ~ yB.
+The left-hand side of the transport equation thus has an added term (af/aM).M,
+and the equation becomes
+
+af af af
+
+Sty: +yMxB---=C(f). .
+
+at? apt YMXB ang CW) (13.4)
+The variables T on which the distribution function depends must also include the
+discrete variable «, which determines the value of the magnetic moment, if there is
+such a variable, as in (13.2).
+
+In problems of thermal conduction and viscosity, we again take a distribution
+close to the equilibrium one, and express it as
+
+f = foll + x/T). (13.5)
+
+tFormula (13.2) follows from the exact formula for case b, derived in QM, § 113, Problem 3, on taking
+the limit of large J and K with a fixed difference J-—K. The contribution of the orbital angular
+momentum A is then negligible, being of the next order of smallness in 1/J.

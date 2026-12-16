@@ -1,0 +1,32 @@
+§89 Magnetoplasma Waves in Metals 381
+phenomena relating to the propagation of electromagnetic waves in metals. We
+shall consider in §§88 and 89 only some typical cases.
+Let us take the case of an uncompensated metal with a closed Fermi surface.
+According to (85.4) and (85.5), the largest component of the resistivity tensor is
+Pay = — Pyx = Blec(N. ~ Ns); (88.8)
+this belongs to the non-dissipative (anti-Hermitian) part of the tensor. This com-
+ponent is entirely independent of the form of the collision integral, and therefore of
+the form of the expression in square brackets in (88.6). The formula (88.8) remains
+valid in the wave field, therefore.
+The description of the medium by means of the resistivity tensor pg (or the
+conductivity tensor oag) is equivalent to the use of the permittivity tensor
+€np = 47io gg! wo, € op = wpagl 4zri.
+The tensor €~',g here has only the components
+ey = ee = wB/4ice(Ne — Nn).
+This is the same as that found in §56 for waves in plasmas, except that the electron
+density N, is replaced by the difference N, — N,. The results of §56 may therefore
+be applied immediately to these waves in metals, which are likewise called helicon
+waves.t
+The dispersion relation for them is
+w = cB|cos 6|/47e|N, — Nal, (88.9)
+where @ is the angle between k and B. The electric field of the wave is elliptically
+polarized in the plane perpendicular to the magnetic field B. Taking the direction of
+B as the z-axis (as in §56), and the plane through k and B as the xz-plane, we find
+the electric field
+E, = +i} cos 6|E,, (88.10)
+the upper and lower signs relating to the cases N, > N, and N, <N, respectively.
+§89. Magnetoplasma waves in metals
+Let us now consider waves in a compensated (N, = N,) metal having a closed
+Fermi surface. In addition to the obligatory conditions (88.1) and (88.2), we shall
++The possibility of the propagation of such waves in metals was noted by O. V. Konslanlinov and V.
+I. Perel’ (1960).

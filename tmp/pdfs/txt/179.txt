@@ -1,0 +1,44 @@
+170 Collisions in Plasmas
+
+Because of (41.1), w(p, p’;q) is an even function of q, and therefore so is the
+whole integrand in (41.2). This enables us to replace the integral over the half-space
+qa > 0 by half the integral over the whole of q-space.
+
+In rewriting (41.2) we also express w in terms of the collision cross-section by
+
+w d?q = |v—v'l do.
+As already explained in connection with the form (3.9) for the collision integral, we
+can then suppose that the number of independent integrations has already been
+decreased by using the law of conservation of energy. Thus the momentum flux in
+the momentum space of particles of each type is
+f(y) py on O ,
+= | [te 2O- po) 2 Jp,, ap, (41.3)
+opp OPp
+where
+Bop =} { Ga4p|v — v'| do. (41.4)
+
+It remains to calculate the quantities B,g for collisions of particles with Coulomb
+interaction.
+
+For a deviation through a small angle, the change q in the momentum of the
+colliding particles is perpendicular to their relative velocity v—v'. The tensor Bag
+also is therefore transverse to this vector:
+
+B.p(vp _- vp) =0. (41.5)
+It may be noted at once that this automatically ensures the vanishing of the fluxes
+(41.3) for an equilibrium distribution of all the particles. With Maxwellian dis-
+tributions f and f’ (having the same temperature T), the integrand in (41.3)
+becomes
+Cff'IT)(vp— vg) Bap = 0.
+
+The vector v—v’ is also the only vector on which the tensor B,g can depend.
+
+Such a tensor, transverse to v—v’, must have the form
+= dng Oe P= 0B)
+Bap = $B [ bap ~C-—en = |,
+where the scalar
+B= Be, =3[av-v do.
+
+Let y be the angle of deviation of the relative velocity (in the centre-of-mass
+
+system of the two particles). For small values of this angle, the momentum change

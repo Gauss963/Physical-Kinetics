@@ -1,0 +1,46 @@
+182 Collisions in Plasmas
+where sis the collisional fiux in momentum space. In spherical polar coordinates p, 6, »
+in momentum space, with the polar axis along the force — eE, we have
+— eE. dflap = eE[cos 6 affap — (sin 6/p)aflae}
+cos@é dad, 4 I 0 4
+= eE|~-— (p’*f)-——~ = (f sin” 6) J.
+e [ p? ap (P p p sino 06 4 SIP |
+The divergence of the flux is
+: | re I 0 .
+=> (pp | + —_—_ .
+div,s pap (p°sp) p sin 6 6 (Se sin 6)
+
+We average (45.3) over angles, i.e. multiply by 27 sin @ d0/4a and integrate. All
+terms containing 0/06 disappear, and the factor cos @ may in the first approximation be
+replaced by unity. We thus obtain for the averaged function f the equation
+
+of eE 8,2, 1 8, a
+
+a —— (pf) += — (p’s,) = 0. 45.
+
+att pr ap PP prap PS) 0 (45.4)
+This contains only the radial component of the flux in momentum space, which is
+related to the energy transfer in collisions. The contribution to it from ei collisions is
+evidently small in comparison with that from ee collisions.
+
+Since the runaway electrons are only a very small fraction of the total, in calculating
+the flux s, we need consider only their collisions with the main mass of Maxwellian
+electrons (not with one another), whose speeds are much less than those of the
+runaway electrons. Under these conditions there is no need to calculate s, afresh; we
+can write by direct analogy with (22.5)
+
+of, Pp |
+=— 4+ .
+Sp Teve(vyn| mT, fi- (45.5)
+where 1%(v) = 47e4N.L]m’v’ is the frequency of Coulomb collisions between fast and
+slow electrons (cf. (44.3)).t Since the expression (45.5) refers to electrons with speeds
+v ~ v,, we have for the Coulomb logarithm
+L = log(mv2afe’). (45.6)
+The quantity
+S, = 5s, + eEf (45.7)
+is seen from the form of (45.4) to be the total radial flux (from collisions and from the
+action of the field) in momentum space. According to the foregoing discussion, the
+distribution of runaway electrons may be sought in a stationary form, i.c. the time
+tIn deriving (22.5), we used only the smallness of the energy transfer in collisions, and thal of the target
+particle speed relalive to the incident electron speed. To change to the present case, we need only replace M
+in (22.5) by m and take as the mean free path | that for ee collisions.

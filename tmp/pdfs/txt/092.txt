@@ -1,0 +1,32 @@
+§19 Fluctua _ s of the Distribution Function in an Equilibrium Gas 83
+then from SP 2 (86.20) the spectral correlation function of the density is, in the
+classical limit,
+(8N7).u = (2T/w) im a(, k). (19.20)
+Let 6f(t,r) be the change in the distribution function due to the same field; it
+satisfies the transport equation
+a a aU af _;
+at bt ap OF ae ay FT -
+The Fourier components of 8f(t, r, F) are written
+furT) = X(T) Uns
+in which the external field is separated as a factor. Then the equation for x. 1S
+[i(k. v—) —L]y.() = ik. offav. (19.21)
+The solution of this equation gives the required spectral correlation function by a
+single integration:
+(BNYen= 2T0)im | xux(DAP (19.22)
+PROBLEMS
+PROBLEM |. Determine the densily correlation function in a monatomic gas in equilibrium, neglec-
+ling collisions.
+SOLUTION. For a monatomic gas, the quantities I’ are the three components of the momentum p. The
+solution of (19.10) for [, = 0 is
+(8f (tr, pid8F (0, 0, p2)) = F(pdS(r— vit )5(pi— pr),
+and its Fourier Component ts
+(5f5f2).. = 2arf (pr)8(pi — p2)5(w — k. vi).
+Integration of these expressions wilh the Maxwellian function f gives as the density Correlation function
+(SN(t, rSN(0, 0) = N/a TY? exp(— mr/2TV), (1)
+(8N)ux = (N/k)(Qam/T)'? exp(— mw7/2TR). (2)
+PROBLEM 2. The same as Problem I, but for a Collision integral in the form iig =~ g/t with a
+constanl time t.
+SOLUTION. Equation (19.16) reduces to an algebraic equation, from which we determine (8f15f2)22,
+and then find from (19.14)
+anf
+(Bfidfda = Ter — bp po. @)

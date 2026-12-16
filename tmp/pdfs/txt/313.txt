@@ -1,0 +1,55 @@
+304 Insulators
+speed
+
+t= (B11 B2B3)'”. (71.7)
+As already mentioned, contributions to the integrals B., B2, B; at low temperatures
+come almost entirely from the acoustic branches of the spectrum. For linear
+dispersion relations w(k), these integrals are proportional to T?; the speed (71.7) is
+then independent of the temperature. and of the same order as the speed of sound.t
+
+So far we have assumed the crystal to be of infinite size. At low temperatures,
+when the phonon mean free path rapidly increases, a situation may actually occur
+in which the mean free path becomes comparable with or even much greater than
+the size L of the crystal. This applies in particular to the exponentially increasing
+ly.
+
+Let us consider heat transfer in an insulator with [y > L (the condition will be
+more precisely specified below), but still ly <L; the latter inequality enables us to
+use the equations of phonon hydrodynamics (J. A. Sussmann and A. Thellung 1963,
+R. N. Gurzhi 1964).
+
+Because of the microscopic unevennesses of the crystal surface, phonons are
+usually reflected from it randomly (or diffusely); this means that the macroscopic
+velocity V of the phonon gas is zero at the surface. Equations (71.2) and (71.5),
+however, do not allow such a boundary condition; their solutions can satisfy only
+the condition that the normal component of the velocity is zero at the surface. As
+in the hydrodynamics of ordinary liquids, the boundary condition that the tangen-
+tial velocity component is zero demands that the viscosity be taken into account.
+
+In the steady state, equation (71.2) gives div V = 0. The inclusion of the viscosity
+adds a term in AV to the right-hand side of (71.5), similar to the corresponding term
+in the Navier-Stokes equation for an ordinary viscous liquid. In the steady state,
+this equation is
+
+(Bi B2oT VT = pAV—wV. (71.8)
+
+The quantity » has the dimensions [L?/T]. and acts as the kinematic viscosity of the
+
+phonon gas.t Its calculation requires in principle the solution of the corresponding
+
+transport equation. However, for an order-of-magnitude estimate we can use the
+ordinary formula from the kinetic theory of gases, whereby
+
+p~lyw~ u?Jun. (71.9)
+
+Size effects are predominant when the term vyV in (71.8) is negligible in
+comparison with wAV. For example, let us consider heat transfer along a cylindri-
+cal rod with diameter R, which is the characteristic length as regards the variation
+
+In an isotropic liquid with a phonon energy spectrum (superfluid helium at low temperatures) there is
+only one acoustic branch, in which w = uk. Then B:/B> = u*, BBs = 3, and the speed of second sound is
+uw = ufV3.
+
+Considering the problem purely qualitatively, we here neglect entirely the anisotropy of the crystal.
+It should be remembered that, even with cubic symmetry, the viscosity is described not by a scalar
+coefficient but by a tensor of rank four having more than one independent component.

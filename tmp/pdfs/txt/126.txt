@@ -1,0 +1,49 @@
+§27 The Self-consistent Field 117
+having dimensions large compared with the distances between the particles but
+small compared with the Debye length. The terms e’ and h’ then describe the
+random fluctuations of the fields, which cause random changes in the motion of the
+particles, Le. collisions.
+
+In (27.6), the precise significance of E and B is that of being the mean fields at the
+position of a given particle. Since the plasma is assumed rarefied, the correlation
+between simultaneous positions of particles in it may be neglected. Then the
+position of each given particle is in no way distinctive, and so E and B may be
+regarded as just the fields averaged in the ordinary sense of macroscopic elec-
+trodynamics. These fields determine the Lorentz force which is to replace p in
+(27.5).
+
+In this chapter, the phenomena discussed will be those in which collisions
+between plasma particles are unimportant. Such a plasma is said to be collisionless.
+The precise conditions for collisions to be negligible depend in general on the
+specific formulation of the problem, but a necessary condition is usually that the
+effective collision frequency v (the reciprocal of the mean free time of a particle)
+should be small in comparison with the frequency w of variation of the macro-
+scopic fields E and B in the process concerned:
+
+Vv <w. (27.7)
+Because of this condition, the collision integral in the transport equation is small in
+comparison with df/at. Collisions may be neglected even if the particle mean free
+path | ~ t/v is large compared with the distance L over which the field varies (the
+field “‘wavelength”). Putting 1/L. ~ k, we can write this condition as
+
+v <ko. (27.8)
+The collision integral is small in comparison with the term v. Vf on the left-hand
+side of the transport equation.
+
+When the collision integral is neglected, the transport equations for the electron
+and ion distribution functions f, and f; becomet
+
+x
+ihe yy. Ae o( n+ 2B). Me x
+ot or c dp
+(27.9)
+Heyy Bs ze(e+ 8). to,
+ot or c dp
+To these we must add the averaged Maxwell’s equations
+LaB. loE 47. ,.
+culE=—--—, divB=0 B=-—-+— vE= .
+c at , curl cH Cc j, di A7p, (27.10)
+i tStrictly speaking, in the presence of a magnetic field the phase space of the particle is to be defined as the
+re Space, where P=p—eA(t, r/c is the generalized momentum. But d?xd°P = d*xd'p, since the
+th ton of A changes only the zero of momentum at each point in space. We can therefore continue to relate
+¢ distribution function to d°x dp.

@@ -1,0 +1,43 @@
+§10 -roximate Solution of the Transport Equation 35
+A simple calculation gives
+A(vS!2) = A(Bv7v)= BI(V. via)via— (V . VeVeell-
+Squaring and averaging over the directions of V, we obtain
+3B "Lota (viet. Via) V7 = 387 vsiV? sin? @.
+Integration over 4nV’ dV and over the directions of vsa (the latter reducing to a multiplication by 477)
+gives finally
+] ae 2d
+au=>5 (ero | { exp(—}Bvra)vra sin? 6 diet dé; (1)
+4 lo Jo dé
+the thermal conductivity is
+k =75/l6au. Q)
+PROBLEM 2. The same as Problem 1, but for the viscosity.
+SOLUTION. We find in a similar manner
+Bo=5f{bo, 7 =S5ml4boo.
+In the integral (10.15) with |= s =0, _
+A(vovp —4vSap) = NMereatren g — Vict aVretg)
+The square of this is
+lehasin’ @.
+Integration over d‘V and over the directions of vie Shows that bo = ay. so that
+y = 4mx/15. (3)
+For a monatomic gas, the specific heat cp = 5/2; hence the ratio of the kinematic viscosity vy = n/Nm to
+the thermometric conductivity y = «x/Ncp. called the Prandtl number, is, in this approximation
+ux = 243 (4)
+whaiever the law of interaction of the atoms.t
+
+PROBLEM 3. In the saine approximation, find the thermal conductivity and viscosity of a monatomic
+gas when the atoms are regarded as hard elastic spheres with diameter d.
+
+SOLUTION. The scattering of one sphere by another is equivalent 10 that of a point particle by an
+impenetrable spliere of radius d: the cross-section is therefore do = (:d)'do. Calculation of the integral
+(1) gives the resultst
+
+___75 \e=o% Jt (s
+8 64V nd? Vm & Vin’ 5)
+5 V(mT
+n= ag Vent) = 0.18 (6)
+For a gas with the interaction law U = afr‘, formulae (1)-(4) become exact, and lead to the values
+k =3.04T(ma) ‘7, 7 =0.81T(mla)"”.
+
+To illustrate the rapidity with which successive approximations converge, it may be mentioned that
+the inclusion of the second and third terms in the expansions (10.7) and (10.13) multiplies the
+expressions (5) and (6) by (1 + 0.015 + 0.001) and (1 + 0.023 + 0.002) respectively.

@@ -1,0 +1,43 @@
+§13 Transport Phenomena in a Gas in an External Field 45
+The expression (13.10) corresponds to the heat flux
+
+q=— «VT — x b(b. VT) — k2.VT Xb. (13.12)
+The last term is what ts called an odd effect, changing sign with the field.
+
+The integral term [(y) on the right of (13.7) is given by (6.5). The integrand
+contains the function fo, which is proportional to the gas density N. Separating this
+factor and dividing both sides of the equation by it, we find that N appears only in
+the combinations B/N with the field and VT/N with the temperature gradient. It is
+therefore Clear that the function fox = fog. VT will depend on the parameters N
+and B only through the ratio B/N; the integrals (13.9) will also depend only on this
+quantity, and therefore so will the Coefficients k, «1, Kz in (13.12). The density N is
+proportional (at a given temperature) to the gas pressure P. Thus the thermal
+conductivity of a gas in a magnetic field depends on the field and the pressure only
+through the ratio B/P.+
+
+When B increases, the first term on the right of (13.7) increases, but the second
+term is unchanged. It is therefore clear that as B > « the solution of the equation must
+be a function depending only on the direction (not the magnitude) of the field, and
+this function must make identically zero the term M XB. @x/@M in the equation:
+accordingly, the coefficients x, K;, Kz tend to constant limits independent of B, as
+Boo,
+
+The treatment of the viscosity of a gas in a magnetic field is similar. The
+corresponding transport equation is
+
+(I) _ ax.
+
+(muguy ~~ bp) Vag = I(x)- yMxB aM’, (13.13)
+cf. (6.19). The solution is to be sought in the form x = gag Vag. Instead of the two
+viscosity coefficients 7 and £, we must now use a tensor Tag Of rank four which
+determines the viscous stress tensor
+
+Ose = Nabys V6; (13.14)
+by definition, the tensor jag,s is Symmetric in the pairs of suffixes a,B and y, 8.
+With the known function x, its components are calculated as
+Napys = — | moavefo8ys AV. (13.15)
+The viscosity tensor thus found will necessarily satisfy the condition
+Napys(B) = 1,50(— B), (13.16)
+which expresses the symmetry of the kinetic coefficients.
+With the vector b = B/B (and the unit tensors 5, and egy), we can Construct the
+tThe change in the thermal conductivity of a gas in a magnetic field is called the Senfileben effect.

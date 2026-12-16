@@ -1,0 +1,44 @@
+CHAPTER III
+COLLISIONLESS PLASMAS
+
+§27. The self-consistent field
+
+A WIDE field of application of transport theory occurs for plasmas, by which we
+shall mean completely ionized gases.j The thermodynamic theory of the equili-
+brium state of plasmas has been discussed in SP 1, §§78-80; SP 2, §85. Chapters
+IHI-V will be devoted to the transport properties of plasmas. To avoid com-
+plications having no fundamental significance, we shall (where necessary) regard
+the plasma as having only two components: electrons with charge — e, and positive
+ions of one type with charge ze.
+
+As in ordinary gases, the plasma must be sufficiently rarefied if the transport
+equation is to be applicable to it; the gas must be almost ideal. However, because
+Coulomb forces decrease only slowly, this condition is more stringent for a plasma
+than for a gas of neutral particles. At present making no distinction between
+particles having different charges, we can write the condition for the plasma to be
+almost ideal as
+
+T>e/r~ eN', (27.1)
+where T is the temperature of the plasma, N the total number of particles per unit
+volume and F~ N~'8 the mean distance between them. This condition states that
+the mean interaction energy of two ions is small in comparison with their mean
+kinetic energy. It may be differently expressed by using the Debye length a of the
+plasma, defined by
+
+1a? = (4a/T) > Na (za), (27.2)
+
+where the summation is over all types of ion; it may be noted (see SP 1, §78) that a
+
+determines the distance at which the Coulomb field of a charge in the plasma is
+screened. With a ~ (T/47Ne?)!” in (27.1), we have
+
+eN'8/T ~ 7/400? <1: (27.3)
+
+in a rarefied plasma, the mean distance between the particles must be small
+
+compared with the Debye length, i.e. the ion cloud around a charge must in fact
+
+tThe term is due to 1. Langmuir (1923), who laid the foundations of the systematic theoretical study of
+
+plasmas.
+115

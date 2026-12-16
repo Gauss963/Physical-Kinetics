@@ -1,0 +1,35 @@
+§59 Transp. Coefficients of a Plasma in a Strong Magnetic Field 247
+and dV/ét. Of these, the first two can be expressed in terms of the scalar div V (cf.
+(6.16)), and such terms, as we know, cancel in any case for a monatomic gas (such
+as a plasma). The derivative @V/dt, expressed by means of the equation (58.3) of
+fluid dynamics, contains a factor 1/p, or 11M; the inclusion of such terms in the
+transport equation would give only corrections ~~ m/{M, which are of no interest.
+Next, in (59.2) we can put E= 0, since we know that E can appear in the required
+current j only as the sum E+(l/eN,.)VP. Lastly, since we do not propose to
+calculate the “longitudinal” transport coefficients oj, Kj, No, Which are independent
+of the magnetic field, all thermodynamic quantities for the plasma may be regarded
+as depending only on the coordinates in a plane perpendicular to B, Denoting by V_
+the operator of differentiation in that plane, we can thus write the transport
+equation as
+(v- Viofoe =(elc)v XB. a5f.dp + 1 (Sf). (59.3)
+This equation in turn can be solved by successive approximation in powers of
+1/w,.. The first approximation, denoted by the superscript (1), entirely neglects the
+collision integral, so that the equation is
+asff? 1
+yxXb-— = On (v.Vi)foe> (59.4)
+with b = B/B. The solution is
+Bf = — vb x Wifes (59.5)
+We
+as is easily seen by direct substitution. It is evident that this solution can be used to
+calculate only the non-dissipative transport coefficients: in the absence of col-
+lisions, there is no dissipation of energy.
+The electric current density is given by the integral
+i=-e | vf. d’p, (59.6)
+Substitution of (59.5) gives
+i =(mc/ Bb x Vi. (vv) NN,
+= (mc/3B)b X V,N,(v2),
+where the averaging is over the Maxwellian distribution, The result is
+j = (c/B)bxViP.. ViP. = —(Bic)b x j. (59.7)
+Comparison of this expression with the definition of the coefficient ® in (58.13)
+shows that
+R=— Nec. (59.8)

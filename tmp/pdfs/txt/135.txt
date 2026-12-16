@@ -1,0 +1,41 @@
+126 Collisionless Plasmas
+As is seen from (30.6), the dissipation is due to electrons whose speed in the
+direction of propagation of the electric wave is equal to the phase velocity of the
+wave, t, = w/k; such electrons are said to be moving in phase with the wave.t The
+field is stationary with respect to these electrons, and can therefore do work on
+them that is not zero on averaging over time as it is for other electrons with respect
+to which the field oscillates. It is instructive to examine this mechanism more
+closely, with a direct derivation of (30.6) that does not use the transport equation.
+Let an electron be moving along the x-axis in a weak electric field
+E(t, x) = re{Eye™ ™e} (30.7)
+in that direction; the factor e® describes the slow application of the field beginning
+at t= —». We shall seek the speed v, =w and the coordinate x of the moving
+electron in the form
+W= wot dw, xX = Xp + bx,
+where 5w and 6x are the corrections to the unperturbed motion xo = wot with
+constant speed wo. The equation of motion of the electron, linearized with respect
+to small quantities, is
+ddw
+m it = —eE(t, Xo)
+=-@ re{Ege MO oe),
+Hence
+e E(t, Xo)
+bw = —-— rez,
+ee me iw wlk) + 8°
+EX (30.8)
+e t, Xo)
+6x = ~— re = ee.
+m_~ [ik(wo- wlk) + 6F
+The mean work done by the field on the electron per unit time is
+q =—e(wE(t, x))
+= —e((wot dw)E(t, Xo + 6x))
+E
+te — ews SE 6x) ~ e(dw. E(t, X)),
+OXo
+or, in complex form, #
+q= —le re{wodxdE*/ 4x9 + bw. E*}.
++Note that the difference w —k . vis the field frequency in a frame of reference moving with the electron.
+tIf two quantities A and B periodic in time are written in complex form (« e7“), then
+(re A. re B) = #((A + A*)(B + B*)).
+On averaging, the products AB and A*B*, which contain e*' and e”, give zero, leaving
+(re A. re B) = «(AB* + A*B) = 3 re(AB*).

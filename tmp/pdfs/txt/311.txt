@@ -1,0 +1,44 @@
+302 Insulators
+
+proportional to the impurity atom concentration Nimp. For scattering in an aniso-
+tropic medium. the function w(k, k’) depends on the directions of both vectors k
+and k’, but its dependence on the magnitude k is w « k*. In (70.1) we have put
+w(k, k') = w(k’,k). In the Born approximation, this follows from the unitarity
+coudition and the smallness of the scattering amplitude when second-order terms
+are neglected (see QM, § 126). The Born approximation is not in general applicable
+to phonon scattering by an impurity atom. At low temperatures, however, when
+phonons with small k are concerned, the scattering amplitude is small for another
+reason, being proportional to k*; if terms « k* are neglected, we again have the
+same equation.
+
+The products N,N, in the braces in (70.1) cancel, and after the substitution
+N = Not ON the collision integral is immediately linearized:
+
+C(N) = Timp(EN) = Nimp | w(SNy— 6N,)8(@' — w) Pk (27). (70.2)
+This integral is, like w, proportional to k*. Since ANo/dT « Ww « I/k when w <T,
+in this frequency range we have
+8N xk (70.3)
+A similar case has already occurred in §68; cf. (68.4). The relation (70.3) leads to
+divergence of the integral for the heat flux. Thus the presence of impurities in the
+crystal cannot in itself ensure a finite thermal conductivity of an insulator.
+
+This does not mean, however, that impurities play no part in determining the
+conductivity. The reason is that the scattering by impurity atoms does not conserve
+the quasi-momentum of the phonons, and in this sense may take the place of
+Umklapp processes. In sufficiently pure samples, there may exist a range of low
+temperatures in which the effective frequency mm, of scattering by impurities (for
+phonons with w~T) is intermediate between the frequencies of normal and
+Umklapp collisions between phonons:
+
+vn > Vimp > Vu. (70.4)
+Under such conditions, the role of the Umklapp processes is taken by the impurity
+scattering, and equations (69.6)}(69.8) remain valid if Iu is replaced by Timp. The
+thermal conductivity is then given by (69.9) with vim, in place of vy:
+
+k= BY1B 2b inp:
+According to (70.2), vim x w'~ T*. The quantities 8, and B2 for acoustic phonons
+are proportional to T?; see (69.10). We thus have «x « 1/T in this case.
+§71. Phonon gas dynamics in insulators
+
+The approximate conservation of quasi-momentum when the mean free path (In)
+for normal collisions is small compared with that (fly) for Umklapp processes,

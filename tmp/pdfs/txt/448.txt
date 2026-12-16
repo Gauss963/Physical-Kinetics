@@ -1,0 +1,38 @@
+§101 Relaxation of the Order Parameter 439
+brium near transition points. Let us consider the relaxation of the order parameter
+in a system not in equilibrium.
+
+The equilibrium value of the order parameter, denoted here by 7, is determined
+by minimizing the corresponding thermodynamic potential. In order to deal with
+cases of spatial homogeneity and inhomogeneity, we shall use the potential 0, a
+function of the temperature T and the chemical potential » (for a given total
+volume of the body); cf. SP 1, § 146.
+
+In a spatially homogeneous body, the value of 7 is determined by the minimum
+of Q(T, p, 7) (the thermodynamic potential per unit volume) as a function of 1 with
+given T and p:
+
+aNfan =0. (101.1)
+If this condition is not satisfied, a relaxation process occurs, in which y varies with
+time and tends to 7. In a state not far from equilibrium, i.e. when 80/47 is small
+but not zero, the relaxation rate (the derivative dy/dt) is also small. In the Landau
+theory, where fluctuations of the order parameter are neglected, we must suppose
+that the relation between these two derivatives amounts to a simple propor-
+tionality:
+dyldt = — yaQ/an, (101.2)
+with a constant coefficient y (L. D. Landau and I. M. Khalatnikov, 1954).
+In the Landau theory, the thermodynamic potential near the transition point has
+the form
+0 = OAT, 2) + (T - T.)an’?+ bn’, (101.3)
+with a positive coefficient b. If the unsymmetrical phase corresponds to T < T,,
+then a > 0 also; see SP | (146.3). The equilibrium value of the order parameter in
+the unsymmetrical phase, i.e. the solution of equation (101.1), is
+4 =[a(T. — T)2b}"”. (101.4)
+The relaxation equation (101.2) becomes
+dyfdt = —2y[(T — T.)an + 2by'},
+or linearizing with respect to the small difference 6n = 4-7,
+d&nidt = — &y) 7, (101.5)
+where
+T= W4ya(T.-T), T<T.. (101.6)
+As t>®, the difference 67 must tend to zero; hence we must have t)>0, and
+therefore y > 0.

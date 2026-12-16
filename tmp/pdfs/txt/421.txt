@@ -1,0 +1,29 @@
+412 The Diagram Technique for Non-equilibrium Systems
+The first non-vanhshing contribution to these comes from the second-order
+diagrams (cf. (94.9)); for example,
+Pp
+<> :
+- + _ +
+a) aes | a | + ! 4
+! | | (95.12)
+| | | |
+— be —___] + +
+af an
+(a) (b)
+where P| = P + P;— P’. When U is replaced by Up (see below), the contributions
+to = from these two diagrams are related by 2, = — 22, (the minus sign comes from
+the closed loop in diagram (a), and the factor 2 from the spin summation in that loop;
+compare the analogous calculations in SP 2, §21). Expanding diagram (b) in
+analytical form, we find
+iS*(P)= | G(P)G(P)G-*(Pi)U (pi — p') d'P, d*P'1Qm)*.
+In a degenerate gas, the particle wavelength (~1/p) is necessarily large in com-
+parison with the range of the interaction forces. because of the condition for the
+gas to be rarefied (see SP 2, §6); this enables us to replace U(p,— p’) by its value
+for pi~ p’ = 0:
+Uo= [ U(r) d’x.
+Substituting the expressions (92.20) and (92.21) for G~* and G*~, and eliminating
+the two delta functions by integration with respect to the ‘‘time’” components of the
+4-vectors P, and P’, we see that the first term in (95.11) in fact coineides with the
+“gain” term in the collision integral (74.5) (w = 27U,’). The calculation of =*” is
+similar, and the second term in (95.11) coincides with the “loss” term in the same
+collision integral.

@@ -1,0 +1,48 @@
+404 The Diagram Technique for Non-equilibrium Systems
+
+Thus the diagrams in the Keldysh technique are obtained from those in the
+ordinary technique by assigning additional indices + or — in all possible ways to
+their vertices and free ends. This rule remains valid in the diagram technique for
+other types of interaction. ;
+
+For a system with a pair interaction between particles, in the ordinary diagram
+technique the interaction potential of two particles is associated with an internal
+broken line. We now assign to the ends of such a line a further pair of like signs +
+or —:
+
+i+ 2+ =iU(X,— X2) = i6(t, ~ 2) U(r, — 42),
+TTT (93.12)
+1- 2- =-iU(X,— Xd.
+For example, the first-order correction to the functions G ~ for a system with pair
+interaction is represented by a sum of four diagrams:
+Fam ot | (93.13)
+~_ ~_ - ~_ + + - - - +
+instead of the two diagrams SP 2 (13.13) in the ordinary technique. The continuous
+line forming a closed loop is again associated with a factor No(p, T) (the ideal gas
+density) for either sign of the vertex.
+
+It has already been mentioned that the Keldysh diagram technique is applicable
+also to equilibrium systems with T#0. Let us suppose that there is no external
+field, and change from the coordinate to the momentum representation, expanding
+all G functions as Fourier integrals. Then each line in the diagrams is, as usual,
+assigned a definite 4-momentum, and the functions U(Q) and G®(P) in the
+momentum representation are associated with these lines by the same rules.
+
+When T = 0, the Fermi distribution function is '
+
+np=1 for p<pr
+
+=0 for p>pr.
+Hence, from (92.20) and (92.21), we have for a Fermi system with T =0
+G°-*(P)=0 for p>pr, G(P)=0 for p<pr
+
+and all the diagrams for G~ that contain “‘plus” vertices are identically zero. Thus
+the Keldysh diagram technique, as applied to equilibrium systems, becomes the
+ordinary diagram technique directly when T = 0, unlike the Matsubara technique.
+§94. Self-energy functions
+
+Like any “reasonable” diagram technique, the Keldysh technique allows the
+diagrams to be summed in “blocks”. The most important of these are the self-
+energy functions.
+
+1

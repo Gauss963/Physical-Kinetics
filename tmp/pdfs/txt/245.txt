@@ -1,0 +1,54 @@
+236 Plasmas in Magnetic Fields
+axis are given by C = 0, i.e. «,= 0 or €,”? = g”. Their position is independent of 0, and
+one of them, corresponding to «= 0, is always w ~Q,.
+
+The spectrum of characteristic oscillations for a magnetoactive cold plasma thus
+has a total of five branches. Two of these (I and [1 in Fig. 19) reach the low-frequency
+oscillation region; the limiting values (as w — 0) of the phase velocity in these branches
+are
+
+(w/k)i = us| cos 6/1 + u,2/c?)'”,
+
+2 6.1
+
+(ofk)n = al + ule’), (56.17)
+
+where
+la = Cw QO; = Bol (4atN;M 2 (56.18)
+is Called the Alfvén velocity. The expressions (56.17) are easily found from (56.5) by
+using the limiting values
+€,=14+u,J/c’, q= —02/w?, g~o.
+
+When uy, <c, the phase velocities (56.17) are respectively u,|cos @| and 1,4. These
+limiting values correspond to waves which exist in a cold plasma in accordance
+with the ordinary equations of magnetic fluid dynamics (see ECM, §52); the
+spectrum of hydromagnetic waves has three branches, in all of which w(k) is linear
+but in general depends on the direction of k:
+
+(alk) 4’ = uy’ cos? 6,
+
+(ofk)¢ = Au? + ug? + ((u2 + uy’)? — 4u2u,2 cos? oy}, (56.19)
+
+(wlk) 2 = Hue t+ ug ~ (Cue + uy — 4ueu,? cos” 6]'},
+where u, is the speed of sound calculated formally from the adiabatic com-
+pressibility of the medium. The phase velocity of the first branch, called Alfvén
+waves, is exactly the same as the limiting value for the first branch (56.17). In order
+to go to the limit of a cold plasma in the second formula, we must put u, = 0, since
+in a gas u, ~(T/M)'”. Then (w/k),, corresponding to fast magnetosonic waves, is
+equal to the limiting value of (w/k)y. The third branch, with (w/k), (slow mag-
+netosonic waves), has a velocity which tends to zero as u,—> 0, and therefore does
+not appear in a cold plasma. The assumption of a cold plasma enables us to neglect
+the thermal spread of ion velocities and to describe them in terms of fluid
+mechanics even in the absence of collisions. The condition u4 <c justifies neglec-
+ting the displacement currents in the equations of magnetic fluid dynamics.
+
+In the opposite case of high frequencies, the phase velocities of two branches
+(IV and V) tend to w/k = c, corresponding to transverse high-frequency waves in an
+isotropic plasma, as we should expect, since the magnetic field plays no part when
+W > Wpre-
+
+Lastly, let us consider the interesting case of waves which can exist when
+0, > wee; the resonance frequency is then w= wg cos 6. We Shall take the
+frequency range intermediate (on branch H) between w, and @;~ w,;, defined by
+
+wp Kw K<wee COs 6, w< OZ Jor. (56.20)

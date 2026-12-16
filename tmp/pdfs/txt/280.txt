@@ -1,0 +1,48 @@
+§62 Absolute and Convective Instabilities 271
+Since g.x is assumed to be an entire function of k, the singularities of the integrand
+as a function of the complex variable k are at the singularities of 1/A(w, k); these
+are usually poles, the roots k(w) of (62.5).
+
+For some value of w, a point on the w-contour, with a sufficiently large positive
+imaginary part w” =, let the singularities lie in the k-plane as shown in Fig. 22:
+some in the upper and some in the lower half-plane. The contour of integration
+with respect to k in (62.8), which we call the k-contour, lies along the real axis. We
+now modify w by gradually reducing w”. The singularities move in the k-plane and may
+reach the real axis for some w.t These values of w are not singularities of the
+function ¢(, k): there is no objection to moving the k-contour in such a way as to
+remove it from the neighbourhood of singularities that have crossed the real axis,
+as shown in Fig. 22b. A singularity of the integral occurs, however, if two moving
+singularities come close together and pinch the contour of integration between
+them, thereby eliminating the possibility of removing this contour from their
+neighbourhood (Fig. 22c).
+
+Thus the value of w which determines the nature of the stability is chosen from
+among those such that two roots k(w) of the dispersion relation fall together. Only
+cases such that the two roots approach from opposite sides of the k-contour are to
+be considered; that is, as w” 0 these roots must lie on opposite sides of the real
+axis. Note, incidentally, that the values of w, must be independent of x, since they
+are determined solely by the properties of the function 1/A(w, k).
+
+When two simple roots of the equation coincide, a double root is formed, near
+which the dispersion relation is
+
+A(w, k) ~ (@ — @)(BA/dw). + i(k — k,(07A/ dk). = 0, (62.9)
+so that k—k, « +(w—o,)'".+ At the point w = w,, the function w(k) satisfies the
+@) ©) ©)
+8 e .
+4 ° \ \ \ 8
+s \ \ e
+\ c \ Cc
+i !
+. A / A | /
+c / /
+(a) (b) (c)
+Fic. 22,
+
+tFor an unstable system, the singularity must reach the real axis of k while w” >0, at least for some
+range of values of w’, since there are certainly roots of A(w, k) = 0 such that w” >0 for real k.
+
+tn some cases there may be a coincidence of a still larger number of roots, forming a multiple root of
+higher order. Such cases, however, Can in general occur only for particular values of the paramieters of
+the system, since they impose additional restrictions on the points w,, ke: in the expansion of A(w, k),
+other coefficients besides (@A/ak), must be zero.

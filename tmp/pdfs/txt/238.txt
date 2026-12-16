@@ -1,0 +1,33 @@
+§55 Landau Damping in Magnetoactive Plasmas 229
+The anti-Hermitian part of this tensor, which describes the damping, is
+aw ?O 2 (w — wep y
+"sen mzel= 7 - a S
+The Hermitian part, in the immediate neighbourhood of w = wz, has the form
+€x — b= ey ~ 1=— ety =~ O2(w — wa.)/2wv ek,
+yy y B ) fe (55.9)
+Jo — wpe|lvre|k,| <1.
+At the point w = wr, itself, this part passes through zero and changes sign. We see
+here how the inclusion of spatial dispersion removes the poles of tue permittivity
+(52.11) of a cold plasma: the discontinuous variation shown by the broken line in
+Fig. 16 is replaced by the continuous line.t
+H
+i
+W- Wee
+i
+/
+i
+Fic, 16.
+In the limit |k,| > 0, the expression (55.8) reduces to a delta function:
+
+Ere = €4, = ely > (1702/20) 5(w — wee): (55.10)
+when w — wee % 0, (55.8) is zero in the limit, and the integral of this function over dw
+is 702/2w for any value of k.. The significance of the result is clear: in the absence
+of spatial dispersion (k > 0), the width of the absorption line tends to zero, and
+damping occurs only when w coincides exactly with wge. Formula (55.10) may be used
+in place of (55.8) in expressions integrated with respect to w.
+
+The formula (55.10) can also be derived directly from the expressions (52.11) for
+the permittivity of a cold plasma, by means of Landau’s avoidance rule, according
+tThe expression (55.7) does not have the property (52.1), of course, which would occur only if the
+absorption line near w = ~wpe Were Considered as well as that near w = wpe
+PK 0.P

@@ -1,0 +1,46 @@
+364 Metals
+where S(p,) is the area of the cross-sectiou of the Fermi surface by the plane
+p: = constant. The plus and minus sigus relate to cases where the perimeter
+encloses a region of smaller and larger energies respectively, i.e. the closed
+trajectory is an electron and a hole trajectory respectively (see SP 2, §61); we
+denote the area S by S, and S, in these two cases. The difference in sign is due toa
+change in the direction of traversal of the trajectory. The integration of S with
+respect to p; gives the volume ©. in momentum space within the Fermi surface; if
+the closed trajectories are on an Open Fermi surface, then Q is the volume between
+that surface and the faces of the reciprocal lattice cell. Thus
+ec 20, — 0) _ ec
+ny = AAT = (Nn NN, 85.
+
+Onxy B (27th) B ( h es ( 2)
+where ©, and Q, are the volumes of the electron and hole cavities of the Fermi
+surface. The quantities
+
+N, = 20,/(2ah)’, Ny = 20,/(2hy’
+are respectively the numbers of electron-occupied states with energies € <e, and
+free states with € > ef, per unit volume of the crystal. For closed Fermi surfaces
+these concepts have a quite definite meaning; N, and N, are characteristics of the
+electronic spectrum of the metal and independent of the direction of the field B.
+For open surfaces, their meaning becomes more conventional, as they may depend
+on the direction of B.
+
+The expression (85.2) is an odd function of B and therefore belongs to the
+antisymmetric part of the tensor oag.t The component o of the symmetric part is
+given by the next term in the expansion of oj, which is proportional to B™.
+
+The dependence on B of the remaining components o,, is found similarly. For
+example,
+
+2e°B
+Ox = Onhy'c | v,C© dz dp,.
+The integration with respect to 7 brings in a factor B™', and C® is independent of
+B; hence o;, also is independent of B.
+The result is
+o%)=constant, other o}*xB?, ax BT. (85.3)
+All components o&} and a depend on the form of the collision integral, except
+a, = (ec1B)(Nn— Ne).
+
+tlt is clear from the derivation of the transport equation that B appears in it not as the magnitude of
+Ihe vector B but as the component B, = B. The change B->— B therefore requires also B->— B in the
+formulae given.
+
+™—

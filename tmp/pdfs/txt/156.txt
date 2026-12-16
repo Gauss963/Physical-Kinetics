@@ -1,0 +1,52 @@
+§36 Adiabatic Electron Capture 147
+
+By virtue of the condition (36.1), the field may be regarded as stationary during
+the passage of an electron through it. To the same accuracy, the electron dis-
+tribution function in the field is stationary. It has been noted at the end of §27 that
+the solution of the collisionless transport equation depends only on the integrals of
+the motion of the particle; for a stationary distribution, these can only be the ones
+that do not depend explicitly on the time.
+
+We shall take only the one-dimensional case, in which the field potential o
+depends on only one coordinate, x. Since the motion in the y- and z-directions is
+then unimportant, we shall consider the distribution function only f with respect to
+the momentum p, (and the coordinate x).
+
+In the one-dimensional case, the equation of motion has two integrals, of which
+only one is not dependent explicitly on the time (in a steady field), namely the
+electron energy
+
+€ = pxl2m + U(x), (36.2)
+where U(x) = —eg(x).t Hence the stationary distribution function will depend on
+px and x only in the combination (36.2):
+
+f = fle(x, pI. (36.3)
+The form of the function f(e€) depends on the boundary conditions.
+
+Let the field U(x) form a potential barrier (Fig. 11a). The function f(e) is then
+determined by the distribution of the electrons reaching the barrier from infinity.
+For instance, if the electrons far from the barrier in either direction have an
+equilibrium distribution, uniform in space, with temperature T,, then the Boltzmann
+distribution occurs throughout space:
+
+-__No
+f = QumT.)” exp(—e/T.). (36.4)
+The density of the electron gas is everywhere distributed according to the formula
+N.(x) = Noexp[-U (x)/T.], (36.5)
+where Nog is the density far from the barrier.
+
+Next let the ficld be a potential well (Fig. 11b). Then the distribution of electrons
+with positive energy € is again determined by that of particles coming from infinity;
+with an equilibrium distribution at infinity, the electrons with e >0 have a Boltz-
+mann distribution throughout space. But in this case, as well as such particles,
+there are some with e€ <0, which execute a finite motion within the potential well;
+they are ‘‘trapped”’. At infinity there are no particles with e <0, and so the previous
+arguments in which the energy was regarded as a strictly conserved quantity are
+inadequate to give the distribution of trapped particles. We must take into account
+also the variation of the energy in a field that is not strictly stationary, and in
+consequence this distribution is found to depend in general on previous events,
+namely the way in which the field has been applied (A. V. Gurevich, 1967).
+
+tThe second integral of the motion may be, for instance, the initial (at some specified instant) value xo
+of the particle coordinate, expressed as a function of time and the variable coordinate along the path,
+Xo(t, Xx).

@@ -1,0 +1,52 @@
+§58 Equations of Finid Dynamics in a Magnetoactive Plasma 241
+this case. The curve does not enter the region w > a@,, but has a maximum at the
+point
+
+k?=(o7levre(BlAu),  @ ~ 01 = (20rd ac (Awl). (57.6)
+When vr > 0, this point moves to infinity on the right, at the same time approach-
+ing the abscissa axis, and we again return to the form (57.3).
+
+As a further example, let us consider the transverse waves near electron
+cyclotron resonance, propagating along the magnetic field. When thermal motion is
+neglected, the dispersion relation for these waves is given by (56.9) with the lower
+signs, and in the neighbourhood of w = wat
+
+® = wel -O2/k 2¢7) (57.7)
+with kc <0; the whole of this spectrum is at w < wz..
+
+To examine these waves with allowance for the thermal motion of the electrons, it is
+necessary to construct the dispersion relation with the permittivity tensor (55.7)
+which applies to the cyclotron resonance region.t Expanding the determinant (56.4)
+(with the vector k parallel to the z-axis), we obtain
+
+k*¢? 02 w-@
+“arate a5 F se) 57.8
+a o(@ — Wee) V 2kvre ( )
+Outside the resonance absorption line, i.e. for |wz. — w|>kvy, but of course still
+|wge — w| < wp, this relation becomes
+k?c? oF it Q (w — wpe)”
+=o ti Fe exe(-S oe),
+Whe pe(W — Wee) 2 wore 2k? v3
+Hence we again have the dispersion relation (57.7) for the real part of the
+frequency, and the expression
+— T Wee ay { 1 (Sy (ee y}
+= />5 wee 7 |—} exp} —s (—*} (-* .
+Y V3 8 kor (a PL-2Nck) \Kor (57-9)
+for the Landau damping rate.
+
+As w approaches closer to wz, in the range |wae — w|<kor, the damping rate
+increases and becomes comparable with the frequency w; in this range, wave
+propagation does not occur.
+
+§58. Equations of fluid dynamics in a magnetoactive plasma
+
+If the characteristic spatial dimensions L in a moving plasma are large compared
+with the mean free paths,
+
+L>I, (58.1)
+tWe assume the particular case where not only wp, ~w <wpe but also 2. > wae SO that unity is
+Certainly negligible on the right of (56.9).
+
+Formulae (55.7), it will be remembered. also presuppose the fulfilment of the condition (55.4):
+
+Ope > Kure.

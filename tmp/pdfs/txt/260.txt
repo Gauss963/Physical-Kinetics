@@ -1,0 +1,38 @@
+§59 Transport Coefficients of a Plasma in a Strong Magnetic Field 251
+In (59.11), F is nuw to be understood as the linearized Landau collision integral:
+Teel 5fe) =— div,s*,
+where
+2 ’ f
+Sag — Wa adf of, asf, of
+(ee) — 1. {* a a { £45 Oe fs <— af lel arp:
+
+Sai" = 2are*Le | By I foe apa he ape fe ap, Feap JAP (59.24)
+and w=v-—v’. The integral (59.19) with this distribution function becomes, on
+integrating by parts,
+
+qe" = (1/2wbe) | {v's + 2v(v . s)} dp. (59.25)
+The coefficient here is written so that 6f, in (59.24) is to be taken as (v. Vi)foe. The
+differentiation V, need only be applied to the temperature T in the exponent of the
+Maxwellian function foe:
+(Vv. Vidfoe > foe(mv7/2T?) v. ViT ;
+the terms arising from differentiation of the coefficient of the exponential cancel.t}
+After a simple though fairly lengthy calculation, the integral (59.25) is brought to
+the form —«“2V,T, wheret
+Pe p24 W- vy no ght
+Ke = 3 7E ELV Y tot os ffoe(p )foe(p') d'p dp’,
+w=v-v, V=4(v+v’), and the dots in the braces stand for terms containing odd
+powers of w. V, which vanish on integration. Noting that
+foc(P )foc(p') « exp(—mV7]T — mw’/4T),
+and carrying out the integration over dp d’p’, we have finally
+2 N.Ty,
+(ee) e ‘ee
+Kte Va mor.’ (59.26)
+where
+Vee = 4zre4N,L mT . (59.27)
+Thus the total electronic contribution to the transverse thermal conductivity is
+_ 2N.T 6 13
+ie = geet YT _(1 +4 z). (59.28)
+>This is evident from the general property noted in §6: the collision integral for like particles is zero
+for functions of the form vfo.
+=The pressure gradient does not appear here, und so there is no need to eliminale it by means of the
+condition j = 0.

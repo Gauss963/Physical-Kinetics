@@ -1,0 +1,52 @@
+§32 Longitudinal Plasma Waves 135
+and then obtain from the equation curl E=—(I/c)dB/at an estimate of the trans-
+verse electric field:
+E" ~(w{ck)B ~ (w/ckeE™. (32.10)
+Thus the condition (32.8) for the wave to be “almost longitudinal’ is satisfied if the
+wave is “slow” in the sense that
+wlk <c[Ve. (32.11)
+
+Lastly, it may be noted that (29.10) remains valid for q defined by (32.9) in an
+
+anisotropic plasma, as is clear from its derivation from the expression
+
+k.P=(k.e.pEg ~ k. E)/4a
+with a longitudinal field E. It is important here that the Lorentz force ev x B/c in the
+transport equation may be neglected in comparison with eE (although its product
+with df/ap is not identically zero for an anisotropic function f(p)): the estimate
+(32.10) gives
+
+lv x BI/cE" ~ wedfkc* <1.
+This ratio is small both from the condition (32.11) for a “slow” wave and from the
+inequality 0 <c.
+
+PROBLEMS
+
+PROBLEM 1, Determine the dispersion relation for transverse oscillations of a plasma,
+
+SOLUTION. For transverse waves, the dispersion relation is given by w= c7kJe. The high-
+frequency oscillations (w > kvre) correspond to ordinary electromagnetic waves, With & from (31.9) (see
+also §31, Problem 2) we find
+
+w= CK +06,
+This is valid for any k; there is no Landau damping, as already noted at the end of §31,.
+
+For low-frequency oscillations (w <krt,), the movement of the ions is again unimportant. For long
+waves (ka- <1), the principal term in the dispersion relation is
+
+os ~iy2 Keten.,
+aw OF '
+the purely imaginary value of w denotes aperiodic damping, so that wave propagation cannot occur.
+
+PRoBI EM 2. Find the dispersion relation for plasma waves in an ultra-relativistic electron plasma (V.
+P. Silin 1960).
+
+SOLUTION, When w > ck, the formula in §31, Problem 3, gives
+
+2 2,2
+ato, ky= 1-238 (147K),
+w w
+where
+Oi = 47 N C3 Te.
+Equating to zero this expression for e, we obtain the dispersion relation
+w= Ret icck? (ck <Qere)-

@@ -1,0 +1,36 @@
+§22 A Weakly Ionized Gas in an Electric Field 95
+occurs only after ~M/m collisions, whereas the direction of the electron momen-
+tum alters considerably in even one collision. That is, the electron energy relax-
+ation time 7 ~ %M/m, where 7, ~ I/o is the momentum direction relaxation time.
+The left-hand side of (22.1) is also to be transformed to the variables p and 6:
+. 42
+ck Fe epee [cos oF sin 8 _of — | (22.6)
+dp Op: op p acosé
+The solution of the transport equation thus derived may be sought as an
+expansion in Legendre polynomials:
+f(p, 6) = D fa(P)Pa(cos 6). (22.7)
+We shall see later that the successive terms in this expansion decrease rapidly in
+order of magnitude. It is therefore sufficient in practice to take only the first two
+terms in the expansion:
+f(p, 0) = folp) + fi(p) cos 6. (22.8)
+The integral in (22.1), with (22.8) substituted, gives
+[ Ue, 0) #00, 9 do = —fua, cos 6;
+compare the transformation of a similar integral in (11.1). The transport equation
+then becomes
+— eE[ficos @ + fi cos? 6+ (f,/p) sin’ 6] + (1/p?)(sop’y + (v/I)f, cos @ = 0,
+where the prime denotes differentiation with respect to p. The term p-°(sip’y' cos 0
+has been omitted; it is certainly small (in the ratio ~m/M) in comparison with the
+term (vf;/l) cos @ (So and s; are the expressions (22.5) with fo or f, in place of f).
+Multiplying this equation by Pp=1 or P;=cos 6 and integrating over d cos 6, we
+obtain two equations:
+I ?
+(I/p’\(p?S)' = 0, S =~>AF(p?fo+ mpT fo) —SeEfr, (22.9)
+fi= (eEl/v)fo. (22.10)
+The expression S represents the particle flux in momentum space as modi-
+fied by the electric field. It follows from (22.9) that S =constant/p?. The flux S
+must, however, be finite for all p, and the constant is therefore zero. Now
+substituting f; from (22.10) in the equation S = 0, we find an equation determining
+folp):
+(eEl’M | 1, P
+$e | 64+ Hf = 0. .
+[er 3p fot fo 0 (22.11)

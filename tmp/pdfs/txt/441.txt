@@ -1,0 +1,45 @@
+432 Kinetics of Phase Transitions
+and, from (99.12),
+B(aa) = TDv'(c — co-)/8 700%,
+= Dv" col4aae.
+§100. Kinetics of first-order phase transitions. Coalescence
+
+The treatment in §99 of phase-transition kinetics relates only to the initial stage
+of the transition: the total volume of all nuclei of the new phase has to be so small
+that their formation and growth have no appreciable effect on the ‘‘degree of
+metastability’’ of the main phase, and the critical size of the nuclei, determined by
+the degree of metastability, may be regarded as a constant. In this sta:ze there is a
+fluctuational formation of nuclei of the new phase, and the growth of each nucleus
+is independent of the behaviour of the others. We shall refer to the particular case
+of solute precipitation from a supersaturated solution; the degree of metastability is
+then the degree of supersaturation of the solution.
+
+In the later stage when the supersaturation of the solution becomes very slight,
+the nature of the process is quite different. The fluctuational formation of new
+nuclei has now practically ceased, as the critical size is great. The increase in the
+critical size accompanying the steady decrease in the degree of supersaturation has
+the result that the smaller among the grains of the new phase already formed fall
+below the critical range and redissolve. Thus a decisive role at this stage is played
+by the “swallowing up” of sinall grains by large ones, which grow as the result of
+the dissolution of the small ones (coalescence). This stage will be discussed in the
+present section. It is assumed that the initial concentration of the solution is so
+sMall that the precipitated grains are far apart and their direct “interaction” may be
+neglected.t
+
+We shall consider a solid solution in which the precipitated grains are at rest and
+grow only by diffusion from the surrounding solution. In order to illustrate the
+method and the basic qualitative features of the process, we shall also make a
+number of other simplifying assumptions, neglecting the elastic stresses round the
+precipitated grains, and assuming that these are spherical.
+
+The equilibrium concentration of the solution at the surface of a grain with
+radius a is given by the thermodynamic formula
+
+Coa = Coe(1 + 2av'/Ta), (100.1)
+where Cy. is the concentration of a saturated solution above a plane surface of the
+solute, a the surface tension coefficient at the phase interface, v’ the molecular
+volume of the solute; see §99, Problem. The concentration is defined in terms of
+the volume of the substance dissolved in unit volume of the solution. With this
+definition, the diffusive flux i= Dac/dr at a grain surface is equal to the rate of
+
++The theory given here is due to I. M. Lifshitz and V. V. Slezov (1958).

@@ -1,0 +1,41 @@
+382 Metals
+assume that the inequalities
+
+w> vel, o> koe (89.1)
+are also satisfied. The first of these implies that the collision integral I(g) in the
+transport equation (88.6) is much less than the term iwL”'g, and the second
+condition implies that the term i(k. v)g is also small. Neglecting these terms, we
+have the equation
+
+agldr — iol 'g =v, (89.2)
+which is obtained from (84.10) on replacing the term I(g) by iwL~'g.
+
+The results derived in §85 for the resistivity tensor in the stationary case
+therefore remain valid, except that the small parameter in the expansion in powers
+of 1/B is not rg/l but —iw/ws. There is no spatial dispersion of the conductivity, but
+there is frequency dispersion.
+
+According to (85.7), in the stationary case the leading terms in the expansion of
+the resistivity tensor for a compensated metal are
+
+Pa = constant; Pry Py» Psy * Bs pass Pyr & B. (89.3)
+To bring out the parameter rp/l in this tensor, however, we must ascertain how not
+only B but also | occurs in its components. To do so, we write, for example, the
+estimate
+Prx ~ pollire)’ ~ (BlecN )lirs.
+wherc po ~ pel Ne?I. Similarly
+Py: ~ pollrp ~ BlecN, pz: ~ po~ (BlecN )ryll.
+Now, with the above-mentioned change of expansion parameter, we find the tensor
+Pop(w) as
+(wp/— iw)ag (cop/— iw) dzy ay,
+Pop = (BlecN)| (wgl—-iw)axy  (wgl— iw)ayy Qyz ; (89.4)
+~ Ag ™~ Ay, (—ie| we azz
+
+where all the ag ~ 1 are dimensionless real coefficients; the quantities N and m*
+(in wg = eB/m*c) are to be regarded here as parameters chosen in some manner
+and having the correct order of magnitude. All the terms in (89.4) belong to the
+anti-Hermitian (i.e. non-dissipative) part of the tensor. It is therefore evident that
+including only these terms will give undamped waves. In the general case where the
+directions of B and k are arbitrary, the wave dispersion relation is expressed by
+fairly lengthy formulae. We shall consider only a particular case which illustrates
+the fundamental properties of these waves.

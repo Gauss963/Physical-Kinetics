@@ -1,0 +1,37 @@
+424 Superconductors
+§98. Thermal conductivity of superconductors
+The physical nature of electronic thermal conduction in superconductors is
+similar to that of thermal conduction or viscosity in Bose superfluids. In both cases
+we are concerned with the transport coefficients of the normal component of a
+quantum liquid, which forms a set of elementary excitations therein. Here we shall
+consider this topic also in the BCS model (B. T. Geilikman 1958).
+We start from the transport equation for the distribution function of quasi-
+particles in a superconductor where there is a temperature gradient:
+on de On |
+Voor ar ap 7 Cis (98.1)
+where v = de/dp is the quasi-particle velocity. The energy of a quasi-particle is
+€=[vXp — pr + A(T)}"”, (98.2)
+and itself depends on the temperature through the energy gap A(T). Hence, whena
+temperature gradient is present, the energy € also becomes a function of the
+coordinates, and — de/dr represents the force acting on a quasi-particle. This is the
+source of the second term on the left of (98.1).
+As usual, we put n = no(€)+ Sn(r, p), where
+noe) = (e77 +10! (98.3)
+is the equilibrium distribution function. Retaining only the terms in no on the left,
+we have as the equation for no
+_ Mg dE | Ang _ Ea
+Yar dr dp Lar oe oT | ¥
+The difference of terms containing the derivative of A is zero in the square
+brackets, leaving
+€ dN vy.VT €
+rae =—7I_ (dT 4 ye)? a1)"
+T ae VF Tye FFD
+The collision integral depends on the quasi-particle scattering mechanism. We
+shall consider the case where the principal mechanism is elastic scattering by
+impurity atoms at rest, and assume this scattering to be isotropic. Then the collisiort
+integral reduces (cf. (11.3)) to
+C(n)= — vén,
+where v = vNinpo; is the effective collision frequency, Nin, the number density of
+impurity atoms, and o, the transport cross-section for the scattering of a quasi-
+particle by an impurity atom. The latter quantity is a constant, of the order of
+atomic dimensions.

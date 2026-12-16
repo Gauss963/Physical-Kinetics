@@ -1,0 +1,31 @@
+28 Kinetic Theory of Gases
+obtaining for the functions g, equations of the form
+L, = I(ga). (9.5)
+The quantities L, are Components of the vector
+T{e(T)— ¢,T]v.
+for thermal conduction, or the tensor
+—T| moar, _ 2) 5.0]
+Cy
+for viscosity; cf. (6.19). The solutions of equations (9.5) must satisfy the further
+conditions
+[fossar=0, | fosedr=0, | fossp at =0.
+With these conditions, the kinetic coefficients y., can be written as the integrals
+T?yap =~ | folate a0 (9.6)
+The proof of the symmetry yop = Ypq thus reduces to that of the equation
+{ fologe aT = | folsga AV. (9.7)
+It is based on the property that the linearized operator I is “‘self-conjugate”, which
+may be arrived at as follows.
+Let us consider the integral
+[foot ar =f fofuw'ow' +4\—o- war,
+where W(I) and ¢(I) are any two functions of the variables I’. Since the integration
+is over all the variables T,I,,I’,I'\, we can rename these in any way (as was done
+m §4) without affecting the value of the integral We make the change
+T,l @T,, 0}, and then in each of the two resulting forms the further change
+T,l,I",Tj. The sum of all four expressions gives
+1 t ’ ? ,
+
+[ foorcw) dl = 4 | ofa (et+ey)~-w(le't+ on +u)-W+widT; (9.8)
+the notation w and w’ is as in (3.5). Let us now consider a similar integral in which
+WT) and g(P) are replaced by g(I7) and p(T’) respectively (without changing w
+
+(

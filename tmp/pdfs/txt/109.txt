@@ -1,0 +1,31 @@
+100 The Diffusion Approximation
+From (23.8), this equation is to be solved with the added condition
+fev, p) d’p =0. (23.11)
+If the solution of (23.9) is known, the required spectral expansion of the current
+correlation function can be found by simple integration: we write
+Cisisdu = [dt f e(6FCt, IFO, PI) EQ} a°P ap"
+and proceed exactly as in the derivation of (19.14), obtaining
+(ini du = © | {25(o, p)va + 8i(—o, p)vg} d'p. (23.12)
+We shall take the specific case of a constant mean free path |. In the equilibrrum
+state, with no electric field, the function f is the equilibrium Maxwellian dis-
+tribution fo(p). The solution of equation (23.9) is then
+oy —Pfolp) tf
+o> VY IHialle’ (23. 13)
+aS 18 easily seen, since
+| (p— Pp’) do = op. (23.14)
+If wz, <1 (where 7, ~ I/vy is the relaxation time as regards the direction of the
+momentum), we can neglect the term ~iwl/v in the denominator of (23.13). A
+calculation of the integral (23.12) then leads to the result
+(edg)u = (2TalV) bcp, (23.15)
+where o = e7N,by is the conductivity of the gas in a weak field, and bo the mobility
+in a weak field, given by (22.17). The result (23.15) is, of course, in agreement with
+Nyquist’s general formula for equilibrium fluctuations of the current (see SP 2,
+§78). For let us consider a cylindrical volume of gas parallel to the x-axis. Since the
+current density is already volume-averaged, the total current J = j,S. where S is the
+cross-sectional area of the cylinder. From (23.15), we then have
+(D2). = 2ToSV = 2TaS/L = 2T/R, (23.16)
+where L = 17S is the length of the sample, and R = L/oS its resistance.
+When E # 0, equation (23.9) is solved by successive approximation, in the same
+way as (22.6), but whereas the latter equation determined a scalar function, (23.9) is
+tIn comparing with SP 2 (78.1), it must be remembered that fo < T and that by the condition w1, <!
+there is no dispersion of the conductivity, so that Z = R.

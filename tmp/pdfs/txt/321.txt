@@ -1,0 +1,36 @@
+CHAPTER VIII
+QUANTUM LIQUIDS
+
+§74, Transport equation for quasi-particles in a Fermi liquid
+
+Tue transport equation for quasi-particles in a normal Fermi liquid has already
+been discussed (SP 2, §84 and 5) in connection with the propagation of oscillations
+in it; the collision integral in the equation was there unimportant. We shall now
+continue the discussion of the transport equation with a view to its application to
+dissipative processes relating specifically to collisions.
+
+The quasi-particles in a Fermi liquid have a spin of 3. Accordingly, their
+distribution function is in general a matrix with regard to the spin variables.
+However, there is a wide range of problems in which it is sufficient to consider a
+distribution independent of the spin variables, reducing to a scalar function n(r, p)
+normalized so that nd?p/(2zh)> is the number of quasi-particles per unit volume
+with momenta in the range d’p and a given spin component. This will be assumed
+in §§74-76,
+
+The characteristic property of the spectrum of a Fermi liquid is that the energy €
+of the quasi-particles is a functional of the distribution function. When the latter
+changes by a small amount:
+
+n(r, p) = no(p) + Sn(r, p), (74.1)
+where ng is the equilibrium distribution, the energy changes by
+de(r, p) = | f(p, p’)dn(, p’) d’p'(2ah)’, (74.2)
+where f(p, p’) is the quasi-particle interaction function. Thus the distribution (74.1)
+corresponds to the quasi-particle energy
+e(r, p) = €o(p) + de(r, p), (74.3)
+where €0(p) is the energy corresponding to the equilibrium distribution.
+The transport equation is
+an , de dn de an
+on, de on _ ode on _ 4
+ot + Op dar Or dp Cn). (74.4)
+Its characteristic feature is that in an inhomogeneous liquid the left-hand side of
+312

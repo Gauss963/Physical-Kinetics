@@ -1,0 +1,36 @@
+§37 Quasi-neutral Plasmas 149
+where f(e) is the distribution function for particles above the well. We shall now
+determine the spatial distribution of electrons in this case if f(€) is the Boltzmann
+function (36.4).
+Adding the numbers of electrons with « >0 and e <0 gives
+~ Pl
+Ne=2] fle) dp. +2 [$0 drs
+7 0
+p, = (2m|U)'?;
+the factors 2 take account of particles with p, > 0 and p, <0. Substituting f(€) from
+(36.4), we have
+N.(t, x) = Nafe!’"1 — av(| U|/T.))] + 2V (U|/aT.}, (36.9)
+where
+® 2 fea
+=e [et du. (36.10)
+When é<1, expanding the integrand in (36.10) in powers of u, we find
+(E) = S— (E-1€)
+Va
+The distribution of electrons trapped in a shallow well (JU| <T,) is therefore
+= [U|__4 (ey)
+Ne No[ t+ Eovelre) | (36.11)
+The first correction term is the same as would result from the Boltzmann formula
+(36.5), but the next correction is already different from the Boltzmann form.
+
+When &>1, the difference 1—(£) is exponentially small, « exp(—&). For a
+deep well (|U|>T.), therefore, only the second term in the braces in (36.9) is
+important, and
+
+N.A(t, x) = 2No(|U |/arT.)'”. (36.12)
+As |U| increases, the density increases much more slowly than would follow from
+the Boltzmann formula.
+837. Quasi-neutral plasmas
+
+The equations of plasma dynamics allow a considerable simplification for a group
+of phenomena in which the characteristic scales of length and time satisfy the
+following conditions. (1) The characteristic dimension L of inhomogeneities in the

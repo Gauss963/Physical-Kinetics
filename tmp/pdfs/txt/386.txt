@@ -1,0 +1,41 @@
+The absence of the terin containing the coordinate derivatives means that there is
+no Spatial dispersion. In this sense the skin effect is normal again. The presence of
+the time-derivative term, however, causes frequency dispersion of the conduc-
+tivity. The situation here is similar to that in calculating the permittivity of a
+collisionless plasma. The only difference lies in the anisotropy of the metal and in
+the Fermi-liquid effects. The latter have the result that the current density is given
+by an integral that depends not only on the distribution function 6n but also on the
+interaction function f(p, p’}) of the quasi-particles (the conduction electrons). It
+should be noted that, because of the presence of the term d6n/dt in the transport
+equation, it is not possible here to eliminate the interaction of the quasi-particles by
+using the effective distribution function 6.
+
+According to (74.21) and (74.22), the current density is expressed in terms of the
+correction to the electron distribution function by
+
+. dS p ] 2dS,-
+a -)t+ . , vy SIF .
+J e{r[ wer) [soon pnwwn cies (Qahy
+where v is a unit vector in the direction of the velocity vr, which is the same as the
+normal vector to the Fermi surface. Substituting w from (87.2), we find the relation
+between the current and the field in the form J, = oug(w)Eg, with the conductivity
+tensor
+Oop = —(eJiwm NS’,
+dS; | 2dS; (87.3)
+(eff) _ + ony! F F
+Now |» [ vere [sos PHY BO Thy (Quah) -
+The symmetry of the tensor N&° is determined by that of the crystal. and does not
+depend on the direction of the field as in (86.15). In a crystal with cubic sy :metry,
+which we shall assume for the sake of simplicity, this tensor, and therefore oa,
+reduce to a scalar: N&P = N“"S,,, and
+o(w) = —(e?/ima)N™, (87.4)
+The description of the properties of the metal by means of this conductivity can be
+replaced, in the usual manner, by a description in terms of the permittivity
+€(w) = 1+ i. 470(w)/w = 1— 47e?7N “| mo?. (87.5)
+The notation N“” is used by analogy with the limiting expression (ECM. §59) for
+the permittivity at very high frequencies: « = | — 47e?N/mo”’, where N is the total
+number of electrons per unit volume of the substance. Thus N“™ in the infra-red
+optics of metals represents the effective number of electrons; it depends on the
+interaction function of the conduction electrons.
+Together with N'", it is useful to define also the effective plasma frequency
+= (42eNMmy?, (87.6)

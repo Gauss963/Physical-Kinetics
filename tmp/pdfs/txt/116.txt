@@ -1,0 +1,46 @@
+§25 Ambipolar Diffusion 107
+The equations (25.4)-(25.6) are considerably simplified if the densities N, and N;
+have almost homogeneous distributions. We can then put N, ~ N; ~ constant = No
+in the Coefficients of Ve in (25.4) and (25.5), and eliminate g by means of (25.6).
+The result is
+oN, N, —_ N;
+ahs = D,[ AN. a | (25.7)
+ON; N, a Ni
+2" p, pone EN 9
+p= DAN + SP], (25.8)
+where a= 47eN,/T, and a is the Debye length for electrons or ions; see §31
+below.
+
+Although the electron and ion scattering cross-sections are in general of the same
+order of magnitude, their diffusion coefficients are quite different, because of the
+difference in their mean thermal speeds v;:
+
+DD; ~ vzelv ~ V(MIm), (25.9)
+so that D, > D,, This results in some unusual features of the diffusion process.
+
+Let us consider the variation with time of a slight perturbation of the electron
+and ion densities, whose characteristic dimensions L > a. In the initial stage of the
+process, when the variable parts of the densities are [5N,| ~ |5Ni| ~ |5N. — 5N,|, the
+first terms on the right of equations (25.7) and (25.8) are small in comparison with
+the second terms:
+
+AN, ~ 8N,/L?« (8N, — 5N,)/a?. (25.10)
+
+Noting also that from (25.9) |aNj/at] <|aN./at|, we have
+
+4 (6N. ~ 8N:) = -(D.la°XN. ~ 6N)),
+whence
+
+5N, — 5N; = (8N, — &N;)o exp(— D.t/a?). (25.14)
+From this, we see that in a time 7,:~a’/D, the difference |8N,—&N;| becomes
+small in comparison with 6N, and 6N; themselves, i.e. the gas becomes quasi-
+neutral.
+
+The next stage of the process consists in the development of the electron
+distribution to reach the equilibrium form (for a given ion distribution), determined
+by the condition for the right-hand side of (25.7) to be zero:
+
+8N, — 8N; = AN, = AN; ~ (a2/LIBN,. (25.12)
+This stage follows the diffusion equation (25.7), with the characteristic time
+7e2~ L?/D,, which is small compared with the characteristic ion diffusion time
+7; ~ L?/D;; the ion distribution may therefore still be regarded as unaltered.

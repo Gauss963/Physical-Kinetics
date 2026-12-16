@@ -1,0 +1,47 @@
+164 Collisionless Plasmas
+
+The value of the density matrix at r, =r, =r determines the number density of
+particles in the system: N = 2Np(t.r, r); see SP 2 (7.19). Hence the change in the
+electron density due to the field is
+
+5N, = 2N.Sp(t. rr) = 2.0%" g (R= 0),
+or, expressing g..(R = 0) in Fourier components,
+5N, = rycen | g.x(p) @?pl(2ahy’. (40.14)
+The corresponding change in the charge density is — e5N,.
+
+The permittivity is now calculated as in §29: starting from the relation between
+the charge density and the dielectric polarization vector (—edN, =— div P=
+—ik-P), we write
+
+eéN, = i(e.-— DE. k/4a
+= k*(e— Wpurl4a.
+We thus arrive at the following formula for the electronic part of the longitudinal
+permittivity of a plasma having an electron distribution function n(p) (the suffix 0
+being now omitted);
+4ie? [ n(p+shk)— n(p— hk) 2d?p
+~p = — ae | Mp) tp 2h) £e PS 40.15
+ei(@, k)~ 1 | k.v-w-i0 (rah) (40.15)
+(Yu. L. Klimontovich and V. P. Silin, 1952); the pote in the integral is, as usual,
+avoided in the manner specified by the Landau rule.
+
+In the quasi-classical case, when the conditions (40.2) and (40.3) are satisfied, the
+functions n(p + 3k) can be expanded in powers of k. Then
+
+n(p + hk) — n(p —3hk) ~ hk . an(p)/ap,
+and (40.15) becomes the previous formula (29.9) when the relation (40.9) is taken
+into account. It must be emphasized, however, that the distribution n(p) in (40.15)
+may relate to a degenerate plasma.
+
+Let us apply this formula to a completely degenerate electron plasma at T = 0,
+with n(p)=1 for p<pr and n(p)=0 for p >pr Changing the variable of in-
+tegration in each term in (40.15) by p+4h#k— p, we obtain
+
+an 1=4ae { 1 _ 1 | aap
+' tik? Jocp, lwi—k.vt+i0 w-—k.v+i0J (2ah)”
+where ws = w + hk?/2m. An elementary though fairly laborious integration leads to
+the result
+302
+e(, k)— 1 = 553 {1 — p(w.) + (wh, (40.16)
+2k Ur
+_m (w*— kup’) wt kur.
+B00) = Ti, 8a — kop

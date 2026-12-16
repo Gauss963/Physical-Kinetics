@@ -1,0 +1,45 @@
+§88 Helicon Waves in Metals 379
+electromagnetic properties of the metal. It is important that the motion becomes
+finite in the plane perpendicular to the field. In strong fields, when the Larmor
+radius rg ~ cprleB of the orbit becomes small in comparison with the mean free
+path,
+
+rp <1. (88.1)
+or (equivalently) wat > 1, where wg ~ vr/rg ~ eB/m*c is the Larmor frequency and
+7~lIlvp the mean free time, the electrical conductivity in directions transverse to
+the field is greatly reduced, tending to zero as B-»®, We may Say that in these
+directions the metal behaves like an insulator, and so the energy dissipation is
+reduced in waves whose electric field is polarized in the plane perpendicular to B.
+The propagation of such waves without damping (in the first approximation) thus
+becomes possible. The permissible wave frequencies are limited by the condition
+
+o< WB; (88.2)
+only if this is satisfied can the electron trajectories undergo appreciable curvature
+during the period of the field. thus altering the electromagnetic properties of the
+metal with regard to these frequencies.
+
+The finite motion of the electron (in the plane perpendicular to B) presupposes
+that its momentum trajectory, a cross-section of the Fermi surface, is also finite.
+The above discussion therefore applies to metals with closed Fermi surfaces for
+any direction of B, but to those with open surfaces only for directions of B such
+that the cross-sections are closed. With open cross-sections, the electron motion
+remains infinite in the magnetic field, the conductivity does not decrease, and the
+propagation of electromagnetic waves in the directions concerned cannot occur.
+
+Undamped electromagnetic waves in a metal may be regarded as Bose branches
+of the energy spectrum of the electron Fermi liquid. The macroscopic nature of
+these waves is shown by the wavelength, which is large compared with the lattice
+constant. For this reason, the excitations correspond to only a very small relative
+phase volume, and their contribution to the thermodynamic quantities in the
+metal is negligible.
+
+We again write Maxwell’s equations:
+
+curlB =4zj/c, curlE=—(1/c)aB/at, (88.3)
+where B denotes the weak alternating magnetic field of the wave, in contrast to the
+constant B. Elimination of B from these equations gives
+
+curl curl E = grad div E— AE
+= —(4n/c”)aj/at.
+For a monochromatic plane wave, this becomes
+(—k.k, + k?8.,)E, = 47iwj./c?. (88.4)

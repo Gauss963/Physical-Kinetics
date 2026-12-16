@@ -1,0 +1,46 @@
+368 Metals
+
+The thermomagnetic phenomena in a metal in a strong magnetic field could be
+discussed similarly. In particular, the components of the electronic thermal con-
+ductivity tensor would be found to tend to zero as B-»> ©. Under these conditions,
+the transfer of heat by phonons becomes important, it is necessary to take account
+of the electron-phonon interaction, and the whole situation is greatly complicated.
+§86. Anomalous skin effect
+
+It is known from macroscopic electrodynamics that an alternating electromag-
+netic field is damped within a conductor, and not only the field but also the
+resulting electric current is concentrated near the surface of the conductor. This is
+called the skin effect. The following formulae have been given in ECM, §§45 and
+46.
+
+The quasi-steady electromagnetic field in the metal satisfies Maxwell’s equations
+
+curl E = —(1/c)dB/at, (86.1)
+curl B=47j/c, div B=0; (86.2)
+the metal is assumed non-magnetic, so that H = B in it. Here, of course, we assume
+that the general condition for validity of the macroscopic equations is satisfied: the
+distances & over which the field varies significantly are large in comparison with
+atomic dimensions. If moreover these distances are large in comparison with the
+conduction electron mean free path [, then the relation between the current density
+j and the field E is given by linear expressions connecting their values at one point
+in space: j, = OagE,, where ogg is the conductivity tensor. The skin effect is then
+said to be normal. In discussing this case, we shall assume the medium isotropic, or
+else a crystal with cubic symmetry; the tensor oxg then reduces to a Scalar, and
+j= oF.
+
+Let us take a simple geometry in which the metal occupies the half-space x >0
+bounded by the plane x = 0. A uniform external electric field is applied, parallel to
+the surface of the metal and varying in time with frequency w. Equations (86.1) and
+(86.2) become
+
+curl E=iwB/c, curl B=4zc0E/c, divB=0. (86.3)
+The symmetry of the problem shows that the distributions of all quantities in the
+metal are functions of the coordinate x only. The first equation (86.3) then shows
+that the magnetic field B is everywhere parallel to the boundary plane. We can
+satisfy all the equations by supposing that the electric field E is everywhere in that
+plane also. This also fulfils automatically the necessary boundary condition that the
+current component normal to the surface of the metal is zero: from E, =0, it
+follows that j, = 0 everywhere.t
+
++The situation is different in an anisotropic medium. To satisfy this condition there, an electric field
+normal to the surface would have to be present, as well as the tangential one.

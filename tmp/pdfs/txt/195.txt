@@ -1,0 +1,35 @@
+186 Collisions in Plasmas
+THE QUASI-CLASSICAL CASE
+Let us now go to the opposite limiting case, where
+Jee'|[hie > 1 (46.8)
+and the quasi-classical approximation is applicable to the scattering of particles. In
+this case, we cannot take into account the effect of the medium on the scattering in the
+same manner for small and large scattering angles (as was possible in the Born case); it
+is necessary to consider these two ranges separately and then join the results at
+intermediate angles.
+The field of a charge e moving with velocity v in a dielectric medium is given by the
+equation
+div D = 47reS(r — vt).
+In Fourier components, this gives for the field potentialt
+= 4ie —tk.vt
+% Rek.vke (46.9)
+For small scattering angles, the change in the momentum of the particle is given (see
+Mechunics, §20) by the classical formula
+a=~ f @uranat, (46.10)
+where U is the interaction energy of the two particles, and the integration is taken
+along the straight path r= p + v't (p being the impact parameter vector).+ Expressing
+the energy U = e'g as a Fourier integral:
+etka dk
+U = 47ee' { TRE KOC MD .
+k*e(w, k) (277) (46.11)
+with w =k-~- vy, and substituting in (46.10), we obtain
+. d’k kek? (¢* .
+=— 47iee’ lo fete! wk ove ae}
+q (amy (Rela, ky J. © at
+The inner integral gives 2775(k)/|v — v'|, where ki is the component of the vector k in the
++The derivation of (46.9) assumes a linear relation between D and E, and therefore a sufficiently weak
+ficld. This condition is certainly salisfied (in a slightly non-ideal gas) at distances r = a. from which arises the
+divergence thal is lo be eliminated by the use of formula (46.9). These distances correspond lo values of
+k < IJa. for which the permittivity is considerably different from unity.
+#It does not matter whether q is calculated as ihe change in momentum of each of the colliding parlicles,
+or as Ihe change in momentum of their relative molion.

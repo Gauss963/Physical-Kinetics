@@ -1,0 +1,45 @@
+§ 16 1 unical Derivation of the Transport Equation 67
+Vv
+~~.
+R ee
+vB, ~~
+———
+“NG
+v
+Fic, 4.
+§16. Dynamical derivation of the transport equation
+
+Although the derivation of the transport equation given in §3 is satisfactory from
+the physical point of view, there is considerable interest in ascertaining how the
+equation can be derived analytically from the mathematical formalism of the
+theory, i.e. from the equations of motion of the gas particles. Such a derivation has
+been given by N. N. Bogolyubov (1946). The value of the method lies also in the
+fact that it affords a regular procedure for deriving in principle not only the
+Boltzmann equation but also the corrections to it, ie. the terms of higher orders in
+the small ‘‘gaseousness parameter”—the ratio (d/r)’, where d is the molecular
+dimension (range of action of molecular forces) and 7 the mean distance between
+the molecules. The derivation given below relates to a monatomic gas in purely
+classical terms, i-e. on the assumption that not only free motion but also collisions
+of the gas particles are describable by classical mechanics.
+
+We start from Liouville’s theorem regarding the distribution function for the gas
+as a whole, as a system of WN particles. This function, in 6.V-dimensional phase
+space, is denoted by f(t, 7), 7,..., 7), Where 7, is the set of coordinates and
+momentum components for the ath particle: t, = (1, pa). The function is assumed
+normalized to unity:
+
+[re (tt, 42...) dt... dtv=1, dig = dxad°pe
+The “one-particle” distribution function which appears in the Boltzmann equation
+is obtained by integrating f over all dz, but one:
+f= 71) = | fi dn... dty; (16.1)
+the function f™ also is normalized to unity, and we shall retain the notation f
+(without superscript) for the distribution function normalized to the total number of
+particles: f = Nf™.
+
+It has been noted in SP 1, §3, that Liouville’s theorem arises as a consequence
+of the equation of continuity in phase space which must be satisfied by the
+distribution function for a closed system:
+
+af™ A { F ne a .
+oF fee, 4 (fp }=0. 6.2
+att Dy arg Fe) + 5p FP) (16.2)

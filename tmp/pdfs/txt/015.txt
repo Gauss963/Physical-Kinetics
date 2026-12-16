@@ -1,0 +1,53 @@
+6 Kinetic Theory of Gases
+velocity V. The equilibrium distribution function is then
+
+fo(T) = constant x exp (- sO7P-¥), (2.6)
+and equation (2.5) continues to be valid because of the conservation of momentum
+in collisions: p+ pi = p’+ pi.t
+
+Note that (2.5) depends only on the form of the distribution (2.4) or (2.6) as a
+function of I; the parameters T and V may vary through the gas volume.
+
+The principle of detailed balancing may also be expressed in a somewhat
+different form. To do so, we apply not only time reversal but spatial inversion,
+changing the sign of all coordinates. [f the molecules are not sufficiently sym-
+metrical, they become their stereoisomers on inversion, and they cannot be made
+to coincide with these by any rotation of the molecule as a whole.t In such cases,
+inversion would mean replacing the gas by an essentially different substance, and
+no new conclusions would be available as to its properties. If, however, the
+symmetry of the molecule does not allow stereoisomerism, the gas remains the
+same on inversion, and the quantities which describe the properties of a macro-
+scopically homogeneous gas must remain unaltered.
+
+Let I’? denote the set of quantities obtained from I by simultaneous time
+reversal and inversion. Inversion changes the sign of all ordinary (polar) vectors,
+including the momentum p, but leaves unchanged the axial vectors, including the
+angular momentum M. Hence, if T = (p, M), then 7? = (p,—M). As well as (2.3),
+we have the equation§
+
+wi P,P )=w™, 23, Fy). (2.7)
+
+Transitions corresponding to the functions w on the two sides of (2.3) are said to
+be mutually time-reversed. They are not strictly direct and reverse transitions,
+since T and I? are not the same. For a monatomic gas, however, the principle of
+detailed balancing can also be expressed in relation to direct and reverse
+transitions. Since the quantities [ are here just the three momentum components of
+the atom, [ =I? = p, and from (2.7)
+
+w(p’, pis P. Pd) = w(p, pis p’. pi)- (2.8)
+This is detailed balancing in the literal sense: each microscopic collision process is
+balanced by the reverse process.
+
+The function w satisfies one further general relation which does not depend on
+the symmetry under time reversal, and which can be most clearly derived in
+
+tEquation (2.6) is obtained from (2.4) by transforming the energy of the molecule from the frame of
+reference Ko in which the gas is at rest to the frame K in which it moves with velocity V:
+eff) =eT)-p.V +3m V’; see Mechanics (3.5).
+
+tStereoisomers exist for molecules that have no centre of symmetry and no plane of symmetry.
+
+§If the quantities include also variables specifying the rotational orientation of the molecule, they
+too must be transformed in a certain way in going to [’’ or mr’, For instance, the precession angle of a
+symmetrical top is given by the product M.n, where n is the direction of the axis of the molecule; this
+quantity changes sign both under time reversal and under inversion.

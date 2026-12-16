@@ -1,0 +1,47 @@
+CHAPTER IX
+
+METALS
+§78. Residual resistance
+THE transport properties of metals are considerably more complex than those of
+insulators, if only because they contain quasi-particles of different kinds (conduc-
+tion electrons and phonons).
+
+The electric charge is, of course, transported by the conduction electrons. Heat
+transfer, on the other hand, is by both electrons and phonons. In practice, however,
+the electrons are also predominant in thermal conduction in metals of sufficiently
+high purity, mainly because their speeds (v; on the Fermi surface) are much greater
+than those of the phonons (the speed of sound). Moreover, at low temperatures the
+electron specific heat considerably exceeds the phonon specific heat.
+
+The conduction electrons undergo collisions of various types: with one another,
+with phonons and with impurity atoms (and other lattice defects). The collision
+frequency for the first two types decreases with the temperature. At sufficiently
+low temperatures, therefore, the scattering of electrons by impurities is the deter-
+mining factor in transport phenomena. This range is called the residual resistance
+range, and we shall consider it as the first topic in the kinetics of metals.
+
+The relations between the electric current j and the dissipative energy flux q’ ina
+metal, and the electric field E and the temperature gradient, have the form (44.12),
+(44.13):
+
+E+ V(ple) = j/o + aVT, (78.1)
+
+q = q-(¢- ple)j = aT j—« VT. (78.2)
+
+In this form they apply to crystals with cubic symmetry, and for simplicity this
+
+symmetry will everywhere be assumed. For crystals that do not have cubic
+
+symmetry, the coefficients o, x and @ are replaced by tensors of rank two. The
+
+relation (78.2) is more convenient to use if j tn it is expressed in terms of E by
+means of (78.1):
+
+q’ = oaT [E+ V(ple)] — (x + Toa’)VT. (78.3)
+
+The discussion tn §74 about the transport equation for a Fermi liquid remains
+largely valid for an electron liquid in a metal. The momentum of the quasi-particles
+is here replaced by their quasi-momentum, and the form of the Fermi surface is in
+general complex and different for each individual metal.
+
+329

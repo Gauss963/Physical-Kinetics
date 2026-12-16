@@ -1,0 +1,47 @@
+270 Instability Theory
+
+where g.x is determined by the initial perturbation, and A(a, k) is a characteristic of
+the system itself. For example, in a plasma the “equation of motion” is the
+transport equation, A(w, k) is the longitudinal permittivity of the plasma, and 4 is
+expressed in terms of the Fourier component of the initial perturbation by (34.12).
+
+We shall assume that g,, as a function of the complex variables w and k has no
+singularity for finite values of these variables, i.e. is an entire function of them.t
+Then all the singularities of pS) are singularities of the factor I/A(w, k). The
+equation
+
+A(w, k) = 0 (62.5)
+is the dispersion relation of the system. Its roots w(k) give the frequencies of
+oscillations with specified (real) values of the wave number k. As we have seen in
+$34, it is these frequencies which determine the asymptotic (as t > ©) law of time
+variation of the Fourier component of a perturbation with a specified value of k:
+
+W(t) & ew Ht = ete Garte"dor
+On this basis, the determination of the asymptotic law of variation of the pertur-
+bation at a given point in space would require the investigation of the integral
+
+w(t, x) & | et eM oi dk, (62.6)
+In the presence of instability, when w"(k) >0 for some range of values of k, one
+factor in the integrand increases without limit as ft, and the other oscillates
+indefinitely rapidly. These opposite tendencies make it difficult to estimate the
+integral.
+
+Instead, let us return to the form (62.2) for (t,x), before the integration with
+respect to w is carried out. We move the w-contour downwards until it “‘catches’’
+on the first (the highest, i.e. with the largest w”) singularity of p(@, x); let this point
+be at w =a, (it will become clear that w, is independent of x). Evidently, the
+asymptotic value of the integral is determined by the neighbourhood of that point,
+so that
+
+w(t, x) « e74 = exp(— iw,'1 + @,"t)- (62.7)
+If w.">0, the perturbation increases at any fixed point x, i.e. the instability is
+absolute, but if w.”<0 the perturbation tends to zero at a fixed point, i.e. the
+instability is convective. Thus the required criterion involves simply a deter-
+mination of «,.
+
+The function (w, x) is given by the integral (62.3) with WS? from (62.4):
+
+* Box ix dk
+elo xd= [aba et Se. (62.8)
+tFor this to be so, it is always necessary that the initial wave packet should diminish in space
+sufficiently rapidly (faster than exp(— a|x|)).

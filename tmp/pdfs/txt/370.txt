@@ -1,0 +1,43 @@
+§84 Galvanomagnetic Phenomena in Strong Fields. General Theory 361
+(84.2), for instance, as Jacobians,
+
+(Px, €& Pz) ___ €B ACE, Px. Pz)
+
+a(7, €, pz) C O(Pys Px» Pr”
+and multiplying both sides by (py, px, pz)/4(€. Px Pz), we find [J] = eB/c. Neglecting
+the thermal blurring of the distribution no, we put as usual dno/de = — 5(e — EF),
+obtaining as the final expression
+
+ag = 2B fe drd (84.11)
+
+ap c(anhy «Bp AT ap, .
+
+the integration being taken over the Fermi surface.
+
+According to the definition (84.3), 7 is proportional to 1/B. The term dg/d7 in the
+linear equation (84.10) is therefore proportional to B, and is thus large compared
+with the other terms. This makes it possible to solve the equation by successive
+approximation as a series in powers of 1/B:
+
+g= e+e 4+--, (84.12)
+where g”) « B~".t The terms in this series satisfy the equations
+agar = 0,
+agar = [(e) + y, (84.13)
+oe ar = (2), a
+The solution of these equations is
+2 = Co,
+gO = [ [1(C) + v(7)] dr + C®, (84.14)
+0
+g2= [ I(g™) dr+C%,...,
+where C®, C™,... are functions of € and p, only.
+
+The function g must satisfy certain conditions. If the electron momentum
+trajectories (i.e. the perimeters of cross-sections of the Fermi surface by planes
+Pp. = constant) are closed, the motion of the electrons is periodic; accordingly, the
+function g(€, p, 7) must be periodic in 7 (the period T depending on p,). If the
+trajectory is open, however, the motion in momentum space is infinite and g need
+only satisfy the condition of being finite.
+
+Let us now average equations (84.13) with respect to 7. If the functions g are
+
+TAs in §59 when calculating the transport coefficients of a plasma in a strong magnetic field.

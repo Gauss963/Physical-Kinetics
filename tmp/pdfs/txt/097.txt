@@ -1,0 +1,16 @@
+88 Kinetic Theory of Gases
+If the gas is in a closed vessel, this equation is to be solved with the additional
+condition that expresses a fixed value (without fluctuations) of the total number of
+particles in the gas:
+
+[ (sr. ref, ray ars = f 6f0.Tv5f0.Pydr=0. 20.16)
+
+This condition must be satisfied in the equilibrium case also, but it is not satisfied
+by the expression [f(T')/V]6(1, — 2) which corresponds to the correlation function
+(19.6). The correct expression is obtained by making use of the arbitrary choice
+(20.11); with the appropriate value of the parameter AW,
+7 Le ep op Loy yp
+
+(Sf(0, PSF (0, P2)) = ay fd dP) -P2)- wid df (2). (20.17)
+
+This correlation function includes a term which does not contain a delta function.

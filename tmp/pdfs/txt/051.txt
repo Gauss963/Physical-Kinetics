@@ -1,0 +1,51 @@
+42 Kinetic Theory of Gase
+(12.2) the mobility b, and thence the diffusion coefficient
+D = bT =3T?/m/’P(ow’). (12.4)
+
+To calculate the thermal diffusion in this case, it would be necessary to know the
+distribution function of the light-gas particles in the presence of a temperature
+gradient. The thermal diffusion coefficient therefore cannot be calculated in a general
+form here.
+
+In order of magnitude D ~ o/No, where + ~ V(T/m) is, as in (11.13), the mean
+thermal speed of the light-gas molecules. Thus the order of magnitude of the
+diffusion coefficient is the same in each case:
+
+D~T*"JoPm,"”, (12.5)
+PROBLEM
+
+Determine the diffusion coefficient in a mixture of two gases (one light and one heavy), regarding their
+particles as hard elastic spheres with diameters d; and d2. .
+
+SOLUTION. The collision cross-section do = a(di+ 2) dof167, and so the transport cross-section
+or = Aa(di + doy’, equal in this case to the total cross-section o. The diffusion coefficient is
+
+D= AT? (di + doy Pm”,
+
+where my is the mass of a light particle and A is a numerical factor. When the concentration of the light
+gas is small, a calculation from (11.10) gives
+
+A =4Q/7)" = 0.68.
+When the concentration of the heavy gas is small, (12.4) gives
+
+A=3/2V (27) = 0.6.
+Note that the values of A in the two limiting cases are almost equal.
+§13. Transport phenomena in a gas in an external field
+
+The rotational degrees of freedom of molecules provide the mechanism whereby
+an external magnetic or electric field can affect transport phenomena in a gas.t The
+effect is of the same nature in the magnetic and electric cases; we shall first discuss
+a gas in a magnetic field,
+
+A rotating molecule has in general a magnetic moment, whose average value (in
+the quantum-mechanical sense) will be denoted by pz. The magnetic field will be
+assumed so weak that wB is small in comparison with the intervals in the fine
+structure of molecular levels.t We can then neglect the influence of the field on the
+
+tThis mechanism was pointed out by Yu. M. Kagan and L.. A. Maksimov (1961), who also derived the
+results given in this section.
+
+#In macroscopic electrodynamics, the mean value (over physically infinitesimal volumes) of the
+magnetic field is called the magnetic induction and denoted by B. When the density of the medium is
+low, as in a gas, the magnetization is negligible, and the vector B then coincides with the macroscopic
+field H.

@@ -1,0 +1,47 @@
+§83 Electron Diffusion on the Fermi Surface 355
+(82.5):
+___1 ' ' 2d’p
+x= anf wens mg) 5(E — €’ — ox) On)” (83.6)
+with vpn. from (82.6).
+
+If k, <0, the emission of the phonon will result in the passage through the strip
+(from left to right) of those electrons for which the x-component of the original
+quasi-momentum is in the range
+
+k, <p, <0; (83.7a)
+for such values of p, (83.5) gives a positive contribution to the flux s,. If k, > 0, the
+emission of the phonon results in the passage through the strip (from right to left)
+of electrons with
+
+0<p,<k; (83.7b)
+the corresponding contribution to s, is negative.
+
+It is now clear that to find s, we must (1) integrate the expression (83.5) over a
+unit range of p, and over the whole range of p. (because of the rapid convergence,
+the latter integration can be extended from — to +); (2) integrate over the range
+(83.7) of p, (in view of the slow variation of all quantities with py on the Fermi
+surface, this reduces simply to multiplication by the length of the range, i.e. by —k,
+when we take account of the sign of the result in s,); (3) integrate over d?k.
+
+The flux component s, differs from s, only in that k, is replaced by k, in the
+integrand. The flux may therefore be written in the vector form
+
+d’k * ONo , ,
+stor) =~ Sasf_ {Rewind neya(e—e'— ove ont x0} dps. 63.8)
+where « is the projection of k on the tangent plane at the point pr.
+
+First of all, we write d?k = dk, d?« and integrate with respect to k,. Since k is
+small, we can transform the argument of the delta function in (83.8):
+
+1
+5(€p— €p .— O) © O(K. VF — w) = Dp lke ~ wlve);
+
+vr ts along the normal to the Fermi surface. The integration with respect to k,
+removes the delta function and replaces k, everywhere by w/vp. Since w/vp ~
+kulvp <k, we can put simply k, =0, ie. make the change
+
+Kk> kK. (83.9)
+The integration over dp, = de/v, can also be carried out in a general form, since the
+only rapidly varying function of € in the integrand is the difference
+
+no(€ — w)— noe) ~ — wang de;

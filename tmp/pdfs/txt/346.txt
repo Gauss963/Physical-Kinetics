@@ -1,0 +1,31 @@
+§79 Electron—Phonon Interaction 337
+which is easily verified by direct calculation. We then find
+nNAlt+N , ON, nyt
+(no ~ ng Nt No, —etx)= Fog (ilo no(e’— e+ x).
+@
+The other terms are transformed similarly, leading to the following linearized
+collision integrals:
+_ _ ONo..,.,
+Cognit) _ Te onl, x) = bo ” (no no{(ep — Qpt xW)5(Ep~ Ep — x)
+(Gp — @p—X WS(Ep— Ey + wr)} d*kI27)", (79.9)
+C. = — INo oini — —_ — a3 a,
+phe(N) ~ Taha (Xs ¢) ~ aw Ww (no No Pp Pp + x J5(Ep ep — @y) . 2d piQrz) 2
+(79.10)
+in both integrals, p= p’+k+b.
+These integrals fall naturally into two parts, the linear integral operators acting
+on ¢ and y respectively. For instance,
+Topn(@. X) = Tepe) + Fen): (79.11)
+An important property of the operator I'), is that it does not change the parity of
+the function ¢(n, pr) with respect to the variable 7, i.e., it leaves even and odd
+functions the same: as regards its effect on a function of 7,
+Eol)~ [Kenn en)~ eal dn,
+where
+K(n, 9°) = [no(y’) — no(g IS ( — n' — &) — 8(n'— 9 — ©).
+Since
+no() = 3[] — tanh(y/2T)], (79.12)
+and so
+No(n’) — no(n) = 2[tanh(n/2T ) — tanh(y’/2T)),
+we see that
+K(n, 1) = K(-9,-),
+and this immediately yields the above-mentioned property of the operator, which
+will be used in §§ 80 and 82.

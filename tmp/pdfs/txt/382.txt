@@ -1,0 +1,35 @@
+§86 Anomalous Skin Effect 373
+Without the assumption that j= cE, we have for the two-dimensional vector E,
+in place of (86.4),
+E" = —47iwj/c’. (86.18)
+We shall leave the time factor e“™ implicit in the subsequent formulae, so that E, j,
+etc., will be functions of x only.
+The function E(x). continued symmetrically into the range x <0, is continuous at
+x = 0, but the derivative E’(x), being an odd function of x, has a discontinuity there,
+changing sign as x passes through zero. According to (86.1), these derivatives are
+related to the magnetic field by
+E' = iwB X ulc,
+where u is again a unit vector in the x-direction. In the half-space problem, the
+condition at x =0 would therefore be E’ = iwBg X u/c, where Bg is the field at the
+boundary of the metal. In the infinite-medium problem, this corresponds to
+E'(+0) — E'(—0) = 2iw Boy X ulc-
+We multiply both sides of (86.18) by e~** and integrate with respect to x from ~x
+to ©.t On the left-hand side, we write
+* a 0 » ” * ~ oy
+[ E"e ™ dx =| (E’e ™*) dx +| (E’e*)' dx +ik | F'e* dx.
+—« x 0 0
+Since the field E(x) is zero at infinity, the first two integrals give just the difference
+E(—0)~— E(+0). In the last term we can simply integrate by parts, since E(x) itself
+is continuous. The result is
+2iw By X ufc + KE(k) = 477iwj(k)/c?,
+where E(k) and j(k) are the Fourier transforms of E(x) and j(x).
+According to (86.15), these transforms are related by j.(k) = cag(k)Eg(k). We
+then find the expression
+E,(k) = Cop(k)(Bo X u)g, (86,19)
+where ¢,9(k) is a two-dimensional tensor specified by means of its inverse:
+4 __€ [,2, _ 47iw
+Cap k) = 5] kup AE og tk] (86.20)
+The argument Of ogg is written as {k[, as a reminder that it is the maguitude of the
+vector k.
++The subsequent calculations are formally identical with those in the problem of magnetic field
+penetration into a superconductor (SP 2, §52).

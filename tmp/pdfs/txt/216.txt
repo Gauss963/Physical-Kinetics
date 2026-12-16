@@ -1,0 +1,42 @@
+§50 4 Transport Equation for a Relativistic Plasma 207
+A calculation similar to the derivation of (41.8) gives the following expression for
+the space components of the tensor (50.3):
+
+W° = 2n(ee'PL(v Sag — vivpmc’e'|y”. (50.6)
+The remaining components are to be taken as zero:
+
+w= W™ =0, (50.7)
+
+since the change in the particle energy in the collision (q°) in this frame of
+reference is of the second order with respect to the small scattering angle, and so
+W® and W™ would be of the third or fourth order, whereas the whole calculation
+of the collision integral is accurate only as far as second-order quantities.
+
+From (50.6) and (50.7),
+
+Wk = — W,* =— 4ar(ee'’Lmc’e'fv'.
+This 4-scalar may be written in an invariant form by noting that in the rest frame of
+the particle e we have
+m2 4 N2
+(uu') = e'Im'c’, (uu'y ; = v'Ic,
+uu
+_ where u* = p{mc, u™ = p*/m'c are the 4-velocities of the two particles. Hence
+k n2 14 (uu'y
+[_ = Nera 2. De *
+WwW, 4x(ee')’Lam'c cau’ 1” (50.8)
+From (50.6) and (50.7) we also find that
+Wy, = W"ul = 0, (50.9)
+and, since these equations are relativistically invariant in form, they are valid in
+any frame of reference.
+
+The expression for the 4-tensor W" valid in any frame of reference must
+evidentiy be symmetrical in the two particles. The general form of such a 4-tensor
+depending only on the 4-vectors u* and u™ is
+
+wi = ag"! + Buu! + uy") + &(uku" + u'*u'),
+where a, B and & are scalars. Determining these from the conditions (50.8) and
+(50.9), we obtain
+t4 2
+A nay _mum'c(uu'y’
+WwW 2n(ee')’L clu 1p 5 xX
+x {—[(aw’) — Ye" — (atu! + uu") + (uuu! + uy}. (50.10)

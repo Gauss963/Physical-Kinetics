@@ -1,0 +1,49 @@
+92 The Diffusion Approximation
+or
+of la a1 Ba »}
+> =a A+ >—— ; 21.10
+at prap? f peap!P ( )
+where
+I
+B= 52. (Spy'/6t. (21.11)
+The expression in the braces is the radial flux s in momentum space. It must reduce
+to zero the case of the equilibrium distribution
+f =constant X exp(—p?/2mT),
+where m is the mass of a light particle and T the temperature of the heavy gas.
+This condition gives a relation between A and B, and the transport equation (21.10)
+thus becomes
+of | a(p’s) ( P_,, of )
+cs , s=—-B +). 21.12,
+at pap mT! ap ( )
+PROBLEMS
+
+PROBLEM |. Determine the diffusion coefficient in momentum space (B in equation (21.9)) for an
+admixture of a heavy gas in a light one, assuming the speeds of the heavy particles to be small coinpared
+with those of the light ones.
+
+SOLUTION. As shown in the text, under the conditions stated the momentum transfer may be
+calculated by assuming the heavy particle to be fixed and neglecting the change in its energy in the
+collision. The change in the momentum of the heavy particle is then calculated as the equal change in
+that of the light particle: (Ap)’ = 2p(1 — cos a), where p‘ is the momentum of the light particle and & the
+angle through which it is scattered. Hence
+
+DS (ap)’ = 5 J2°%« — cos a)Nv’' do,
+where N is the number density of light gas particles, and we have finally
+B =(N/3mXXp?a1),
+where o; = f(1 — cos @) do is the transport cross-section, and the averaging is taken over the light gas
+particle distribution.
+
+PROBLEM 2. Use the Fokker—Planck equation to determine the mobility of a heavy particle in a light
+gas.
+
+SOLUTION. When an external field is present, a term F . af/ap is added to the left-hand side of (21.9),
+F being the force acting on the particle. Assuming this force to be small, we seek a steady solution of the
+equation in the form f = fot df, where fo is the Maxwellian distribution and 5f < fo. The equation for df
+is then ~
+
+5. (88, PL ) =p. fe
+Bop (Fe Bo =F ap’
+Hence
+88f 5 P_ sr)
+B (> +2, of) Ffo,
+4

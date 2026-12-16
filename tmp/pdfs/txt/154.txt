@@ -1,0 +1,51 @@
+§35 Plasma Echoes 145
+half of the complex w’-plane; the contour must still pass above the poles and thus
+becomes “looped round” them. These are at the zeros of the functions «& and at the
+point w’ = —k,v — i0. The former have a non-zero negative imaginary part —-y(k,) or
+—-y(k,), and their contributions to the integral (the residues at the poles) are damped
+as e % with increasing r. An undamped contribution comes only from the real pole
+w' = —k,v — 10. We thus have
+. df. © gk k eilotkels
+Lk, k2) = — e? «4 ig 22 eee
+
+(Ki, Bx) =~ e023 i gn, kye(w 4 ky, ke (35.17)
+
+Returning to the equations (35.12) and (35.13), and substituting f°? from the
+
+former in the latter, we find
+2 4me * dl dp
+[a _ Swk 5
+Pok =~ PTE Cy, al. dp kv—w ~i0 (35.18)
+In calculating the derivative diu/dp, only the exponential factor in (35.17) is to be
+differentiated, since k,v77 > I.
+
+Now collecting the expressions (35.15)-(35.18) and applying an inverse Fourier
+transformation, we obtain the required echo potential with wave number k;=
+ky _ ki:
+
+ot, x) = re{A(te™*}. (35.19)
+The amplitude A(t) will be written in the asymptotic limit as t—7—, In that limit,
+the integral with respect to w is determined by the residue of the integrand at the
+pole w = k.v —i0 only. The final result is
+. bie dfo ets dp
+A(t) = — ize? 7 =f (35.20)
+") Pret? J, dp edlav, keyed kid, kiyedkae, ke)
+where 7! = k27/k3.
+
+This expression, the echo amplitude, is greatest at t = 7’, and its maximum value
+is proportional to 7, the time interval between the two pulses. On either side of the
+maximum, A(t) decreases, but in different ways. In the limit as t—7'->%, the
+integral (35.20) is determined by the residue of the integrand at the pole with the
+negative imaginary part of least magnitude, which is at e(k3v, k3) = 0, the imaginary
+part being im v = — y(k;)/k;.t On the other side of the maximum, with t — 7’ > —*,
+the integral is determined by the residue at the pole at e(—k,v, ki) =0, for which
+im v = y(k,)/k1; the contour of integration must then be moved into the upper half
+of the complex v-plane. The result is
+
+A(t) « exp[— y(k)(t-7')] as t—1'>%,
+| (35.21)
+A(t) & exp[-(ks/ki)y(ki)(7’— t)] as tt —7' > —™.
+_ Tit is assumed that all wave numbers k <I/a,. Then +(k) is exponentially small, and decreases with
+increasing k. Since kj <k:, the pole at ei(kzv, k:) = 0 then certainly lies further from the real c-axis than
+that at e(k3v, ks) = 0.
+I

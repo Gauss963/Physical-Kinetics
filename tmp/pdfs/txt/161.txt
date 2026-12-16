@@ -1,0 +1,33 @@
+152 Collisionless Plasmas
+Although this equation is non-linear, its solutions are independent of the mean
+plasma density: if f,(t,r) is a solution, so is Cf,, with any constant factor C.
+§38. Fluid theory for a two-temperature plasma
+The theoretical treatment is particularly simple for a two-temperature plasma
+with
+T,>T,. (38.1)
+We have already seen in §33 that in this case undamped ion-sound waves Can
+propagate in the plasma, with speed ~(T./M)"". This speed is characteristic of the
+propagation of perturbations in plasmas. Since it is large in comparison with the
+thermal speeds of the ions, by (38.1), the thermal spread of the ion speeds can be
+neglected in most problems of plasma motion. The motion of the ion component of
+the plasma is then described in the one-fluid approximation by a velocity v = vy,
+which is a specified function of position in space (and of the time), and satisfies
+the equation
+M dy/dt = ezE,
+or
+dvi/dt +(v. Vv = (ez/M)E. (38.2)
+This is to be combined with the equation of continuity
+aN at + div(N,v) = 0 (38.3)
+and Poisson’s equation, which determines the electric field potential @ (and hence
+the field E = —V¢):
+Ag = —47e(zN;, — N.). (38.4)
+The electron distribution follows adiabatically the field distribution in plasma
+motions with speeds v <(TelM)'*<vre. As we have seen in § 36, the specific
+expression for the electron density N, then depends considerably on the nature of
+the field. For a field without potential wells, it is given simply by the Boltzmann
+formula (37.7), so that (38.4) becomes
+Ag = —4meN (ZN, No — e* *). (38.5)
+Equations (38.2), (38.3) and (38.5) form a complete set of equations for the
+functions v, N and g. They can be further simplified for a quasi-neutral plasma: in
+this case, (37.8) gives
+ep = T. log(zNiJNo), eE = -(TAN)VN,, (38.6)

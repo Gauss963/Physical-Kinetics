@@ -1,0 +1,40 @@
+§95 ; Transport Equation in the Diagram Technique 411
+In the change to Fourier components with respect to the first arguments, the
+important ranges are |r;—r3|, |r;—r~ 1/p for the coordinate differences, and
+jt; t|, [ts—- to ~ We for the time differences. According to the conditions (95.1), =
+and G as functions of their second arguments vary only slightly in these ranges.
+We can therefore approximately replace those arguments by X = 4(X, + X.):
+; A: ms 7, aa
+* [80% = Xs, XIGOK~ Xa, X) AX,
+and can then take the Fourier representation for a given value of X. The right-hand
+side of (95.9) then becomes
+C(n)=- | {2-*(G7" + G**) +(27 4+ 2") G3 do/2a
+= [ EE¢G 42°C} dele, (95.10)
+where all the functions in the integrand have the same arguments (X, P)=
+(t, r; @, p); in the second expression, we have used the relations (92.7) and (94.15).
+
+Let us apply formula (95.10) to the model of an almost ideal Fermi gas discussed
+previously (SP 2, 886 and 21). As there, we shall arbitrarily suppose that the
+potential U(r,—r.) of the interaction between particles satisfies the condition for
+perturbation theory to be applicable; in the change to the real interaction (which
+does not satisfy this condition) it is sufficient to express the result in terms of the
+scattering amplitude.
+
+Having in view the determination of the collision integral in the first non-
+vanishing approximation of perturbation theory with regard to the particle inter-
+action, we may suppose that the exact G functions in (95.10) are related to the
+distribution function n by the same formulae (92.20), (92.21) as in an ideal gas; this
+implies the neglect of small corrections, due to the interaction, in the gas particle
+energy € = p’/2m.} The expressions (92.20) and (92.21) relate, strictly speaking, to
+the homogeneous steady state of the gas, but, in the quasi-classical case, because of the
+slow variation of n with coordinates and time, we can use the same expressions with n,
+regarded asa function n(t, r, p), with tandr as parameters. The integration withrespect
+to w removes the delta functions, leaving
+
+C(n) = i=" *(e ~ p, ps t, NLL — n(t, r, p)]
++i="(€-p, p; t, r)n(t, r, p). (95.11)
+It is clear from the form of this expression that the first term describes the “gain”
+of particles, possible only when 1—n# 0; the second describes the “loss”, which is
+proportional to n. It remains to calculate the self-energy functions =™* and =*
+iThis approximation enables us to neglect the remaining components of (94.6), ie. to regard them as
+satisfied identically in the relevant approximation.

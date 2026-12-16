@@ -1,0 +1,43 @@
+§85 Galvanomagnetic Phenomena in Strong Fields. Particular Cases 365
+All the og except o,, tend to zero as B-». The physical reason for this behaviour
+is the localization of electrons on orbits small compared with the mean free path; o;,
+is finite because the motion of electrons along the magnetic field always remains
+infinite.
+
+The small parameter in the expansion is the ratio rg/l. Hence the components o}
+that are proportional to B~? may be estimated in order of magnitude as
+
+ao ~ orally’, oo~ Ne?llpr.
+Note that o™ « I/I; this means that, as the mean free path increases, the transverse
+conductivity in the magnetic field tends to zero, not to infinity as when the field is
+absent.
+
+The components of the antisymmetric part of the tensor og are estimated as
+
+ao ~ oors/l ~ ecN/B.
+It must be emphasized, however, that the fact that this estimate is independent of !
+does not mean that the exact values of the o& (apart from o ©’) are independent of
+the specific form of the collision integral; an exact calculation of the tensor oug
+would require a complete determination of the functions C” and g” by solving the
+specific transport equation.
+
+From (85.3) we can find also the limiting dependences on B for the components
+of the inverse tensor pog = o~'ag.t Retaining only the terms of the lowest order in
+1/B, we find
+
+p&=constant, b,, by =constant, b, « B, (85.4)
+and all these quantities depend on the form of the collision integral, except for
+b, ~ —1Ja, = Blec(N. — Nx). (85.5)
+All the components p&} tend to constant limits as B> ©,
+
+Compensated metals, in which N, = Nz, need special treatment. The expression
+(85.2) is then zero, and the expansion of oS begins with the term proportional to
+B™. In this case, therefore,
+
+a, a *B", a,« B; (85.6)
+tThe inverse tensor must, of course, be calculated from oag = of} + o8, and only then be separated
+into symmetric and antisymmetric parts. We thus find
+pi} =tyoert o” + agap}, db = 16g
+a o op OB fy lo o By
+where o = 0) + oacap is the determinant of oag, and o? is the determinant of its symmetric part; see
+ECM, §21, Problem.

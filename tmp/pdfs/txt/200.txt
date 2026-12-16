@@ -1,0 +1,53 @@
+$46 ( Convergent Collision Integrals 191
+SOLUTION. In calculating €” when wv, we need consider only ei collisions, as explained in
+connection with the derivation of (44.8). Since the collision integral (46.7) differs from the usual
+Boltzmann integral only by the factor |e|~ in front of dog, the required €” can be calculated by means
+of the same formula (44.8):
+h 4re°NiN,
+
+e"(@) = ToT (ve '(or)ide, (1)
+where (...)e and (...), denote averaging over the equilibrium distribution of electron velocities v. and
+ion velocities vi respectively. The only difference from the calculations in §44 is that o; is now defined
+as
+
+oF | (I — cos x)le(q. vit, qih)|? dorn, (2)
+and that o; has to be averaged over the ion velocities (which of course are not negligible here); in the
+argument w =q. V/h of the function €, the velocity of the centre of mass Of the electron and the ion has
+been replaced, as an approximation, by the velocity of the ion. The Rutherford cross-section is written
+as
+
+dora = (ze’)’m? _ 2a sin x dy = 8a(ze?)?m? d 3
+Re Ape sin’ 3x peg ‘4d (3)
+where
+q=2pesinty, 1-cos x= 2p’, 0 q=2pe.
+and pe = mv, iS the electron momentum.
+The function €(w, q/h) — | is determined by (31.11), and consists of electronic and ionic parts. Since its
+argument in (2) hw = q.¥. <qve, the electronic part may be taken with w = 0. Then
+e(q. vit, qt) — 1 = (HJ q?ae {2 + F(viglV 207}, (4)
+where vig is the component of v, along q, and we have used the fact that a = a if z = I.
+Substitution of (3) and (4) in (2) and an obvious change of variables gives
+(on 2V met re te? dé dz
+a}; =—T Te nT Pa Pn PD
+“ Pe Jo 0 (f4+24+ FUE) + [FOL
+where F = F'+iF". The integration: over dg is elementary; in substituting the limits. we must note that
+hIpeaé <1, and reject all terms ~ A’/pea¢ and those of higher orders. The result is
+
+(oi = (4are4fm 2v¢ flog(Zmvetdh + A)], (5)
+
+where
+~ 1 f -ef24 FP 9124 Fa Joa "2 i}
+A of € ar [tan +r am | ~3logl(2 + Fy + Fy} dé.
+Here we have used the fact that F’ and F" are respectively even and odd functions. A numerical
+calculation gives A = — 0.69.
+The averaging in (1) is carried out by means of the formulae
+(v")=(2m)nT)"”,
+log ) m “| 2T ]
+—2-)= (-—_ log ———
+( v (7) 8 m Cc}.
+C being Euler’s constant. The final result is
+4V(2n) e'Ne De aa(mT)'P a
+wo Lp, =
+COT Pm yee bestow
+log ap =} log 2—3C + A = log 1.06 (6)
+(V. I. Perel’ and G. M. Eliashberg 1961).
+PROBLEM 2, The same as Problem I, but in the quasi-classical case.

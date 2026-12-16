@@ -1,0 +1,32 @@
+§23 Fluctuations in a Weakly Ionized Non-equilibrium Gas 97
+where P and V are the momentum and speed of the atom; the change &P is of the
+order of the electron momentum. The criterion follows from a comparison of the
+two expressions.
+In the opposite case of strong fields (y > 1), we findt
+fp) = A exp(—3e7/y’T?), |
+(22.18)
+A= 34 NIP aT GM myTY”,
+fr =—6V(m/M Jef Ty. (22.19)
+The mean electron energy 1s
+i= 2 2M) pas cy =
+exo Gr) I()eEl = 0.43eL.V/(M/m), (22.20)
+and the electron mobility
+b = 41 G) 27/38 a"’(mM)"“(eE)"”. (22.21)
+It remains to ascertain the condition for the expansion (22.7) to converge. For
+this purpose, we note that its successive terms are related in order of magnitude by
+eEf,-.{mv ~ vf, fl: (22.22)
+after substitution of (22.7), multiplication by P,(cos 6), and integration over
+d cos 6, the term in f,-1 remains on the left-hand side of the transport equation, and
+the term in f,, in the collision integral. When ‘y <1, the mean electron energy € ~ T,
+and we have from (22.22)
+felfn-1~ CEUT <(m/M)" <1.
+In strong fields, with y > I, the mean energy € ~ eEl(M/m)", so that agaia
+fal fn ~ (mM)? <1.
+Thus the expansion is convergent, since m/M is small.
+$23. Fluctuations in a weakly ionized non-equilibrium gas
+; In this section we shall discuss fluctuations of the electron distribution function
+m a non-equilibrium steady state of a weakly ionized gas which is spatially
+homogeneous and is in a constant and uniform electric field E.
+Ihe fi a ee is more simply derived by solving afresh equation (22.11) (with T = 0) than by taking
+e Note, however, that the corrections f2, fs,... could not be determined by means of (22.1). since this
+edtation is based on the Fokker—Planck approximation, in which quantities of higher order in ni/M are

@@ -1,0 +1,48 @@
+§77 Tre »ort Equation for Quasi-particles in a Bose Liquid 327
+where q ts the energy flux tn the Itquid. According to (77.2),
+
+E = E(p) + {e) + vs. <p) + 2p’, (77.14)
+where E,(p) ts the energy at T =0, related to the chemical potential by dE) =
+podp/m. By differentiating (77.14) with respect to time and using the equations
+already available for the various quantities, the energy flux can be found. Passing
+over the calculations, we shall gtve the final result:
+
+a= Up) + pv.d[ B+ (SE) +402 | + ((e+p-vs) (2 +y.)), (77.15)
+m= \dp dp
+
+The equilibrium quasi-particle distributton functton tn a frame of reference
+where the “‘quast-parttcle gas”’ ts at rest as a whole (te. the normal velocity v,, = 0)
+ts the ordinary Bose distribution with the quast-particle energy € given by (77.3).
+The distribution tn a frame where the normal velocity ts not zero ts obtatned on
+replacing € by €—p.v,. Thus the equilibrium distribution of quasi-particles when
+both mottons are present is
+
+€ + (Vs — Vn) - “
+n(p) = [expS =e *)-P 1 (77.16)
+By averaging the above equations over this distribution, the equations of two-
+velocity hydrodynamics (without the dtssipattve terms, in this approximation) can
+be derived, but we shall not pause to do so here.
+PROBLEM
+
+Determine the sound absorption coefficient in a Bose liquid at frequencies w > v, where v is the
+quasi-particle collision frequcucy. The temperature is assumed so Jow that almost all the quasi-parlicles
+are phonons (A. F. Andreev and 1, M. Khalatnikov 1963).
+
+SOLUTION. Under the conditions stated, we can neglect the collision integral in (77.1). We put
+Pp =pot Sp, n = no + bn (where Sp and &n are small corrections to the equilibrium density of the liquid
+and the equilibrium phonon distribution function), and linearize equations (77.1), (77-6) and (77.12) with
+respect to the small quantities 5p, 62 and v,. Assuming all these proportional to exp(—iwt + ik.r), we
+find
+
+aon de .
+(kv win = Th ks 5p ep) qd)
+wSp—k.vp = | k-pand'pi(2ahy" Q2)
+wv, ~ ku Splp =k I {n(a°elap*}8p + (del ap )8n} d’pi(Qahy’. (3)
+Here we have used the thermodynamic relations
+d(polm) = dPolp = us'dplp,
+where uo is the speed of sound at T = 0: the subscript 0 to p and 7 is omitted here and henceforward.
+
+Since the number of phonons ts small at temperatures near zero, the expressions on the right of
+equations (1)-(3) are small corrections. Omitting them altogether, we have from (2) and (3)
+
+w = tok, vy = Ho(Sp/ p)K/k. (4)

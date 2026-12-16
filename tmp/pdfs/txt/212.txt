@@ -1,0 +1,51 @@
+§49 Quasi-linear Theory of Landau Damping 203
+the small quantity E,e"*-"-"", we put f ~ fo. In the first term, we neglect the slow
+variation of f, with t. Then we get for f, the usual expression
+_ tek, af
+ti o-k.v ap’ (49.17)
+where, in the subsequent integrations, w is to be taken to have the customary
+meaning w + i0.
+
+Next, we substitute in (49.16) the complete expressions (49.12) and (49.13) for E
+and f, with f, from (49.17), and average over the statistical distribution of waves by
+means of (49.11). All terms linear in the perturbation drop out; the quadratic terms
+determine the derivative dfo/dt as
+
+fa. ¢2 2 { ata | Ke ce,| i _ i ] ak}
+at Pa ldpB Junky kK? ‘lo-k.v+i0. w—k.v—i0] (27)
+Replacing the difference in the square brackets by 278(w—k- v) according to
+(29.8), we have finally
+fe _ 2 ( up Sle) 49.18
+at = ODa Dep app) (49.18)
+where
+3
+ily ny — 2 » Kokg Sw — ak
+D@(p) = 27e [ me pe B(w —k. v) on (49.19)
+Equations (49.14) and (49.18) constitute the required complete set. The theory of
+plasma waves based on them is called the quasi-linear theory.
+
+Equation (49.18) has the form of a diffusion equation in velocity space, with D&
+as the diffusion coefficient tensor; the superscript nl indicates that this “diffusion”
+is due to non-linearity effects. The coefficients as functions of the electron velocity
+are zero except in a range Av near vo, which is related to the spread Ak by (49.3). In
+this velocity range, diffusion occurs and there is a corresponding distortion of the
+distribution function (which remains Maxwellian for the bulk of the electrons). The
+nature of the distortion is evident from the general properties of diffusion proccs-
+ses: diffusion causes a smoothing, or in this case a plateau of width ~ Av on the
+tail of the function f,(p) at v ~ vo > v7, as shown diagrammatically in Fig. 13. With
+this type of distortion, the principal change is in the derivative dfo/dp, while fo itself
+remains close to the Maxwellian value.
+
+Let us estimate the relaxation time 7,, for this process. Since the equalization is
+to take place over a range Ap = mAv, we have
+
+Tm ~ me(Avy/D™. (49.20)
+
+To estimate the diffusion coefficient, we note that from (49.10) (E?)(Ak/27) ~ (E’).
+
+The presence of the delta function in (49.19) is equivalent, in order of magnitude, to
+
+tit was developed by A. A. Vedenov, E. P. Velikhov and R. Z. Sagdeev (1961). Equations (49.14) and
+
+(49.18) were independently derived by Yu. A. Romanov and G. F. Filippov (1961) and by W. E.
+Drummond and D. Pines (1961).

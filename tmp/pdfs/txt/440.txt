@@ -1,0 +1,50 @@
+§99 Kin _ + of First-order Phase Transitions. Nucleation 43)
+For example, in the case of boiling we have to apply the hydrodynamic equations
+to consider the growth of a vapour bubble in the liquid; for precipitation of a solute
+from a supersaturated solution, we have to deal with the growth of a precipitated
+grain as a result of the diffusion of the substance to it from the surrounding
+solution.
+
+PROBLEM
+
+Determine the “size diffusion coefficient” for the precipitation of a substance from a supersaturated
+(but nevertheless weak) solution; the nuclei are assumed to be spherical.
+
+SOLUTION. The thermodynamic formulae are as follows. The critical radius at which a nucleus is
+precipitated from a supersaturated solution is
+
+Qer = 2av'|(p — uO);
+see SP 1, §162, Problem 2. In the present case, #6 and v’ are the chemical potential and molecular
+volume of the substance of the nucleus, and mu’ the chemical potential of the solute in solution:
+u'=T loge +(P,T), where c is the concentration, With the concentration co. of the saturated
+solution above a plane surface of solute: T log coe + y= wo, we have
+uw’ — wb= T log(clco«) = T(c — cox){ Cons
+the latter equation is valid for weak solutions. The critical radius is therefore
+Qcr = 200" Cond T (c — Cox). a)
+The formula
+Coa = Cox(1 + 2av'/Ta)
+= Cox + (Acrla)(C — Cox) Q)
+gives the saturation concentration co, above a spherical solute surface with radius a,
+
+The substance reaches the nucleus as it grows, beyond the critical range, by diffusion from the
+surrounding solution. In a steady state, the spherically symmetric concentration distribution c(r) round a
+nucleus of radius a is given by the solution of the diffusion equation
+
+_p} a _ 8c(r) _
+DAc(r)=D rare =a = 0,
+with the boundary conditions c()=c (the given value of the concentration of the supersaturated
+solution) and c(a) = cos. Hence
+c(r) = c—(c— cou)alr,
+and the diffusional flux towards the nucleus is
+I = 4ar"D deldr
+
+= 4nDa(c— Coa)
+
+= 4nD(c = co. — da):
+in the last equation, formula (2) is used.
+
+If the concentration is defined as the number of dissolved molecules per unit volume, then I is the
+number of molecules deposited on the surface of the nucleus per unit time. We have
+
+(da dt)sacro = Iv'/4 71a?
+= (Dv'Ja)(a — aa)(c — cox)

@@ -1,0 +1,32 @@
+198 Collisions in Plasmas
+and p’, and noting that from the monochromaticity of the field
+Sf ak élhw
+a (27) ”
+we can write
+Qu = NiS { Wf (p)&(e — €’— hw) dp d°p'. (48.5)
+The energy absorbed in the inverse transitions with change of electron momen-
+tum p'—>p (inelastic electron scattering in the electromagnetic field) is calculated
+similarly. According to the principle of detailed balancing, the probability functions
+w which determine the cross-sections for the direct and reverse processes are
+equal. We therefore get an expression for Q.t, that differs from (48.5) only in that
+the distribution function f(p) is replaced by f(p'). The dissipation Q = Qs — Qu; a
+comparison with (48.2) shows that
+e" = (Nilo) { #f()~ f(PyI8(e~ €' — he) Bp ap’. (48.6)
+We shall consider only frequencies such that
+hw <T. (48.7)
+Then the difference p‘—p is small, and we can put
+f(p)— f(p) = — (dflde)hw = (hol T)f(p),
+and in the remaining factors p = p’. Substituting this in (48.6) and expressing W in
+terms of x, by (48.4), we finally obtain the following expression for the imaginary
+part of the permittivity:
+€"(w) = N.N.(7°c?]Tw*)(vr.), (48.8)
+where the angle brackets denote averaging over the Maxwellian distribution of
+electrons.
+Let us apply this formula in two limiting cases: the quasi-classical case and the
+Born case. In the first of these, t.e. when
+ze"fhv > I, (48.9)
+the frequency range w > ©, can be reduced further to
+mv},|ze? > w > O,. (48 10)
+The quantity on the left is the reciprocal of the electron time of flight at a distance
+from the ion such that the scattering angle is of the order of unity. It is easily seen
+that (48.7) necessarily follows from the conditions (48.9) and (48.10). In the

@@ -1,0 +1,48 @@
+376 ns
+of the electron varics slowly in the x-direction and so does not “notice” the atomic
+roughnesses of the surface.
+
+It is noteworthy that the value of the surface impedance in the highly anomalous
+skin effect is in fact fairly insensitive to the nature of the electron reflection. For
+example, in diffuse reflection (when all directions of the reflected electron are
+equally probable, whatever the angle of incidence), the value of the impedance
+differs from (86.23) only by a factor 9/8. The boundary condition for diffuse
+reflection from a plane surface is dri(v, > 0, vy, v.)=0 for x = 0. Here, however,
+the Fourier method is unsuitable, and the problem has to be solved by what is
+called the Wiener-Hopf method.t
+§87. Skin effect in the infra-red range
+
+We have now considered two limiting cases of the skin effect: the normal effect,
+when the mean free path | is the smallest of the three characteristic distances 6, |
+and v,/w; and the anomalous effect, when the penetration depth & is the smallest.
+Let us now take a third case, in which the smallest is
+
+vlo<5, vJo<L (87.1)
+This is reached in a natural way from the anomalous effect by further increasing
+the frequency; although the penetration depth then decreases, the product w6
+increases as w”?. For ordinary metals. the conditions (87.1) are satisfied in the infra-red
+range.
+
+These conditions put a lower limit on the frequency. However, the validity of the
+results below, which are based on the theory of Fermi liquids, is also subject to an
+upper limit of frequency: hw <er. If this is not satisfied, quasi-particles are excited
+from the depth of the Fermi distribution, and these have no meaning in the Fermi
+liquid theory.
+
+To determine the relation between the current and the electric field, we must
+again go back to the transport equation. Now, however, because of the condition
+w > v,-l6, the term containing the time derivative is large compared with the term
+containing spatial derivatives, and because of the condition w > v,/l it is also large
+compared with the collision integral. Neglecting these terms, we have the transport
+equation in the form
+
+ddn ON
+-——— ~- eE.v—= 0.
+ot de
+Putting d5n/dt = —iw6n, we obtain from this
+6n = —(andlde)b, = eE. viiow. (87.2)
+
++These statements are proved in the review article by A. F. Andreev, Soviet Physics Uspekhi 14, 609,
+1972.
+
++See G. E. H. Reuter and E. H. Sondheimer. Proceedings of the Royal Society A, 195, 336, 1948.

@@ -1,0 +1,48 @@
+§83 Electron Diffusion on the Fermi Surface 357
+plane at a giveu point pr on the Fermi surface. It remains for us to simplify as far
+as possible the expression for a.
+
+With the definition (83.11), we have from (83.6)
+
+[Mons- mo) 8(€ — €'— w)(dg/dp) d*p
+a =  __,,
+| Mens- no)d(€ — €'— w) dp
+where common factors in the numerator and the denominator have been cancelled.
+The integration over d’p is replaced by one over dSpde/vp (see the beginning of
+this section). Only the factor no(e — w) — no(€), which is the same in both integrals,
+depends on e; the result of the integration over de caucels in the numerator and
+denominator. The argument of the delta function may then be written in the form
+k.vVr—@ ~k.v;, quantities of relative order u/vp being neglected. The final result
+is
+| v2MA(u.. t(ag/ap) dS¢
+ge (83.15)
+| v?Ma(u.t) dS
+M being a function of the position py on the Fermi surface and of the direction t,
+and u being the unit vector along the normal. As a consequence of the presence of
+the delta functions, the integrals are in fact taken only along a curve on the Fermi
+surface where the normal is perpendicular to the direction t of the phonon
+quasi-momentum.
+
+Formulae (83.4), (83.14) and (83.15) solve the problem of bringing the transport
+equation iuto the form of a diffusion equation. The result is an integro-differential
+equation. The flux (83.14) may be written as
+
+Sa = —Dag(deldpg — ag), (83.16)
+where
+
+302(5) (% (t) )
+_75
+
+Dug = T “aoe Nw) tte (83.17)
+and a, B are two-dimensional vector suffixes. The first term has the usual differen-
+tial form with the diffusion coefficieut tensor D,,; it relates to electron scattering by
+equilibrium phonons. The second, integral. term is due to electron drag by non-
+equilibrium phonons.
+
+The current density is calculated from the functions g as the integral
+
+: 2e |
+=— dSp.
+=~ Gay) on OS
+It is clear from (83.4), with s from (83.16) and (83.17), that » (and therefore the
+conductivity of the metal) varies with temperature as T~, in accordance witl. lie

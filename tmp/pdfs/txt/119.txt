@@ -1,0 +1,44 @@
+110 The Diffusion Approximat
+
+point r,. The potential @, = ¢p(ra, ry) of the latter field satisfies Poisson’s equation:
+Aagelte ta) = —Cale)| D ezeNewer(ras te) + ex6(Fe— te) |. (26.6
+
+The first term in the square brackets is the mean charge density of ions of all types
+
+in the cloud, the second term is the charge density localized (by the condition
+
+imposed) at the point rp. The factor l/e gives the reduction of the field in the
+
+dielectric solvent.
+
+Assuming the solution to be sufficiently dilute, we neglect triple correlations
+between the positions of the ions. In that approximation, the pair correlation
+functions w,, are almost unity, and the quantities
+
+Wab = Wab — 1 (26.7)
+are small. The potentials 9, are of the same order of smallness. Neglecting
+second-order terms, we can rewrite (26.5) as
+
+ja = DOL-— TV ateoan + eza(1 + War JE — €2, Vag). (26.8)
+In equation (26.6), we can simply replace wa by wa, since the solution is
+electrically neutral on average (2ez,N, = 0):
+Aage (a, tb) = — (4a/ of ez-N Web (Kas Fh) + €2,5(Fa — re) (26.9)
+¢
+
+In a uniform constant field E, the functions w,» are independent of time, and they
+involve the coordinates of the two points only in the form r=r,—r,, with
+VaWar = —V,Wan- Substitution of j, from (26.8) and j, from the analogous expression
+in (26.4) now gives
+Tb + b®)A was (r) + ezab MA Go (r) + exbPAg,(-r)
+
+=(zbO— 2bOVCE.Vaw(r), (26.10)
+where all derivatives are taken with respect to r.
+
+Assuming the external field weak, we can solve the problem by successive
+approximation with respect to . In the zero-order approximation, when E = 0, the
+potentials g(r) are even functions of r. Since all the functions w,, and @, must
+tend to zero as r->%, we then find from (26.10)
+
+T (dO + DP\w® + e(bO zp! + bP z—) = 0. (26.11)
+We seek the solution in the form
+or) = za2%o%Xr), eer) = — Tz,0(r). (26.12)

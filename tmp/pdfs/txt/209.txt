@@ -1,0 +1,52 @@
+200 Collisions in Plasmas
+This form has a simple physical significance: the wave-field energy density must be
+much less than the kinetic energy density of the plasma electrons.
+
+The condition (49.2) ensures that the correction df is small for most of the
+electrons. However, even if it is satisfied, there are a rélatively small number of
+resonant particles for which (49.1) may not be satisfied, which are moving almost in
+phase with the wave (k.v~w) and thus take part in Landau damping; their
+distribution function may be considerably altered by even a weak field. This change
+is a nOn-linear effect, and its nature therefore depends greatly on the spectrum (in w
+and k) of the wave field, since it is only in the linear approximation that the various
+Fourier components of the field act independently on the particles.
+
+Here we shall consider electromagnetic perturbations in a plasma that are an
+assembly of plasma waves with wave vectors taking a continuous range of values
+in some interval Ak.
+
+If the initial perturbation includes a wide range of wave numbers k ~ 0,/vz,, the
+Landau damping extends to a large number of electrons that are in the same
+conditions as regards the effect of the field on them. In consequence, the distortion
+of the distribution function ts relatively small at all speeds; the linear theory, with
+the condition (49.2), is therefore valid throughout the development of the pertur-
+bation.
+
+On the other hand, if the perturbation contains wave vectors in only a narrow
+range Ak near a value ky <2,/v,,, then the resonance range of electron velocities,
+
+|Av| ~ \(QSK) ~ (vol ko)AK|, Vo = (Oe/ ko)Kalko, (49.3)
+is also small and lies near vo> vy. Thus only a comparatively small number of
+electrons participate in Landau damping, and the electron distribution function may
+be greatly changed.
+
+The quantitative theory of this phenomenon will be given here for the case where
+the perturbation is an almost monochromatic wave whose amplitude and phase are
+modulated in space according to some statistical law. The spectrum of k values for
+the initial perturbation is narrow:
+
+|Ak|/ko <I, (49.4)
+but at the same time
+JAK|/k > (1/v0)(e]golfen)"?, (49.5)
+where gp is the order of magnitude of the wave electric field potential amplitude
+(the significance of this condition will be explained below). By (49.2) (where
+E ~ kg) the expression on the right of the inequality (49.5) is small, elgol/:nvo’ < I.
+We shall also assume the field to be uniform on average throughout the plasma; this
+means that E? averaged over the statistical distribution of wave phases and am-
+plitudes is independent of the coordinates. Such an averaging is equivalent to one
+over regions of space with dimensions Ax > I/|Ak|.
+
+The field E at the initial instant is expressed as a Fourier integral:
+
+E= | Eye? @Pki(27), (49.6)
+1

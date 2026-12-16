@@ -1,0 +1,39 @@
+———@&«o | Quantum Liquids
+space. According to the general rules of quantum mechanics, a collision of two
+quasi-particles tn such a field is accompanted by a change tn their total energy and
+momentum by fiw and fik respectively: we may say that in the collision a “zero
+sound quantum” is emitted or absorbed.+ The overall effect of such colltstons ts to
+reduce the total number of sound quanta; the sound absorption coefficient is
+proportional to the rate of this decrease.
+With this approach, the absorption coefficient of zero sound ts
+y | W{nin(1 — nil — n2)— ning — m1) = na)} x
+xX 8(€, + €3— €; — €2— fiw) 8(pr + p) — pr— p2 — tk) x
+x dp, d'p2 d3pj d3p3l(2th)”. (76.6)
+In the integrand, the delta functions which provide for the conservation of energy
+and momentum in collistons are shown explicitly. The first term in the braces
+corresponds to collisions p,, p2— pi, p: with absorption of a quantum, the second to
+Pi, P?—> pr, p2 with emtsston of a quantum. The function W, which is related to the
+probability of “radiative” collistons, ts determined by the properties of the zero
+sound wave; this wave itself may be regarded as propagating at T = 0 (see SP 2,
+§4), and W is then tndependent of the temperature.t
+It ts. however, not necessary to know the function W if we seek only to express
+the absorption coefficient in terms of its value in the limiting case hw < T. To do so,
+we note that in the integral (76.6) the only important values of the quasi-particle
+energies are those tn the region of blurring of the Fermi distributton. In thts region,
+the only factors in the integrand whitch vary rapidly are those contatning the
+functions n(e). Moreover, the angle integrals in (76.6) are almost unchanged when
+we go from fiw < T to iw > T. It is therefore sufficient to calculate the integral
+J = [ frum —np)Ul — n4)— ayn] — nC — n2)} x
+x &(e; + €4—€; — €2— hw) de, des de; di, (76.7)
+taken only with respect to the energies. The proportionaltty factor between y and J
+depends only on , not on T, so that it can be found from the limiting value of y
+when fiw/T <1.
+In the integral (76.7) we can, of course, neglect the slight distortion of the
+distribution function in the wave, putting
+n(e) = [ef uT + Wh
+With the notation
+x=(e-p)T. &E=holT,
+tSuch emission or absorption by one quasi-particle is impossible, since the speed of zero sound exceeds
+the Fermi speed vr.
+To avoid misunderstanding, it should be emphasized that W is not the same as w in the collision
+integral (74.5),

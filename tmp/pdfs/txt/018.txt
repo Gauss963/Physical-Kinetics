@@ -1,0 +1,31 @@
+§3 The Boltzmann Transport Equation 9
+all possible I’, I’, Pi and given. The total number of such collisions in the volume dV
+per unit time is
+av dt | wD Prop fiat, al’ aT.
+Subtracting the losses from the gains, we thus find that as a result of all collisions
+the relevant number of molecules is increased, per unit time, by
+dV dT { (w'f'fi— wffddT, dl” dT,
+where for brevity
+wew(. TE), w=w0rst, T)). (3.5)
+We therefore have the following expression for the collision integral:
+CUD = f Ow'f fi whfo at ar’ a. (3.6)
+In the second term in the integrand, the integration over dI” dIj relates only to w,
+since f and f, do not depend on these variables. This part of the integral can
+therefore be transformed by means of the unitarity relation (2.9). The collision
+integral then becomes
+c= | wf fi-sfo dl al’ dl, (3.7)
+in which both terms have the factor w’.t
+Having established the form of the collision integral, we can write the transport
+equation as
+aflat+v. 0p =f whiff) dV, dV’ aT}. (3.8)
+iis integro-differential equation is also called the Boltzmann equation; it was first
+erived by Ludwig Boltzmann, the founder of the kinetic theory, in 1872.
+, The equilibrium statistical distribution must satisfy the transport equation iden-
+ally. This condition is in fact fulfilled. The equilibrium distribution is stationary
+th (in the absence of an external field) uniform; the left-hand side of (3.8) is
+vane yore identically zero. The collision integral also is zero, since the integrand
+"1 nishes by virtue of (2.5). The equilibrium distribution for a gas in an external field
+lef Satisfies the transport equation, of course. We need only recall that the
+t-hand side of the transport equation is the total derivative dffdt, which is
++ ab oe . — .
+Stuecketto ely, of transforming the collision integral by means of (2.9) was noted by E. C. G.

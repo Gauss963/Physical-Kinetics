@@ -1,0 +1,56 @@
+62 Kinetic Theory of Gases
+
+pressure. It should be emphasized, however, that x here is not a property of the gas
+alone: it depends also on the specific conditions of the problem, namely the
+distance L between the plates.
+
+A similar effect is the ‘‘viscosity” of a highly rarefied gas, which occurs, for
+example, in the relative motion of two plates in it (again with L <1). The viscosity
+coefficient 7 must here be defined so that
+
+F=n,V/L, (15.15)
+where F is the friction force per unit area on the moving plate and V the relative
+speed of the plates. Replacing the mean free path | in (8.11) by the distance L, we
+have
+
+1 ~ miNL ~ LP V(m!T), (15.16)
+i.e. the viscosity of a rarefied gas is likewise proportional to the pressure.
+PROBLEMS
+
+PROBLEM |. At the initial instant 1 = 0, a gas occupies the half-space x <0. Neglecting collisions,
+determine the density distribution at subsequent instants.
+
+Socurion, If collisions are neglected, the transport equation reduces to
+
+oflat+v. aflar =,
+the general solution being f = f(r — vl, v). With the given inittal condition, we have
+fo=folv) for vu >xfl, f=0 for v,<xfl,
+where fo is the Maxwellian distribution. The gas density is
+Nox | [, folv)in? dvx dvy dvr
+«x J-« Jxit
+=! -o(% fm
+72 ni o(j Vit)
+where
+5 c 2
+= food 7~¥
+WO= Fe fear
+and No is the initial density. Since collisions have been neglected, these formulae are actually valid only
+in the range [x{<L
+
+PROBLEM 2. Determine the force acting on a sphere of radius R moving in a rarcficd gas with
+velocity V.
+
+SOLUTION. The total resistance to the motion of the sphere is
+
+‘
+
+F = ~ (47/3)VR1(5 + 26).
+
+PROBLEM 3. Determine the specd of movement. in a rarefied gas, of a light plane disc whose sides are
+heated to different temperatures T: and T2.
+
+SOLUTION. The speed V of the disc (in the direction perpendicular to its plane) is found from the
+condition that the total forces acting on the two sides of zero. It moves with the cooler side forwards at a
+speed given (when T2> 1) by
+
+V = ¥(Ta—- TH)/28.

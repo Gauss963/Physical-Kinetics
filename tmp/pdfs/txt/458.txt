@@ -1,0 +1,50 @@
+INDEX
+Absolute instability 268 Cyclotron
+Absorption of damping 227
+energy in plasmas 196-9 frequency 219n.
+sound resonance 222
+in Bose liquid 327-8
+in Fermi liquid 3204
+in insulators 305-11 Debye length 107, 111, 115
+Accommodation De
+. generate
+coefficient 60 collisionless plasma 161-7
+complete 60 phonon spectrum 294
+Acoustic branches 287 Detailed balancing, principle of 5-7, 59, 198
+Alfven | Diagram technique for non-equilibrium systems (X)
+velocity 236 391 ff.
+waves 236 : Diffuse reflection of phonons 304
+Ambipolar diffusion 108 Diffusion
+Amplification 273 ambipolar 108
+approximation (II) 89 ff.
+Balescu-Lenard collision integral 193 coeficient 39 429
+Beam instabilily 265-8 of elecIrons on Fermi surface 353-8
+Bogolyubov’s method 67 in energy 103
+Boltzmann of heavy gas in light gas 40-2, 92-3
+distribution 18 of light gas in heavy gas 36~—40
+tranSport equation 9 Dispersion
+Born case | 184, 199 relation 133, 231-2
+Bose liquid 324-8 spatial, in plasmas 119
+Burnett terms 48 Dissipative function 307
+Distribution function |
+Coalescence 432-8 Bucruntions Reid ood
+Collision Drift
+frequency 177 + ate
+integral 8, 184-93 eppronation | ss
+Collisionless plasmas (III) 115 ff. Druyvesteyn distribution 93, 97
+Collisions in plasmas (IV) _ 168 ft. Dynamical scale invariance 442
+Compensated metals 345, 365, 38! . Dynamic screening 187
+Conductivity see Electrical conductivity; y 8
+Thermal conductivity
+Continuity equation 14
+Convective instability 268 Echoes, plasma 142
+Cooper pairs 419 Eigenvibration spectrum 232
+Correlation functions of fluctuations 79 Einstein relation 96, 106
+spectral 82 Electric
+Coulomb logarithm 17! drift 256
+Critical field, gasin 47, 93-97
+exponent 441 Electrical conductivity
+index 44! of magnetoactive plasma 246-9
+size of nuclei 427 of metals 331-4, 383-90
+Cross-effects 46 at high temperatures 339-42
+449

@@ -1,0 +1,50 @@
+$41 The Landau Collision Integral 169
+principle of detailed balancing (2.8), the function w is symmetrical with regard to
+the interchange of the initial and final particles:
+
+w(p + 3q, p’ ~ 3q; q) = w(p +2q, p’ 245 ~ q). (41.1)
+The function w contains a delta-function factor which expresses the conservation
+of energy in collisions (the conservation of momentum has already been taken into
+account).
+
+Let us consider a unit area at some point p in momentum space (of particles of a
+given kind), perpendicular to the p,-axis. By definition, the flux component s, is the
+excess of particles (of that kind) crossing this area from left to right per unit time
+ovér those crossing it from right to left. The movement in momentum space is due
+to collisions. If a particle receives in a collision an a-component of momentum
+equal to q, (> 0), the result of such collisions will be for those particles to cross the
+area from left to right whose values of this component before the collision were
+from p.— Ge to pa Hence the total number of particles crossing the area from left
+to right is
+
+Pa
+af &q | ap'f w(p +3q, p’—2q; DF (p)F'(p!) dp.
+Ga” Pada
+The summation is taken over all types of particle to which the primed quantities
+refer (including, of course, the given type to which the unprimed quantities refer).
+Similarly, the number of particles crossing that area from right to left may be
+written
+Pa
+=f d‘q | ap’ | w(p +3q, p’— 24; — Of(p + q)f(p' — q) dp.
+Ga>0 Pa~ Fa
+
+Because of (41.1), the functions w in the two integrals are the same. The
+
+difference of these integrals therefore has in the integrand the difference
+f(p)f'(p) — f(p + DFP’ — g’/).
+
+We now use the fact that the momentum transfer q is small (more precisely, that
+the values of q important in the integrals are small in comparison with p and p’).
+Expanding the above difference in powers of q, we find as far as the first-order
+terms
+
+af (p) of {9}
+-ot f' y + ( ~~? -
+ap f'(p) + fp) ap, 1%
+We can then, to the same accuracy, put in the integrands
+w(p+iq, p’ 29; q) ~ w(p, p's q)-
+The integration over dp,, which covers the short range from p, — qa to Pu» may be
+replaced by a simple multiplication by the length q, of this range. The result is
+: iy ‘(' a a. '
+S.= > { dq | w(p, p : a) fe) LE) pip) LPN a.ay d’p'. (41.2)
+Gq>0 opp Opp

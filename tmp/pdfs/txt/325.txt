@@ -1,0 +1,31 @@
+.-_ « |
+316 Quantum Liquids
+As in previous Cases, we express 6n as
+6n = — Wano/ de. (74.15)
+In this case, the separation of the factor dno/de has a special significance. The
+perturbation 6n is concentrated in the blurred region of the Fermi distribution. The
+derivative dny/de too is appreciably different from zero in just that region; when this
+factor has been separated. the remaining function & is a slowly varying one.
+Together with (74.15), we shall write
+dn = — — Angl de
+= nol — noel T, (74.16)
+where
+ay 1, ANE’) dp’
+g=u | fp. P) Go vr. PY) ray (74.17)
+In the zero-order approximation with respect to the small ratio T/e,, the function
+ny(€) may be replaced by a step function cut off at the limiting energy e¢. Then
+anol de = — S(€ — €;), (74.18)
+and the integration over d*p reduces to an integration over the Fermi surface
+€ = er. The volume element between two infinitely close constant-energy surfaces
+in mMomenttm space is
+dS de/|de/ap|, (74.19)
+where dS is an area element on the constant-energy surface. The integration over
+d‘p thus becomes one over the Fermi surface according to the formula
+[---8te-ena’p = |... dSplvr (74.20)
+where v; is the velocity on the Fermi surface. This formula does not assume that
+the Fermi surface is spherical; on a sphere, dS = pf do with constant py.
+After thts transformation, the definition (74.17) becomes
+o(t, p)= Ute, p)+ | flp, PAUL, pi) dSHvs2nhy, (74.21)
+where pr denotes the momentum (with vartable direction) on the Fermi surface.
+The particle flux is
+i= | welvrdo. 2dS-(2nh) (74.22)

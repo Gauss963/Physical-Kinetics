@@ -1,0 +1,35 @@
+144 Collisionless Plasmas
+where
+gok = TO L8(k + ky) + (kK —k)] + wefh(k + kz) + 6(k — kz)Je""
+In the linear approximation, i.e. when the right-hand side of (35.9) is neglected,
+the solution of these equations is
+) dfo k a (I) nex
+ful € dp ku-o Poh elt gixle(w, k), (35.11)
+where e is the permittivity (29.10). This solution corresponds to perturbations
+damped from t = 0 and t = 7, with respective damping rates y(k,) and +(k2).
+
+In the second approximation, we have to substitute (35.11) on the right of (35.9),
+obtaining for the second-order terms in the perturbations of the distribution
+function and the potential the equations
+
+(kv — w) fC + ekg ®t dfoldp = dLuldp, (35.12)
+Keg =~4ne | fap, (35.13)
+where
+Ia =7e | (k— kg ak afk deo’ dk’ 2a, (35.14)
+The effect under consideration, namely the echo with wave number k, — kj, will be
+contained in the terms on the right of (35.12) which involve 8[k + (k.— k,)]. Let us
+collect together the terms of this kind in I, At t=7, the perturbation ¢"' due to
+the pulse ¢, applied at t=0 is already damped. It is therefore evident that, on
+substituting (35.11) in (35.14), we have to take into account only the @ term in ot;
+the relevant terms, of the form
+Tax = LCk1, k2)8(k — kp + ky) + (Oki, —k2)8(k + ka — ky), (35.15)
+are then obtained from the terms in f{} that contain ¢;. After carrying out the
+integration over dk’ in (35.14), we find as the result
+Leki. ke) ae mihi a, | cetojao kialoso ky 19)
+where the integration variable w’ is as usual to be understood as w' + i0.t
+
+The integral (35.16) can be calculated on the basis of the assumption that 7 is
+large (7 > 1/kvz, I/y). To do this we move the contour of integration into the lower
+
+In the calculation, it must be remembered that e depends only on |k|, and so, in the notation of this
+section (where k = k,), we have E(w, ~k) = E(w, k).

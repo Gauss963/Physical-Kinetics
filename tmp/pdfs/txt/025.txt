@@ -1,0 +1,44 @@
+16 Kinetic Theory of Gases
+using (5.10) in averaging the product v(V.v’'). But Ne’ is the thermodynamic
+internal energy of the gas per unit volume; the sum Ne’ + P is the heat function W of
+the gas per unit volume. Thus
+
+q= VGpV? + W), (5.12)
+in agreement with the known expression for the energy flux in the dynamics of an
+ideal fluid (FM, § 6).
+
+Lastly, let us consider the law of conservation of angular momentum in the
+transport equation. This law should apply exactly only to the total angular momen-
+tum of the gas, made up of the orbital angular momentum of the molecules in their
+translational motion and their intrinsic rotational angular momenta M; the total
+angular momentum density is given by the sum
+
+[expsars [mgar. (5.13)
+These two terms, however, have different orders of magnitude. The orbital angular
+momentum of the relative motion of two molecules at a mean distance F apart is of
+the order of mdr, but the intrinsic angular momentum M ~ mid, which is small in
+comparison, since we always have d <F.
+
+Naturally, therefore, the Boltzmann transport equation, which corresponds to the
+first non-vanishing approximation with respect to the small quantity d/¥, cannot
+take account of the small changes in the orbital angular momentum due to the
+exchange between the two parts of the total angular momentum (5.13). This has the
+result that the Boltzmann equation conserves the total orbital angular momentum
+of the gas: the equation fpC(f)dI=0 which expresses the conservation of
+momentum necessarily implies that
+
+[ xpcmar=rx | pcqpar=o. (5.14)
+The reason for this property is evident: since, in the Boltzmann equation, collisions
+are regarded as taking place at a point, the sum of the orbital angular momenta of
+the colliding molecules is conserved, as well as the sum of their momenta. In order
+to derive an equation for the change in the orbital angular momentum, it would be
+necessary to take account of terms of the next higher order in d/7, arising from the
+fact that the molecules are at a finite distance apart at the time of collision.
+
+However, the actual process of angular momentum exchange between the
+translational and rotational degrees of freedom can be described in terms of the
+Boltzmann equation by a relation of the form
+
+dM|dt = | M C(f) dr, (5.15)
+where M is the intrinsic angular momentum density of the Molecules. Since the
+sum of the intrinsic angular momenta of two molecules need not be conserved in 4

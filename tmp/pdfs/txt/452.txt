@@ -1,0 +1,41 @@
+§ 103 *elaxation in Liquid Helium Near the d-point 443
+where v is the critical index for the correlation radius:t
+r, « |T-T.[" (102.4)
+But 7 must remain finite as T > T, (with k¥ 0). Hence it follows that we must have
+y =z. (102.5)
+Thus the assumption of scale invariance enables us to relate the two indices in
+(102.1) and (102.2).
+
+As in the static case, there is good reason to suppose that the critical indices are
+the same on both sides of the transition point. This is because the spatial
+inhomogeneity (k¥ 0) blurs the phase transition, in the sense that it eliminates the
+singularities of all quantities at T=T,, in this respect, the inhomogeneity
+influences the phase transition in the same way as an external field. In other words,
+the point T = T, is no longer distinctive, so that there is no reason to expect a
+difference between the values of z as T tends to T, from above and from below.
+By virtue of the relation (102.5), the same is then true of the index y.
+
+We can similarly relate z to the other critical indices. Let us consider, for
+instance, the dependence of the susceptibility y on w when k =0, at the point
+T =T,. According to scale invariance, the function y(, k; T,) may be put in the
+form
+
+x = |T —T.|f(@7, kr), (0, 0) = constant,
+where y is the critical index for the susceptibility when k =0 and @ = 0. For k =0
+and T > T,, the susceptibility must tend to a finite limit (if w#0). Since 7 «
+|T — T.|["”, we find that this implies
+fEQeE™ as Erm.
+The required dependence of x on w is therefore
+x xo" for k=0, T= T.. (102.6)
+
+In the case considered, then. the demands of scale invariance enable us to
+establish a relation between the kinetic and thermodynamic critical indices, but not
+to determine the former entirely from the latter.
+
+§103. Relaxation in liquid helium near the A -point
+
+Let us now consider ‘‘degenerate” systems in which the order parameter has n
+components 7 but the effective Hamiltonian depends (in a homogeneous system)
+
++The notation for the critical indices of the thermodynamic quantilies here and below is the same as in
+SP 1, $148.

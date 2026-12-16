@@ -1,0 +1,39 @@
+234 Plasmas in Magnetic Fields
+The first corresponds to a wave with dispersion relation independent of Bo:
+w? = 7k? +02.
+This is a transverse wave (E 1 k) and is linearly polarized, with E || Bp. The second
+root (56.10) corresponds to a wave with E 1 By and having both longitudinal and
+transverse components relative to k. If the frequency is so high that the ion
+contribution to €¢ is negligible, namely w > (wp-top;)'”, the condition (52.15), then in
+this wavet
+cky? 0(w?~ 0)
+ER) wy eh Ste) 56.
+(S) = a (56.11)
+In the general case of any angle @ (not zero or dr), we note first of all that for
+each value there exist frequencies for which the coefficient A in (56.5) becomes
+Zero:
+—_ 72 2
+€, = €, sin’ 6+ ecos’ 6
+2 2 2 oO ?
+= 1 AO cost [Oe + tg | sin? 0 =0. (56.12)
+w DW WRe W ~ WBi
+If the frequencies given by this equation, called the plasma resonance frequencies,
+are such as to satisfy also the “slowness” condition w <kc, then from §32 they
+correspond to longitudinal characteristic oscillations of the plasma. The vanishing
+of the coefficient of k* in equation (56.5), which is quadratic in k’, signifies that one
+of its roots becomes infinite; as A> 0, the roots are ~C/B and —B/A. ;
+Equation (56.12) is cubic in w? and has three real roots. These are easily
+determined by using the fact that 0/0, and waiwge are small. Two are found by
+neglecting the ion contribution in (56.12):
+02 ~ HO? + whe) (2 + 03.) — 4020}, cos? 6}. (56.13)
+The ions must, however, be taken into account in the range w ~ wa; where the third
+root lies; for this root, we easily find
+w3’ ~ w5i(1—(zm/M) tan’ 6), (56.14)
+assuming that 2, > ,; Formulae (56.13) and (56.14) for w(6) and (6) are
+inapplicable when 6 is so close to fa that cos 6 <m/M. In this range,
+wo” = 0, = wh(O?2 + 032)(02 + “ol (5
+56.15
+ws? = Aga}: Cos? MO? + 030).
+The role of the ions is not negligible for either w; or w>.
++Plasma oscillations in which the ions play no part are called high-frequency oscillations, and those in
+which the influence of the ions is important are called low-frequency oscillations.

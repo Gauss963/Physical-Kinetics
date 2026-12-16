@@ -1,0 +1,35 @@
+syvU Quantum Oscillations of the Conductivity of Metals in a Magnetic Field 385
+The first term is the diffusive charge transfer; D(e) is the diffusion coefficient (in actual
+space) for electrons with energy e. The current (90.4) must be zero for the distribution
+no(e — ey) ~ no(€) — epang/ de,
+which corresportds to statistical equilibrium of the electron gas in a weak static
+electric field with potential g(r) (r0 being the Fermi distribution). Hence we have as
+the relation between o,,(e) and D(e)
+oy. (€) = —e?g(€) De) anol de.
+The total electrical conductivity, including the contributions from electrons of all
+energies, is
+2 on in
+oy = ~ef g(e)D(@) de =-e> D(e,) les) .90.5)
+de : de
+The summation in the last expression is over all qt antum states of the electron; s
+conventionally denotes the set of all the state quantum numbers. This formula
+reduces the calculation of the conductivity to that of the electron diffusion
+coefficient in the absence of the electric field.
+The diffusion coefficient is in turn expressed in terms of the properties of the
+microscopic scattering events by a formula of the type (21.4):
+D = D(Ayy/28t,
+where the summation is over the collisions undergone by an electron in the time 6t,
+and Ay is the change in the mean value of the electron coordinate y in the collision
+(the electron motion is finite in the plane perpendicular to the field, and in the
+intuitive picture of quasi-classical orbits Ay is the displacement of the orbit centre).
+Let
+Nimp W585 (€s 7 €5)
+denote the probability of an electron transition from state s to state s’ in scattering;
+the delta function expresses the fact that the scattering is elastic, and the factor
+Nimp, the concentration of impurity atoms, expresses the fact that scattering by
+randomly distributed atoms takes place independently. The diffusion coefficient is
+then
+D(€s) = 2 Nimp 2 (s — Ys Wes 5 (Es — x),
+Ss
+where y, is the mean value of the coordinate in state s. Substituting this expression
+in (90.5), we find the conductivity

@@ -1,0 +1,48 @@
+34 Kinetic Theory of Ge
+Since for a monatomic gas the principle of detailed balancing is valid in the form
+(2.8), the operator I has the self-conjugacy property (9.11).f Hence the integrals of
+the last two terms in the braces are equal. Then substitution of I(g)= L gives
+1
+| folet(a)+ 9f(@)-201(e)) ’p = — | folgl(g) + ole) -2L9} ap >0.
+Finally, transforming the integral of the last term by means of (10.19), we find
+- | foer(e) dp >- | foot) dp,
+as was to be proved.
+
+There is a case that is of formal interest though having no direct physical
+significance, namely a gas of particles mteracting according to U = a/r*.4 This has
+the property that the collision cross-section for such particles (determined by
+classical mechanics) is inversely proportional to the relative speed v,.1, and so the
+product v,.do which appears in the collision integral depends only on the scattering
+angle 6, not on v,. The property in question is easily proved by dimensional
+arguments: the cross-section depends only on three parameters, namely the con-
+stant a, the particle mass m, and the velocity v,4, and from these we can form no
+dimensionless combination, and only one combination v,d(a/m)"? having the
+dimensions of area, which must therefore be proportional to the cross-section. This
+property of the cross-section greatly simplifies the structure of the collision
+integral, and it becomes possible to find exact solutions of the linearized transport
+equations for the thermal conduction and viscosity problems. These solutions are
+found to be just the first terms in the expansions (10.7) and (10.13).8
+
+PROBLEMS]
+
+ProprerM |. Find the thermal conductivity of a monatomic gas, retaining only the first term in the
+expansion (10.7).
+
+SOi UTION. With one term of the cxpansion, equations (10.9) reduce 1o Ay = 15/4ay. To calculate the
+integral (10.10) with | = s = 1, we express v, v1, v’, Vi in terms of the velocily of the centre of mass and
+the relative velocities of the lwo atoms:
+
+V=Avt w= Xv'+ vi),
+Wa=V—Viy Vid = V— Vi,
+v4 v= 2V7 4 bod,
+: Cpd pram OVA vr
+
+tit musi be emphasized that the variational principle as slated above is dependent on this, and is not
+valid when the principle of detailed balancing has only ils most general form (2.3).
+
+£The transport properties of this gas model were first discussed by J. C. Maxwell (1866).
+
+8A detailed account of the theory for this case is given in §§38-40 of L. Waldmann’s article in
+Handbuch der Physik 12, 295, 1958.
+
+{Formulae (1)-(6) are due 10 Chapman and Enskug.

@@ -1,0 +1,33 @@
+§59 Transport Coefficients of a Plasma in a Strong Magnetic Field 249
+where, from (44.3),
+Vve(v) = 4aze4N.Ldm’v?.
+The contribution to the current from the distribution function (59.11), (59.12) is
+@ . Ne 2
+j 30% Vilo*ve(v))
+5
+= AV Gmpe LN. y (pT), (59.13)
+3m-"w Be
+To calculate the required transport coefficients, we must substitute the current
+ju = f° + §® in equation (58.13):
+| yp, 2444 appx 5. t+a,V,T +NBDXVAT. (59.14)
+eN. Oy
+which determines these coefficients. First of all putting VT = 0 and collecting terms
+of order 1/w,,., we find that
+jlo. +2Bbx j° = 0,
+whence
+o1 = 37" e2N,f2' my, (59.15)
+where v,; (without argument) denotes
+Vei = Vei (Vie) = 4arze4L.N.{m'?T?? (59.16)
+The quantity (59.15) is of the same order as the conductivity (43.8) in the absence
+of the field, which here is equal to oj}
+Similarly, putting VP. = 0 in (59.14) and collecting terms ~ I/wg,, we find
+RBb x j + NBDX VT =0,
+whence
+N = —vef(277)"’ mew}. = ~3CN120, B?. (59.17)
+The coefficient a, appears only in the next approximation with respect to 1/w,.:
+its value for z= 1 is
+ay = 0.36(valwge)’. (59.18)
+ELECTRONIC THERMAL CONDUCTIVITY
+The heat fiux in the plasma consists of electronic and ionic parts; let us first
+consider the former. It is calculated as
+qe =m [ev 8f. d°p. (59 19)

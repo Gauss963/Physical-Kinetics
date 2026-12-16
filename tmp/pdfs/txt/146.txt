@@ -1,0 +1,40 @@
+§33 Ton-sound Waves 137
+
+For the longest waves, with the condition ka, <1, the dispersion relation (33.4)
+reduces tot
+
+wo =kV(2TJM), ka. <I. (33.5)
+The frequency is proportional to the wave number, as in ordinary sound waves.
+Waves having this dispersion relation are called ion-sound waves. The phase
+velocity of these waves is w/k ~(T./M)'”, so that the condition (33.2) is in fact
+satisfied. Taking account of the imaginary part of q in the next approximation, we
+easily find the damping rate:
+y = aV(azm/[8M). (33.6)
+This damping is due to the electrons. The contribution of the ions to y is
+exponentially small, containing the factor exp(~zT./2T;).
+
+For shorter wavelengths, in the range I/a, <k <1/a; (which exists by virtue of
+
+the postulated inequality (33.1)), we have from (33.4) simply
+w= Q),. (33.7)
+
+These are ion waves analogous to electron plasma waves. It is easily verified that
+here again the conditions (33.2) are satisfied, and the damping is slight. As the
+wavelength decreases further, however, the damping increases, and for ka; = | the
+ion contribution to the damping rate becomes comparable with the frequency, so
+that wave propagation ceases to have any meaning.
+
+Figure 8 shows diagrammatically the spectrum (dispersion relation) for the
+low-frequency oscillations considered here (lower curve), in comparison with the
+spectrum of high-frequency electron plasma waves (upper curve). The broken lines
+mark the regions where the damping becomes large.
+
+Ww
+Qe
+2;
+\/0¢ Va, *
+Fic. 8.
+
+*Thelaw (33.5) was discovered by Langmuir and Tonks (1926); the need for the condition (33.1) was noted
+
+by G. V. Gordeev (1954).

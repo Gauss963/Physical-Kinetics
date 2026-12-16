@@ -1,0 +1,41 @@
+394 The Diagram Technique for Non-equilibriu, ystems
+ones (SP 1, §126; SP 2, §§36, 37), but simply give the result:
+2
+= -E,T [Xmn — pm T
+a(o) Dy e ona, io! e ). (91.15)
+am (f.) = > ett mal’ (4 — evenly, (91.16)
+mn ls ~ Onn
+Here the x,,, are the matrix elements of the Schrédinger operator % with respect to
+the stationary states of the system, and wm, = Em — E,. Comparison of the two
+expressions shows that
+am (fs) = ails), fs, >0. (91.17)
+Since the generalized susceptibility a(w) is real on the positive half of the
+imaginary w-axis, the function am(¢,) is real when f, > 0. It is seen from (91.16)
+that an(~f,) = a%(Z,). Thus ay(Z,) is a real even function of £,, expressed in terms
+of a(w) by
+any (.) = a(ilZ,|). (91.18)
+
+This gives the required relation. To determine a(w), we must construct a
+function that is analytic in the upper half of the w-plane, whose values at discrete
+points w =i, on the positive half of the imaginary axis are equal to ay(Z;); this
+will give the required generalized susceptibility.
+
+In the next chapter, the above method will be applied to the transport properties
+of superconductors.
+
+To conclude, we shall show that from a(w) we can find the relaxation formula
+for the quantity x reaching its equilibrium value x = 0. To do so, we shall suppose
+that the initial non-equilibrium value of x is produced by a generalized force f(t)
+acting when t <0 but not thereafter. The value of x(t) at a time t is determined by
+the values of f throughout the preceding time:
+
+t
+x= | a(t—t f(t’) dt’,
+the function a(t) being related to the generalized susceptibility by the inverse
+Fourier transformation
+a(t) ={ a(w)e™" dw/27;
+cf. SP 1, §123. If f =0 when t >0, then
+0
+x)= f a(t ~ t')f(t’) dt"
+The behaviour of x(t) for large t is determined by the asymptotic form of a(t) as
+tc, The latter in turn is determined by the singularity of a(w) that is in the lower

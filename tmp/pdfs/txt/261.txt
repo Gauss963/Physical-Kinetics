@@ -1,0 +1,37 @@
+252 Plasmas in Magnetic Fields
+IONIC THERMAL CONDUCTIVITY
+First of all, note that the condition ws; > ve for the approximation under con-
+sideration to be applicable to ii collisions is stronger than for electrons. Since
+vig Vee(m| M )"", and Wai ~~ wen] M, it follows from Op > Vi that Wee > Yee( Mim)",
+which is stronger than wae > vee; the condition rg; >a is certainly satisfied, being
+weaker than (59.10).
+The transport equation for ions is analogous to (59.2):
+Ofer afc. of ze 08f;
+ae ty tt ate SyxB- t+ i). .
+oY ap PE Ge eo VXB SE 1(8fi) (59.29)
+As regards the transformation of the left-hand side, however, there is a difference
+from the electronic case. Substituting
+for = i, exp{-M (v— V)'/2T}
+(20TM )~ ,
+we must now differentiate V with respect to t (and then again assume that the
+frame of reference is so chosen that V=0). With V =0 we have from the equation
+of motion in fluid dynamics
+NV -_lypy+jxe,
+ot p pc
+where the pressure P = P, +P; and the density p = N,M. The transport equation
+then becomes
+for ( 1, ) ze dof;
+-— tM. —--{x =——yxB- st a)s .
+Vv. Vafoi NTT VP ~ixB mad B ap 1(8fi) (59.30)
+where we have again, as in (59.3), put E=0 and written V, in place of V.f
+We can solve equation (59.30) by successive approximation with respect to 1/wai.
+In the first approximation we have, analogously to (59.5),
+! foi fo
+) = _— foi Joi ix
+of; wp v.bx (V.f6 NT ViP+ CNT! B).
+In this approximation, from (59.7), ViP. = 4X B/c, whence
+af=—+ey px (v.fu-2v.Pi). (59.31)
+Opi P;
+This distribution function gives, of course, no contribution to the
+tFor electrons, the second term on the left would contain not M/p but mip = m/MN,, thus being
+negligible.

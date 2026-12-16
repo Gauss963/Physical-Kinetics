@@ -1,0 +1,46 @@
+354 Metals
+
+term on the left must be the divergence of the electron flux s on the Fermi surfacc,
+and the clectric field term on the right acts as the source or sink density. Here we
+are concerned with a two-dimensional divergence on a curved surface, but it may
+be conveniently written in three-dimensional terms:
+
+—{ Le) dnlor = {%,—ur(ur. Vp} -s, (83.3)
+where V, is the ordinary operator of differentiation with respect to Cartesian
+coordinates in p-space, and the operator in the braces is its projection on the
+tangent plane to the Fermi surface at any specified point (nf being a unit vector
+along the normal).t The vector s(pf) is specified on the Fermi surface, but in (83.3)
+it is formally regarded as being specified in all space (though depending only on the
+direction of pr). The transport equation, in which we now omit the time derivative,
+becomes
+
+{V,—ur(np. V,)}s = —eE. vel ve. (83.4)
+The problem is to find the flux s in terms of ¢.
+
+We use Cartesian coordinates in p-space, with the origin on the Fermi surface at
+the point where s(pr) is being calculated, and the z-axis along the normal there. By
+definition, the flux component s, is the difference between the numbers of electrons
+per unit time crossing (as a result of collisions) a strip of unit width in the yz-plane
+from left to right (i.e. in the positive x-direction) and from right to left.
+
+Let us consider the difference between the number of events in which a phonon
+with quasi-momentum k in a given range d°’k is emitted by an electron with
+quasi-momentum in a range d’p, and the number of inverse events in which such
+a phonon is absorbed. It is minus the first term in the integrand in (79.9):
+
+ak aNo
+d ——" w(nb— no) d(e — €'— ox)(Gy — Opt xu), 83.5
+Pan) do (ng 0) 5( iG, Dp xn) ( )
+with p = p’+k.t The phonon function x, here is to be expressed in terms of g by
+tThis operator appears in the two-dimensional analogue of Gauss’s theorem,
+fe- sdl= [iv—nin -V)}.s dS.
+The integral on the left is taken round a closed contour on the surface in question (e being a unit vector
+along the outward normal to the contour in the tangent plane to the surface at the poini considered); the
+integral on the right is taken over the part of the surface that is enclosed by the contour.
+
+fin the foregoing arguments we have omitted a factor (27)? in the definition of the surface density
+(83.1). A corresponding factor is accordingly omitted from (83.5) also.
+
+We have agreed, in the case of open Fermi surfaces, to include values of the electron quast-
+momentum throughout the reciprocal lattice (see §81); the law of conservation of quasi-momentum ts
+therefore written without the b term.

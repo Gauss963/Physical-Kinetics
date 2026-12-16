@@ -1,0 +1,44 @@
+86 The Transport Equation for a Slightly Inhomogeneous Gas 19
+where » is the chemical potential of the gas. The distribution in a moving gas
+differs from (6.7) only by a Galilean transformation of the velocity, as already
+noted in 85. In order to write this function explicitly, we separate from the total
+energy €(I) of the molecule the kinetic energy of its translational motion:
+
+e(T) = dmv? + Ent; (6.8)
+the internal energy €in, includes the energy of rotation of the molecule and the
+vibrational energy. Replacing v by v— V, we find the Boltzmann distribution in a
+moving gas:
+
+_ Le — Ein m(v— Ww)
+fo= exp( " ) exp(™ (6.9)
+
+In a slightly inhomogeneous gas, fo depends on the coordinates and the time, as a
+result of the variation through the gas (and in the course of time) of its macroscopic
+properties: the velocity V, the temperature T and the pressure P (and therefore ,).
+Since the gradients of these quantities are assumed small, it is sufficient (in this
+approximation) to replace f by fo on the left of the transport equation.
+
+The calculations can be somewhat simplified by noting the obvious fact that the
+kinetic coefficients, our real subject of interest, do not depend on the velocity V. It
+is therefore sufficient to consider any one point in the gas, and to choose the point
+where V (but not, of course, its derivatives) is zero.
+
+Differentiating the expression (6.9) with respect to time and then putting V = 0,
+we obtain
+
+T ofp [(#) wo ef] oT (24) oP av
+— ota (ee) -S | 4 (FE) St mv
+foat L\aT)p T Jat \oP); a’ at
+By the familiar formulae of thermodynamics,
+(apn/dT)p = — s, (dp/aP)r = 1/N, w= w — Ts,
+rete w, s and 1/N are the heat function, entropy and volume per gas particle.
+ce
+T dfo_«()—w oT , 1 oP av
+frat T at Nat’™’ a: (6.10)
+Similarly,
+T e(I)— 1
+7,0 Vo SO= , Pv. VT +5. VP + move Vag, (6.11)
+Ww
+here for brevity
+_1/aV. , dV, :
+Vap = >} (G+ 5s): Vou = div V; (6.12)

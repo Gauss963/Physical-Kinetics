@@ -1,0 +1,50 @@
+$46 Convergent Collision Integrals 185
+in which thebroken line corresponds to the function 4 7/q’, the Fourier component of the
+Coulomb potential of a unit charge (q being the momentum transferred in scattering).
+The only effect of the medium is to replace this function by the potential component in
+the medium, 47/q.qGp€.g, where €.g(w, q/f) is the permittivity tensor of the medium,
+and hw is the energy transferred; cf. SP 2, §85. The scattering amplitude correspond-
+ingly contains an extra factor q*/daqg€op, and the cross-section contains the squared
+modulus of this. Thus
+
+do = dog‘ l|€apdudel’- (46.3)
+
+For simplicity, we shall henceforward assume the plasma to be isotropic. Then the
+tensor €,g reduces to two scalars €, and €,, and the product €.gqadg = eg involves only
+one of these; we shall omit the suffix 1, and denote by e€ the longitudinal permittivity.
+
+Thus the scattering cross-section becomes
+
+do = doplle(w, qi), (46.4)
+where doy is the ordinary Rutherford cross-section for scattering in a vacuum.t Note
+also that the energy transferred in a collision is related to the momentum transfer by
+
+hw =q.V, (46.5)
+where V is the velocity of the centre of mass of the colliding particles.} The magnitude
+of the vector q is related to the scattering angle x in the centre-of-mass system by the
+usual formula
+q = 2u|v—v'| sin3x, (46.6)
+where p = mm'/(m + mm’).
+
+The collision integral which automatically gives a correct treatment of large and
+small scattering angles, and is free from divergence, is obtained by substituting (46.4)
+in the usual Boltzmann integral (cf. (3.9)):
+
+oe an v— v’ do;
+c= fv@rore'-a-sor oye ap, (46.7
+le(, qfh)|
+the summation is over all types of particle to which the primed quantities refer.
+
+The transport equation with the collision integral (46.7) is very complicated, not
+only because the integrand cannot be expanded in powers of q, but because the
+permittivity of the plasmais itself defined in terms of the distribution functions sought.
+An important simplification is attainable only in the case of a slight departure from
+€quilibrium, when the transport equation can be linearized. Then the permittivity is to
+be calculated with the equilibrium distribution functions, and so is independent of the
+corrections sought.
+
+tIn the scattering of identical particles (through angles that are not small), dogu is to be taken as the
+Coulomb scattering cross-section with exchange effects (see QM, § 137).
+
+¥This is easily shown by expressing the velocities v and v' of the particles in terms of V and the velocity
+¥~y¥' of their relative motion, and using the fact that V and |v— y'| are unchanged in scattering.

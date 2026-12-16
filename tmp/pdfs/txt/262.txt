@@ -1,0 +1,50 @@
+§59 Transport Coefficients of a Plasma in a Strong Magnetic Field 253
+current, f 5f{°v d'p =0, as we should expect in a frame of refercnce where the
+ionic Component of the plasma is at rest. The heat flux is then
+gi? = iM | tv of! @p
+
+= (M/6w,2i)b X [Vi(Ni(v4)) — ((o*) TV Pi}
+
+= (ScP{2zeB)B x VT,
+whence
+
+&; = SCN, T/2zeB? = — ¥fz’. (59.32)
+
+To calculate the heat flux in the next approximation, only ii collisions are
+important: ei collisions make a contribution that is smaller by a factor ~ (m/M)'”,
+because the ion momentum change in collisions with electrons is small. The
+calculations are exactly similar to those given above for ee collisious.t The ionic
+part of the thermal conductivity is therefore obtained from (59.26) on replacing the
+electronic quantities by ionic ones:
+
+Kui = 2NiTvidl3V a7Mwiy, va = 4022e4LNIM'?T”. (59.33)
+
+A comparison of (59.33) and (59.23) shows that (when z~ 1)K1;—> k1.(M/m)",
+Thus, in fields so strong that wa; > vi, the transverse thermal conductivity is almost
+entirely ionic. The electronic conductivity becomes comparable when w4;~
+(n[M)"“*v;;; in making the comparison, it is to be taken into account that in such
+fields the effect of the magnetic field on x, is negligible. In still weaker fields, the
+ionic contribution to x, becomes unimportant; in that case, if wpe > Mee, Ki is given
+by (59.28).
+
+VISCOSITY
+
+The momentum of a moving plasma is concentrated mainly in the ions, and the
+viscosity is therefore determined by the ion distribution function. Since collisions
+between an ion and electrons do not greatly change its momentum, only ion-ion
+collisions need be taken into account in the transport equation.
+
+The left-hand side of the transport equation (59.29) is transformed in the same
+way as in §§6 and 8, and takes the same form as there.t Thus the transport equation
+for the viscosity problem is
+
+(MIT) vavp(Vap — 35ap div V)foi = —(zelcM)v XB. a8fav+ Ti(Sfi). (59.34)
+The solution of this equation is to be sought in the form
+4
+. 5fi = 2, Bn(0) VPo»vs, (59.35)
++The term in VP, which distinguishes (59.31) from (59.5) is unimportant here: this part of the
+distribution function is * vfoi, and has zero collision integral; cf, the last-but-one footnote.
+
+tHere it must be noted that the plasma pressure P =(Ni+ N.)T = Ni(1+z)T, and the heat capacity
+
+Per ion is 3(1 + z)/2.

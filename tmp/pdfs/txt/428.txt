@@ -1,0 +1,50 @@
+§97 High-fr -sency Properties of Superconductors. Limiting Cases 419
+where
+1 2
+ns =5,, (P* ky —p, e2 =A 4y3, (96.25)
+m
+
+The two terms in the braces in (96.24) are quite different in origin and
+significance. The first is an odd function of p, and the integral of it is therefore zero
+for T =0, when tanh(e,/2T)=1. This part of Q is related to the collisionless
+dynamics of elementary excitations. Its imaginary part, which exists for all w and
+k, is related to the collisionless Landau damping.
+
+The integral of the second term is not zero even when T =0. This part of Q is
+related to the formation or break-up of Cooper pairs. The poles of the integrand in
+this part are at €,+€-= +. For them to exist (and so for there to be dissipation
+because Q has an imaginary part), the frequency must exceed 2A, the Cooper pair
+binding energy.
+
+§97. High-frequency properties of superconductors. Limiting cases
+
+Let us now eXamine the general formula (96.24). The number of limiting cases
+here is very large on account of the presence of four independent parameters hw,
+fikvg, A and T, which can be in various relationships to one another. Several of
+these limiting cases will be considered.
+
+When fiw > A, the gap in the superconductor spectrum is unimportant. Putting
+A=0 in the first approximation, we should obtain the formula for the transverse
+permittivity of a normal electron Fermi gas; we shall not pause to give the relevant
+calculations.t
+LONDON CASE
+
+Let us take the London limiting case, in which
+
+hikup <Ao, (97.1)
+where Ag is the value of A(T) when T=0. We shall assume that A<T, thus
+excluding the range of very low temperatures. The frequency will be regarded as
+small, in the sense that w < kor.
+
+As k->0,
+
+pment ya
+
+€,€_ .
+The second term in the braces in (96.24) is therefore small, and may be neglected.
+In the first term, the first square bracket is equal to 2; since the second square
+tThe relation between Q(w,k) and the transverse permittivity ¢(w,k) is ascertained as follows.
+Expressing the current density in terms of the polarization vector by — iwP = j, and the vector potential
+A in terms of the clectric field by E= iwA/c, we can rewrite (96.4) as P= — cw QE. This shows that
+
+— cQlw? = (e — 1) 47.

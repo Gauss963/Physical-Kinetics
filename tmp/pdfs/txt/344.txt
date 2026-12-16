@@ -1,0 +1,49 @@
+§79 Electron—Phonon Interaction 335
+with absorption of a phonon by an electron p and the reverse processes of its
+emission by electrons p’:
+
+ptk=p’+b; (79.2b)
+in these processes, the transitions take place between a specified electron state and
+ones of higher energy. For the same reasons as in the case of phonon emission by
+phonons (§66), the value of b in the equations (79.2) is uniquely determined by
+specifying the values of k and p with the requirement that p’ should be in the same
+selected cell of the reciprocal lattice. The delta-function factors in (79.1) express
+the law of conservation of energy; e, is the electron energy and «, the phonon
+energy. As in Chapter VII, the phonon distribution function (numbers of occupied
+states) is denoted by N,; the electron distribution function is denoted by n,. The
+subscripts marking the branch of the phonon spectrum, and the signs of summation
+with respect to these, will be omitted, for brevity. It is assumed that the transition
+probabilities are independent of the electron spin, which is unchanged in the
+transition.
+
+There is a similar expression for the phonon-electron collision integral which is
+to be added to the phonon-phonon integral on the right-hand side of the transport
+equation for the phonon distribution function:
+
+Cone Na) = f (05 pK, (1 ~ ny) NY) ny — nN
+X 8(€5 + wn €,).2d*pi(2z)’, (79.3)
+with p= p’+ k+b. This is the difference between the number of phonons k emitted
+by electrons with any quasi-momenta p and the number absorbed by electrons with
+any p’. The factor 2 allows for the two possible spin directions of the emitting or
+absorbing electron.
+
+In first-order perturbation theory, the probabilities of phonon emission or ab-
+sorption by an electron which occur in these integrals are determined by the
+electron-phonon interaction operator linear in the phonon opcrators U,(n) (66.2):
+the linearity corresponds to the fact that these operators are responsible for
+transitions in which only one of the phonon state occupation numbers changes by
+unity. Without repeating the discussion in §66, we may note that, in the limit as the
+phonon quasi-momentum k tends to zero, the phonon emission or absorption
+probability is proportional to k:
+
+wa«k, (79.4)
+
+According to a general property of transition probabilities in the Born ap-
+proximation, the probabilities of the direct and reverse transitions are equal, and
+sot
+
+w(p’, k; p) = w(p; p’, k). (79.5)
+
+The quantum numbers i and f of the initial and final states are always written in the order fi in the
+
+notation for the probability.

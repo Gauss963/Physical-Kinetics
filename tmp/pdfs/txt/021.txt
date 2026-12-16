@@ -1,0 +1,32 @@
+12 Kinetic Theory of Gases
+part of the change in the distribution function. The change in this function due to
+the free motion of the molecules, on the other hand, cannot alter the entropy of the
+gas, since this part of the change in the distribution function is given (for a gas in
+an external field U(r)) by the first two terms on the right-hand side of the equation
+aflat =v. Vf —F. affap+ C(f).
+Their contribution to the derivative dS/dt is
+- toe ft- v. offar—F. dffap] dV dT = | [v. d/or+F. d/dp](f log fle) dV dT.
+The integral over dV of the term involving the derivative 0/dr is transformed by
+Gauss’s theorem into a surface integral; it gives zero on integration through the
+whole volume of the gas, since f =0 outside the region occupied by the gas.
+Similarly, the term involving the derivative 4/4p, on integration over d*p, becomes
+an integral over an infinitely distant surface in momentum space, and likewise gives
+zero. ;
+The change in the entropy is therefore expressed by
+dS/dt = — | log f.C(f) dT dv. (4.3)
+This integral can be transformed by a device which, with a view to later
+applications, we shall formulate for the general integral f e([)C(f) dl’, where ¢(T) is
+any function of the quantities [. With the collision integral in the form (3.6), we
+write
+| e()C(f) dT = | ew; 0’, pf fi dv — | ew(l’, Ti3T, Poff, aT,
+where for brevity d*T = dI dT, dI’ dT. Since the integration here is over all the
+variables I’, I), I’, 1, we can, without altering the integral, rename the variables in
+any manner. Interchanging I, I, and I’, T°; in the second integral, we find
+[emcwar= | @-ew@.TsP, Dor fiat
+Interchanging here T,I’ and [,, Tj, taking half the sum of the resulting integrals,
+and noting the obvious symmetry of w with respect to the two colliding particles,
+we obtain the transformation rule
+l , ' gig?
+Jememar=3[w+e-e'-edwh far, 4.4)
+In particular, f C(f) dl = 0: with C(f) here in the form (3.7), we have
+fc~ar=f wourf-sar=o. (4.5)

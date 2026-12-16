@@ -1,0 +1,32 @@
+§8 Viscosity in the Gas 25
+The quantities 7,5 form a tensor of rank four, symmetric in the suffixes a, B
+and y, 6 and giving zero on contraction with respect to the pair y, 5. Because the
+gas is isotropic, this tensor can only be expressed in terms of the unit tensor Sz. An
+expression satisfying these conditions is
+Nabrs = NLSar5p5 + SusSpy — 35ap5ys]-
+Then Gig =2nV.g, sO that m is the required scalar viscosity coefficient. It is
+determined by contracting the tensor with respect to the pairs of suffixes a, y and
+B, 5:
+2 = -(mi/10T) | v.rpGepfo dl. (8.9)
+In a monatomic gas, g,g is a function only of the vector v. The general form of
+such a Symmetric tensor with zero trace is
+Sap = (vp ~ 43,.6v)e(v), (8. 10)
+with a single scalar function g(v). In polyatomic gases, the tensor g,, is composed
+of a large number of variables, including the two vectors v and M. In the absence
+of stereoisomerism, g,g can include only true tensor terms; in a stereoisomeric gas,
+pseudotensor terms also are possible.
+An estimate of the viscosity coefficient, similar to (7.10) for the thermal conduc-
+tivity, gives a well-known elementary formula in the kinetic theory of gases,
+n~moNi; (8.11)
+see the last footnote to 811. The thermometric conductivity and the kinematic
+viscosity are found to be of the same order:
+k/Ncp ~ 9 Nm ~ ol. (8.12)
+Putting in (8.11) 1 ~ 1/No and 0 ~(T/m)'?, we obtain
+q~ VimT)o. (8.13)
+The description of the pressure and temperature dependence of x in §7 is entirely
+valid for the viscosity 7 also.
+In order to calculate the second viscosity coefficient, we must take the second
+term on the left of the transport equation (8.3) to be non-zero:
+[mv?— e(T)/c,] div V = I(y). (8.14)
+We shall seek the solution in the form
+xX=edivv (8.15)

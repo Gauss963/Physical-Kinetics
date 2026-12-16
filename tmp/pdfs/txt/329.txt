@@ -1,0 +1,46 @@
+320 Quantum Liquids
+
+In all the integrals, the most tmportant region is that where € ~p ~ T and the
+Fermi distribution is blurred; the quasi-particle momenta are close to the radius pr
+of the Fermi sphere, and in this range € — p = ve(p — pr). Wherever the momenta
+occur other than as the difference p—ps, we can put p =p,r, and the speed can
+everywhere be equated to v,. In particular, this can be done in w, which then
+becomes a function only of the angles which describe the relative orientation of the
+vectors p, pi, p’, pi. For gtven p and py, the law of conservation of momentum fixes
+the angle between the vectors p’ and pi = p+ pi— p’; the integration with respect to
+this angle removes the delta function from the collision integral. There remain
+integrations over the magnitudes p; and p’ (and over the other angle variables). The
+integration over these magnitudes is replaced by one-.over JT? du; du’, where
+t= (€ —p)/T = vs(p — pr)T are variables on which the distribution functions no
+depend; in view of the rapid convergence, these integrations can be taken from — =
+to x, We then find that the whole integral I(~) is proportional to T, and the solution
+of (75.3) is
+
+g=-T ‘gov. VT.
+When this is substituted in (74.23), integration over the directions of v puts the heat
+flux in the form q=~— «VT, with
+_ 8 avppe f- any
+K= ST . ug(u) |r dit.
+Hence we see again that x x JT! \
+
+The above simplifications of the collisjon integral are sufficient to solve the
+transport equation exactly (and the same is true of the viscosity problem). The
+formulae obtained for k and y express them in terms of the parameters pr and vp
+and the function w suitably averaged over directions.t
+§76, Sound absorption in a Fermi liquidt
+
+It has been shown in SP 2 (§4) that the nature of waves propagating in a Fermi
+liquid depends essentially on the value of the product wt, where 7 ts the mean
+free time.
+
+When wz <1, we have ordinary hydrodynamic sound waves. The frequency and
+temperature dependences of the coefficient y for the absorption of these waves per
+unit distance can be found from the familiar formula y ~ w’n/pu’*, where 7 is the
+viscosity, p the density of the liquid and u the speed of sound; see FM, §77. Since
+in a Fermi liquid n x T~*, we have
+
+yx wo /T?, (76 1)
+
++See G. A. Brooker and J. Sykes, Physical Review Letters 21, 279, 1968.
+
+the results in this section are due to L. D, Landau (1957).

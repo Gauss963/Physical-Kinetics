@@ -1,0 +1,35 @@
+22 Kinetic Theory of Cs
+dissipative part that is not due simply to convective energy transfer, which we shall
+denote by q’. In the absence of macroscopic motion in the gas, q’ is equal to the
+total energy flux q given by the integral (5.9). When f = fo, this integral is zero
+identically, because of the integration over the directions of v On substitution of f
+from (6.1), there thus remains
+q= a | vfoxe dT
+T
+1
+= T foev(g. VT) aT,
+or in components
+_ 1
+Ga = — Kap OT/AXg, Kop = — TF foevog, dT. (7.5)
+Since a gas in equilibrium is isotropic, there are no preferred directions in it, and
+the tensor kag can only be expressible in terms of the unit tensor 8,g, ie. it reduces
+to a scalar:
+Kop = KOups K = joo
+Thus the energy flux is
+q=—kVT, (7.6)
+where the scalar thermal conductivity is
+ka nap | fev aT. (7.7)
+3T 0 -£ . -
+The transport equation necessarily makes this quantity positive (see §9): the flux q
+must be in the opposite direction to the temperature gradient.
+In monatomic gases, the velocity v is the only vector on which the function g
+depends; it is therefore clear that this function must have the form
+g = (v/v)g(v). (7.8)
+In polyatomic gases, g depends on two vectors: the velocity v and the angular
+momentum M. If the symmetry of the molecules does not allow stereoisomerism,
+the collision integral, and therefore equation (7.3), are invariant under inversion;
+the solution x must be similarly invariant. In other words, y =g.VT must be a true
+scalar, and, since the gradient VT is a true vector, so must be the function g. For
+instance, in a diatomic gas, where the quantities [ are just the vectors v and M, the
+function g(T) has the form
+g=vgit+M(v.M)g2+(v X M)g;, (7.9)

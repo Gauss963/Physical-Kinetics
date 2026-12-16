@@ -1,0 +1,34 @@
+§96 High-fre¢ cy Properties of Superconductors. General Formula 415
+and similarly for #” with f in place of g. After this change, the first equation
+(96.10), for example, becomes
+~(2-tiz) + atytnlera
+ar 2ils Im ¢ 3k) 18 f
+= ~ > ACG, k) exphik. (tr) Bg (7 ~ 77)) V9.
+We now expand all quantities in Fourier series with respect to 7 — 7’ and Fourier
+integrals with respect to r—r’:
+gia=T SD { e(ti.p) explip-r- ite] play (96.12)
+and so on, We then obtain for the Fourier components a pair of algebraic
+equations:
+spy 1 ' '
+[ici iea— sh cpt? u feces.
+=~ ely p—t
+me P- ACE, kK) GO Ce ~ 205, p— 2k),
+i (96.13)
+[ — ieee +e) shot + Aw? + [PCC Pd AF. P)
+—_ __& TAO yr — lk
+me p-A(&, k)F (os ats, p 2 ).
+The “unperturbed” Green’s functions @ and ¥© are expanded in Fourier series
+with “odd frequencies” (2s'+1)aT. It therefore follows from (96.13) that the
+“frequencies” ¢{ take the values
+Co = (28'+ 1—s)aT.
+The functions 6 and ¥© are (see SP 2 (42.7), (42.8))
+GOL, p) = — (il. + nC + &’),
+_ (96.14)
+FG, p) = AMG + €’),
+where
+2
+Dp
+1=5—— bh ~ve(p— pr), © =A’ +7’; (96.15)
+the constant A is assumed real. By using these formulae, we can easily put the
+solution of equations (96.13) in the form
+BCE, P)= Fo P- ACLs PHG%PGUP-) + FP )FP)}, (96.16)

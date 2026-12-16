@@ -1,0 +1,41 @@
+134 Collisionless Plasmas
+To determine the k-dependent correction to the real part of the frequency, it is
+sufficient to put w =, in the correction term in e’; then
+w =0,(1 +3k?a2) (32.5)
+(A. A. Vlasov, 1938).
+The imaginary part of the frequency in this case is
+wo” = —30.€1(@, k), (32.6)
+and is exponentially small with ¢/. To determine it (and also the coefficient of the
+exponential), we have to substitute in e{ the already corrected value (32.5),
+obtaining
+ar Q 1 3
+— f/m Ste _——___2 32.
+Y \3 ona Aka? Al (32.7)
+(L. D. Landau, 1946). Since ka, <1, the damping rate for plasma waves is in fact
+found to be exponentially small. It increases with decreasing wavelength, and for
+ka, ~ 1 (when formula (32.7) is no longer valid) it becomes of the same order of
+magnitude as the frequency, so that the concept of propagating plasma waves
+ceases to be meaningful.
+
+The above treatment relates, strictly speaking, only to an isotropic plasma, in
+which the permittivity tensor reduces, by (28.7), to two scalar quantities e and ¢;. In
+an anisotropic plasma, i.e. when the distribution function f(p) depends on the
+direction of p, there are no strictly longitudinal waves. Under certain conditions,
+however, “almost longitudinal” waves can propagate, in which the field component
+E“" transverse to k is small compared with the longitudinal component E":
+
+EX <E", (32.8)
+
+To ascertain these conditions, we note first of all that, when E" is neglected, the
+equation div D = 0 gives
+
+k.D = k,€,gEg” = kakge.pE lk =0.
+This determines the dispersion relation for the waves, and may again be written in
+the form (32.1) if the “longitudinal” permittivity is defined as
+EQ = kkp€aglk?; (32.9)
+tilis now depends on the direction of k. However, ¢ =0 does not imply that D = 0;
+the quantity
+D, = €.pEp” = €pkgE 1k = €,.E”
+is not zero (whereas in an isotropic plasma e, = 0 when e = 0). Next, from Maxwell’s
+equation curl B = (I/c)a@D/at we estimate the magnetic field in the wave as
+B~(afck)eE™,

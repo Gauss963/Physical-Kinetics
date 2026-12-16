@@ -1,0 +1,48 @@
+4 Kinetic Theory of Gases
+
+dV therefore defines its position, at best, only to within distances of the order of its
+dimensions. This is a very important point. If the coordinates of the gas particles
+were specified exactly, then the result of a collision between, say, two atoms of a
+monatomic gas moving in definite classical paths would also be entirely definite. If,
+however, the collision is between atoms in a given physically small volume (as
+always in the kinetic theory of gases), the uncertainty in the relative position of the
+atoms means that the result of the collision also is uncertain, and only the
+probability of one or another outcome can be considered.
+
+We can now specify that the mean number density of particles refers to
+averaging over the volumes of physically infinitesimal elements thus defined. and
+correspondingly over times of the order of that taken by the particles to traverse
+such elements.
+
+Since the dimensions of the volume elements used in defining the distribution
+function are large in comparison with the molecular dimensions d, the distances L
+over which this function varies considerably must always be large also, in com-
+parison with d. The ratio between the size of the physically infinitesimal volume
+elements and the mean intermolecular distance F may in general have any value.
+There is, however, a difference in the nature of the density N determined by the
+distribution function, according to the value of that ratio. If the element dV is not
+large compared with 7, the density N is not a macroscopic quantity: the fluctua-
+tions of the number of particles present in dV are comparable with its mean value.
+The density N becomes a macroscopic quantity only if it is defined with respect to
+volumes dV containing many particles; the fluctuations in the number of particles
+in these volumes are then relatively small. It is, however, clear that such a
+definition is possible only if also the characteristic dimensions of the problem
+L>fF.
+
+§2. The principle of detailed balancing
+
+Let us consider collisions between two molecules, one of which has values of [
+in a given range dT, and the other in a range dI,, and which acquire in the collision
+values in the ranges dI” and dIj respectively; for brevity, we shall refer simply to a
+collision of molecules with I and I, resulting in I’ and I}. The total number of
+such collisions per unit time and unit volume of the gas may be written as a product
+of the number of molecules per unit volume, f(t,r, dT, and the probability that
+any of them has a collision of the type concerned. This probability is always
+proportional to the number of molecules I’, per unit volume, f(t.r.P)dI\, and to
+the ranges dI’ and dI°| of the values of I for the two molecules after the collision.
+Thus the number of collisions [,l;-I’,I; per unit time and volume may be
+written as
+
+ww’, 030, 0 )ff; dt dl, dl dT; (2.1)
+here and henceforward, the affixes to f correspond to those of their arguments
+T: fi=f(t,r,U), f’=f(t,r,T), and so on. The coefficient w is a function of all its

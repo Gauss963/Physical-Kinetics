@@ -1,0 +1,50 @@
+zou Ptasmas in Magnetic Fields
+collision term fs., d’p, which is essentially the diffusion flux transverse to the
+magnetic field. With this description, in contrast to the ordinary description of
+diffusion, it appears directly in the transport equation.
+
+When these expressions are used we must, of course, take account of the fact
+that the electric current density is related to the flux of actual particles, not of
+orbits. According to (60.9), the flux of particles differs from the flux of orbits by a
+curl term which represents the magnetization. The final expression for the electron
+current density is therefore
+
+je =e Vf. Pp — (mel B) curl (b fJ d') - | es, dp. (60. 16)
+
+The significance of the expression (60.13) can be appreciated only when the mean
+values in it have been evaluated. We shall show how this done for the case of the
+electron integral in electron-ion collisions.
+
+The calculations are done in different ways in two ranges of valties of the impact
+parameters p, specified by the inequalities
+
+(Dp<roe CD ree <p <a. (60.17)
+
+The integrations with respect to the parameter p will be logarithmic, as is usual for
+
+Coulomb scattering. With logarithmic accuracy, no distinction is necessary be-
+
+tween strong (>) and weak (>) inequalities. The ranges (60.17) therefore cover
+
+essentially the whole variation of the impact parameter; in accordance with (60.1), it is
+
+of course assumed that rp. < a. For the existence of range I. it is also necessary that
+
+'pe > Prin = 2e71MV5_ (60.18)
+
+where pin is the impact parameter for which the scattering angle becomes ~ I; we
+are here considering only the quasi-classical case e7/fivy, > I.
+
+We shall also suppose that rg; =a. Then, for all impact parameters p =a, the
+influence of the magnetic field on the motion of the ions (in a collision) is
+unimportant: the ion path is only slightly curved by the field at distances ~ p. We
+can neglect the ion recoil in the limit m/M — 0, i.e. take as zero the changes in all
+the ion characteristics R,, v4, J.t Then the second term in the braces in (60.13)
+vanishes, so that the electron—ion part of the electron current becomes
+
+sa) = —IN(AX,AXp)™ afl dXp- (60.19)
+The quantities (AX,AX,) form a spatial tensor transverse to the field, which we
+write in the explicitly transverse form
+(AX, AXg) = K(AR1)’)(Sag ~ babp); (60.20)
+tThis cannot be done if there are impact parameters such that a > p > ra. In such collisions, the ion
+drifts in the field of the electron, and its large mass does nol take effect.

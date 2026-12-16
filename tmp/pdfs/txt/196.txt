@@ -1,0 +1,44 @@
+Pr
+§46 Convergent Collision Integrals wu,
+direction of v — v’. Then, eliminating the delta function by integration over dk, we find
+
+_ — tae kie™-?  d?k, (46.12)
+4 Iv—v]J kie(w, k,) (277)? .
+where k,, like p, is a two-dimensional vector in the plane perpendicular to v— +’. The
+frequency is
+w =k,.v=k,. V. (46.13)
+In the rest of this section we shall omit the suffix 1 and denote by k this
+two-dimensional vector.
+
+We now calculate from (46.12) the quantities
+
+Bug = af Gadulv — v'| d’p, (46.14)
+which appear in the collision integral when it is expanded in powers of the small
+quantity q: the cross-section do in (41.4) is here written as the impact area d’p. Writing
+the product of two integrals (46.12) as a double integral over dk d’k’, we carry out the
+integration over d’p by means of the formula
+
+| ee 9 ny = (2r)5(k +k’).
+The integration over d*k’ then simply removes the delta function, leaving
+_ ee” | kakp d7k
+Bop ~|v—vid k4le(k. V. kK)” (46.15)
+where we have also used the fact that e(— w, k) = €*(w, k) by (28.9). These integrals
+converge for small k, since |e]? >0 as w, k > 0.
+
+Equation (46.15) involves the permittivity at the non-zero frequency w =k. V: itis
+therefore sometimes said to take account of dynamic screening. The integrand in
+(46.15) depends on the direction of V through the argument k - V of the function e. This
+dependence disappears when the integral is calculated in the logarithmic ap-
+proximation, in which the integration is limited to the range from k ~ I/a to
+k~ po'jlee'|. The most important values of k in the integral are those far from both
+these limits; in that range, |e|? = 1, and the integral reduces to f kak, d°k/k*. Averaging
+the integrand over all directions of k in the plane perpendicular to v— v’, we return to
+the previous expression (41.8) with L = f dk/k.
+
+To eliminate the divergence at large momentum transfers we must, aS already
+mentioned, join the collision integral expanded in powers of q to the unexpanded
+integral (J. Hubbard 1961, O. Aono 1962).
+
++The elimination of the divergence due to Coulomb field screening in the Landau collision integral is due
+lo R. Balescu (1960) and A. Lenard (1960). The completely convergent expression (46.7) was given by A. A.
+Rukhadze and V. P. Silin (1961).

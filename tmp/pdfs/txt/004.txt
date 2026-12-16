@@ -1,0 +1,38 @@
+CONTENTS
+Preface ix
+Notation xi
+I. KINETIC THEORY OF GASES
+§ [. The distribution function 1
+§ 2. The principle of detailed balancing 4
+§ 3. The Boltzmann transport equation 7
+§ 4. The H theorem 11
+§ 5. The change to macroscopic equations 13
+§ 6. The transport equation for a slightly inhomogeneous gas 17
+§ 7. Thermal conduction in the gus 21
+§ 8. Viscosity in the gas 24
+§ 9. Symmetry of the kinetic coefficients 26
+§ 10. Approximate solution of the transport equation 30
+§ 11. Diffusion of a light gas in a heavy gas 36
+§ 12. Diffusion of a heavy gas in a light gas 40
+§ 13. Transport phenomena in a gas in an external field 42
+§ 14. Phenomena in slightly rarefied gases 48
+§ 15. Phenomena in highly rarefied gases 56
+§ 16. Dynamical derivation of the transport equation 67
+§ 17. The transport equation including three-particle collisions 72
+§ 18. The virial expansion of the kinetic coefficients 1
+§ 19. Fluctuations of the distribution function in an equilibrium gas 79
+§ 20. Fluctuations of the distribution function in a non-equilibrium gas 84
+Il. THE DIFFUSION APPROXIMATION
+§ 21. The Fokker-Planck equation 89
+§ 22. A weakly ionized gas in an electric field 93
+§ 23. Fluctuations in a weakly ionized non-equilibrium gas 97
+§ 24. Recombination and ionization 102
+§ 25. Ambipolar diffusion 106
+§ 26. lon mobility in solutions of strong electrolytes 108
+II. COLLISIONLESS PLASMAS
+§ 27. The self-consistent field 15
+§ 28. Spatial dispersion in plasmas 118
+§ 29. The permittivity of a collisionless plasma 121
+§ 30. Landau damping 124
+§ 31. Permittivity of a Maxwellian plasma 128
+Vv

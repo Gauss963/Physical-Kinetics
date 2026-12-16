@@ -1,0 +1,48 @@
+§78 Residual Resistance 333
+The factors 1—n and I~n’ take account of the Pauli principle (a transition can
+take place only to an unoccupied state); the factors n’ and n signify that scattering
+can occur only from an occupied state. As in (70.3), it is assumed in the integral
+(78.14) that the impurity atoms are randomly distributed and that the mean distance
+between them is much greater titan the scattering amplitude; the various atoms
+then scatter independently. The equation w(p, p’) = w(p’, p) has already been used
+in (78.14). The Born approximation is in general not applicable to the scattering of
+conduction electrons by impurity atoms. The equation as given can be justified by
+the arguments used in deriving the principle of detailed balancing in the form (2.8).
+Here, however, it is implied that the positions occupied by the impurity atoms in
+the metal lattice have a symmetry that allows inversion.
+
+The linearization of the collision integral amounts to replacing the difference
+n'(l—n)~nQ—a’)=n'—n by da'— 67, Equation (78.7) then becomes
+
+Nimo | w(p, pM D8(€ — €’) .2d2p"|(2ah) = -v. (78.15)
+
+This does not involve the temperature. The solution g(p) is therefore also
+independent of the temperature, as is the conductivity o, by (78.10). Thus, at
+sufficiently low temperatures, when the scattering by impurities is the chief
+mechanism of electrical resistance, the resistance tends to a constant (residual)
+value. Accordingly, the thermal conductivity « in this range is proportional to T.t
+
+For a rough quantitative estimate of the residual resistance, we can use the
+elementary formula (43.7), putting (for electrons in a metal) p ~ pr:
+
+o ~e’Ni pr (78.16)
+where N is the electron density. For scattering by impurities, the mean free path
+I~ 1/Ninpor, Where o; is the transport scattering cross-section. Hence the residual
+resistance Pres = 1/o is
+
+Pres ~ NimpOipele?N. (78. 17)
+
+A further comment should be added to the above discussion. The general
+condition for the applicability of the transport equation to a Fermi liquid requires
+that the quantum uncertainty of the electron energy should be small in comparison
+with the width (~T) of the thermal blurring of the Fermi distribution. This
+uncertainty is ~h/zt, where 7~ I/vr is the mean free time. For scattering by
+impurities | ~ 1/Njmpor; the uncertainty h/z is independent of the temperature, and
+therefore blurs the Fermi boundary even when T = 0. At first sight, it follows from
+this that the whole of the above discussion is subject to the very severe condition
+
+T > huroiNimp, (78.18)
+
+tIn this analysis it is assumed thal equation (78.15) does not contain quantilies that vary rapidly near
+€ = ef, and so I can be replaced by Ie in (78.9). This is true for scattering by ordinary impurities. but not
+for scattering by paramagnetic atoms.

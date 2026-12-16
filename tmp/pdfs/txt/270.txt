@@ -1,0 +1,31 @@
+you The Drift Approximation 261
+the flux (60.19) then becomes
+st = —IN((ARLYYOVi fe. (60.21)
+where V =Vg-b(b. Vp) is the operator of differentiation in the directions trans-
+verse to b.
+The expressions for the “‘velocity fluxes” analogous to (60.19) are
+sf? = -IN{(Auiyy afd dvr t+ (Avg asy afd as}, |
+si) = -IN{(Av AS)" aff dy + (AS) afl as}. (60.22)
+In equilibrium, ie. for a Maxwellian distribution
+f. = constant x exp| - FC i+}. (60.23)
+the collision integral must be zero. Substituting (60.23) in (60.22) and equating the
+fluxes to zero, we have
+(AAS)? = —ey(Avg)?y"? = — Cop (Ary. (60.24)
+Let us first calculate the contribution from range I, where the magnetic field can
+be supposed not to influence the scattering process, since at such distances there is
+no appreciable curvature of the path for ions or electrons. The natural variable to
+describe the collision is then the ordinary momentum p of the electron. and the diift
+variables must be expressed in terms of this. According to (60.3), (6U.‘) and (60.4),
+r=R-(I/moge)bX pi, vy= pm, J = p.2/2m?*.
+Since the coordinates r of the particle, unlike the coordinates R of the orbit centre,
+are unaffected by the collision, we hence find
+AR, =(I/nwa.)bX q., Auj=qlm, AJ =(im’)p_.qi, (60.25)
+where q is the small change in the momentum p.
+Denoting by the suffix I the contribution from this class of collisions, we now
+write
+(AR_))? = | (AR, )°o do = (Hm*w3.) | qivdo, (60.26)
+where do is the cross-section for scattering of an electron by an ion at rest. With
+do given by (41.6), the integration gives
+» _ 8arz7e*L
+2) (ei) Le 2
+(AR,)) mate (1 + cos’ @), (60.27)

@@ -1,0 +1,44 @@
+§6 The Transport Equation for a Slightly Inhomogeneous Gas 17
+collision, the integral on the right of (5.15) is in general not zero, and gives the rate
+of change of IM. If a non-zero angular momentum density is created in the gas by
+some means, its subsequent relaxation is described by (5.15).
+
+§6. The transport equation for a slightly inhomogeneous gas
+
+In order to take account of dissipative processes (thermal conduction and
+viscosity) in a slightly inhomogeneous gas, we must go to the next approximation
+beyond that treated in §5. Instead of regarding the distribution function in each
+region of the gas as just the local-equilibrium function fp, we shall now allow for a
+slight deviation of f from fo, putting
+
+f=fort df, df = — (afolde)x() = fox/T, (6.1)
+where 6f is a small correction (<fo). The latter is conveniently represented in the
+above form, with the factor —dfo/de€ separated; for the Boltzmann distribution, this
+derivative differs from fo itself only by a factor 1/T. The correction &f must in
+principle be determined by solving the transport equation linearized with respect to
+the correction.
+
+The function x must satisfy not only the transport equation itself but also certain
+additional conditions. The reason is that fy is the equilibrium distribution function
+corresponding to given values (in the volume element concerned) of the gas particle
+number, energy and momentum densities, i.e. to given values of the integrals
+
+froar, fefoar, [pfoar. (6.2)
+The non-equilibrium distribution function (6.1) must yield the same values of these
+quantities, i.e. the integrals with f and fy must be the same. The function x must
+therefore satisfy the contitions
+| fox ar =o, | fexe ar =o, | foxp ar =0. (6.3)
+It .
+pon be emphasized that even the concept of the temperature in a non-
+inne ale (e gas becomes determinate only when specific values are assigned to the
+is ve i S (6.2). The concept becomes entirely rigorous only when the gas as a whole
+furthe, we equilibrium; to define the temperature in a non-equilibrium gas, a
+
+Let Us fruition 1s necessary, which may be the specification of these values.
+When th rst of all transform the collision integral in the transport equation (3.8).
+correct e functions (6.1) are substituted, the terms not containing the small
+inte 1. X cancel, since the equilibrium distribution function makes the collision
+
+fral zero. The first-order terms give
+ome C(f) = fol O/T, (6.4)
+his method of solving the transport equation is due to D. Enskog (1917).

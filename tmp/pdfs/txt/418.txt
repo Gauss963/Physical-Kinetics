@@ -1,0 +1,45 @@
+ee
+
+coordinate-momentum representation, taking a Fourier expansion with respect to
+€=ri~r, but retaining the coordinate dependence on r= }(ri +12). Here r, =r +4é,
+r2 = r—4&, so that the Fourier transform is
+
+I
+
+rane p)= fe pltsr +38 r— 2) dé (95.2)
+The inverse transform is
+
+= I | Ip .try-rab i d’p
+p(brim)=—e | e a(t, (1, +42), p) Qn)" (95.3)
+
+The integration of a(t,r, p) with respect to the coordinates gives the particle
+momentum distribution function, as is seen from the expression for this integral in
+terms of the original density matrix:
+
+N, = | n(t,r, p) d°x = vf e mot rr) d?x, dx. (95.4)
+The integration with respect to momenta gives the coordinate distribution, i.e. the
+spatial number density of particles, as we again see from the expression in terms of
+the density matrix:
+N(t,r) = | n(t,r.p) d’p = “p(t, r, r). (95.5)
+The function n(t, r, p) itself, in the general quantum case, cannot be regarded as the
+coordinate and momentum distribution function simultaneously: this would con-
+tradict the fundamental principles of quantum mechanics, and in any case the
+function n(t,r, p) defined by (95.2) is in gencral not even positive.
+
+The function n(t,r, p) does, however. have the literal sense of a distribution
+function in the quasi-classical approximation. To see this, let us consider the
+operator of some physical quantity pertaining to an individual particle and depend-
+ing on r and p: f = f(r, p)=f(r, -i¥).7 By definition of the density matrix, the
+mean value of f is
+
+f= | [fie(t. ri, rej-rn=r dx,
+where fi acts on the variable r,;. We substitute p in the form (95.3), and use the fact
+that with the conditions (95.1) 1 is a more slowly varying function of r, than the
+factor exp(ip.rj). It is therefore sufficient to differentiate only the latter, which
+amounts to the change —iV,—>p. The expression for f then becomes
+, P= > fe, pntue pdx 2, (95.6)
+N (27)
+
+tWe shall take the particular case where all the operators V are to the righ! of r. In the quasi-classical
+
+approximation, this is not an importan! poinl.

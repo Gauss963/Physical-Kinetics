@@ -1,0 +1,45 @@
+380 Metals
+The field E is expressed in terms of the current by E, = pogis, Where pop = o ‘ap is
+the resistivity tensor. We then obtain a set of linear homogeneous equations,
+
+[k? pap — Kak py — 4ti@Sap/ C7 lip = 0. (88.5)
+The determinant of this yields the dispersion relation for the waves.
+
+In §§84 and 85 we have derived the conductivity tensor for a metal (in the
+residual resistance range) in a strong magnetic field, for the stationary case. Let us
+now see how the results must be modified in the non-stationary case.
+
+The periodicity of the electric field in time and space (and therefore that of the
+alternating part of the electron distribution function) causes the presence of terms
+aén aén . : =
+at t+y- oF = —iw6n + ik. vor
+on the left of the transport equation; cf. (74.25). Similarly to (84.7), we put 5n and
+
+5A in the form
+dn = (dnolde)eE.h, Sf = (Ano de)eE. g.
+
+According to (74.21), the functions h and g are related by the linear integral
+expression
+
+g=h+ | f(p, ph’ dSHuj2ah) = Lh.
+The transport equation then becomes
+
+dg/at —[I(g) + iol 'g— i(k. v)g] = v. (88.6)
+It differs from (84.10) in that I(g) is replaced by the expression in the square
+brackets, which depends not only on the nature of the electron scattering by
+impurity atoms but also on the interaction between the electrons.
+
+Because of the condition rg <I, the term I(g) in (88.6) is much less than dg/d7, as
+it was in (84.10). Because of the condition w <wp, the term iwL”'g ~ iwg is also
+small. We shall impose also a condition on the wave number, kur < wa, i.e.,
+
+krp <1: (88.7)
+the wavelength must be much greater than the Larmor radius. Then the last term in
+the square brackets in (88.6) is small also. The method of solving the transport
+equation by successive approximation (§ 84) then remains valid, and therefore so do
+the results found there for the leading terms in the expansion of the conductivity
+tensor in powers of 1/B. However, because of the presence of w and k in (88.6),
+there will in general be frequency and spatial dispersion of the conductivity.
+
+The presence of several characteristic parameters of length and time, and the
+variety of geometrical properties of the Fermi surfaces, causes a multiplicity of

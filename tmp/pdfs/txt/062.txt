@@ -1,0 +1,51 @@
+§14 Phenomena in Slightly Rarefied Gases 53
+equivalent to moving the boundaries by distances of the order of |, the resulting
+corrections in the solutions are of the order of 1d/ax ~ I/L, i.e. of the first order in
+IL.
+
+As well as the above corrections to the boundary conditions, there are other
+effects of the same order in I/L, which in many instances are more important, since
+some qualitatively new phenomena occur.
+
+One of these is a movement of gas near a non-uniformly heated solid surface,
+called thermal slip. It bears some analogy to thermal diffusion in a mixture of gases.
+Just a8, in the presence of a temperature gradient in a gas mixture, collisions with
+molecules of the other gas create a flux of particles, so in this Case a flux results
+from collisions with the non-uniformly heated wall by molecules in a thin layer of
+gas at the wall, whose thickness ~1.
+
+Let V, denote the tangential velocity acquired by the gas near the wall as a result
+of thermal slip, and V,T the tangential component of the temperature gradient. In
+the first approximation, we can suppose that V, is proportional to V,T, i-e. for an
+isotropic surface
+
+V, = pV, T. (14.12)
+The coefficient 4 must be proportional to the mean free path, since it is due to
+particles in a gas layer of that thickness. Then clearly, from dimensional arguments,
+p ~ I/mé. Expressing the mean free path in terms of the collision cross-section and
+the gas density, we have | ~ I/No ~ T/oP, and, finally,
+i T
+B~=5 Vf. (14.13)
+The sign of » is not determined by thermodynamic requirements; experimental
+results show that usually p > 0.
+
+One further first-order effect is the presence in a moving gas of an additional
+surface heat flux (i.e. restricted to a layer at the wall with thickness ~1) qlur,
+Proportional to the normal gradient of the tangential velocity:
+
+Qsurt = rT) V,/dn, (14. 14)
+with the dimensions energy/length x time.
+
+The coefficients pw and ¢ are connected by a relation which follows from
+Onsager’s principle. To derive this, let us consider the “surface” part of the rate of
+increase of entropy Syut, due to the motion of the gas at the wall and taken per unit
+area of the wall surface. This quantity consists of two parts. The presence of the
+heat flux q‘,.¢ contributes — T qtuct. VT ;cf. the corresponding expression for the rate of
+imcrease of entropy due to a bulk heat flux (FM, §49; SP 2, §88). Secondly, the wall
+Past which the gas is flowing is subject toa frictional force —72V,/dn per unit area. The
+energy dissipated per unit time is equal to the work done by this force, —ndV,/an. V,,
+pn division by T gives the contribution to the rate of increase of entropy. Thus we
+
+ave
+
+Sunt = — 72 Gut VT 2 WV, Ne (14.15)

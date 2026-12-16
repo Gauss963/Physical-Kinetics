@@ -1,0 +1,50 @@
+§56 Ek tromagnetic Waves in a Magnetoactive Plasma 231
+With this function 6f, the polarization vector P is in the z-direction, and the only non-zero component of
+the tensor €og — Sap is
+oT J} kw.-w —i0°
+After the identical transformation
+1
+ve = 7 (kate — ws +E Or,
+ra Zz
+the integral of the first term over dp: gives zero, and the second term yields the result
+02
+€2—]= EF [FlotVilkelere) + 1}.
+2 UTe
+The imaginary part of this is
+42 2
+wae 2p 2,2
+a= exp(—w"]2k."v te).
+Ezz Pu P(—w" [2k vt)
+PROBLEM 2. Find the anti-Hermitian part of the permittivity tensor for an ultra-relativistic mag-
+netoactive electron plasma in the limit k > 0. .
+SOLUTION. In the relativistic case, the transport equation (53.5) remains unchanged, but in the
+transformation to (53.6) the relativistic relation p= ev/c” (where € is the elcctron energy) in place of
+p= my replaces wpe by wpemc?fe: the subsequent formulae in §53, with this change, then remain valid.
+When k =0, damping arises only from the simple cyclotron resonance. Hence, to calculate the
+anti-Hermitian part of €qg, it is sufficient to take the term with s = I in (53.14) and (53.15). Analogously to
+(55.5) and (55.6), we find
+_ iepic*e™ fo .
+= pe E(B, - Ey).
+af 2Te(w — wremc* Je) (Ex — iEy)
+The ultra-relativistic (T > mc’) function fo ist
+fo= (Nec 18nT ye“,
+The polarization vector is calculated as
+e 2
+P=— a ‘
+io | le)8f dp,
+where d’p is to be expressed as p* dp do = pe de dofc”. The integration over do, with cp = (e2~ m?c*)”,
+gives
+6x —1=6y—- | = ley
+— a2me? [ (2 = mice" de
+= TS Ig Sarr
+120°T* Jmc? € — weemc*]o + i0
+The integral has an imaginary part if the pole € = wa,mc"/w lies in the range of integration, i.e. if w < wpe.
+In this case the final result is
+=e =e = TO whe (1 _ w? y"ex (-mesee
+* ” ad 12w ob Pp wt .
+§56. Electromagnetic waves in a magnetoactive cold plasma
+We can derive a general equation giving the dependence of the frequency on the
+wave vector (the dispersion relation) for free monochromatic waves propagating in
+a medium with any dielectric tensor e€,,(, k).
+tIn this expression, the normalization factor is written with ultra-relativistic accuracy; we cannot put
+€ ~ cp, on account of the subsequent integration with respect to p from 0 to ~,

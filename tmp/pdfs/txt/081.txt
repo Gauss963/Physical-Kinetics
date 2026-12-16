@@ -1,0 +1,42 @@
+72 Kinetic Theory of Gases
+periods of possible time variation of the distribution function. The change in this
+function during the time t — ty will then be relatively small and may be neglected.
+
+From these considerations, we obtain the final form of the integral (16.15):
+
+C(t, pi) = | {f(t. pUF(t ps) — f(t. PIF (t, Pd} do d*p2, (16.16)
+which agrees with the Boltzmann collision integral (3.9).
+§17. The transport equation including three-particle collisions
+
+To find the first correction terms to the Boltzmann equation, we must go back to
+the points in §16 where terms were neglected, and increase the accuracy of the
+calculations by one further order of magnitude relative to the gaseousness
+parameter. First of all, terms containing the triple correlation f® were omitted in
+(16.9), and three-atom collisions were thereby left out of consideration. Moreover,
+in converting the collision integral (16.12) to the final form (16.16), we neglected the
+variation of the distribution function over distances ~ d and times ~ d/o; the pair
+collisions were thereby regarded as ‘local’ events occurring at a single point. We
+must now take both these corrections into account: three-particle collisions, and
+the ‘‘non-localness” of pair collisions.
+
+In the first approximation, the sequence of equations was terminated at the
+second equation, which relates f@ and f®. In the second approximation, we must
+go to the third equation, which relates f® and f™, omitting the f terms in the same
+way as the f® terms were omitted in (16.9) in the first approximation. The equation
+then becomes
+
+df(t, 71, 72, 73)/dt = 0, (17.1)
+corresponding to the earlier equation (16.10) for fs; the variables 7), 72, 73 in (17.1)
+are assumed to vary with time according to the equations of motion in the
+three-body problem; a pair interaction between particles is again assumed.{ With
+the statistical independence of the particles before the collision, the solution of
+(17.1) is
+FOUL, 71, 2, 73) = FU to, Tod (to, T20)f (to, 730) (17.2)
+The quantities to, ta¢ (a = 1,2,3) here have the same sense as in (16.11); t0=
+Tao(t, to, 71, T2, 73) are the values of the coordinates and momenta which the particles
+must have at the instant f in order to reach the specified points 71, 72, 73 in phase
+space at the instant t. The only difference from (16.11) is that tao = (rao, Pao) are NOW
+tIn contrast to the first approximation (cf. the first footnote to § 16), this assumption now places some
+limitations on the generality of the treatment, since in three-body collisions there Could be an effect of
+three-body interactions, i.e. terms of the form U(rz— ri, rs— ri) in the Hamiltonian, which do not reduce
+to pair interactions.

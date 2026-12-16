@@ -1,0 +1,48 @@
+§55 andau Damping in Magnetoactive Plasma 227
+velocity v in the direction of k is equal to the phase velocity w/k of the wave. In a
+magnetoactive plasma, this condition is somewhat altered: the components of the
+particle velocity and the wave phase velocity along the constant field By must be
+equal:
+
+vk, = ow. (55.1)
+This is because the motion of the particle transversely to Bo is in circles and cannot
+involve any systematic transfer of energy from the field to the particle: if the
+particle moves in phase with the wave and gains energy from it in one part of the
+circle, a similar amount of energy will be transferred from the particle to the field in
+the opposite part of the circle.
+
+In a magnetoactive plasma, however, there is a further mechanism of collision-
+less dissipation, due to the Larmor rotation of the particles. In coordinates moving
+with the particle at speed v, along the field Bo, the particle moves in a circular orbit
+with frequency wy. Such a particle is electrodynamically an oscillator radiating at
+frequency wg, (synchrotron radiation). When an o-cillator is placed in a variable
+external field, it absorbs at this frequency. The electromagnetic wave frequency in
+coordinates moving relative to the plasma is modified by the Doppler effect and is
+w' = w—k,v, The particles concerned in the absorption are therefore those for
+which
+
+w — k,v, = wp.
+
+If k, =0, the wave field is uniform in the directions transverse to Bo, i.e. the
+stimulating force on the oscillator is independent of the latter’s coordinates. Under
+these conditions, the oscillator absorbs only at its frequency we. If, however,
+k, #0, the stimulating force depends on the coordinates of the oscillator, and so
+there is absorption at multiple frequencies also, i.e. when
+
+w —k,v, = nwg, (55.2)
+where n is any positive or negative integer. This mechanism of dissipation is called
+Landau cyclotron damping; the cyclotron resonance is simple (n = £1) or multiple,
+according to the value of n.
+
+Thus there can be considerable damping in frequency ranges for which
+
+Jo — nwa S |k,| v7, n=0,+1,+2,..., (55.3)
+the value n = 0 corresponding to the condition (55.1). These resonance absorption
+lines exist at the electron and ion frequencies wr, and wy:
+
+Mathematically, the conditions (55.1) and (55.2) correspond to the poles, at these
+points, of the various terms in the Fourier-series expansion (53.14)~(53.16) of the
+distribution function. The anti-Hermitian parts of the tensor eg arise from the
+residues when the poles in the integral (54.1) are avoided by Landau’s rule. The pass-
+age to the limit By > 0 is mathematically peculiar. Ina magnetic field, the pole values v,
+(for a given k,) form a discrete sequence determined by equation (55.2). As the field

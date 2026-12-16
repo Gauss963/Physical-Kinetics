@@ -1,0 +1,37 @@
+§43 { Mean Free Path of Plasma Particles 175
+The same expression, with the opposite sign, gives the decrease in the energy of
+the electron component of the plasma, — dE’/dt. Expressing the electron energy per
+unit volume in terms of the electron temperature by E’=3N'T'/2 and resuming the
+use of the suffixes e and i for electron and ton quantities, we can write the
+following final expression for the rate of change of the electron temperature:
+dT. Te-Ti .¢ Té?M
+SSO = ST .
+dt 74°? 78" BNize*L.(2am)! (42.5)
+The Coulomb logarithm here is
+_ flog(aT./ze*) for ze"/hvz, > r
+Ee {rot/GnT yal) for ze"/hvz. <1. (42.6)
+The quantity 7g is the relaxation time for the establishment of electron-ion
+equilibrium.
+§43. Mean Free Path of Plasma Particles
+
+We have seen from the derivation in § 41 that the transport cross-section o; (41.7)
+serves as a collision parameter in the transport equation. It must therefore also
+occur in the definition of the mean free path.
+
+For electron—electron (ee) and electron-ion (ei) collisions, the reduced mass
+p. ~m, and, since the speeds of the electrons are much greater than those of the
+ions, we have
+
+u(Ve a vi) ~ movie ~ Ty.
+Hence follows the estimate of the electron mean free path
+lL ~ T2/47e4NL,, (43.1)
+with L, from (42.6). The factors z are omitted from the estimates, it being assumed
+that z; ~ 1. The electron mean free time 7, (or its reciprocal, the collision frequency
+Ve) iS
+Te ~ Ue ~ Ledore ~ Te? mm? 4re4N Ly. (43.2)
+Note that
+lelde ~ (UL (Tel NPe?P?,
+and |, > a, by virtue of the condition (27.1) for the plasma to be rarefied. Accord-
+ingly, the collision frequency is small in comparison with the electron plasma
+frequency:
+Ve < ved de = Qe. (43.3)

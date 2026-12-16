@@ -1,0 +1,34 @@
+392 The Diagram Technique for Non-equilibrium Systems
+Let us now consider, purely formally, a system obeying the “Matsubara”
+equations of motion, which differ from the actual equations by the change of the
+time ft >— iz; the new variable 7 takes values in the finite range
+-~WT <7<I/T. (91.4)
+Let this system be subjected to a perturbation
+V(t) = — Xf (7). (91.5)
+The mean value X will then also be a function of 7. We expand the function f(z) in
+Fourier series on the range (91.4):
+f@)= > fe, = 2asT, (91.6)
+sto x
+and the function X(z) similarly.t The Matsubara susceptibility is defined as the
+coefficient of proportionality between the components of the two expansions:
+KX, = am (Z,)f,. (91.7)
+Our aim is now, firstly, to obtain for os;(Z,) a formula analogous to (91.3) and,
+secondly, to find a relation between ay (Z,) and the function a(w) which is sought.
+For the first task, let H be the unperturbed Hamiltonian of the system. The
+“exact’? Matsubara operator of x is calculated ast
+RM (7) = &"'(z, O)Ro™ (7)E(z, 0), (91.8)
+where & is the Matsubara S-matrix:
+6(7, 0) =T, exp{- I Vo™(r') ar}, (91.9)
+0
+and the subscript 0 denotes operators in the Matsubara “interaction represen-
+tation’’:§
+Ko (7) = exp(7Ho)& exp(—7Ho) (91.10)
+and similarly for Vo“(z). In first-order perturbation theory, the expression (91.9)
+reduces to
+&(7,0)~1- i Vo" (r') dr’. (91.11)
+U4]
++For x, which has a classical limit, we must use the technique corresponding to Bose statistics; the
+expansion (91.6) is then made in terms of “even frequencies” £.
++All the concepts and formulae used below may be found in SP 2, §38.
+§ Formula (91.8) is valid even when the initial operator V(z) depends explicitly on 7, although this has
+not been implied in the derivation given in SP 2, §38.

@@ -1,0 +1,46 @@
+238 Plasmas in Magnetic Fields
+Thus the wave is elliptically polarized in the plane perpendicular to Bo; when
+0 =3n, the polarization becomes linear. In coordinates £y{ with the {-axis parallel
+to k,
+
+p= ile, b= Beane (56.27)
+The vector E describes a circular cone about the direction of k.
+
+The expression (56.21) for €,, has a simple physical significance. When wp, > w,
+together with the condition (52.17) kivred@pe = kirge <1, which is everywhere
+assumed Satisfied, we can suppose that the transverse (relative to Bo) motion of the
+electrons takes place in a conStant and uniform field E. When a charge moves in
+constant and uniform crossed fields E and Bo, its mean transverse velocity (the
+electric drift velocity) is
+
+¥, =cEX BlBo’; (56.28)
+see Fields, §22. This corresponds to (56.21). Thus helicon waves are associated
+with the electric drift of electrons in the plasma.
+
+§57. Effect of thermal motion on electromagnetic wave propagation in
+magnetoactive plasmas
+
+When the thermal motion of the particles is taken into account, the dispersion
+relation in general becomes transcendental, and yields an infinite number of
+branches of the function w(k). The vast majority of these oscillations are, however,
+strongly damped. Only in exceptional cases is the damping so weak that the
+oscillations can be propagated as waves. These cases include, first of all, the waves
+considered in §56, for which the thermal motion causes (if the conditions (52.17)
+and (53.17) are satisfied) only small corrections to the dispersion relation, and a
+small Landau damping rate.
+
+We have seen, however, that for waves in cold plasmas there are frequency
+ranges in which the ratio ck/w becomes indefinitely large (the neighbourhoods of
+plasma resonances). But as k >the conditions (52.17) are certainly violated, so
+that it becomes necessary to take account of the thermal motion. We shall now
+show that doing so, even as a small correction to the permittivity, eliminates the
+divergence of the roots of the dispersion relation, and generates some qualitatively
+new properties of the plasma oscillation spectrum (B. N. Gershman, 1956). As we
+shall see, the conditions for the Landau damping to be exponentially small may still
+be satisfied, so that the anti-Hermitian part of €.g is still negligible. We shall take
+the particular case of the neighbourhood of high-frequency plasma resonances,
+where it is sufficient to include the thermal motion of the electrons only.
+
+The correction terms in €g are proportional to (kuz.)’.t Similar corrections arise
+in the coefficients A, B, C in the dispersion relation (56.5). To investigate just the
+ey are derived from the first-order terms in the expansion of the integrand in (54.5) in powers of

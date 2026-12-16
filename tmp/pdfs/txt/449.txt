@@ -1,0 +1,35 @@
+440 Kinetics of Phase Transitions
+The relaxation in the range T > T, is treated similarly. Here 7 =0, and the
+linearized expression for the derivative is
+dQO/dn = —2a(T — T.)6n.
+Accordingly, (101.6) is replaced by
+to = I/2ya(T —-T.), T > T- (101.7)
+The quantity 7» is the relaxation time for the order parameter. We see that it
+tends to infinity as T — T,. This is of fundamental importance for the whole theory
+of phase transitions. As already noted in SP 1, §143, it ensures the existence of
+macroscopic states Corresponding to incomplete equilibrium for given non-equili-
+brium values of ». The theory given in §§ 101 and 102, which treats the relaxation
+of the order parameter independently of that of other macroscopic characteristics
+of the body, depends on this property for its significance.
+In a spatially inhomogencous system, we have to consider the total ther-
+modynamic potential, given by the integral
+O,= | {90+ a(T — T.)n? + bn’ +2e(Vn)} dV; (101.8)
+see SP | (146.5). The corresponding equilibrium condition is found by varying the
+integral with respect to n and equating the variation to zero. Integrating by parts in
+the gradient term, we get as the condition of equilibrium
+2a(T — T.)n + 4bn? — 2gAn ~ Sul yto— 2gA5n = 0;
+we have taken the particular case of the unsymmetrical phase with T < T,.
+Correspondingly, there is an additional term in the relaxation equation:
+0dn {@ }
+—t= —{—*— 2yg Ady }. 101.9
+at tT) 7 YBASn ( )
+For each of the spatial Fourier components of the function 6y(t.r), this gives
+dd bn. ! I 2
+—*#= —-—*, —=-4+2 - .
+it Te aaa 218k (101.10)
+We see that the relaxation time for components with k # 0 remains finite as T» T.,
+but increases with decreasing k.
+Lastly, if we include in 0 the term ~— nh which describes the effect of an external
+field on the transition (see SP 1 (146.5)), the relaxation equation becomes
+98m 89 4 2, oA5y + yh. (101.11)
+ot To

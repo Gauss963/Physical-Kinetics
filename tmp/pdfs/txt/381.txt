@@ -1,0 +1,49 @@
+372 Metals
+where
+2n
+Oog(k) = 2771€’Aggl(2h)’k,  Aag = [ [verplK(p)] de (86.16)
+0
+is a real tensor in the plane perpendicular to k; if the direction of k is taken as the
+x-axis, a and B take the values y and z. The vector j lies in this plane, and is
+therefore transverse to k.
+
+The contribution to the current comes only from electrons with v.k=0, i.e.
+moving perpendicular to the wave vector. This is a natural consequence of an
+approximation in which the mean free path is regarded as indefinitely long: in
+motion at an angle to k, the electron passes through a field oscillating in space, and
+these oscillations reduce to zero the overall action of the field on the electron. In
+the next approximation, when the finite value of ki is taken into account, there is a
+contribution to the current from electrons moving in a small range of angles ~ I /kI
+to the plane perpendicular to k.
+
+Let us now go on to the subject of field penetration in the anomalous skin effect.
+This is a half-space problem, to be solved with the boundary conditions at the
+surface of the metal. These conditions for the distribution function depend on the
+physical properties of the surface with respect to electrons incident on it. It is
+important, however, that in this case the current is due essentially only to electrons
+moving almost parallel to the metal surface. For these, the law of reflection is
+largely independent of the degree of perfection of the metal surface, and ap-
+proximates to specular reflection, the electrons being reflected with reversed
+components of the velocity v normal to the surface but unchanged tangential
+components; in order not to interrupt the discussion, a more detailed treatment of
+this will be postponed to the end of the section.
+
+Specular reflection corresponds to the following boundary condition on the
+distribution function:
+
+SN (v,, Vy, Vz) = SA(— v,, Vy, v,) for x =0. (86.17)
+With this condition, the half-space problem is equivalent to that of an infinite
+medium in which the field distribution is symmetrical about the plane x =0:
+E(t, x) = E(t, —x). Electrons reflected from the boundary in the half-space (x >0)
+problem correspond to electrons passing freely through the plane x =0 from the
+side x = 0 in the infinite-medium problem.
+
+In the problem of the extreme anomalous skin effect, we can suppose that the
+field E (which depends only on the one coordinate x) is everywhere parallel to the
+plane x =0. According to (86.15), the current vector j lies in the same plane, and so
+the condition of zero current component normal to the metal surface at all points
+on the surface is necessarily satisfied.t
+
+tIn subsequent approximations, when the finiteness of the ratio 6/f is taken into account, there are
+components oa: and ox of the conductivity tensor as well as og. To satisfy the boundary condition
+be 0 we must then include the field E, normal to the surface, as already noted in the first footnote to

@@ -1,0 +1,46 @@
+§39 Solitons in a Weakly Dispersing Medium 159
+Thus the successive antinodes of the wave move further apart. The wave profile
+near each antinode is obtained from (39.18) by taking the limit of dn z for s = 1,
+which is valid for finite z: dn z = 1/cosh z. The result is again (39.13). In the limit
+sl, therefore, a periodic wave separates into a sequence of widely spaced
+solitons.
+
+So far we have assumed that B > 0. The case where B <0 does not need special
+consideration, since a change in the sign of B in (39.4) is equivalent to the change
+é>-& a->~—a. Since this converts the argument & — vot in (39.5) into —& — vot, the
+wave propagation speed becomes u = uo— vo. For instance, the above results for
+the soliton are altered only in that the function a(é) becomes negative, and the
+speed of the soliton u < uo.
+
+The Korteweg-de Vries equation has certain specific properties which lead to a
+number of general theorems. These are based on the formal relation between the
+equation and the eigenvalue problem for an equation of the Schrédinger type (C. S.
+Gardner, J. M. Greene, M. D. Kruskal and R. M. Miura, 1967).
+
+Let us consider the equation
+
+wet legato]
+— — + =
+3e + 66 a(t, &)+e€ jy =0, (39.23)
+again taking the particular case B > 0. This has the form of Schrédinger’s equation
+with — a(t, €) as the potential energy depending on t as a parameter. Let a(t, €) be
+positive in some range of &, and tend to zero as €-> +, Then the equation (39.23)
+has eigenvalues € corresponding to a finite motion in the potential well —a(t, €);
+since a depends on t, these eigenvalues will in general also depend on t. We shall show
+that the eigenvalues e do not depend on ¢ if a(é, t) satisfies the Korteweg-de Vries
+equation (39.4).
+Expressing a from (39.23) as
+a=—6B(i"/b +),
+and substituting in (39.4), we find by a direct calculation
+yrdedt =(h'A- WA'Y, (39.24)
+where
+A(t, £) = 6B (5% ~2 wy" +p" — ley’); (39.25)
+pat
+here it is important that the right-hand side of (39.24) is expressed in terms of the
+derivative with respect to & of an expression that vanishes as €>+« (the
+eigenfunctions of the discrete spectrum of (39.23) are zero at infinity). Integration
+of (39.24) with respect to € over the whole range from —©« to « therefore gives
+de [* .2
+di [ . i’ dé =0
+and, since this normalization integral of y is not zero, it follows that de/dt = 0.
+We shall now show that equation (39.23) has only one discrete eigenvalue for a

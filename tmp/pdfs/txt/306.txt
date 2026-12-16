@@ -1,0 +1,50 @@
+$69 Thermal Conduction in Insulators. Low Temperatures 297
+degeneracy points lie, and for small f it is a narrow tube surrounding this line; the
+dependence of the area AS on f is therefare the same as the f-dependence of the
+tube diameter.
+
+If the surfaces w(k) meet on the degeneracy curve but do not touch
+(Fig. 27b), the distance of the point k from the degeneracy point varies linearly with
+f, and so AS « f also. Since the difference of the derivatives in this case is finite at
+the point of intersection, we have
+
+vf) =f. (68.13)
+The integral (68.5) now diverges only logarithmically. This divergence is to be
+removed in the same way as when there is no degeneracy (see below). Because the
+divergence is weak, it usually does not cause any significant change in the law
+(68.2).
+
+Now let the surfaces w(k) have a quadratic contact at the degeneracy
+point. Then, as we see from Fig. 27c, f is proportional to the square of the distance
+from the point of contact. The area AS, being proportional to this di: tance itself, is
+AS xf". In the case concerned, the same dependence on f occurs for the
+difference of the derivatives in (68.12), since the derivative curves intcrsect without
+contact. In this case, therefore,
+
+u(f) = f?, (68.14)
+and there is no divergence in the thermal conductivity.
+
+Other types of degeneracy may be treated similarly.t
+
+If there are no degeneracy points in the phonon spectrum, the condition (68.6)
+must be satisfied for all directions n in at least one branch of the spectrum w(k) in
+order to ensure a finite thermal conductivity from three-phonon processes. Other-
+wise, a finite conductivity results only from higher-order (four-phonon) processes,
+and the law (68.2) does not hold. At low temperatures the mean free path increases
+and may become comparable with the size L of the body; the divergence of the
+integral (68.5) can then be cut off at f ~1/L, which would make the thermal
+conductivity dependent on L.
+
+§69. Thermal conduction in insulators. Low temperatures
+
+At low temperatures (T <Q), heat transfer in insulators becomes quite different.
+The reason is that under such conditions the number of Umklapp processes
+becomes exponentially small, as is clear from the following arguments.
+
+The conservation of quasi-momentum in a three-phonon process with Umklapp,
+expressed by k= ki +k) +b, requires that at least one of the three quasi-momenta
+should be large; let this one be k, ~ b. Then the energy w,; ~ ©, and the conservation
+of energy (w = w;+ w) requires that the energy w ~ © should also be large. When
+on discussion of them may be found in the original paper by C. Herring, Physical Review 95, 954,
+
+54.

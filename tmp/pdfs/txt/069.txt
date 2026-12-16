@@ -1,0 +1,44 @@
+60 Kinetic Theory of Gases
+In (15.7) we rename the variables of integration: f> 1, F’> LT. Half the sum of
+the two resulting expressions gives
+q =3 | (e—eJe“™[w(I", P)]u,[e-! — w(t, PT foie!) af dt.
+Lastly, substituting w(fT, 17) from (15.8) and then expanding the integrand in
+powers of the small difference 7 = T,— T,, we find that q = az, where
+waste { -eFladr, Mexe(ASEO) arar (w <0, w1>0; (15.9)
+the subscript is omitted from the temperature T; ~ T>.
+
+The distribution function for molecules scattered from the wall depends on the
+specific nature of their interaction with the wall. There is said to be complete
+accommodation if the molecules reflected from each surface element of the body
+have (whatever the magnitude and direction of their velocity before the impact) the
+same distribution as in a beam leaving a small aperture in a vessel containing gas at
+a temperature equal to that of the body. Thus, with complete accommodation, the gas
+scattered by the wall reaches thermal equilibrium with it. The values of the
+coefficients in (15.4) may reasonably be compared with those for complete ac-
+commodation. In particular, energy exchange between the gas molecules and the
+solid wall is usually described by the accommodation coefficient, defined as the
+ratio a/ay, where a» corresponds to complete accommodation. In actual cases,
+complete accommodation is not usually achieved, and the accommodation coefficient
+is less than unity.
+
+The fact that ay is in fact the greatest possible value is easily shown as follows.
+Let us view the entropy S in (15.5) somewhat differently: not as the total entropy
+of the body and the gas together, but as the entropy of the body together with just
+the gas molecules that reach the surface of the body in a time At. For this system,
+reflection of the molecules with complete accommodation denotes a transition to a
+state of complete equilibrium, and its entropy therefore takes the maximum
+possible value. Accordingly, the change of entropy AS = SAt accompanying this
+transition will also be a maximum.t That is, for complete accommodation the
+quadratic form (9.3) must be a maximum for any given values of the X, (ie. of 7,
+V, and V,). Denoting the corresponding values of the coefficients ya, by the suffix
+zero, we Can write this condition as
+
+oa 74 BoP) B) 7V, 4S—8 é Vr 8 O y?>0,
+From this, there follow the inequalities
+ay>a, S&>6, &>0,
+(15.10)
+T (ao — a)(8p— 5) > (Bo- |
+
+tImportant points in this argument are that the body (which acts as a “heat reservoir”) may be
+regarded as in equilibrium throughout the process, and that the entropy of an ideal gas depends only on
+the distribution law for its molecules. not on the law of interaction between them.

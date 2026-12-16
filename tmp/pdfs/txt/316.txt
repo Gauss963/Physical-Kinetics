@@ -1,0 +1,43 @@
+§72 sund Absorption in Insulators. Long Waves 307
+derivative @ has been transformed by means of (72.2); the superscript (0) to the
+unperturbed frequency is omitted, here and henceforward.
+
+The derivative T can in principle be expressed in terms of the same tensor Aap.
+Multiplying both sides of equation (72.4) by «, integrating over k-space, and
+summing over all branches of the phonon spectrum, reduces the right-hand side to
+zero by virtue of the conservation of energy in collisions. The left-hand side gives
+
+TIT = dagU ep, (72.5)
+where ep is the tensor Agg averaged over w?dN,/dw. In both the limiting cases of
+high and low temperature, A,, is independent of temperature: when T > ©, the
+important phonons in the averaging are those with the temperature-independent
+guasi-momentum k ~ kmax~ Wd, and when T <© the long-wavelength acoustic
+phonons are the important ones, with A,g independent of k, so that the averaging
+again Causes no dependence on the temperature.
+
+With Aag — Acg = Acg, WE Write the transport equation as
+
+o(ANol A) AugUop = I(x). (72.6)
+
+Next, let us derive a formula for the dissipation of energy in a non-equilibrium
+phonon gas. We start from the expression for the entropy per unit volume of a
+Bose gas:
+
+S=> | [((N + 1) log(N + I N log NJ @ki(27P (72.7)
+&
+(see SP 1, §55). Differentiation with respect to time gives
+- . +
+$-=>3 | N tog 4 aiiony (72.8)
+&
+Replacing N here by the integral C(N) (cf. §4) and renaming appropriately the
+variables k, k, and k, in the two terms in (67.6), we can put S in the form
+. 4 (N,+ INN,
+=! , . ~w— at es x
+. | WOkay Kes ki) BC 2 03) 1OB NT CNL FTY(NG + 1)
+x [CNi + DN2N3— Ni(N2+ DONS + DY] ki dkol(27)°.
+Multiplication by T gives the dissipative function, i.e. the energy dissipated per
+unit time and volume. Substituting N = No+ 6N, with 5N in the form (67.15), and
+keeping the first (quadratic) terms in the expansion in powers of 5N, we find
+TS = 1 > | wko, k3: k)d(a, — @2— @3) x
+2T R1.B2-B3
+x (Nai + I)No2Noxlx1 — X2— x3) ky PKI 2a). (72.9)

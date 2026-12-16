@@ -1,0 +1,62 @@
+246 Plasmas in Magnetic Fields
+
+Let us note first of all that the longitudinal electrical conductivity o, and thermal
+conductivity «x, are independent of B, and have the same values as in the absence of
+a magnetic field, i.e. are the ordinary scalars o and x. It is obvious from symmetry
+that, when the vector E or VT is parallel to B, the distribution function Sf is
+independent of the position angle ~ of the transverse velocity v, in the plane
+perpendicular to B. Also, vx B. d5f/ap = — (B/m)d8flag, and so, when ddf/dg =0,
+the magnetic field does not appear in the transport equation.+
+
+For a similar reason, the viscosity no, which determines the viscous stresses o{,,
+is independent of the magnetic field (and therefore is the same as the ordinary
+viscosity 7) when the velocity V is parallel to B (along the z-axis); it then depends
+only on z, and in the expressions (58.16) there remain only the terms in o;, =
+Oly = — 302 = — 3nod Vidz.
+
+Lastly, the coefficient £; would have to be independent of the field. For the
+velocity distribution mentioned, it would contribute to the stress tensor of}, = jy =
+Jot, = {,dV/dz. Since this effect is absent in the absence of the field, £; = 0 even when
+the field is present.t (Note that this reason does not depend on the plasma being
+classical; the result ¢,=0 is therefore valid in the relativistic case also, whereas
+¢#0 in a relativistic plasma.)
+
+The calculation of the other transport coefficients can be carried out similarly in
+the limit of strong magnetic fields, when (for each type of particle) the Larmor
+frequency w,>v,. Under these conditions, collisions function as a small cor-
+rection.§
+
+ELECTRICAL CONDUCTIVITY
+
+Let us first calculate the coefficients which determine the electric current in the
+plasma. This is conveniently done in a frame of reference such that a given plasma
+volume element is at rest. Neglecting quantities ~ m/M, we can regard such a frame
+as coinciding with the rest frame of the ion component. The electric current is then
+purely electronic. We have therefore to solve only the transport equation for
+electrons.
+
+The left-hand side of the transport equation would have to be transformed by
+means of the equations of fiuid dynamics in the same way as was done for an
+ordinary gas in §6, In the chosen frame of reference, the macroscopic velocity (but
+not. of course, its derivatives) is zero at the point considered,||
+
+There is, however, no need to carry out the complete calculations here (for
+electrons). First of all, the term a6f,/at can be omitted altogether. The differen-
+tiation with respect to time leads to terms containing the derivatives @T/at, aP/at
+
++We must at once add, however, that these arguments (and similar ones below) assume that the
+process of particle scattering is independent of the magnetic field, For this to be so, it is necessary that
+the field should satisfy the inequality (59.10) below.
+
+£We must again emphasize that all these statements depend on the form of the term in B in the
+transport equation (59,2); they therefore do not apply to an ordinary gas, whose molecules have a
+magnetic moment through which (not through the particle charge as in a plasma) the interaction with the
+magnetic field takes place in that case.
+
+§The transport coefficients for a magnetoactive plasma were calculated by R. Landshoff (1949), E. S,
+Fradkin (1951) and S, I. Braginskii (1952), The analytical method given below is due to 1.E, Tamm
+
+51).
+
+(This has essentially been assumed already by making use of the parallelism of the vectors dfofap and
+¥.

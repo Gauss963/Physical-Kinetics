@@ -1,0 +1,38 @@
+§54 Permittivity of a Magnetoactive Maxwellian Plasma 225
+
+This expression is substituted in (54.1), and the variable of integration p= my is
+changed according to
+
+v=u—iKT/mwge.
+The integration over d’u is elementary, and the result is
+__ie’Ne Nt: T = iwr K?T
+P= Mose Jo E mare . 1K) exp| ~ et imate dr. (54.4)
+According to the definition (54.3),
+K? = k?r? 4+ 4k,’ sin? dy.
+
+By writing (54.4) in components, we find the components of the tensor €ug. The
+coordinate axes are chosen as follows: z along Bo, x along k,, and y along By Xk
+(Fig. 15). A simple calculation gives
+
+sn? pe .
+ap ~ Sup = ee Kop exp{iz oF id_ Lh? rh? — 2k rhe sin” ir} dr, (54.5)
+WWBe JO WBe
+where
+Ky = COS T— (ky rge)’ sin’ 7,
+Ky = COS 7 + 4(ky rp)” sin’ 47,
+z= 1— (kre ? am
+K. I ( Tp, ) T ; (54.6)
+Kxy = — Ky = —Sin 7 + 2(kKi re.) Sin T sin? 37,
+Kuz = Krx = —k,kyrbet sin 7,
+Kyz = > Kzy= —2k, ky ryt sin’ 47;
+Tae = UrelWre iS the electron Larmor radius.
+Zh Bo
+k
+!
+|
+| 8
+Boxk,
+| y
+k,
+x
+. Fic. 15.

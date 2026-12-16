@@ -1,0 +1,35 @@
+344 Metals
+Powe 3
+‘\S ‘S
+I Aw
+SN »\
+Co
+Fic. 28.
+Fic. 29.
+adjacent cell, as shown schematically in Fig. 29. The vector k joining these points is
+the quasi-momentum of the emitted or absorbed phonon. The distance k is in
+general large (~1/d), and at low temperatures the number of phonons with energy
+w(k) is exponentially small, being proportional to exp[—w(k)/T]. The effective
+frequency of Umklapp scattering events then depends on the temperature accord-
+ing to
+vy & exp[—(Kmin)/T], (81.3)
+where Kyin is the value of the phonon quasi-momentum (among all vectors of the
+type concerned) for which the energy w(k) has its minimum value. Here it is
+important, of course, that the electron speed is much greater than the phonon speed
+(vp > u). It is for this reason that we cannot reduce the exponential in (81.3) by
+changing the length of the vector k by moving away from the Fermi surface.
+Although the phonon energy may decrease by an amount ~ u6k, the energy of the
+electron involved in the process would simultaneously increase by a much larger
+amount ~v,dk, thus reducing vy instead of increasing it. To find Kmin, it IS
+sufficient therefore to consider the Fermi surface as such, without taking into
+account the blurring of the distribution near it. The points important in practice are
+usually those near the closest approach of the Fermi surface to its replica in the
+adjacent cell.
+
+The solution (81.1) implies that there is a macroscopic flux of electrons in the
+absence of an electric field, i.e. an infinite electrical conductivity. The exponentially
+small frequency of Umklapp processes causes an exponentially large electrical
+conductivity (R. E. Peierls).
+
+The thermal conductivity of a metal having a closed Fermi surface remains finite
+even when Umklapp processes are neglected. This is because, by (78.2), the ther-

@@ -1,0 +1,47 @@
+_
+§57 Effect of ‘rmal Motion on Electromagnetic Wave Propagation 239
+divergent root of this equation, it is sufficient to include the correction terms in the
+coefficient A only, which vanishes at the resonance point in the absence of the
+corrections.
+
+In the neighbourhood of the resonance frequency w, (say), we write this
+coefficient as
+
+A=a,(@ — @))~ Ai(vrekl a)’. (57.1)
+The second term is the correction due to the thermal motion.The coefficients a, and
+Ar, are taken at the point w = @,, so that they are independent of the variable w (but
+of course depend on the direction of k, i-e. on the angle 6). Putting w = w, also in
+the coefficients B and C, and denoting the resulting values by B, and C,, we obtain
+as the dispersion relation in the neighbourhood of the resonance frequency
+[a,(@ — 1) — Air (vif (kel) (kc/w,)* + B,(kc/w,)? + C, = 0. (57.2)
+We are concerned with the root of this equation which as v7, > 0 becomes
+(ke/w1)?~ — Baw — «),
+1.€.
+w — w= —B,w/a,c7k?. (57.3)
+Since (kc/w,)’ in this solution is large, the term C, which does not contain the large
+quantity is to be omitted from (57.2) in finding the solution. Then we have the
+dispersion relation
+@ — @, = (Ap| a) (kore @1) ~ (B,la,)(afke). (57.4)
+
+Here two cases are to be distinguished according to the sign of A,, (a, and B, are
+always positive).t
+
+In Fig. 20, the continuous curve shows the dispersion relation (57.4) for Ay, >0.
+The curve meets the abscissa axis att
+
+k? = (w/Icvn)V (BAA i)- (57.5)
+AS tre > 0, this point moves to infinity on the right, and we come back to the curve
+corresponding to the dispersion relation (57.3) for a cold plasma (shown by the
+broken curve in Fig. 20).
+
+The allowance for thermal motion thus causes the oscillation spectrum branch to
+be extended into the range w > a. In the limit of zero external field, it is this part
+of the branch which corresponds to ordinary longitudinal plasma oscillations: in the
+absence of the field, B, = 0, the frequency w, coincides with ,, and the whole
+
+*It is easily seen from (56.6) and (56.7) that B, is positive: eliminating eg by means of the condition
+A =O, we find B, = €,? tan’ 6+ g’ sin’ 6 > 0. From the expressions (56.6) for A and (52.11) for e, and q it
+follows that @A/dw > 0, and therefore ar = (@A/8w)u-u iS positive.
+
+tFor this value of k, the ratio kvpefwr contains (vrdc)"?, and is therefore small. This is the
+above-mentioned condition for the Landau damping to be small.

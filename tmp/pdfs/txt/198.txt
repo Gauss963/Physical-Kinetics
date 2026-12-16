@@ -1,0 +1,51 @@
+§46 Convergent Collision Integrals 189
+by the limits for p and k. We can rewrite the F,g, identically as
+» ah qh >
+Fig | ao([™ ...ae) (fae)
+6 0 a \JO B
+a ayvh a ah
+-| #o({ ..@k) (| ... Pk)
+0 0 a \JO B
++[ @o(['...ae) ([- ...a)
+rl 0 a \Jafh 8
+* 2 * ah >
++f é’o({ ... Pk) (] -.@k) . (46.19)
+ra qi oa \JO B
+
+The first term here, when transformed as in the derivation of (46.15), gives a
+
+contribution to (46.18)
+
+pee fe Kak jo,
+
+v—viJo eR“
+This expression is the same as would be obtained by an expansion of the integral (46.7)
+taken over the range y < y);T it therefore makes no contribution to the difference
+(46.16).
+
+To transform the remaining terms in (46.19), we note that we may put e = | in their
+integrands: the integrals then remain convergent, and their values are determined by
+the range k ~ q,/h, in which ka > | and therefore |e| ~ I. It is also important that, by
+virtue of the condition (46.8),
+
+dip = 2lee'|ffiviea > 1; (46.20)
+we need therefore retain only the terms that remain finite as q,pi/h 0. In this limit,
+the third and fourth terms in (46.19) vanish. Thus there remains only
+
+(ee’y if 2 ( i . a’k re . dh,
+ti to 2 ik.p kp Ge
+(Bap)~ (Bande =~ yay mq, TOC] ihee™* Ge | ikge” Se ). (46.21)
+where the suffixes cl and B signify that the values of Bg relate to the expansions of the
+integrals Cy and Cg respectively.
+
+Each of the two integrals over d’k is parallel to the vector p; after integration over
+these directions (in the plane perpendicular to v—v’), we obtain for the difference
+(46.21) the expression (41.8) with the opposite sign and
+
+1 i qlh flr ikp cos 2
+= — cos @ .
+L { pdo| 5 [ [ cOS w.e dg dk | .
++The Rutherford cross-section for scattering through small angles, expressed in terms of q. is
+_ Ace’
+doru qiv-ve4 a
+if we use the formulae q ~ plv— v'|x, do = d*qip(v—v'y’.

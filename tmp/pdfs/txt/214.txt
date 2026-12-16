@@ -1,0 +1,51 @@
+§50 The Transport Equation for a Relativistic Plasma 205
+
+The required collisional relaxation time in the range Av differs from (49.20) in
+that D"” is replaced by D“":
+
+Avy? vo \?
+~ 2 A 2 (coll) ¢ (~) . .
+Teen ~ (Avy |D UieVee(Ve) \UTe (49.24)
+When
+Tm > Tcons (49.25)
+ie. D°<D©", the non-linear effects play no part: the collisions are able to
+maintain the Maxwellian distribution near vo despite the perturbation from the
+wave field, and accordingly the Landau damping ratio is given by the usual
+expression corresponding to the Maxwellian value of the derivative dfo/dp in the
+neighbourhood of vo. Thus the inequality (49.25) is the condition for the strictly
+linear theory of Landau damping to be applicable. The quasi-linear theory given
+here is valid with the much weaker condition (49.2). The condition (19.25) may be
+written
+E742 <€N.T.[V (421) L7?"(v gel vo)’ Av] vol, (49.26)
+where n = e?N'"/T is the gaseousness parameter. The smallness of the factor in
+the brackets shows that the condition (49.2) is weak in comparison with (49.25).t
+
+In the opposite limiting case where 7, <con, the non-linear effects cause a great
+decrease of the derivative @fo/ap in the range concerned, roughly in the ratio
+D©"/D@, The Landau damping ratio is correspondingly reduced.
+
+§50. The transport equation for a relativistic plasnia
+
+If the velocities of the particles (electrons) in a plasma are not small compared
+with that of light, the transport equation has to take account of relativistic effects
+(S. T. Belyaev and G. I. Budker 1956).
+
+We Shall first show that the distribution function in phase space, f(t, r,p), is a
+relativistic invariant. This is shown by noting that the spatial density and the flux of
+particles, i.e. the integrals
+
+n=| sp, i= [ vfarr,
+must form the 4-vector i* = (cN, i); cf. Fields, § 28.4 Since in relativistic mechanics
+the velocity of a particle with momentum p and energy ¢€ is v= pc"/e, we can write
+this 4-vector as
+ik= of (p*fle) d’p, (50.1)
+
+tlt has already been mentioned that a strictly linear theory is inapplicable if tm > I/y. This may be
+
+rewritten as
+E°J4a <N.Tel(Avfvre)*(Av}v0) ye],
+
+which may prove to be a weaker condition than (49.26).
+
+In this section, the Latin letters k and { denote four-dimensional vector indices. The scalar product
+of two 4-vectors a and b is denoted by (ab) = ab".

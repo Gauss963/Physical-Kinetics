@@ -1,0 +1,42 @@
+50 Kinetic Theory of Gase
+however, temperature differences are imposed from outside (e.g. by heated bodies
+immersed in the gas), the Burnett terms of the form (14.6) may cause a steady
+motion with characteristic velocities determined by the equilibrium equation
+a a Q oP
+— (a + o 3) = —.
+ax, Te to = ox,
+An estimate of the speed of this motion is
+V ~MAT)/LmiT? (14.7)
+(M. N. Kogan, V. S. Galkin and O. G. Fridlender 1970). In making the estimate, it
+must be remembered that the Laplacian of the temperature can be expressed, by
+means of the thermal conduction equation div (x VT) = 0, in terms of the square of
+the temperature gradient, and that the motion is caused only by the non-potential
+part do'3/dx, of the force; the potential part is balanced by the pressure.
+
+Similar considerations apply to the correction terms in the heat flux q’. It is
+impossible to construct a second-order correction term from the derivatives of the
+temperature alone; the first such correction term (after —« VT) is constant xX VAT
+(where A is the Laplacian operator), and thus is of the third order. The terms which
+include velocity derivatives as well as temperature derivatives, such as
+
+(pl?/m) div V . VT,
+again give corrections of relative order [?/L’.
+Let us now go on to “fast” motions, with
+R>l, MSL. (14.8)
+In such cases, the gas motion takes place in two regions: the main volume, where
+the viscous terms in the equations of motion are unimportant, and a thin boundary
+layer, in which the gas velocity decreases rapidly.
+
+Let us consider, for example, the flow of gas past a fiat plate, taking the direction
+of flow as the x-axis. The thickness 6 of the boundary layer on the plate is
+
+& ~ (xv V)'? ~ (xla/] V)!?,
+where x is the distance from the leading edge; see FM, §39. The characteristic
+dimension for the variation of the velocity in the x-direction is given by the
+coordinate x itself, and that in the y-direction, perpendicular to the plate, is given
+by the thickness 6 of the boundary layer. Here, by the equation of continuity,
+V, ~ V,8/x. The principal term in the Navier-Stokes viscous Stress tensor is
+
+Oxy ™~ pv aV,lay ~ pal V/6.
+Among the Burnett terms in o/,, however, there is none containing (aV,/dy)’; it is
+easily seen that the derivatives 0V,/dxg do not yield a tensor of rank two quadratic

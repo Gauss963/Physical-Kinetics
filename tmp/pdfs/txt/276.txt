@@ -1,0 +1,42 @@
+§61 Beam Instability 267
+whence
+oO '
+6 = tO an 61.
+[I= (Qdk- Wy" (61-8)
+
+the condition 6<k-V requires that |k- V¥| should not be too close to 0,. The
+assumption that the plasma is cold implies that kuz, <w, and in the present case
+therefore that v7, <V: the speed of the beam is much greater than the thermal
+speed of the plasma electrons.
+
+If (k- VY > ©’, then both roots (61.8) are real, and the oscillations do not grow.
+If, however,
+
+(k:- V¥< 02, (61.9)
+the two values of 5 are imaginary, and the one for which im w =im 6 >0 cor-
+responds to growing oscillations. The system is thus unstable with respect to
+oscillations having sufficiently small values of k- V.
+
+A different situation occurs when the thermal motion of the electrons is taken
+into account. In the general case, we have in place of (61.3)
+€,(e, k) = €'(w, k) — N2/(@ — k: VY, (61.10)
+where ‘€{"” pertains to the plasma in the absence of the beam. Solving the equation
+e = 0 by the same method, we now find
+§= £29, Mek: Vk)”. (61.11)
+Because of the Landau damping, ef always has an imaginary part (for any k).
+Consequently, & is always complex, and by virtue of the double sign in (61.11)
+im & >0 for one branch of the oscillations, i.e. these are unstable. For large V,
+corresponding to the cold-plasma case discussed above, the part of im e due to the
+Landau damping becomes exponentially small, and we return to (61.8).
+In the above analysis, the thermal spread of electron speeds in the beam has
+been neglected. This is justifiable if the amount of it
+vie <|5|/k. (61.12)
+PROBLEMS
+PRoBLFM 1. Determine the boundary of the beam instability region in a cold plasma for values of
+k: Vclose to ND.
+SoLurIon. For small values of (k « ¥)’ — Q.7. (61.7) is insufficiently accurate, Retaining the term of the
+next order in & in the equation «& = 0, with & from (61.3), we obtain
+02 Me, 2076 _ Ak-V-O.) , 26
+eke Vy (keV) a a
+With new variables £ and 7 defined by
+6 = EGNZO), 7 = (21070.)'"(K V0),

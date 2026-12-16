@@ -1,0 +1,41 @@
+296 Insulators
+
+If, however, the curves of two branches w(k,) intersect at a point k, = ko. a
+three-phonon process is always possible near that point, whatever the slopes of the
+curves, and whether or not kyo is a simple intersection (Fig. 27b) or a point of contact
+(Fig. 27c). The two short-wavelength phonons then belong to different branches of
+the spectrum.
+
+Let us now estimate the effective number of collisions of a long-wavelength
+acoustic phonon when there are points of degeneracy. These must be processes
+(67.8) of absorption and emission of the phonon: the decay of the phonon by the
+processes (67.7) would lead to two long-wavelength phonons, i.e. the case already
+discussed. We have therefore to estimate the second term in (67.17) with the
+assumption that
+
+W), Ww xf +0.
+Here we use the facts that w x f, No I/f, and the remaining factors in the
+integrand may be replaced by mean values independent of f, since the integration is
+taken only over the neighbourhood of the degeneracy points. Again using 5N =
+x/f?, we obtain an estimate of the dependence of the collision integral on f in the
+form I(y) « v(f)5N, where
+vf) =f? | S[o(k —f) + u(nyf — ws(k)] Pk. (68.9)
+The integral can be transformed into a surface integral in k-space, the surface
+being defined by
+wi(k —f)+ u(n)f — walk) = 0, (68 10)
+by means of the formulat
+[ a) Pk= dS Fl, (68.11)
+the integral being taken over the surface F(k) = 0. We then have
+2 8w(k) Sok)"
+= OA ES . I
+nef) « pasyy( [A Souk"), (68.12)
+where AS(f) is the area of the surface (68.10). and the angle brackets denote
+averaging over the surface.
+
+Let us consider a typical case, in which the degeneracy points form a curve in
+k-space. Then, as f > 0, the surface (68.10) contracts to a curve on which the
+
++This is derived immediately by noting that
+
+d*k = dS di = dS dFIN FI.
+where | is the distance along the normal to the surface.

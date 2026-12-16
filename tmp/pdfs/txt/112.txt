@@ -1,0 +1,51 @@
+§24 Recombination and Jonization 103
+released may also be transferred to a third particle, a neutral atom; the slowness of
+the process is then due to the small probability of three-body collisions. The result
+is that it 1s often reasonable to consider recombination in conditions where the
+distribution of all particles may be regarded as Maxwellian.
+
+In equilibrium, the derivative dN,/dt is zero. It follows that the quantities a and
+B in (24.1) are related by
+
+B =aNoNo, (24.2)
+where Noe and No; are the equilibrium electron and ton densities given by the
+appropriate thermodynamic formulae; see SP 1, § 104.
+
+The coefficient of radiative recombination is calculated directly from the recom-
+bination Cross-Section Oyec in a Collision between an electron and an ion at rest (the
+speed of the ion is negligible in comparison with that of the electron):
+
+a = (Ure), (24.3)
+where the averaging is over the Maxwellian distribution of electron speeds v,; see
+Problem 1.
+
+Radiative recombination 1s, however, important only im a sufficiently rarefied gas,
+when three-body collisions are entirely negligible. In a less rarefied gas, the
+principal mechanism is recombination involving a third particle, a neutral atom, and
+it is this mechanism that we shall consider in more detail.
+
+In collisions with atoms, the energy of the electron changes by small amounts.
+The recombination process therefore begins with the formation of a highly excited
+atom, and the electron gradually ‘“‘descends” to lower and lower levels in further
+collisions of this atom. This type of process may be regarded as a ‘‘diffusion in
+energy” of the captured electron, and so the Fokker-Planck equation may be
+applied to it (L. P. Pitaevskii, 1962).
+
+Let us consider the distribution function of the captured electrons with respect
+to their (negative) energies «. The most important “diffusion” is naturally in the
+energy range |e|~ T. The temperature here must always be treated as small in
+comparison with the ionization potential I of the atoms; when T ~ I, the gas is
+almost completely ionized (cf. SP 1, §104).
+
+The Fokker-Planck equation is
+
+aflat =—aslde, s =—Baflde— Af. (24.4)
+As usual, the coefficient A can be expressed in terms of B by means of the
+condition that s =0 when f = fp, where fo is the equilibrium distribution. The flux s
+then becomes
+0
+s = — Bfox-(flfo)- (24.5)
+The “diffusion coefficient” B(e) is determined by the general rule as
+1
+Ble) = 7m (Ae)/6t, (24.6)
+TIn radiative recombination, equilibrium of the state presupposes that of the radiation in the plasma.

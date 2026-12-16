@@ -1,0 +1,46 @@
+860 The Drift Approximation 259
+changes. First of all, in (41.2) we have used the fact that Ap= q = —Ap’, by the law
+of conservation of momentum. For the drift variables considered here, there is of
+course no such relation. Repeating the derivation without this assumption, we find
+for electron-ion collisions (for example)
+4
+
+ss 2, 3 | OgaAeurf if el 08a + [Aga Agy)feofildgu} d°pi, (60.13)
+where d>p; = 2M? dJ, du, the Ag, are the changes in the quantities g, in a
+collision, and the angle brackets denote averaging over collisions.
+
+An important point in the derivation of (60.13) is the possibility of interchanging
+the initial and final states in the collision integral, after which the terms linear in Ag,
+evidently cancel; this also allows the integration to be taken over all g-space. In
+§41 this transformation was effected by virtue of the symmetry under time
+reversal, which relates the probabilities of direct and reverse collisions. When a
+magnetic field is present, this symmetry exists only if the direction of the field B is
+reversed, and therefore relates the collision probabilities in essentially different
+fields. However, we shall see that in this case the symmetry under time reversal is
+restored by integration over impact parameters.
+
+Lastly, in (60.13) we have used the fact that mutual scattering of Larmor orbits
+occurs only when they pass at distances not exceeding the screening length a.
+Assuming that the distribution function varies only slightly over such distances, we
+have put approximately f,(Rj, vy, J;) ~ fi(Re, vy, Ji) and integrated over d?R;. This has
+left in (60.13) only the integration over d’p;; the averaging over collisions includes
+integration Over the positions R;. In specific cases below, this averaging will be
+expressed by means of the appropriate scattering cross-section. -Here we shall
+simply note that the mean values (AR, AJ), (AR, Av) are zero, as is seen from the
+fact that the products AXAJ, AY AJ (and the same with Ay in place of AJ) form a
+vector in the xy-plane. Since there are no preferred directions for the Larmor
+orbits in that plane, this vector must give zero on averaging.
+
+An important property of the collision integral in the drift variables is that when
+it is included in the transport equation there is a change in the expression for the
+particle flux (in ordinary space) in terms of the distribution function. To see this,
+we write the transport equation as
+
+of.  a(Vfe) . A _  O8e,  OSey Sey.
+at aR, + 5 ited = aR, ay a (60.14)
+V can be taken under the differentiation, since B and E are assumed constant.
+Integration of this equation over d’p gives
+aN,lat + dive | (Vf. +5.1)dp =0, N, = fi. ap, (60.15)
+where the suffix e to the electronic variables is omitted for brevity; N,. is the spatial
+number density of orbits, and the expression acted upon by dive is therefore the
+fiux of orbits. We see that the ordinary expression f Vf.d’p is augmented by the

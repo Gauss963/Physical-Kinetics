@@ -1,0 +1,46 @@
+150 Collisionless Plasmas
+plasma is assumed large compared with the electron Debye length:
+
+ajL <1. (37.1)
+(2) The rate of the process is assumed to be governed by the motion of the ions, so
+that the characteristic scale of speed is given by v;;, which is small in comparison
+with the electron speeds. (3) The motion of the ions causes a slow change in the
+electric potential that is adiabatically followed by the electron distribution.
+
+Let 5N, and 5N;, be the changes in the electron and ion densities in the perturbed
+plasma. These changes give rise to a mean uncompensated charge density 5p =
+e(z8N; — 5N,) in the plasma. The potential of the electric field due to the charges is
+determined by Poisson’s equation,
+
+Ag = —4e(zbN; ~ 6N,). (37.2)
+In order of magnitude, Ag ~ g/L”. Hence
+oN 1 | © |
+| ~ 5 |S. 37.3
+| SN, Amel |8N, (67-3)
+If the field is weak (eg < T,), the change in the electron density is
+5N, ~ egN JT,
+(cf. (36.11)), and then
+Z8N,-6N,| _ ac
+‘ at ~~ -S <1, 37.4
+| SN. vs! G74)
+This inequality remains valid for a strong perturbation, with ep ~ T.: then 5N, ~
+N,, and (37.4) again follows from (37.3).
+
+Thus the uncompensated charge density due to the perturbation is small com-
+pared with the perturbations of the electron and ion charge densities separately;
+such a plasma is said to be quasi-neutral. For the range of phenomena under
+consideration, this property enables the potential distribution in the plasma to be
+determined from just the “equation of quasi-neutrality”,
+
+N, = ZN, (37.5)
+together with the transport equation for ions and the equation giving the “‘adiaba-
+tic” distribution of electrons.T
+
+At the initiat instant, of course, (if we are considering a problem with initial con-
+ditions) the electron densities may be specified arbitrarily and need not satisfy the in-
+equality (37.4). The resulting strong electric field, however, creates a movement of
+
+tit must be emphasized that this result itself applies to plasmas with or without collisions. Note also
+that, since the derivation of the inequality (37.4) does not involve the assumption of a weak field, the
+quasi-neutrality property occurs even when the electromagnetic properties of the plasma cannot be
+described by means of the permittivity (i.e. by assuming a linear relation between D and E).

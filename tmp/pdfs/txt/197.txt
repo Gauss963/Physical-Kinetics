@@ -1,0 +1,35 @@
+188 Collisions in Plasmas
+Let us consider the difference
+Caf) — Ca(f), (46.16)
+where C,, is the required convergent collision integral, and Cg is given by (46.7), which
+in the Born case is the correct collision integral, but here has only an auxiliary role.
+We divide the range of variation of the scattering angle into two parts: (I) y < 1, (ID)
+X >x1. where y; is chosen so that
+jee'|/ pad ia < x1 <1. (46.17)
+In classical scattering through small angles in a Coulomb field, the Scattering angle x
+is related to the impact parameter p by
+p = lee'|ulv—v)'x.
+Hence the value y = x1 corresponds, with the condition (46.17), to p = p: <a, so that
+the screening at this distance is unimportant and the scattering may in fact be regarded
+as purely Coulomb scattering. The same applies to the whole of the range p < pi, i.e.
+xX >x1 The scattering cross-section in this range consequently has the Rutherford
+form, anc the corresponding contribution to the collision integral is
+CAN=Tf_ Le+ af @ - 9- FOF CII - vl dow.
+xX>xr
+The contribution from the range y > y; to the integral (46.7) is exactly similar: in that
+range, q > q,, and by the condition (46.8)
+ailh ~ piraxilh > lee'|/hd,a > Ia,
+so that we may put |e|’ = 1 in (46.7). Thus a contribution to the difference (46.16) arises
+only from the range y < x1 (p > p1), which remains to be considered.
+
+Throughout this range, the momentum transfer is small, and so the collision integral
+may be expanded in powers of q. The quantities Byg which appear in the expanded Cy
+are Calculated as the integrals (46.14) with q from (46.12). The contribution to these
+integrals from the range p > p is
+
+1 (ee'y”
+(Bag)at 2a _ v| F.g,
+> ff ikem? 2 {4 eke, )
+= 2 ask: Ney d*k), 46.18
+Fug [, @o(J, ae Uk , Re (46.18)
+where the limits in the double integrals (over d’p and d’k) are conventionally shown

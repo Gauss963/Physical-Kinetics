@@ -1,0 +1,41 @@
+885 Galvane, metic Phenomena in Strong Fields. Particular Cases 363
+§85. Galvauomaguetic pheuomeua iu stroug fields. Particular cases
+CLOSED TRAJECTORIES
+
+Let us begin with cases where all the momentum trajectories of electrons (i.e. for
+all p.) with a given direction of B are closed. This is true for any direction of B if
+the Fermi surfaces are closed. With open Fermi surfaces, cases can occur where
+the trajectories are closed for any direction of B, and where the cross-sections are
+closed only for certain directions (or certain ranges of directions) of the field.
+
+In movement in a closed trajectory (in the xy-plane), the mean values of the
+velocities in the plane are zero: 0, = dy = 0, as is clear from the equations of motion
+(84.2) with allowance for the fact that p, and py return to their initial values after a
+traversal of the whole trajectory. The value of 7; is always nou-zero, because the
+motion in the direction of the field is infinite. The first equation (84.15) now gives
+
+1(C®) = 1(C®) =0,
+whence C® = C® = 0.1 The solution (84.14) then becomes
+Bx = (cleB)py + CP +R +> °°,
+gy = —(cleB)px + CP +2P+---, (85.1)
+B=CH+ M+. ;
+the integration of v(7) is carried out by means of equations (84.2).
+The components of the stress tensor are calculated from equation (84.11). For
+example,
+_ 2¢? dpy[c d) Q)
+Ox = aay |f dr [Se +CY + 2x dt dp.
+with v, again given by (84.2). Since C@ is independent of 7, the integration with
+respect to + in the first two terms amounts to that of the derivatives dp,/dz and
+dp,/dz, and gives zero. Thus the only contribution to the integral comes from the
+g® term, so that o, xB’.
+Next we calculate
+2e" dpyf__¢ 0)
+On = acy dy |-G. + Cy | dz dp,.
+Integration of the second term again gives zero, and in the first term
+Py gy = =+
+Px-ye at = | Px dpy = = S(p:),
+T
+
+tThere is no reason why the linear homogeneous equation [(C)=0 should have any solution other
+
+than the trivial C =0.

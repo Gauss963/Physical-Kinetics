@@ -1,0 +1,43 @@
+§82 Transport Coefficients in Metals. Low Temperatures 349
+parts g, and g, even and odd with respect to 7:
+GY, =at by, @u = by
+(the function a independent of 7 is obviously even). Substitution of » = g, + g, in
+(82.15), followed by separation of the terms odd and even in 7, gives two
+equations:
+~ 19M, VT = Lo(by) 82.16
+T de Fe O%uss ( . )
+Ono
+Fe. eE. ve = Lo(b,) + Li(a); (82.17)
+on the left-hand sides, the velocity v has been replaced, with sufficient accuracy, by
+the velocity vr on the Fermi surface, which is independent of 7. Integration of the
+second equation with respect to 7 gives
+eE.vr = {Lua dn, (82.18)
+since by (82.13) the Lo term disappears.
+
+The heat flux (for E=0) is entirely determined by the solution of equation
+(82.16), which contains only the operator Lo: as we should expect, it d-pends on the
+electron energy relaxation processes. It is calculated from that solution as the integral
+
+~ ry 3 ano 2d°p
+‘= . i} ~~ ——b, Ta _\3> .
+
+q | vnbii .2d"pi(2a) | ven ee (82.19)
+the part of » that is even in 7 makes no contribution, because the resulting
+integrand is an odd function.
+
+The operator Lo is the principal part of the electron—phonon collision integral.
+The corresponding effective collision frequency is therefore vp, from (82.7); more
+precisely, this quantity is the effective collision frequency as regards energy
+exchange. The corresponding electron mean free path is I ~ v¢/ve. The thermal
+conductivity can be estimated from the formula (7.10) in the kinetic theory of
+gases: x ~ cvIN. In the present case, N is the number density of electrons, c the
+electronic part of the specific heat (per conduction electron) and 0 ~ vp. The
+quantities N and vp are independent of the temperature; the specific heat of an
+electron Fermi liquid is proportional to JT, and from (82.7) the mean free path
+I x T™, Since the heat flux thus calculated refers to E = 0, the coefficient in it is not
+the thermal conductivity « itself but «’=« + Toa’; see (78.3). Thus x’ x T~?. The
+term Toa? is small in comparison with x’ (see the next-but-one footnote), and so
+«* T~, Putting, for a rough estimate, c ~ m*p-T/Nh in ordinary units (SP 2,
+(1.15)), we find
+
+K~ (€fprlh?)@?/T?. (82.20)

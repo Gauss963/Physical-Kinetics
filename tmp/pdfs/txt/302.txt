@@ -1,0 +1,44 @@
+§69 Thermal Conduction in Insulators. Low Temperatures 293
+in the classical theory, this result was obtained by Debye. In an anisotropic crystal,
+the directions of q and VT are in general not the same, and the conductivity is
+therefore a tensor of rank two, not a scalar; we shall not take account of this when
+considering its temperature dependence.
+
+Let us estimate the phonon mean free path in the temperature range concerned.
+According to the elementary relation (7.10) in the kinetic theory of gases, x ~ Cil.
+where C is the specific heat per unit volume, ) the mean speed of the energy
+carriers, and | their mean free path. The specific heat of the crystal is constant at
+high temperatures, and so is the speed of the phonons, which may be estimated as
+the speed of sound u. We then see that the mean free path / x 1/T. This would have
+to become of the order of the lattice constant d at temperatures so high that the
+vibration amplitudes of the atoms are also of the order of d. According to the
+estimate (67.5), such a temperature is ~ Mu”, and we have for the mean free path
+and the effective collision frequency v ~ u/l the estimates
+
+L~Mu'd|T, v~ T/Mud. (68.3)
+From this we see that | > d at almost all temperatures below the melting-point.
+
+In this analysis, it has essentially been assumed that the three-phonon
+mechanism of thermal resistance in a crystal lattice is operative for all phonons.
+The energy fluxes carried by the various groups of phonons are additive, and
+therefore so are their contributions to the thermal conductivity. If that mechanism
+were insufficient for even one group of phonons, it would be insufficient to provide
+a finite conductivity. The long-wavelength acoustic phonons need special con-
+sideration here.
+
+Let us first consider processes involving only such phonons with small quasi-
+momenta of comparable magnitude, denoted by f with the appropriate suffix. We
+shall estimate for these processes the collision integral (67.17) as regards its
+dependence on f. According to (66.14), in this case w < ffif.« f*. The factors
+No~ Tiw =~ Uf. The integration in k-space is over a volume ~f’, but the delta
+function separates within the volume a surface with area ~ f*. We thus find for the
+collision integral
+
+I(x) & f?x & ft8N,
+where the last expression uses the fact that 5N « y/f? by (67.15); the result can also
+be written in terms of the effective collision frequency as
+v(f) x f*. (68.4)
+On the left-hand side of the transport equation (67.13), the factor u is (fur acoustic
+Phonons) independent of f, and @No/éT ~ I/f. Hence
+EN & I fv.
+The contribution of the long-wavelength phonons to the energy flux q is given by

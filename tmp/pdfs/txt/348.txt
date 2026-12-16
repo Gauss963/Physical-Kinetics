@@ -1,0 +1,48 @@
+§80 Tr -port Coefficients in Metals. High Temperatures 339
+§80. Transport coefficients in metals, High temperatures
+
+At high temperatures T >©, phonons with all possible quasi-momenta are
+excited in the crystal, up to the maximum value, which has the same order of
+magnitude as the electron Fermi momentum: kyax ~ pr ~ 1/d. By the definition of the
+Debye temperature, the maximum phonon energy @max~ ©, and so w <T for all
+phonons.
+
+Under these conditions, therefore, the phonon energies are small compared with
+the width of the blurred region in the Fermi distribution of electrons. This enables
+us to treat phonon emission or absorption approximately as elastic scattering of an
+electron. The scattering angles are not small, since the electron and phonon
+quasi-momenta under these conditions are of the same order of magnitude.
+
+At high temperatures, when the phonon state occupation numbers are large, the
+establishment of equilibrium in each volume element of the phonon gas (phonon—
+phonon relaxation) takes place very quickly. We can therefore regard the phonon
+distribution function as being the equilibrium one when considering the electrical
+and thermal conductivities, i.e. take y = 0 in the collision integrals (a quantitative
+estimate of y will be made at the end of this section). That is, it is sufficient to deal
+with the transport equation for electrons only.
+
+It may be noted at once that, in an approximation which assumes the electron
+scattering elastic, the results of §78 remain valid that were based only on this
+approximation, including the Wiedemann—Franz law (78.13) which gives the ratio
+ol«. To determine the temperature dependence of o and x separately, however, it
+is necessary to examine in more detail the electron-phonon collision integral (79.9).
+
+Under the conditions in question, this integral is greatly simplified. Because the
+phonon energy w = +(e’—€) is small, we can expand the difference ng— no in
+powers of w:t
+
+No No ~ £wanyl de.
+We can then put w = 0 in the arguments of the delta functions, obtaining
+ANodno d’k
+=2[ wiXeites €’— eg’ — =——-
+Tepr(e) aw de ( 1 C y)w Qry
+When w <T the phonon distribution function No =~ T/w, so that @No/dw + —T/w?.
+The derivative dno/d@e ~—1/T. The integral is governed by the range k ~ kmax in
+which w ~ @. When the delta functions are taken into account, the integration over
+d’k adds a factor k?,,/vp to the estimate of the integral:
+Jegnl(e) ~ w(TlO)\( kr xlorolT.
+With (79.17) this gives :
+Tigi) ~ —@ ~ — TOA. (80.1)
++The presence of w in this difference is consistent with the approximation that the electron scattering
+is elastic In is necessary because, in bringing the collision integral to the form (79.9), we used equation
+(79.8), the right-hand side of which becomes indeterminate when ¢ = €’.

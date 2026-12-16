@@ -1,0 +1,34 @@
+§3 The Boltzmann Transport Equation 7
+uantum-mechanical terms, the transitions considered being between states form-
+a a discrete series. These are states of a pair of molecules moving in a given finite
+volume. The probability amplitudes of various collision processes form a unitary
+matrix S, the scattering matrix or S-matrix. The unitarity condition is S*S =1, or,
+in explicit form with the matrix suffixes which label the various states,
+D StSne =D SHS = Sie.
+In particular, when i = k,
+>d [Sul? = 1.
+The square |S,,|’ gives the probability of a collision with the transition i>n,f and
+the above equation is simply the normalization condition for probabilities: the sum
+of the probabilities for all possible transitions from a given initial state is unity. The
+unitarity condition may also be written as SS‘ = 1, with the opposite order of the
+factors § and S*. We then have =,, SinSt,, = 8x, and when i =k
+> [SinP = I,
+n
+so that the sum of the probabilities for all possible transitions to a given final state
+is unity. Subtracting from each sum the one term with n =i (transition without
+change of state), we can write
+> [SniP =X [Si
+n n
+This is the required equation. In terms of the functions w, it becomes
+| wT’, Ts 7,1) dP’ al = | w(P, 031", dl" dP". (2.9)
+$3. The Boltzmann transport equation
+it us now go on to derive the basic equation in the kinetic theory of gases,
+w te is Satisfied by the distribution function f(t,r, I).
+con Collisions between molecules were entirely negligible, each gas molecule would
+ob pate a closed subsystem, and the distribution function of the molecules would
+Y Liouville’s theorem, according to which
+df/dt =0; G.1)
+tFor large values of the time t |Snil? is i ivisi i
+Ht 2S 0 + |Sri Proportional to t, and division by t gives the transition
+noreity to one pate cf. ROT, S64. If the wave functions of the initial and final particles are
+the quantity w dT dT, defined pat lame, this “probability” has the same dimensions (volume/time) as

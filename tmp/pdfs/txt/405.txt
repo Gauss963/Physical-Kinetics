@@ -1,0 +1,50 @@
+396 The Diagram Technique for Non-equilibrium Systems
+variables X;= (ty,r,) and X2=(t:, r2) separately, and not only on their difference
+X,— Xz as in the equilibrium case.
+
+The diagram technique should enable us to express the Green's function of a
+system of interacting particles in terms of the functions for an ideal gas. There is,
+however, a necessity to introduce other functions besides G. In order not to
+interrupt the subsequent analysis, the definitions and some properties of these
+functions will now be given.
+
+For reasons which will appear in §93, it is appropriate to denote the function
+(92.1) by G~: thus we write this definition in the formt
+
+iG, = (Tv, ,*) .
+(Py¥s"), > fad
+=f toe , 92.
+(st. Wi. th<te (92.2)
+The definition
+iGi = (TW ,",")
++(b,h,) ty > va
+ay *s 92.3
+(Yiv,"), th<h (92.3)
+differs from (92.2) in that T is replaced by T, which signifies that the operator
+factors are arranged in the reverse of chronological order, with decreasing time
+from right to left.
+
+Two further functions are defined as the mean values of the products of
+
+W-operators not in chronological order: -
+4 e,
+Gh =(h%'), iGi = Fv). (92.4)
+The difference in the signs in these definitions for Fermi systems is due to the
+general rule that there must be a change of sign when -operators are inter-
+changed.
+
+The second function (92.4) with t,= t.=t is the same as the one-particle density
+
+matrix; written in full,
+c TN
++ iG™*(t, 145 t, m2) = Np(t, v4, 52) (92.5)
+(cf. SP 2 (7.17), (31.4)). Here it does not matter from which side ft, tends to the limit
+ty, since G* is continuous when f= t;. The value of iG*~ with t, = t, is related to
+that of iG~* by
+i{G*"(t.ry5 tr) - G*(t, m3 t, r)} = 6(r — 22), (92.6)
+which follows from the commutation rule for Fermi or Bose V-operators.
+
++To lighten the notation, we shall regard the spin suffixes as included jn the variables X = (t,r, 0).
+Where no misunderstanding is possible, we shall also simplify by using suffixes to represent the
+arguments X: ¥;= V(X), Gr = G(X, X2), etc. Lastly, the averaging will be denoted by (, . .) simply, not by
+(n}...|m).

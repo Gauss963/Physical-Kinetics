@@ -1,0 +1,47 @@
+§66 Interaction of Phonons 287
+N-factors:
+
+dW = wN2N,(N, + 1)8(@ — 2 — @;) @k2/(2a)?. (66.11)
+The functions w here and in (66.9) are the same. in accordance with the general
+rule that in the Born approximation (the first approximation of perturbation theory)
+the probabilities of direct and reverse scattering events are equal; see QM, § 126.
+
+The branches of the phonon spectrum always include three acoustic branches,
+for which the energy tends to zero as k > 0; for long-wavelength (small k) acoustic
+phonons, the function w(k) is linear. The behaviour of the function w in (66.10) for
+such phonons will be important below. It can be determined by noting the property
+of the coefficients A in the Hamiltonian (66.1) which expresses the fact that a
+simple displacement of the crystal as a whole leaves its energy unchanged, whether
+or not the crystal is deformed. This means that the energy H® must be unaffected
+if any of the factors U,(n) in it is replaced by U, +a with a vector a that is
+independent of n and s. For this to be so, we must have
+
+> Aigzn1.n2, ns) = 0, (66.12)
+nes]
+where the summation is over at least one pair of variables nj, S$}.
+
+Of the three phonons involved in the process, either one or all three may be
+long-wavelength acoustic phonons: if there are two such phonons and a short-
+wavelength one, the moinentum and energy conservation laws cannot be satisfied. For
+an acoustic phonon in the limit k— 0, the polarization vectors e,(k) tend to a
+constant independent of s, since all the atoms in the cell vibrate in unison, and the
+factors exp(ik-r,) tend to unity. Because of the property (66.12), the quantity 0
+(66.4) therefore tends to zero, and for small k it is proportional to k or (the same
+thing for an acoustic phonon) to w. The result is
+
+wx ky (66.13)
+if there is one long-wavelength phonon, or
+w x kykoks (66.14)
+if there are three.
+
+The results (66.13) and (66.14) can also be reached in a more obvious way by
+noting that the long-wavelength acoustic phonons correspond to macroscopic
+sound waves, which can be treated by macroscopic elasticity theory. Then the
+energy of the deformed crystal is expressed in terms of the strain tensor
+
+_1/aU, , aU,
+
+Usg = a( it int ). (66.15)
+where U(r) is the macroscopic displacement vector for points in the elastic
+medium. The components of this tensor are the small quantities used in the
+expansion of the elastic energy. In second quantization, the vector U is replaced by

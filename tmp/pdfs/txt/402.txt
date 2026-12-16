@@ -1,0 +1,39 @@
+§9] The Matsubara Susceptibility 393
+The value averaged over the Gibbs distribution is
+R(t) = trfe MTR (zh. (91.12)
+According to SP 2 (38.6), we have
+e HT — e-H!TS(1/T, 0)
+“ uT
+~etat(1— [vmx de’),
+0
+and by (91.8) and (91.11)
+EM (x)= 0! (2) — [Gaul (a) Vol (2) — Vol (V0) de’
+ci}
+Substitution of these expressions in (91.12) gives with the same accuracy
+ta) = arf eT LEV (apse (2) — SoM) Vo" C79) de
+0
+ur
+- [ Vo" (2 )R0(7) a'|}
+Uy
+In the first integral, the variable 7'<7; in the second, we divide the range of
+integration into those from 0 to 7 and from 7 to I/T. After cancelling, and
+substituting for Vo(7) from (91.5), we see that the result may be written
+uT
+ea) = [Fer KT RM daa Cr) ar (91.13)
+0
+the operator T, of chronological ordering with respect to 7 places the factors in
+order of increasing 7 from right to left, without changing the sign of the product.
+The averaging in (91.13) is over the Gibbs distribution with the Hamiltonian Hp.
+The result of the averaging depends only on the difference 7 — 7’. Finally, putting
+f(z’) in the form of the Fourier expansion (91.6), we obtain the required formula for
+the Matsubara susceptibility:
+uT
+a(t) = [eCPM (a) Ral (0) de (91.14)
+We see that am(f,) is expressed in terms of the Fourier component of the
+Matsubara Green's function constructed from the operators X: cf. the definition in
+SP 2 (37.2). Note the difference from formula (91.3) for a(w), which contains the
+retarded (with respect to the time t) commutator, not the chronological product.
+To deal with the second part of the problem, that is, to find the relation between
+the functions a(w) and ay(Z%,), we must start from (91.3) and (91.1), and express
+these functions in terms of the matrix elements of the operator %. We shall not give
+the relevant calculations here, since they are practically identical with earlier similar

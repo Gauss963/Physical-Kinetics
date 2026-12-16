@@ -1,0 +1,40 @@
+885 Galvanor _ ntetic Phenomena in Strong Fields. Particular Cases 367
+at
+|
+|
+|
+| | )
+| | |
+| | |
+ty
+a aT
+| | |
+| | I
+, oy |
+!
+Fic. 31.
+In the same manner as above, we now find
+o2«B™~ other o& constant, a,*B™°, a,,a,%* B, (85.8)
+Hence, for the inverse tensor,
+p\) = B*, other p% constant, b,* B™', b,, b, « B. (85.9)
+Thus there is a sharp anisotropy of the resistance in the plane perpendicular to the
+magnetic field: the resistance py along the y-axis tends to a constant, whereas that
+along the x-axis increases as the square of the field.t
+Another feature of the galvanomagnetic properties of metals with an open Fermi
+surface is their considerable dependence on the direction of a strong magnetic field.
+Here the change takes place as the direction of B approaches the plane per-
+pendicular to the cylinder axis, and the relations (85.3) and (85.4) are replaced by
+(85.8) and (85.9). When B is at a small angle @ to that plane (Fig. 30), the momentum
+trajectory of the electron becomes large, with dimensions of the order of p,/6,
+where py is the transverse dimension of the cylindrical Fermi surface. Accordingly,
+the trajectories in actual space also become large, with dimensions of the order of
+rg/6, where rp is the Larmor radius corresponding to the momentum p;. For angles
+such that rp/6l ~ 1, the expansion in powers Of rj/l used above becomes inapplic-
+able, and it is in this range of angles that the field dependence of the resistance
+changes. .
+The whole of this discussion has related, of course, to single crystals. In
+polycrystalline materials there is an averaging of the anisotropic galvanomagnetic
+properties, depending on the directional distribution of the crystallites.
+*The electron trajectory in the xy-plane of actual space differs from that in the p,p,-plane of
+momentum space only in scale and in a rotation through 90° (SP 2, §57). In the present case, therefore,
+the motion of the electron in actual space is infinite in the y-direction.

@@ -1,0 +1,45 @@
+886 Anomalous Skin Effect 375
+The law of damping of the electric field within the metal in the anomalous skin
+effect is not exponential, and so the concept of the penetration depth has not the
+same literal significance as in (86.5), Since the integrand in (86.21) contains the
+oscillating factor cos kx, the integral for any given x is mainly governed by the
+range k ~ 1/x. A considerable decrease of the function E(x) occurs when these
+k> b'®_+ The penetration depth & is therefore of the order of b~"”, or
+8 ~(c7h/we?A)!? ~ (c?*h* {wep 2)". (86.25)
+As the frequency increases, this depth continues to decrease, but more slowly than
+for the normal effect, The values given by (86.6) and (86.25), which we denote by 6,
+and 6,, are comparable in order of magnitude when &~I. Since one of them
+decreases as w'? and the other as w"", it is clear that for a given value of w we
+have 5, ~ 6,2.
+
+Lastly, some comments about the nature of electron reflection from the metal
+boundary. If the surface is ideal (free from defects) and coincides with a crystallo-
+graphic plane, the configuration of atoms in it has the periodicity corresponding to
+the translational symmetry of the crystal lattice. In that case, the reflection of an
+electron conserves not only the energy but also the tangential components p, and p,
+of the electron quasitmomentum. The normal component p; of the quasi-momen-
+tum of the reflected electron is determined from the value p, for the incident
+electron by means of the equation
+
+€(Dxs Py Pz) = €(Px, Py, Dz), (86.26)
+and we must have vi = de/ap,>0, the reflected electron moving away from the
+boundary (the velocity of the incident electron is v, = d€/dp, <0). Equation (86.26)
+may have several such solutions, and in general v, # —v,-
+
+For electrons at glancing incidence, however, these solutions always include one
+that corresponds to a small change in the quasicmomentum, with vi =—v, (Le, the
+reflection is literally specular): an electron moving almost parallel to the boundary
+has a small v, = de/dp,, and this means that the electron corresponds to a point P
+on the constant-energy surface in p-space that is near the extremum of € as a
+function of p, (where de/dp, =0). Near such a point, on the other side of the
+extremum, there is always a point P’ where the derivative de/dp, differs only in
+sign from its value at P.
+
+It can be shown that the reflection of such an electron takes place, with very high
+probability, with this change of quasitmomentum. Moreover, the statement remains
+true for reflection from an imperfect surface having roughness of atomic dimen-
+sions, when there is, strictly speaking, no conservation of the tangential com-
+ponents of the quasirmomentum. An intuitive explanation is that the wave function
+
+*When x > 6, the integral (86.21) is governed by k < b"". Then {(k) ~ k, and the field E(x) decreases as
+x

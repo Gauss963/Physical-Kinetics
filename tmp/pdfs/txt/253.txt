@@ -1,0 +1,43 @@
+244 Plasmas in Magnetic Fields
+Thus the energy flux q in (58.8) already excludes the transfer of energy —ep by
+particles.
+
+By Onsager’s principle, the coefficients in the relations (58.7) and (58.8) satisfy
+the relations
+
+Oop(B) = Opa(—B), Kag(B) = Kga(—B), (58.9)
+B.p(B) = Tog. (—B). (58.10)
+Since B is the only available vector parameter, the dependence of the tensors on
+the direction b = B/B may be written in the general form
+Oop(B) = 011508 + arbabg + C3 €apyDy, (58.1 1)
+and similarly for the other tensors; the scalar coefficients a, a2, a; are functions of
+the field B, satisfying the condition of symmetry under inversion (B is an axial
+vector and its components are unaffected by inversion, as is required for the
+components of the true tensors a,g, etc.). Expressions of the form (58.11) neces-
+sarily satisfy the relations (58.9), and (58.10) becomes
+Bap(B) = Torag(B). (58.12)
+
+In the practical application of the expressions (58.7) and (58.8) in magnetic fluid
+dynamics, the gradient of the chemical potential is more conveniently expressed in
+terms of the pressure and temperature gradients by
+
+Vite = —S,.VT +(1/N.)VP., Me 7 We TSe
+where P, = N.T = Pz/(1 +z) is the partial pressure of electrons in the plasma, and
+s. and w, are the entropy and heat function per particle in the electron component
+of the plasma. We finally write (58.7) and (58.8) in vector form as
+E+Vx Bic +(l/eN,)VP.
+= joy t julor + RBX jt a VT) + a(VT), + NBX VT, (58.13)
+
+qt (wde)j= oT jt a. Tj t+ NTB X j—«(VT),— «i(VT), + £BX VT. (58.14)
+with a fresh notation for the coefficients (all of which are functions of B), and the
+suffixes || and 1 denoting vector components longitudinal and transverse with
+respect to B. The definition of the coefficient ay in (58.13) differs from that in (58.7)
+by the inclusion of s,/e. The coefficients 2, N and & represent the Hall, Nernst and
+Leduc-Righi effects. The terms 2Bxj in (58.13) and ¥YBXVT in (58.14) are
+non-dissipative transport effects, which do not appear in the products E-j and
+q:- VT and therefore do not Cause an increase of entropy.
+
+The general expression for the viscous stress tensor og in terms of the gradients
+of the macroscopic velocity has already been given in §13. When applied to a
+plasma, this expression is somewhat simplified by the vanishing of the two second
+viscosity coefficients £ and ¢,. The vanishing of { is a general property of

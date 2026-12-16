@@ -1,0 +1,50 @@
+442 Kinetics of Phase Transitions
+
+exponents) which specify the manner of variation of quantities as the transition
+point is approached. It proves possible to derive certain relations between these
+indices by extending to include kinetic effects the hypothesis of scale invariance
+formulated for the thermodynamic properties in SP 1, § 149; this generalization is
+termed dynamical scale invariance.
+
+The nature of the singularity of the thermodynamic quantities at the transition
+point depends on the number of components of the order parameter describing the
+transition, and on the structure of the effective Hamiltonian formed from them (see
+SP 1, §147). For the kinetic quantities, the range of possible cases become more
+various because of the different possible forms of the “equations of motion”
+describing the relaxation. Let us first consider the simplest case, that of an order
+parameter having only one component (B. I. Halperin and P. C. Hohenberg 1969).+
+
+A way to determine the relaxation behaviour that is possible in principle, but not
+in practice, is to calculate the exact (including fluctuations) generalized suscep-
+tibility y(@, k; T) for the order parameter y under the action of the external field.
+The time variation of y during the relaxation is governed (as was explained in §91)
+by the singularities of y as a function of the complex variable w. If the singularity
+nearest the real axis is the simple pole at w = —i77'(k; T) on the imaginary axis,
+each Fourier component of the order parameter decays exponentially, with relax-
+ation time 7(k; T). As well as the critical indices which determine the behaviour of
+the thermodynamic quantities, we use two indices y and z which describe the
+function y(@, k; T):
+
++x |T-T.’ when k=0, (102.1)
+7“ k? when T= T,, (102.2)
+with y > 0, z>0, since the relaxation time becomes infinite for k =0, T = T.
+
+It is plausible to assume that, near a second-order phase transition (in the
+fluctuation range), the relaxation time is independent of the temperature if it is
+measured in units of 7) = 7(0; T) and the lengths 1/k are measured in units of r.(T),
+the correlation radius for fluctuations of the order parameter. Thus 7(k; T) must
+take the form
+
+r(k; T)=|T- TP f(kr), (102.3)
+where f depends on the temperature only through r,(T) in the product kr,, and
+f(0) = constant.
+
+Since r, > © when T > T,, in accordance with the definition of the critical index
+z we must have f(é) « € 7 as & > ~. The temperature dependence of 7 can then be
+separated as the product
+
+|T — TP |T - TF,
+
+{This is the case, for instance, in the relaxation of the magnitude of the magnetization vector in a
+ferromagnet near its Curie poinl, where strong relativislic interactions fix the cryslallographic direction
+of the vector.

@@ -1,0 +1,35 @@
+74 Kinetic Theory of Gase.
+
+The object of the subsequent calculation is to eliminate f from these two
+equations, with f® from (17.5), and so express f? with the necessary accuracy in
+terms of f'. Then, substituting this expression in (16.7), which is itself exact, we
+arrive at the transport equation sought.
+
+To carry out this programme, we first of all transform the integral (17.8),
+expressing the operator S13 in (17.5) in terms of G13 by (17.4). With the equations
+[ F. to, 7) dt = [1% a) d7=1,
+| Sf, to, TFC, to 12) dtr dr2= 1,
+which are obvious from the conservation of the total number of molecules, we
+
+obtain
+FOG, 11) = FL to, 71) +2 | ((S2— DFC, to. TF, tos T}d72
++ | {Graf (t, to, TAF Ct to, TENE, to, 73)} azz drs. (17.9)
+This equation can be solved for f by successive approximation, bearing in mind
+that S,.~ 1 is of the first order of smallness, and G,; of the second order; compare
+the estimate of the right-hand side of (16.9). In the zero-order approximation,
+F%Ct, to. 71) = F(t, 71). In the next two approximations,
+FOC to, 7) = Ft, 74) — 2 | {((S12— DFO, FOC, ra) }dz2
+~ | {Gy23— 4(Sp—- (Sis + $23— DFO, TF OC, 7) ft, 7} dre drs.
+It now remains to substitute this expression in (17.5) and then in (17.7), retaining
+only the terms that are not above the second order of smallness, ~ (S—1)* or
+~ Gy. The final result is
+Ft, 7 72) = Sof CL Ft, mr) + | {Rif (Ct, rf, TdF Ut, 7} drs, (17.10)
+where
+Ry = $i3—- $pSi— S$ 2S + Sn. (17.11)
+It should be emphasized that the order of the S operators in their products is
+significant. The operator $;2S2;, for example, first changes the variables 7, 72, 73>
+71, 7272, 73), 73(72, 73), the functions 7),;(72, 73) being determined from the equations
+of motion of the interacting particles 2 and 3; the variables 71, 7,73; are then
+subjected to the transformation 7, 72,73—>7;(71, 72), 72(71, 72), 7, where now the
+functions 71,2(7;,72) are determined by the problem of the motion of a pair of
+interacting particles I and 2.

@@ -1,0 +1,36 @@
+106 The Diffusion Approximat
+Thus
+B= 64V2To,N |e 130M,
+and a calculation from (24.13) then gives finally
+a = 32V (20)m'"(ze’YoN BMT. (2)
+The neglect of the electron binding in the atom is legitimate if the perturbation frequency caused by
+the atom near the electron (~ d/ia, where d is the atomic dimension) is large in comparison with the
+frequency of rotation of an electron with energy |e| ~ T. This leads to the condition T <(e7/d)(m/M)”
+§25. Ambipolar diffusion
+Let us consider the diffusion of charged particles in a weakly ionized gas. As in
+§22, the degree of ionization is assumed to be so small that collisions between
+charged particles may be neglected in comparison with those between charged
+particles und neutral atoms. Even under these conditions, the diffusion of the two
+types of charged particles (electrons and ions) is not independent, because an
+: electric field arises in the diffusion process (W. Schottky, 1924).
+The diffusion equations are the equations of continuity for the electrons (e) and
+the ions (i):
+aN_fat + divi, = 0 }
+oe > l
+aN,fat + div i; = 0, (25-1)
+the fluxes being expressed in terms of the number densities of particles and
+their gradients by
+i, = — N.beeE— none
+i= NibeE—D,VN, (25.2)
+where D, and D,; are the diffusion coefficients and b, and b; the mobilities of the
+electrons and ions.{ These are related by the Einstein formulae
+D.= Tb,, D;= Tb, (25.3)
+which express the Condition for the fluxes (25.2) to be zero in equilibrium. Using
+these relations and expressing the field in terms of its potential by E=—Vg, we can
+rewrite equations (25.1) as
+aN./at = D, div[VN, —(eN./T)Vel], (25.4)
+aN,/at = D; div[VN; + (eNi/T)V¢@]. (25.5)
+To these we must add Poisson’s equation for the potential:
+Ag =—4me(Ni — N-). (25.6)
++The ion charge is taken to be z= 1, as is Usually true when the degree of ionization of the gas is
+small.

@@ -1,0 +1,52 @@
+86 Kinetic Theory of Gases
+
+The two-particle distribution function satisfies a transport equation analogous to
+the Boltzmann equation, which could be derived from equation (16.9) for f™ in the
+same way as the equation for the single-particle function was derived from (16.7).t
+Here, however, we shall give a derivation of the equation for f® analogous to that
+of the Boltzmann equation in §3, based on intuitive physical arguments.
+
+We take as the unknown function not f@ itself but the difference
+
+g(r, 13m, P2) = NFB _ fifs, (20.7)
+which tends to zero as |r; ~ r.| > ©; it is the correlation function (20.5) without the
+last term. This quantity is small in the usual sense of fluctuation theory, namely of
+the order of 1/.N in comparison with ff.
+
+In the absence of collisions, the function ¢ satisfies an equation which simply
+expresses Liouville’s theorem—the constancy of f® along the phase trajectory of a
+pair of particles:
+
+df™ d@ ap ag
+aL = -tay,-—4+y,-— =0.
+
+dt dt“ ar, am 0 (20.8)
+The change in ¢ as a result of collisions is due to processes of two kinds.
+
+Collisions of particles 1 and 2 with any other particles, but not with each other,
+cause the appearance, on the right of (20.8), of terms I, + ly, where I, and J, are
+the linear integral operators (19.11) acting on the variables I’; and I, respectively.
+
+Collisions between the particles | and 2 play a special role, causing a simul-
+taneous “jump” of both particles from one pair of points in phase space to another
+pair. Exactly the same arguments as were tsed in the derivation of (3.7) give on the
+right of (20.8) a term 8(r ~ r2)Ci2(f), where
+
+Cu) = | wr Ps TTA fifa ali als (20.9)
+in this integral, fluctuations may be neglected. The factor 8(r;—1r2) expresses the
+fact that particles undergoing collisions are at the same point in space.t
+
+Thus we have finally the equation
+
+de 0p A =
+vie get ye so he — he = 6 ~ 1) C(f)- (20.10)
+or er
+Solution of this equation gives, in accordance with (20.5), the function which acts
+as the initial condition for equation (20.3) at t = 0.8
+_ tin§ 17 equation (16.9) was used only for aspecific purpose, namely to eliminate f” from the equation for
+f. .
+
+tA further integration of (20.9) over dI’, yields the ordinar Bolizmann collision integral.
+
+§This result js due to S. V. Gantsevich, V. L. Gurevich and R. Katilyus (1969) and to Sh. M. Kogan
+and A, Ya. Shul’man (1969).

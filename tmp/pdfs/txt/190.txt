@@ -1,0 +1,38 @@
+$45 Runaway Flectrons 181
+The ratio
+Qe = (V22L/3(EON EIT)? <1
+by virtue of the condition for the plasma to be rarefied, and this justifies the use of (44.9).
+§45. Runaway electrons
+The raptd decrease of the Coulomb cross-section with increasing speed of the
+colliding parlicles has the result, as we shall see, that in an electric field, however
+weak, the distribution function of sufficiently fast electrons in a plasma is highly
+distorted.
+Anelectron moving at the thermal speed v in an electric field E acquires during its
+mean free time a directed speed
+V ~ eE lfm ~ eE[mvN,o,(v) ~ v'mE/47e*LN,,
+with the cross-section o, from (41.7). For v — v,, where
+v. = (47N,eeL[ mE), (45.1)
+we have V ~ v, and for v > v, the mean free path and time are governed by the speed
+V. The momentum acquired by the electron in the mean free time is then
+eEll V ~eE] VN,o,(V) ~ Vim? E/47e®LN, ~ mV(Vi0-y.
+The momentum transferred by the electron at the end of its free path is ~ mV. Hence
+we sce that electrons with sufficiently high speeds will be accelerated without Iimiit;
+these are called runaway electrons. If v. > (T.{m)'”, the phenomenon will be observed
+only in the tail of the Maxwellian distribution; the electric field must then satisfy the
+condition
+E<E, = 47e’LN,|Te. (45.2)
+Under these circumstances the problem of runaway electrons may be solved as a
+stationary one. The majority of the electrons, whose distribution is Maxwellian, act as
+a large reservoir from which a small steady flux moves towards high energies.t
+It is evident, from the fact that the runaway electrons result from directed
+acceleration by the electric field, that they move chiefly at small angles 6 to the
+direction of the field. If, however, we seek to calculate only the flux of runaway
+electrons, their distribution function need not be determined completely; it is
+sufficient to find the energy distribution f averaged over angles.
+The transport equation for the electron momentum distribution in the electric field is
+af of...
+—— eE-— +div,s=0, 45.3
+ot op Wes ( )
+_tThe phenomenon of runaway electrons was pointed out by H. Dreicer (1958); the quantit. tive theory
+Biven here is due to A. V. Gurevich (1960).
+PK OL

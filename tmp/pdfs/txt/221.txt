@@ -1,0 +1,37 @@
+212 Collisions in Plasmas
+Similar equations have already been encountered several times (cf. (34.10), (34.11));
+they lead to the result
+4a 5fa(0, p)
+SoG) =-— > 77 j clap ak 3 51.12
+Pak Ralo.k) > % i(k.v—w) 4 61-12)
+where « is the permittivity of a plasma with distribution f(p).t Multiplication of
+two such expressions, followed by Statistical averaging, gives
+167°
+“) a). = een _ eee x
+Open Put = Bee, kao" KD
+(fa(O, pdf, p’) 3 oe
+3 ate | qe Side yon PP LP (51.13)
+The mean value in the numerator of the integrand is related to the Fourier
+component g.44(p), p2) of the “initial’* correlation function g,,(r, —r2, pi, p2) by
+(5fax(0, p)5fex (0, p’)) = (277)*5(k + K’)gun(pi, p2);
+cf. (19.13). Like any single-time correlation function, the initial correlation function
+must contain a delta-function term expressing the cases where there is only one
+particle in coinciding elements of phase space:
+Surf (p)5(r1— 12) 5(pi — p2);
+see (19.6). The Fourier transform of this term is 5:f(p)8(p;— p2). Thus we must put
+in (51.13)
+(Sfa.(0, p)dfur(0, p))
+= (2) 5(k+k)[Sa0fa(P)5(p— p') + nal, p)], (51.14)
+where u(p, p’) is an arbitrary smooth (non-singular for real p and p’) function, the
+Fourier transform of some function w(r,;—9r2, p, p2) which tends to zero as
+[ry _ r,| > 00,
+On substitution in (51.13), the term containing this arbitrary function in (51.14)
+gives
+5 , r 3 anf
+eS |G px(p, )d pdp ~, (51.15)
+kaw, Kalo’, k) ae J i(k. v— i(k. v'— w')
+We shall show that this expression corresponds to a function in the time represen-
+tation that decreases rapidly with increasing t or t’.
+The change from the Laplace transform (5pG25eC4) (see the first footnote to
+*We shall assume, merely to simplify the subsequent formulae, that Ihe funclion f(p) is istropic, so
+that the corresponding permittivity tensor €4 reduces to scalars & and &.

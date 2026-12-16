@@ -1,0 +1,44 @@
+142 Collisionless Plasmas
+is the solution of the free-particle transport equation
+
+af af _
+
+ap TY a, 9 (34.18)
+with a given initial (t = 0) velocity distribution and a periodic (« e*-') coordinate
+distribution.
+§35. Plasma echoes
+
+The thermodynamic reversibility of Landau damping manifests itself in some
+unusual non-linear phenomena called plasma echoes. They result from the un-
+damped oscillations of the distribution function (34.16) which remain after the
+collisionless relaxation of the density (and field) perturbations in the plasma. They.
+are essentially kinematic in origin, and unconnected with the existence of a
+self-consistent electric field in the plasma. This will first of all be illustrated by the
+example of a gas of uncharged particles without collisions.
+
+Let a perturbation in the gas be specified at the initial instant, such that the
+distribution function, remaining Maxwellian with respect to speeds at each point in
+space, varies periodically in the x-direction:
+
+df = Ai cos kx. fo(p) at t=0; (35.1)
+in this section, p =v denotes the x-component of the momentum, and the
+distribution function is assumed to be already integrated with respect to p, and p,.
+The perturbation of the gas density, i-e. the integral f 5f. dp, varies in the same
+manner in the x-direction at t=0. Subsequently, the perturbation of the dis-
+tribution function varies according to
+
+5f = Ai cos k(x — vt). folp), (35.2)
+which corresponds to a free movement of each particle in the x-direction with its
+own speed v. The density perturbation, however, is damped (in a time ~ I/k,pr)
+because the integral f Sf dp is made small by the speed-oscillatory factor cos ki(x —
+vt) in Ihe integrand. The asymptotic form of the damping at times t > I/k,vy is
+given by
+
+&N = | afap x exp(—tkv7t), (35.3)
+the integral being estimated by the saddle-point method.
+
+Now let the distribution function be again modulated at a time t = 7 > 1/k,v7,
+with amplitude A and a new wave number k,>k,. The resulting density pertur-
+bation is in turn damped (in a time ~ 1/k,v7), but reappears at a time
+
+t= kyal(ky— ky), (35.4)

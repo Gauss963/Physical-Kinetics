@@ -1,0 +1,46 @@
+386 Metals
+ANE
+Oy = —4e?Ninp D, (Vs — yo LED WB (Ee — 5) (90.6)
+SS
+(S. Titeica 1935, B. I. Davydov and I. Ya. Pomeranchuk 1939).7
+
+In practical applications of this formula the significance of s must be made
+explicit. Discrete quantization of conduction electron energy levels in a magnetic
+field occurs when there are closed quasi-classical trajectories in p-space (i.e. closed
+cross-sections of the constant-energy surfaces), and we shall assume that this is so.
+The quantum states are defined by four numbers:
+
+Ss =(n, P,, P, =p, 0), (90.7)
+where n is a (large) positive integer; o = +1 denotes the value of the electron spin
+component; P, and P, are components of the generalized quasiimomentum P =
+p-—eA/c. The vector potential of the magnetic field is chosen in the gauge
+A, =— By, Ay = A, = 0. Because the coordinates x and z are cyclic, the generalized
+quasi-inomentum components P, and P, are conserved; see SP 2, §58. The energy
+levels depend on only the three quantum numbers n, p, and o; they are given by
+
+€no (Dz) = €(N; p2) + OBBE.(pz), (90.8)
+the function e(n, p,) being the solution of the equation
+
+S(6, p:) = 2m(ehB/c)(n + 3). (90.9)
+In the second term in (90.8), B = eh/2mc is the Bohr magneton, and the factor &,(p-)
+represents the change in the electron magnetic moment due to spin-orbit inter-
+action in the lattice.
+
+The conductivity tensor considered in §§84 and 85 is actually the result of
+averaging the exact functions o.g(B) over small quantum oscillations. In particular,
+from (85.3), the transverse conductivity thus averaged is Gy, « B~?. We shall show,
+first of all, that this result follows from (90.6), and ascertain the relation between
+the quantities W,, in this formula and the function w(p’, p) in the quasi-classical
+collision integral (78.14) for electrons and impurities.
+
+It has been noted in §84 that the condition for quasi-classical motion of the
+electrons ensures also that the scattering process is independent of the magnetic
+field. The scattering probability in the absence of the field, with change of
+quasi-momentum from p to p’, has been expressed in the collision integral (78.14) as
+
+w(p’, p)d(e ~ €') p'/(2ahy’. (90.10)
+
+In order to put this in a form suitable also for scattering in a magnetic field, it need
+
+tIn scattering by impurities, the Pauli principle does not affect the formulae; cf. the collision integral
+(78.14), in which the products mn’ associated with this principle cancel.

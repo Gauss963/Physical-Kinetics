@@ -1,0 +1,48 @@
+§71 Phonon Gas Dynamics in Insulators 303
+
+Inllu ~ vulvy <1, (71.1)
+makes the phonon system in the crystal at low temperatures similar in many
+respects to an ordinary gas. The normal collisions establish internal equilibrium in
+each volume element of the gas (large compared with Iy), which may still be
+moving with any velocity V. If V and the temperature T vary appreciably only over
+distances large compared with In (and over times long compared with I/vn), a
+system of “hydrodynamic” equations can be derived for them. We shall construct
+these in the linear approximation with respect to the velocity V and the tem-
+perature gradient, which will be regarded as small quantities of the same order.
+Moreover, to simplify the formulae we shall again (as in §69) suppose that the
+crystal has cubic symmetry.
+
+One of the required equations expresses the law of conservation of energy. It is
+obtained by substituting the distribution function (69.2) in (67.3) and (67.4). The
+integrals of w(k-V)A@No/dw and of wuNo are zero when the integration over the
+directions of kis carried out; cf. the first footnote to § 68. The function No(w) depends
+on the coordinates and the time only through T. Neglecting terms which contain the
+product V- VT, we find
+
+B3:0T/at + BT div V=0, (71.2)
+where
+Bs = dE ol aT. (71.3)
+Ep is the equilibrium energy density, and B; is defined in (69.8).
+
+The second equation expresses the (approximate) conservation of quasi-momen-
+
+tum. It is obtained from the transport equation
+
+dNfat +u.VN = Cy(N)+ Cyu(N) (71.4)
+by substituting N in the form (69.2), multiplying by k, integrating over d*k, and
+summing over the types of phonon. The integral of kKCy(N) is zero by the
+conservation of quasi-momentum in normal collisions. The result is
+
+BoT aV[ot + BiVT = — vuB. TV, (71.5)
+
+with B2 and vy given by (69.8). Equations (71.2) and (71.5) are the hydrodynamic
+equations for a phonon gas in an insulator.
+
+The exponentially small (like vy) term on the right of (71.5) represents the effect
+of Umklapp processes. When this term is neglected, the quasi-momentum is
+exactly conserved. Under such conditions, undamped waves can propagate in the
+phonon gas, analogous to second sound waves in a superfluid (V. P. Peshkov 1946):
+eliminating V from (71.2) and (71.5), we have in that case
+
+a’ Tat? = (By /B2BAT, (71.6)
+i.e. the wave equation describing the propagation of temperature oscillations with

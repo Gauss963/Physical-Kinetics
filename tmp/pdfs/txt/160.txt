@@ -1,0 +1,49 @@
+§37 Quasi-neutral Plasmas 151
+the electrons, which rapidly (in the characteristic “electronic” times) restores
+quasi-neutrality; this process in the diffusion case has been analysed in §25.
+
+The passage from the electrodynamic equation (37.2) to the condition (37.5)
+signifies not only a considerable simplification of the equations of plasma dynamics
+but also a fundamental change in their dimensionality structure: the potential @
+appears in the transport equation and in the electron distribution only as a product
+with the charge e, and the charge does not occur at all in the condition (37.5), in
+contrast to equation (37.2). Hence, by the change
+
+ep >, (37.6)
+the charge e is completely eliminated from the equations, and the length parameter
+(the Debye length a,) disappears with it.
+
+Since the equations contain no length parameter, self-similar motions of the
+plasma are possible. These occur when length parameters are also absent from the
+initial and boundary conditions, in which case all functions can depend on the
+coordinates and time only in the combination r/t. For instance, let the plasma
+initially be confined to the half-space x <0. At time t=0, the constraint is
+removed, and the plasma begins to expand into a vacuum. The electrons begin to
+move first, so that the electron density forms a transition layer near the boundary,
+with characteristic width ~a,. After a time t,>a,/v7,, the electron motion is
+damped and the electron density follows the potential adiabatically in accordance
+with the Boltzmann formula. The variation of all quantities is then governed by the
+motion of the ions. Consequently, in a time t,> a,fvz; > a,/v7e, the boundary is
+spread over distances large compared with a.. The plasma becomes quasi-neutral,
+and the motion is self-similar.t
+
+We can write down the dynamical equations for a quasi-neutral plasma in an
+expanded form, taking the particular case in which the electron density everywhere
+has a Boltzmann distribution:
+
+N, = Noe“; (37.7)
+as shown in §36, this distribution is not affected by a slowly varying field. if the
+field has no potential wells. From (37.7) and (37.5), the potential can be expressed
+directly in terms of the ion distribution function:
+
+Wy = T. log(zNd No)
+
+= 1, tog[ (Ino) | fia? |, (37.8)
+Substituting this expression in the transport equation for ions (with self-consistent
+field E = —Vo), we obtain
+
+of of afi a 3
+— + i —_. . >
+att’ ar zT. ip 9p 08 fid’p =0. (37.9)
+tFor further detatls see A. V. Gurevich, L. V. Pariiskaya and L. P. Pitaevskii, Soviet Physics JETP
+22, 449, 1966.

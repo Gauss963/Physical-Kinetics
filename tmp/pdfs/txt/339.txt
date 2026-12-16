@@ -1,0 +1,43 @@
+330 Metals
+The transport coefficients for a metal are tn principle calculated by means of the
+linearized transport equation
+—eE.vdno/de +v . dnofdr = (Sn),
+where v = de/@p, and the collision integral is linearized with respect to the required
+small function 5A defined by (74.13). Differentiation of no with respect to r can be
+arbitrarily carried out with x = constant, since the gradient of ~ would still enter in the
+combination eE + Vy, as it should by (78.1). Then
+Ng _ _€ — B AMo
+oT T de’
+and the transport equation takes the form
+- E~Hyrp). ye 54
+(cE+ . vr) vind = I(8fi). (78.4)
+The current density and the dissipative energy flux are given by the integrals
+j=-e [van 2d pi2rhy, q'= [re — pw6n . 2d) pi(2ahy; (78.5)
+when q’ is calculated as the flux of the kinetic energy €— py, there is no need to
+subtract the convective transport of potential energy, gj
+
+A characteristic of conduction electron scattering by impurity atoms is that it is
+elastic. Because the atoms have a large mass and are “‘bound”’ in the lattice, the
+electron energy may be regarded as unchanged in a collision. We shall show that
+the assumption of elastic scattering is by itself sufficient to give a simple relation
+between the electrical and thermal conductivities of the metal.
+
+To obtain this, we note that the elastic collision operator does not affect the
+dependence of the function 6f on the energy e€; the collisions simply move the
+particles on the constant-energy surface. This means that any factor in 6A which
+depends only on € can be taken outside the operator I. We can therefore seek the
+solution of the transport equation in the form
+
+‘i = ae fT hy ):
+én = Fe eE+ TF VT } - I(p), (78.6)
+where |(p) satisfies the equation
+
+T()=—v. (78.7)
+
+The current density calculated from the distribution (78.6) is
+
+. ep ano 2d3p
+
+=- . —F.¥ i. .
+
+j e | {ee Dv+ TF (dl ty de (ah)? (78.8)

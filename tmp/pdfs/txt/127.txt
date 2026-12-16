@@ -1,0 +1,46 @@
+118 Collisionless Plasma
+where p and j are the mean charge density and current density, which can be
+expressed in terms of the distribution functions by the obvious formulae
+p=ef Ch-fap,
+(27.11)
+j=e | (zfi — fe)v d3p.
+
+Equations (27.9)-(27.11) form a coupled set of equations to determine simul-
+taneously the distribution functions f,, f; and the fields E, B; the fields thus
+determined are said to be self-consistent. The self-consistent field was brought into
+the transport equations by A. A. Vlasov (1937); equations (27.9)-(27.11) are called
+the Vlasov equations.
+
+In accordance with the foregoing discussion, the time variation of the dis-
+tribution functions in a collisionless plasma with a self-consistent field is not
+associated with an increase of entropy, and therefore cannot in itself bring about
+the establishment of statistical equilibrium. This is also seen directly from the form
+of equations (27.9), in which E and B occur formally only as external fields imposed
+on the plasma.
+
+Each of the transport equations (27.9) has the form
+
+dfldt = 0, (27.12)
+where the total derivative signifies differentiation along the paths of the particles.
+The general solution of such an equation is an arbitrary function of all integrals of
+the motion of a particle in the fields E and B.
+
+§28. Spatial dispersion in plasmas
+
+We can rewrite equations (27.10) in a form more usual in macroscopic elec-
+trodynainics, by including the electric induction D as well as the field E. We define
+the electric polarization vector P by the relations
+
+aP/at=j, divP=-—p; (28.1)
+the compatibility of these is guaranteed by the equation of continuity div j= —dp/at
+(the definition will be further discussed later in this section). Then cquations (27.10)
+become, with D = E+4aP,
+
+curlE=—(l/c)aB/at, div B=0,
+(28.2)
+curl B=(L/c)aD/at, divD=0.
+
+In weak fields, the relation between the induction D and the field E is linear,t but
+even in ordinary media the relation is not instantaneous: the value of D(t,r) at a
+
++The condition for the field to be weak will be formulated in §29.

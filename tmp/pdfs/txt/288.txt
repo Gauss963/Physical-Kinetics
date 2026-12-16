@@ -1,0 +1,45 @@
+864 cability with Weak Coupling of the Two Branches 279
+
+(C) When
+
+(k ~ ko)’ < 4le|{(v1 — v2)? (64.8)
+the functions w(k) are complex, and for one of them im w(k)>0, ie. there is
+instability, and it is convective instability, since when |w|—> ™ the roots k(w) are
+
+k~alv,, k~olv2, (64.9)
+and when im w > they lie in the same half-plane of k. Let v,; and v.>0. Then this
+is the upper half-plane, and the roots belong to the k,(w) class. For real w, in the
+range (64.7), the roots k(w) form a complex conjugate pair. The one for which
+im k(w) <0 has moved from the upper to the lower half-plane. In the frequency
+range (64.7), therefore, there is amplification of waves propagating in the positive
+x-direction.
+
+It is also easy to find for this case the “group velocity” of the waves, defined by
+(62.14), i.e. the speed of the frame of reference in which there is absolute instability
+with the maximum growth rate. Differentiating (64.3) with respect to k and
+substituting dw/dk = V in accordance with (62.13) and (62.14), we obtain
+
+V-»v w — wo UK — ko)
+st TN OT 64.10
+V- wy @ — Wo v(k — Ko) ( )
+Since the left-hand side is real, the right-hand side must be so, even if w is complex.
+This condition shows that k = ky; then from (64.10)
+V = X(v, + 02). (64.11)
+and from (64.3) the corresponding maximum growth rate is
+(im &)nax = fe|"?. (64.12)
+
+(D) The functions k(w) are real for all (real) w, but the w(k) are complex in the
+range (64.8), so that the system is unstable. To determine the nature of this
+instability, we note that from (64.9) (with opposite signs of v, and v2), aS imw > %,
+the roots k(w) are in opposite half-planes. These two roots coalesce at a point in
+the upper half-plane of w given by
+
+@ = & = wot 2iV (v,v2€)/|v1 — vy. (64.13)
+The instability is therefore absolute, with growth rate imw,. For v,= — v2, cor-
+responding to the perturbation in a frame of reference moving with the speed
+(64.11), the growth rate reaches its maximum value (64.12).
+PROBLEM
+
+Determine the nature of the instability of low-frequency (w ~ wp;) “slow” (afk <c) transverse
+electromagnetic waves propagating along a constant magnetic field in a cold magnetoactive plasma, with
+a low-density cold electron beam moving ihrough the plasma in the same direction.

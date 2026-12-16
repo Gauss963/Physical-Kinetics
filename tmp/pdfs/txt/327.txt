@@ -1,0 +1,46 @@
+318 Quantum Liquids
+With Sn from (74.13), they become
+
+ddn én
+
+Yor: (74.25)
+If the time derivative may be neglected, again only Sn occurs here.
+
+These statements rematn valid not only for an electrically neutral Fermi liquid,
+discussed here, but also for the electron liquid in metals, which will be constdered
+in Chapter IX. For thts reason and in order not to have to return to the topic, some
+additional comments will be made here.
+
+If the quasi-particles carry an electric charge —e, then tn the presence of an
+electromagnetic field the derivative p = — de/4r contains a further term, the Lorentz
+force on the charge. Accordingly, the left-hand side of the transport equation
+contains a term
+
+1 de ) on
+—e(E+——xB}-—.
+e( cop op
+The electric field is generally assumed to be weak, and ithe term — eE.dn/dp it ts
+sufficient to put n =o. The magnetic field term is tdeftically zero for a function
+no(€) that depends only on e. If the field is strong, however, tt may be necessary to
+retatn also the first-order terms in 5n. These are
+e adn e d6€ ONo e {en Ono ae}
+—=yxB--— —-—— XB -—=--vxB-4——_ -——}.
+oY XB ap cap ap cv XB Op de op
+where v= de,/dp. The factor ano/@ which depends only on € can be taken under
+a/dp in the braces; its derivative is parallel to v and gives zero on multiplication by
+vy X B. These terms are thus brought to the form
+e 06n
+--~vxXB:-—. 4.2
+a op (74.26)
+which again contains 6f only.
+§75. Thermal conductivity and viscosity of a Fermi liquid
+
+The temperature dependences of the viscosity and thermal conductivity of a
+Fermi liquid can be established by stmple qualitative arguments (I. Ya. Pomeran-
+chuk 1950).
+
+According to the elementary formula (8.11) in the kinetic theory of gases, the
+viscosity is 7 ~ mNol, where m is the particle mass, N the particle number density,
+d the mean thermal speed and | the mean free path. In the present case, the
+particles of the kinetic theory are quasi-particles, but since the numbers of each are
+the same the product mN is a quantity independent of the temperature, namely the

@@ -1,0 +1,51 @@
+710 Collisions in Plasmas |
+
+This difficulty may, however, be overcome in a general manner for the case of a
+collisionless plasma. For such a plasma, the problem of fluctuations in a stationary
+non-equilibrium state has a particularly natural formulation, since in the absence of
+wn external field any distribution functions f,(p) depending only on the particle
+momenta are a Stationary solution of the transport equation. The correlation
+function of fluctuations relative to such a distribution will depend, as in the
+equilibrium case, on the coordinates of the two points and on the two times only
+through the differences r=rj— 12, t = t:— t2. If the plasma is collisionless, the times
+t considered are much less than 1/v, where v is the effective collision frequency.
+The method given below is applicable in just these conditions; the plasma is
+throughout treated as collisionless. The method is based on a direct averaging of
+the products of the exact fluctuating distribution functions f,(t, r, p).7
+
+These functions satisfy the equations
+
+df, _ of, ofa Op Of,
+Sia = Sa py. Sep, SP. Taig 51.1
+dt at’ or “ar ap 61D
+where @ is the exact electric field potential, which satisfies the equation
+Ag=-—4a >. e, | fad?p. (51.2)
+Equations (51.1) are the analogue of Liouville’s theorem. In these exact equations,
+collisions have not yet been neglected. The exact distribution functions
+fult,r, p) = > Slr—ra(O15[p— pa(t)] (51.3)
+(with summation over all particles of type a) take account of particle motion along
+paths r=r,(t) that are exact solutions of the equations of motion for interacting
+particles. Equations (51.1) are easily verified by direct differentiation of the
+expressions (51.3), using the equations of motion of particles in a self-consistent
+field.
+
+Equations (51.1) and (51.2) themselves are not very useful; to apply the dis-
+tribution functions in the form (51.3) would mean following the motion of each
+particle separately. However, if they are averaged over physically infinitesimal
+volumes,} the ordinary transport equations are obtained. Putting f, = f, + 5f.,
+gy = ¢ + 5g, and averaging the equations (without any approximation), we obtain
+
+fo, fe _ , 8b. fa (26¢ d5f )
+Step y.Da_¢ Pda - ha. 4
+at’ ar “or ap “Nar ap?” (51-4)
+Ag=—40 De | fod’p. (51.5)
+a
+The right-hand side of (51.4) is the collision integral.§
+
+tlt is due to N. Rostoker (1961) and to Yu. L. Klimontovich and V._P. Silin (1962)
+
++Or, equivalently, over the initial conditions of the exact mechanical problem, corresponding to a
+specified macroscopic state.
+
+§We shall return to this expression at the end of the section, and meanwhile note only that it
+corresponds to the right-hand side of (16.7) in the case where the particles have a Coulomb interaction

@@ -1,0 +1,46 @@
+162 Collisionless Plasmas
+Tlv <p since T < er. Thus in either case it is sufficient if
+
+hkd <T. (40.2)
+Lastly, the frequency must satisfy the condition
+
+hw <e,: (40.3)
+the field energy quantum must be small in comparison with the mean electron
+energy (but this condition is usually unimportant).
+
+Let us now consider the dielectric properties of the plasma without imposing the
+conditions (40.1)-(40.3) on the electron component; the ion component may remain
+non-degenerate. We shall calculate the electronic part of the permittivity. The
+condition for the interaction of the plasma particles to be negligible will again be
+assumed satisfied:
+
+e?N-'? <é; (40.4)
+when é ~ ef, this becomes N,'? > me?/h?, or e*/five <1 (cf. SP 1, §80; SP 2, §85).
+
+The abandonment of the condition (40.2) means that the quantum-mechanical
+equation for the density matrix must be applied from the start. Since the interaction
+between electrons is neglected, we can immediately write a closed equation for the
+one-particle density matrix p,,.,(t, t1.12) (where , and g2 are the spin indices). We
+shall assume that the electron distribution is independent of the spin, i.e. the
+dependence of the density matrix on the spin indices is separated as a factor 8.,.,,
+which will be omitted. The spin-independent density matrix p(t, r,,r2) satisfies the
+equation
+
+ihdplat = (Hi — A4)p, (40.5)
+where H is the electron Hamiltonian in the external field, and the suffixes | and 2
+indicate the variable (r; or r2) on which the operator acts (see QM, § 14). This
+equation replaces the classical Liouville’s theorem df/dt=0 for the classical
+one-particle distribution function.
+
+As in §29, we shall calculate the longitudinal permittivity. Accordingly, we
+consider an electric field with a scalar potential g(t, r), and the electron Hamil-
+tonian thus becomes
+
+H =—(h’/2m)A — eg (tr). (40.6)
+
+Assuming the field to be weak, we put
+
+Pp = pot — 12) + Sp(t, r, 12), (40.7)
+where py is the density matrix of the unperturbed stationary and homogeneous (but
+not necessarily equilibrium) state of the gas; the homogeneity implies that po
+depends only on the difference R = r,;— 1). The density matrix po(R) is related to the

@@ -1,0 +1,49 @@
+402 The Diagram Technique for Non-equilit m Systems
+
+First of all, as in the “ordinary” diagram technique with T=0, only the
+connected diagrams (not containing separate vacuum loops) need be considered.
+The vacuum loops cancel out, as is easily seen by examining the first few diagrams,
+which show the general principle involved.
+
+If all the contractions that yield a connected diagram are made in the factor
+TY ,h,'S in (93.1), we obtain terms represented by the ordinary diagrams described
+in SP 2, §13, though of course with a different specific form for the functions
+corresponding to the continuous lines. These are diagrams in the coordinate
+representation; the change to the momentum representation is unsuitable for
+non-equilibrium states (when the G functions depend on the variables X,; and X,
+separately). Other terms arise from contractions involving also -operators from
+§-'= §'. In each order of perturbation theory, they are obtained from the ordinary
+terms on replacing any factor V from § by a factor from §*. Such terms are
+represented by diagrams of the same graphical form but with a somewhat different
+rule for reading them. The changes result from three causes: (1) in S* the
+interaction operators appear as +iV, not —iV as in S; (2) all the ‘Y-operators in S*
+are always to the left of the operators in the product TY, ¥,*S; (3) within the factor
+§*, the operators are ordered as a T (not T) product.
+
+Let us now consider how these changes affect the construction of the diagram
+technique in the simple case of a system of particles (fermions, say) in an external
+field U(t,r) = U(X).
+
+The first-order terms in the expansion of the expression (93.1) are
+
+~ _ ave é
+The second term in this sum is characteristic of the situation in question; on
+averaging over the ground state, only the first term would have to be considered. In
+the first term, all four ¥-operators are in the T product; their contractions in pairs
+according to
+a
+TY, Yl-7 Yu) (93.4)
+| Cena
+give factors GQ~ and G{}~. In the second term, the Y-operators contracted are
+not mutually ordered by T or T:
+"1
+TU UYITYYD; (93.5)
+Ls
+their contractions give factors GY*~ and G{}-t; +iU; replaces —iU.
+
+The graphical elements differ from those occurring in the ordinary diagram
+technique by having additional symbols + or — at the ends of the lines. Broken
+lines with + or — at one end (a vertex of the diagram) denote factors +iU(X) or
+—iU(X):
+
+coro +iU(X), ------=-iU(X) (93.6)

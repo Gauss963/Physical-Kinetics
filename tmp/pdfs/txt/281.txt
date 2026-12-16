@@ -1,0 +1,47 @@
+272 Instability Theory
+condition
+dw/{dk = 0, (62.10)
+i.e. w, iS a Saddle point of the analytic function w(k).
+The integral (62.8) taken over the neighbourhood of the point k = k, is
+eikex
+oq : 2.11
+g(a, x) Vw)’ (62.11)
+the function g(a, x) thus has a square-root pole at w = w,. The integral (62.2), taken
+now over the neighbourhood of the point w = w,, as a function of t and x, has the
+form
+i ~itwt-kowd
+we tke), 62.12
+w(t, x) Vie ; ( )
+since this asymptotic expression has been derived for t > © and fixed x, it is valid
+only if |k.x| <Jwt|.
+
+Although the coalescence of roots of the dispersion relation is the principal
+source of singularities of g(w,x) (and usually determines the nature of the
+instability), another type of singularity may be mentioned, which occurs at a
+frequency for which the root |k| > ©.t The imaginary part of such a frequency o,,
+however, is in practice always negative and therefore certainly cannot cause
+absolute instability (if w.” were positive, the system under consideration would be
+unstable with respect to oscillations of infinitesimal wavelength). We shall meet
+such a case later; see (63.10).
+
+As has already been emphasized, an instability convective in one frame of
+reference (the laboratory frame) may be absolute in another frame. Let us seek the
+speed V of the frame in which the instability is absolute and has the greatest
+growth rate.
+
+The change from the laboratory frame to one moving with speed V is made by
+changing w to w — kV in all formulae. As we have seen, the value w, corresponds
+to the instant when, as w” decreases on the w-contour, two poles of the function
+1/A(w, k) in the k-plane coalesce, and these poles must approach from opposite
+sides of the real axis, so that one of them must first cross that axis. Let wax
+denote the maximum value of w” (independent of V) for real k. Since w-."(k, V) is
+certainly less than the value of w” at which the pole crossed the real axis, we have
+we"(k, V) < winx for all V. This means that the highest value of w,” is reached if the
+poles coalesce on the real axis at the maximum of w"(k). Replacing w(k) by
+w(k)—kV in (62.10), and separating the real and imaginary parts of the equation
+
+tSuch a root causes an essenlial singularity of g(«,x). For example, if [k|>< according to
+k " = C(w — a), the contribulion from the neighbourhood of the singularly to the integral (62.8) is
+
+xe { ix }
+e(o, °PliC(o als

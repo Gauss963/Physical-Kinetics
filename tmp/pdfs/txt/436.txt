@@ -1,0 +1,40 @@
+CHAPTER XII
+KINETICS OF PHASE TRANSITIONS
+§99. Kinetics of first-order phase transitions. Nucleation
+THE basic ideas of the thermodynamic theory of nucleus formation in a phase
+transition are as follows (SP 1, §162).
+
+The change from a metastable to a stable phase occurs as the result of fluctuations
+ina homogeneous medium, which form small quantities of a new phase, or nuclei. The
+energetically unfavourable process of creation of an interface, however, has the
+result that when the nucleus is below a certain size it is unstable and disappears
+again. Only nuclei whose size a ts above a definite value a,, (for a given state of the
+metastable phase) are stable; this is called the critical size, and nuclei of this size
+will be called critical nucle.t They are assumed to be macroscopic objects
+containing large numbers of molecules. The entire theory is therefore valid only for
+metastable states that are not too close to the limit of absolute instability of the
+phase; as this limit is approached, the critical size decreases to a value of the order
+of molecular dimensions.
+
+With a purely thermodynamic approach, one can put only the problem of
+calculating the probability of occurrence in a medium of fluctuational nuclei of
+various sizes, the medium being regarded as in equilibrium. This is a point of
+fundamental importance. Since the state of the metastable phase does not actually
+correspond to complete statistical equilibrium, this treatment applies only to times
+much less than the critical nucleus formation time (reciprocal probability per unit
+time), after which the change to the new phase occurs in practice, and the
+metastable state ceases to exist. For the same reason, the thermodynamic cal-
+culation of the formation probability is feasible only for nuclei with size a < ag;
+larger nuclei develop into the new phase. That is, such large fluctuations are not
+among the group of microscopic states which correspond to the (metastable)
+macroscopic state under consideration.
+
+Instead of the thermodynamic probability of nucleation, we shall refer to a
+quantity proportional to this, the ‘equilibrium’ (in the sense mentioned) dis-
+tribution function for nuclei of various sizes existing in the medium, denoted by
+fo(a); fo da is the number of nuclei per unit volume of the medium with sizes in the
+range da. According to the thermodynamic theory of fluctuations,
+
+fo(a) x exp{— Rnin(a)/T}, (99.1)
+tin SP 1, § 162, only nuclei of the new phase which have just this critical size were considered.
+427

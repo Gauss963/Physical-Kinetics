@@ -1,0 +1,39 @@
+54 Kinetic Theory of Gase.
+We now take as the X,, in the general statement of Onsager’s principle (§9), the
+vectors
+1 1 av,
+X= Vv. X.=s
+I a tf, 2 T an
+A comparison of (14.15) with the expressions (9.3) shows that the corresponding
+quantities X, are the vectors
+x = Qsurt> X = nV.
+The ‘‘equations of motion” (9.1) are the relations (14.12) and (14.14); writing these
+as
+k= TeX. = npT’X,
+we obtain the required relation
+eo = Typ (14.16)
+(L. Waldmann 1967).
+PROBLEMS
+
+Prowi.EM 1. Two vessels containing a gas at different temperatures T; and Tz are connected by a
+long tube. As a result of thermal slip, a pressure difference is established between the gases in the two
+vessels (thie thermo-mechanical effect). Determine this difference.
+
+SOLUTION. The boundary condition at the surface of the tube for Poiseuille flow under the influence
+of the pressure and temperature gradients, with allowance for thermal slip, is v = pp dT/dx at r=R
+(where R is the tube radius and the x-axis is along the length of the tube). We find in the usual way (see
+FM, §17) the velocity distribution over the tube cross-section:
+
+p= oP Re yg yp aE
+r= an dx (R°-r)+p x
+The mass of gas flowing through a cross-section of che whe per unit time is
+__aR* dP 247
+Q= 8n dx * PHAR dx’? mM
+where p is the gas density. In mechanical equilibrium Q = 0, whence
+dP _8np aT
+dx = Ro dx”
+Integration over the whole length of the tube gives the pressure difference:
+P2- Pi = (8np/R’)(T2- Ti)
+(if Tz — T is fairly small, 7 and » may be taken as constants). An estimate of the order of magnitude of
+the effect by means of (14.13) and (8.11) gives
+SP/P ~ (IR)STIT.

@@ -1,0 +1,39 @@
+§84 Galvanomagnetic Phenomena in Strong Fields. General Theory 359
+
+Let us now construct the transport equation describing galvanomagnetic
+phenomena.
+
+The distribution function is here suitably expressed not in terms of the Cartesian
+components of the quasi-momentum p but in terms of other variables 1elated to the
+electron trajectory: the energy €, the quasitmomentum component p: along the
+magnetic field (the z-axis) and the “time for the electron to move along the
+Momentum trajectory” from some fixed point to the point in question. This latter
+variable, which we denote by 7, is brought in by means of the quasi-classical
+equation of Motion of a Conduction electron in a magnetic field,
+
+dp/dzt =—evx Bic, v= delap;
+the x- and y-components of this are
+dp,idt =—ev,Bic, dp,fdz = ev, Bic. (84.2)
+Taking the sum of the squares of these equations and using the element of length
+ds on the momentum trajectory in the xy-plane (ds? = dp,?+ dp,2), we obtain
+dz =(cleB) ds[v,, vy =02 + v; (84.3)
+integration of this equation gives the new variable 7 in terms of the old variables p,,
+Ps p:-
+The left-hand side of the transport equationt is, in the new variables,
+dn _ an on an
+Or SN 4.4
+dt de ap, Ps OT 7 (84.4)
+The distribution function will, as usual, be sought in the form
+n = no(e) + SA(E, p., 7)- (84.5)
+It has been shown at the end of §74 that, in static electric and magnetic fields, the
+transport equation, linearized with respect to 65n, for quasi-particles in a Fermi
+liquid has the same form as for particles in a Fermi gas. The derivatives €, p, and 7
+are to be expressed by means of the equation of motion of an individual electron in
+an electromagnetic field:
+p= —eE-evxXBilc. (84.6)
+Hence we have
+é = (de/Op). p= —ev.E;
+
++The use of the quasi-classical transport equation implies the neglect of effects due to quantization of
+
+energy levels in the magnetic field. These will be discussed in §90.

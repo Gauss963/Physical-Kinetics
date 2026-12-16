@@ -1,0 +1,36 @@
+§5 The Change to Macroscopic Equations 13
+Applied to the integral (4.3), the rule (4.4) gives
+1 rere ‘g?
+asiat = 5 [ w'f fi log ('filsfy aT dV
+=5 | w'fhex log x dT dV,
+where x = f’filffi- Subtracting from this equation half of the zero integral (4.5), we
+convert it to
+1
+dS/dt = sf w’ ffi(x log x —x +1) d‘T dV. (4.6)
+The function in the parentheses in the integrand is non-negative for all x >0; it is
+zero when x = 1, increasing on either side of that point. By definition, the factors
+w’, f and f, in the integrand are also positive. We thus obtain the required result,
+dS/dt = 0, (4.7)
+expressing the law of increase of entropy; the equality occurs at equilibrium.
+Note that, since the integrand in (4.6) (and therefore in (4.3)) is non-negative, not
+only the whole integral (4.3) over dI dV but also that over dI alone is positive.
+Thus collisions increase the entropy in each volume element of the gas. This does not,
+ofcourse, implythat the entropy itself increasesin every volume element, since it can be
+transferred from one region to another by the free motion of the molecules.
+85. The change to macroscopic equations
+The Boltzmann transport equation gives a microscopic description of the way in
+which the state of the gas varies with time. We shall show how the transport
+equation can be converted into the usual equations of fluid mechanics, which give a
+less detailed, macroscopic description of this time variation. The description is
+valid when the macroscopic properties (temperature, density, velocity, etc.) of the
+oh vary sufficiently slowly through its volume: the distances L over which they
+Change appreciably must be much greater than the mean free path | of the
+Molecules.
+It has already been mentioned that the integral
+N(ar)= | fqe,.D ar (5.1)
+res aul distribution density of gas molecules; the product p=mN is cor-
+Pondingly the mass density of the gas. The macroscopic velocity of the gas is
+ft .
+waste Foot of the law of increase of entropy by means of the transport equation is due to Boltzmann, and
+Boltz St microscopic proof of that law. As applied to gases, the law is often called the H theorem, since
+Mann used the symbol H for the entropy.

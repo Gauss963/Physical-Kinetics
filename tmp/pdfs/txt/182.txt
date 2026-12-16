@@ -1,0 +1,43 @@
+§42 Energy Transfer Between Electrons and Tons 173
+in the weak form
+ka<l, w<od,a/a,
+with < in place of <.
+PROBLEM
+It has been shown in §34 that, afler the perturbalions of the elecIron density with wave vector k have
+been removed by Landau damping. the perturbations of Ihe disiribution function continue to oscillate as
+e~*-“ (34,16). Find the damping of Ihese oscillations by Coulomb collisions at times 1 > I/ké.
+Sorurnon. We seek the distribulion funclion in the form
+fafot df, Sf=algve er ())
+where 6f is Ihe perlurbation of the equilibrium. distribution fy, and a is a slowly varying function of Ihe
+velocity (changing appreciably only over runges -# % I/kt). On subslituting (1) in (41.12), we need
+retain in the integrand only Ihe lerm
+— folp')a5f (pap = (ifm )ktSf (p)folp’);
+Ihe remaining terms make only a small contribulion, either because the integral is made small by the
+rapidly oscillating factor exp( — ik . v't) or because they do not contain the factor kt > I/é. For the latter
+reason, too, only the exponentiial factor need be differentialed in the calculation of divys. The transport
+equation then gives
+adalat = ~ k.kpbopt?a,
+where in order of magnitude the coefficients bug ~v’y, with v the collision frequency, Hence
+a(L, v) = aolv) exp{ — 3knkaBapt’}, (2)
+and so the damping time of the oscillations is
+ta ~ v8 (Key??,
+Since the whole theory of Landau damping 1s valid only if ki > v, we have ta <I/v. The result (2) is
+correct if the exponent in it is small compared with the exponent kvt in (1); for this to be so, we must
+have t <(vké) '". In this time, the oscillations are damped by a factor exp[ — V(ki/v)].
+§42. Energy transfer between electrons and ions
+
+The large difference between the electron mass m and the ion mass M impedes
+the transfer of energy between electrons and ions: when a heavy and a light
+particle collide, the energy of each is almost unchanged. The establishment of
+equilibrium among the electrons alone and the ions alone therefore takes place
+considerably more quickly than that between electrons and ions. This may easily
+give rise to a Situation where the electron and ion components of the plasma each
+have a Maxwellian distribution but with different temperatures T, and T;, of which
+T, is usually the greater.
+
+The difference between the electron and ion temperatures causes an energy
+transfer between the two components of the plasma, which may be determined as
+follows (L. D. Landau 1936).
+
+We shall temporarily denote by a prime the quantities pertaining to electrons,
+leaving unmarked those pertaining to ions. The change in the ion energy per unit

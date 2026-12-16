@@ -1,0 +1,44 @@
+847 { Interaction via Plasma Waves 195
+where n iS a Unit vector along vx v'. Direct calculation of the Jacobian of the
+transformation shows that d’k is replaced by d« dk, dk,/|v x v'|. The integration
+over dk, dk, removes the delta functions (which make k, = k, = 0), and then k = xn.
+The variable «x takes both positive and negative values; with integration over
+positive values only, we write
+27re‘n,n, * 8Le'(w, k)]
+() al lp .
+
+B& lv x vy] 2{ [. Kle"(a, K)| dw dk. (47.7)
+
+The permittivity of a two-temperature plasma in the ion-sound wave region (47.5)
+is given byt
+
+€'=1-O7 Jw? + kad,
+ne {Tw 2? a? 2op-2 2 } (47.8)
+"= \2 B (4 p3, OxPC w [2k*v4;) }.
+The main contribution to the integral over dx in (47.7) comes (as will be confirmed
+by the subsequent calculation) from the range a,« >1; the last term in e'(w, «) is
+therefore negligible. Since
+8(1 — OP fw”) = 3.0,[6(w — Q)) + &(@ + 2),
+the integration over dw in (47.7) gives
+47e‘Q,; dx
+(PD “if
+Bap = Natlg lv xv | Ke" Kk)"
+or, substituting the expression for e” and using the variable & = «?a?,
+2V (2returad { dé
+(pd _ TeGe
+= tag 42 -sdS:C cee ee .
+Bay = nate va? | T+ exp(— 126430) (47.9)
+where
+L, = log(Qfv$-10.40§) = log(z2MT2/mT?). (47.10)
+Because of the conditions (47.5), the integration in (47.9) must be taken over the
+range (Qja/Q.a.)° <& <1. Since the integral converges for small €, the lower limit
+may be taken as zero.
+
+As L,> ©, the integral in (47.9) tends to zero; assuming that L, is fairly large, we
+shall calculate it in the logarithmic approximation, i.e. take only the first term in
+the expansion in powers of 1/L,. The main contribution to the integral comes from
+the range where the exponential term in the denominator is negligible. For this, we
+must have— 1/2€+4L,>1, i.e. the integral is to be taken from 0 to I(L,— 1) ~ WL,
+
+tSee (33.3). The ionic contribution to e€” is also included in (47.8). Although it is exponentially small in the
+Tegion (47.5), it determines the range of integration in (47.9) below.

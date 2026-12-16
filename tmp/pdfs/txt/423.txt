@@ -1,0 +1,42 @@
+414 Superconductors
+Using Gor’kov’s equations, we calculate the correction linear in A to the Matsubara
+Green’s function:
+
+G(r, rit T2542) = GTi — 72, 01 — 12) + S(T, 113 72, 12)3 (96.6)
+because of the “homogeneity in 7” and the spatial homogeneity of the unperturbed
+superconductor, 4 depends only on the differences of its arguments. The current
+density j(7.r) is expressed in terms of the Green’s function by
+
+- 2
+: Cre, bor e*N
+11) = 2 [0-9 GS 1 Perrone SAGs (96.7)
+where N is the number density of particles.+ With the field (96.5), this relation has
+in practice the form
+i(z, r) = — Qu (fs, K)ACs, r). (96.8)
+The coefficient Qyy is the Matsubara susceptibility, and by (91.18)
+Q(ilg|, k) = Qu (Zs. k). (96.9)
+To determine the required function Q(w,k), it is necessary to make an analytical
+continuation from the points w = i[{,{ to the whole of the upper half-plane.
+
+The calculation of Qy is similar to the calculations in SP 2, §51. In the potential
+gauge with div A= 0, there is no correction to the gap A in the energy spectrum,
+and the linearized Gor’kov equations for the Green’s functions @ and ¥ are
+
+a,A i) Ai)
+
+_— +— + . i 7 OT! . f ,
+[ an | Im »|s (arc ryt A¥(s, 437, 4’)
+= 22 ater). VO%r- 7 r—r)
+
+me MPP): > >
+(96.10)
+a,A =
+a ne Gill), of pf) (1), wrt pl
+EE om »|s (7,73 7', 0’) -AG(z, r3 7’, r')
+= je A(z, r) VF - T,r—-r)
+mc a ? .
+With a field of the form (96.5), we can at once separate the dependence of G”
+and ¥ on the sums t+ 7’ and rt+r’, putting
+@ = g(r —7',r—r’) exphik. (rt r)— G(r + 79) (96.11)
+tCf. SP 2 (51.17). In making comparisons with the formulae in SP 2, §51, it must be remembered that
+e is now a positive quantity, the unit charge.

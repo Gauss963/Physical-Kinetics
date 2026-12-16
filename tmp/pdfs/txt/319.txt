@@ -1,0 +1,48 @@
+310 Insulators
+
+phonons must be defined with sufficient precision: when changed by the absorption
+of a sound quantum, they must come into a range outside the quantum uncertainty
+due to the finite mean free path, and this is ensured by the inequality fl> 1. In
+practice, such a situation can occur only at low temperatures, when the mean free
+path becomes sufficiently long.
+
+In the first approximation, i.e. when processes involving the smallest number of
+phonons are considered, we have three-phonon processes:
+
+k, +f=k, @,+@=a2, (73.1)
+where w and f are the energy and quasi-momentum of the sound quantum, while
+@1, k, and w2, ki belong to thermal phonons. The latter are @, w2~ T3 ki, ko ~ Tu.
+We shall assume that
+
+fiw < T. (73.2)
+Then w1, @2 and k,, k; are large compared with w and f respectively.
+
+As we have seen in § 68, the conservation laws (73.1) can be obeyed only if the
+speed of the thermal phonon exceeds that of the sound quanta absorbed (or
+emitted). Without entering into a discussion of various possible cases, we shall
+suppose that the sound wave is not “longitudinal” (i.e. does not correspond to the
+acoustic branch of the phonon spectrum for which the speed is greatest), and that
+the condition stated may therefore be satisfied. Since w and f are small, the initial
+and final thermal phonons belong in general to the same acoustic branch of the
+phonon spectrum: at low temperatures, they are long-wavelength phonons.
+
+The probabilities of phonon emission or absorption in a three-phonon process are
+given by (66.9) or (66.11). The occupation numbers N; = N(k,;) and N2.= N(k2) are
+given by the Planck equilibrium distribution function (67.9). A macroscopic sound
+wave corresponds to a very large occupation number for a given phonon state f; in
+comparison with it, unity is of course negligible. Omitting the factor N(f), we
+obtain the probability per sound quantum.
+
+Thus the probability of absorption of a sound quantum in its collisions with
+thermal phonons having all possible values of k; is given by the integral
+
+| Aki kof N\(N2+ D8(@, + @ — @2) PK fQry. (73.3)
+The probability of the inverse process of emission of a phonon f by all possible
+phonons k, is
+
+| Aki kof NAN + 1)8(@; + @ — @2) dk (27. (73.4)
+The function w in (66.9) and (66.11) is written, in accordance with (66.14), in the
+form Ak,k2f, all three phonons being long-wavelength ones (A is a function of the
+directions of all the phonons).
+
+The phonon absorption (the relative rate of decrease of the number of phonons)

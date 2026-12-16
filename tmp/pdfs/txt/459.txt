@@ -1,0 +1,63 @@
+450 Index
+Electrical conductivity—continued Knudsen
+at low temperatures 350-1 effect 6!
+in strong fields 36! number 48
+Electrolytes, ion mobility in strong 108~14 Kohn singularity 165
+Electron capture in plasmas 146-9 Korteweg-de Vries equation 156
+Eleciron-ion energy transfer 173-5
+Electrophoretic corrections 109, 113-14
+Energy, conservation of 14 Landau
+Entropy, law of increase of 13, 30 avoidance rule 122
+External field, gas in 42-7 collision integra) 172
+Extraordinary wave 233 n. cyclotron damping 227
+damping 125
+in magnetoactive plasma 226-3!
+Fermi liquid 312-24 quasi-linear theory 203
+Field peretration depth 369 Langmuir
+Fluctuations 79-88 frequency 129
+in weakly ionized gas 97-102 waves 133; see also Plasma waves
+in plasmas 209-18 Larmor
+Fluid dynamics in magnetoactive plasma 242-5 frequency 219
+Fokker—Planck equation 91 radius 220
+Free-molecular flow 64 n. Liouville’s theorem 7
+Fresnel equation 232 n. Local equilibrium 15
+Logarithmic accuracy 17!
+improved 190
+Galvanomagnetic phenomena 358-68 London case 419
+Gas dynamics of phonons 302-5 Lorentzian plasma _ 177
+Gascousness parameter 1, 67, 116 Lower hybrid frequency 235
+Global instability 283 Low-frequency oscillations 234 n.
+Green’s functions
+advanced 397
+for non-equilibrium system 395-400 Mach number 49 .
+retarded 397 Macroscopic description 13-17
+Growth rate 265 Magnetic field, gas in 42-7
+Guiding centres 256 Ncenetoactive plasma . 217 Is 381-3
+7 agnetoplasma waves in metals 1-3
+Gyro-frequency 219 n. Magnetosonic waves 236
+Matsubara susceptibility 392
+Helicon waves Mean free
+in metals 378-8! path 10 13
+in plasmas 237 of plasma particles 175-7
+Helium, relaxation near A-point 443-7 time Il
+High-frequency oscillations 234 n. Mechano-caloric effect 56
+H theorem 13 n. Metals (IX) 329 ff.
+Hybrid frequencies 235 Mobility 40
+Hydromagnetic waves 236 in electrolytes 108-14
+Momentum, conservation of 14
+Ideal gas 1
+Infinitesimal volume element 3 Navier~Stokes equation 48
+Instability Non-transparency 273
+of finite systems 281-3 Normal processes 285
+growth rate 265 Notation x
+of plasmas (VI) 265 ff. Nucleation 427-32
+Insulators (VI1) 284 ff.
+lonized gas 93-108
+lon-sound waves 137 Onsager’s symmetry principle 25 47
+Order parameter relaxation 438-41
+Ordinary wave 233 n.
+Keldysh diagram technique 395 n., 404
+Kinematic viscosity 49
+Kinetic Permittivity
+coefficients 26-30, 33-4 of collisionless plasma 123, 164
+theory of gases (I) | ff. longitudinal 120

@@ -1,0 +1,63 @@
+\ Index 451
+of magnetoactive plasma 219, 225 S-matrix 7
+of Maxwellian plasma 129-31 Soft mode 444
+transverse 120 Solitary waves see Solitons
+Phase transitions, kinetics of (XII) 427 ff. Solitons 153-61
+Phonon drag 342 n., 350 Spectral (correlation) function 82
+Phonons 284 Stereoisomers 6
+in insulators 284 ff. Superconductors (XI) 413 ff.
+interaction of 284 ff. high-frequency properties 413-23
+interaction with electrons 334-8 Surface impedance 369
+Pippard case 421
+Plasma
+echoes 142 Temperature discontinuity coefficient 52
+frequency 129 Thermal
+resonance frequencies 234 conduction 21-3
+waves 133 conductivity 22, 32
+interaction via 193-6 of Fermi liquid 318-20
+Plasmas 115 ff. of gas in magnetic field 44-5
+collisionless (III) 115 ff. of insulators 292-30!
+electron 121 of Lorentzian plasma 180
+Lorentzian 177 of magnetoactive plasma 249-53
+quasi-neutral 150 of metals 332-42, 349, 351
+two-temperature 152 of monatomic gas 34-5
+of superconductors 424-6
+diffusion coefficient 39
+Quantum diffusion ratio 39
+liquids (VIII) 312 slip 53
+oscillations of conductivity 383-90 Thermoelectric coefficient
+Quasi-classical case 186, 198 in metals 350-3
+Quasi-linear theory 199 in plasmas 179-80
+Thermo-mechanical effect 54
+Three-body interactions 72-7
+Radiative recombination 102-6 Time-reversed transitions 6
+Rarefied gases Transport
+highly 56-67 coefficients, see Electrical conductivity; Thermal
+slightly 48-56 conductivity; Thermoelectric coefficient;
+Recombination coefficient 102 Viscosity
+Relativistic plasma 205-9 cross-section 38, 94
+Relaxation equation 8
+corrections 109-13 approximate solution 30-5
+of perturbation 138-42 Boltzmann 9
+Resistance. residual 329 in Bose liquid 324-7
+Resonant particles 200 in diagram technique 408-12
+Response 273 dynamical derivation 67-72
+Reynolds number 49 in Fermi liquid 312-18
+Runaway electrons 181 for galvanomagnetic phenomena 360
+for phonons in insulators 288-92
+for slightly inhomogeneous gas 17-21
+Scattering including three-particle collisions 72~7
+matrix 7 Trapped particles 147
+of photons 301-2
+Second sound 444
+Self-consistent field 118 Umklapp processes
+Self-energy function 405 in insulators 285
+Senftleben effect 45 n. in metals 324-5
+Shubnikov-de Haas effect 383 Upper hybrid frequency 235
+Signal 273
+Skin effect 368
+anomalous 370 Virial expansions 77
+infra-red 376 Viscosity 24-6, 33
+Slip of Fermi liquid 318-20
+coefficient 52 of gas in magnetic field 45-6
+thermal 53 of magnetoactive plasma 253-5

@@ -1,0 +1,52 @@
+§15 Phenomena in Highly Rarefied Gases 57
+The integral on the left multiplied by dI’ is the number of molecules incident
+on unit area of the surface per unit time and scattered into a given range df’;
+the integration is taken over the range of values of f that corresponds to molecules
+moving towards the surface (n being a unit vector along the outward normal to
+the surface of the body). The expression on the right of (15.2) is the number of
+molecules leaving unit area of the surface per unit time. The values of Ff on each
+side of the equation must correspond to molecules moving away from the surface.
+
+In equilibrium, when the temperature of the gas is the same as that of the body,
+the distribution function must have the Boltzmann form for both the incident and
+the reflected particles. Hence it follows that the function w must satisfy identically
+the equation
+
+[ wi, Dn.ve’™ df= neve, (15.3)
+n.v-O
+which is obtained by substituting in (15.2) f(P) = constant x exp(— e/T)), with T, the
+temperature of the body.
+
+In the general formulation described, the solution of the problem of highly
+rarefied gas flow is of course very difficult. The problem can, however, be more
+simply stated in the limiting case where the gas is so highly rarefied that I/L> 1.
+
+A large class of such problems relate to situations where a considerable mass of
+gas occupies a volume large compared with the dimensions L of solid bodies
+immersed in the gas, and also compared with the mean free path I. Then collisions
+of molecules with solid surfaces are comparatively rare, and are unimportant
+relative to collisions between molecules. If the gas itself is in equilibrium, with
+temperature T2, we can assume under these conditions that the equilibrium is not
+destroyed by the immersed body. There may be any temperature difference
+between the gas and the body. The same is true of the macroscopic velocities.
+
+Let 7 = T,— T, be the difference between the temperature of the gas and that of
+some part df of the surface of the body, and V the velocity of the gas relative to the
+body. For non-zero 7 and V there is heat exchange between the gas and the body,
+and a force is exerted on the body by the gas. Let q be the dissipative heat flux
+from the gas to the body, and let F— Pn denote the force per unit area acting along
+the outward normal n at each point on the surface of the body. The second term
+here is the ordinary gas pressure; F is the additional force under consideration, due
+to 7 and V. The quantities g and F are functions of 7 and V, and are zero when
+these are zero.
+
+If z and V are sufficiently small (+ with respect to the temperatures themselves of
+the gas and the solid, V with respect to the thermal velocity of the gas molecules),
+then q and F can be expanded in powers of 7 and V as far as the linear terms. Let
+F, and V, denote the components of F and V along the normal n; F, and u, their
+tangential parts, which are vectors having two independent components. Then the
+€xpansions mentioned are
+
+q = at + BY,, F, = yt + 8V,, F; = 0V,, (15.4)
+where a, B, y,,@ are constants (or rather functions of temperature and pressure),
+Characteristic of any given gas and solid material. The “scalar” quantities q and F,

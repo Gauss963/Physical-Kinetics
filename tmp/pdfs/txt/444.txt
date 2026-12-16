@@ -1,0 +1,39 @@
+§100 Kine‘ics of First-order Phase Transitions. Coalescence 435
+a v>% Y <Yo ¥=%
+dr
+- ~
+Y ue
+FIG. 34.
+
+Thus the function y(t) must tend to the limit yo and must do so from below: if it
+did so from above, or if y = yo exactly, all points with u > uo, moving to the left,
+would still become “stuck” at u = Uo (where du*/dz = 0), and equation (100.5) could
+not be satisfied, as in the case y(©) > yo. We must therefore have
+
+y(7) = F1- e%(7)}, (100.11)
+with € > 0 as > ©&, The points approaching from the right pass more and more
+slowly through the “hold-up” point u = uo. Their rate of passage is governed by the
+function e(7), which must again be determined from the equation of motion (100.9)
+and the equation of conservation of matter (100.5).
+
+Near the point u = uo, equation (100.9), with y from (100.11), is
+
+du
+
+dt = 3 Whe
+With a new unknown function, the ratio z =(u—})/e of two small quantities, we
+can write this equation as
+
+Bde 2 343oq (y= Mla)
+De de z at azn n da; ) (100.12)
+Analysis of this, similar to that of (100.9), leads to the conclusion that as 7 > « the
+function (7) must tend asymptotically to a finite limit no= 2/V3, the value for
+which the right-hand side of (100.12) as a function of z touches the abscissa axis at
+the hold-up point z) = V3/2. The asymptotic equation 7» = no gives the limiting form
+€(7) = V3/27. (100.13)
+
+When 7?> 1, the correlation term in (100.11) may be neglected. The equation
+I/y =x? dx/dt = 4/27 then gives the limiting form of the time dependence of the
+critical radius:
+
+X(t) = Ged t)/acx(0) = (41/9). (100.14)

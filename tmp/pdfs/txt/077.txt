@@ -1,0 +1,52 @@
+68 Kinetic Theory of Gases
+With Hamilton’s equations
+fa = OH/ap., pa = — dH/dr, (16.3)
+this gives
+af”) N (ae . af™ . } af"
+4 + 4. 4+. = =0 16.4
+at >, ar, "Op, PS dt” (16.4)
+where the t, =v, and p, are assumed to be expressed in terms of 7), 72,... by
+means of equations (16.3). Equation (16.4) expresses the content of Liouville’s
+theorem.
+We write the Hamiltonian function for a monatomic gas in the form
+Z
+H=> P+ S Ulra—ro))- (16.5)
+as 2m 4 Sex
+Here it is assumed that there is no external field, and that the interaction between
+the gas particles reduces to the sum of their pair interactions.t Equation (16.4) then
+becomes
+(A) N a (N) F) iN) au,
+af +3 (Ay, 4. 5 eh 2, (16.6)
+ots se Ler, OPa bea OF
+where U,, (a¥ b) denotes U(\ra~—r»)).
+
+Let us now integrate this equation over dz,...dzy. Then, of all the terms in the
+sum in (16.6), only those remain which involve differentiation with respect to p; or
+ri; the integrals of the other terms are transformed into integrals over infinite
+surfaces in momentum or coordinate space, and are zero. Thus we have
+
+af(t, 71) aft, 71) | AU 2 , aft, 1, 7)
+POW yy, FA Ty | ae ONS Th TH ay, 16.
+at ! ar yan ap > (16.7)
+where f” is the two-particle distribution function normalized to unity, i.e. the
+integral
+FG, Ths 7) = [re dt; wee dty3 (16.8)
+the factor NW in (16.7) takes account of terms that differ only in the nomenclature of
+the variables of integration; strictly speaking, the number of such terms is W —1,
+but this is very large and may be replaced by
+
+Similarly, integrating (16.6) over dz3... dtv, we obtain
+
+(2) (2) (2) (2) (2)
+fy, yy, FO Un af aU | af”
+
+ot on 0m On Op, Om dApy
+
+af aU, of? aU,
+=n | [2 eee Se d73, 16.9
+Opi Or; Op. dare 3 ( )
+where f(t, 71, 72, 73) is thé three-particle distribution function.
+
+{The latter assumption constitutes a model, but it does not affect the result in the first approximation
+(which corresponds to the Boltzmann equation): in this approximation, only pair collisions of particles
+occur, in which other (non-pair) interactions play no part.

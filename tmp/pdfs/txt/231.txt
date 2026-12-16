@@ -1,0 +1,45 @@
+222 Plasmas in Magnetic Fields
+With this notation, (53.6) becomes
+ddfldgp + i(a + B cos pdf = Q(~); (53.11
+the arguments v, and v, of Q are omitted. The solution is
+e
+$ = oe laetB sin »| eilao'tB sin 9) f d an
+f c Qe’) de
+or, with the change of variable of integration g' = ¢ — 7,
+2 ~ C-~ = " .
+of = e Bane | eB sinte—-tet Op — 7) dz.
+0
+The constant C is determined by the condition that the function &f be periodic in
+g with the period 27. Since the integrand and the coefficient of the integral are
+periodic in ¢, this condition is satisfied if the limits of integration are independent
+of ¢, for which we must take C= or C =~. The choice between these two
+possibilities is decided by the Landau contour rule (29.6): the integration is to be
+taken with w>w+i0, ie. a->a—i0. Such an integral is convergent only with
+C =f. The final result is
+of = e #8 ve [ eb sinte~7-ior Oy _ 7) dt
+0
+=| exp{— iat — 2iB cos(e — 37) sin 47}Q(~ — 7) dz. (53.12)
+0
+
+In the limit By 0, this should become (29.2). To tuke the limit, we note that for
+a > | the important range in the integral is 7 < |. Then sin(p — 7) ~ sing — 7 COs ¢,
+and the integral becomes
+
+of = Q(e) [ete dr
+0
+* _k.v—
+= a) [ exp{ ir el dz.
+
+0 WRe
+
+Taking the integral with w > w + i0, we obtain
+5f = Quzli(k .v— w), (53.13)
+
+the required result.
+
+If the field frequency is equal to the Larmor frequency we. or a multiple of it, we
+have simple or multiple cyclotron resonance (of the electrons). To study the
+dielectric properties of the plasma near such resonances, a different method of
+
+tThis conclusion depends on the sign of w in the exponent. For ions, the charge ~e is replaced by ze,
+so That wee > ~ws. Then a >a +i0 when w— w +i0, and C would have to be taken as ~~.

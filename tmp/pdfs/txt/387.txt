@@ -1,0 +1,35 @@
+378 Metals
+The conductivity is then
+o = i107 470. (87.7)
+The value of ( is determined only by the parameters of the electron spectrum of the
+metal; as a rough estimate, therefore, it is equal to er/h, the Fermi limiting energy,
+Since the present theory is restricted by the condition hw <er, we have 1 > w.
+The penetration of the field into the metal is described by equation (86-4), which,
+On substitution of o from (87.7), becomes
+E" — (7/c2)E = 0.
+The solution which tends to zero as x > © is
+E=Ee, 6 =c/Q; (87.8)
+for typical metals, c/Q ~ 10cm. The field is therefore damped exponentially, the
+penetration depth being independent of the frequency. The relation between the
+electric and magnetic fields is now given (as is easily seen by means of the first
+equation (86.3)) by (86.8) with impedance
+{= —iwdlc = —iw/Q. (87.9)
+The purely imaginary impedance denotes total reflection of the electromagnetic
+wave from the surface of the metal, without dissipation. This is to be expected,
+since the approximation used has taken no account of collisions of electrons, which
+are the cause of dissipation.
+With (87.7), the basic conditions for this theory to be valid may be written
+Q> w > Oovgle. (87.10)
+The left---and inequality is usually compatible with hw > ©, where © is the Debye
+temperature. The Fermi parameter ve and the function f in (87.3) must then be
+taken not on the Fermi surface itself but for |e — e-|> ©. It has been shown in SP
+2, $65, that the electron-phonon interaction has the result that ve in this range
+differs from that in the range |e —er|<© (which is important, for instance, as
+regards the static properties of the metal at low temperatures); the same is true of
+the quasi-particle interaction function f.
+§88. Helicon waves in metals
+The fact that an external alternating magnetic field does not penetrate into a
+metal means that undamped electromagnetic waves with frequencies up to the
+plasma frequency (w ~ ©) cannot propagate in a metal.
+The position is quite different, however, in the presence of a static magnetic field
+B. This field alters the motion of the electrons and therefore greatly affects the

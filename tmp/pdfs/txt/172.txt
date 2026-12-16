@@ -1,0 +1,30 @@
+§40 rmittivity of a Degenerate Collisionless Plasma 163
+(unperturbed) electron momentum distribution function no(p) by
+no(p) = N | pofR)yeW'?"®* dx, (40.8)
+where W, is the total number of electrons; see SP 2 (7.20). The function n(p) is
+defined as the occupation numbers of quantum states of electrons with definite
+values of the momentum and the spin component. The number of states in an
+element d’p of momentum space and with either value of the spin component is
+2 d’p|(2ah)’. Hence n(p) is related to the distribution function f(p) used previously
+by
+f(p) = 2n(p)(2ahy’. (40.9)
+Substituting (40.7) in (40.8) and omitting terms of the second order of smaliness,
+we obtain a linear equation for the smal! correction to the density matrix:
+8, W
+[is art om (Ai- A») apt, r1, F2) = — e[p(t, r1) — e(t, r2)] por — ¥2). (40.10)
+Lett
+p(t, r) = pce. (40.11)
+Then the dependence of the solution of (40.10) on the sum r, +r (and on the time)
+can be separated by putting
+dp = explik . (11+ 1) — iwt }eux(r1 — 12). (40.12)
+Substituting this expression in (40.10), we obtain an equation for g.x(R):
+[ie +f (V + }ik)— fe (v- siny' |g (R) = — egas(ei*’— e**-™) po(R)
+2m ? 2m ek Purl POWs).
+We can now apply a Fourier expansion with respect to R. Multiplying both sides
+by exp(—ip . R/fi) and integrating over d°x, and using (40.8), we obtain
+[fw — e(p + 3hk) + e(p — Ak) eu(P) = — (C@ord Me) [to(p — atk) — no(p + Sik),
+where e(p) = p’/2m, or equivalently
+Bur(p) = (CPunltN) [no(p + 2k) — no(p — 2k) }(@ — kv). (40.13)
++The Hamiltonian (40,6) must be Hermitian, and so the funclion ¢ in it (and consequently in (40.10)
+also) is real. But, having written down equation (40.10), which is linear, we can solve it for each of the
+complex monochromatic field components separately.

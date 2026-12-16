@@ -1,0 +1,41 @@
+§17 The Transport Equation Including Three-particle Collisions B
+the initial coordinates and momenta in a three-body problem, which will be
+supposed solved in principle.t
+To write down and transform the subsequent formulae, it is convenient to define an
+operator S123 whose effect on a function of the variables 7), 72, 73 (pertaining to the
+three particles in the three-body problem) is to change these variables according to
+Ta Ta = rao + (paolm Xt ~ to),
+- (17.3)
+Pa > Pa = Pao-
+Similarly, the operator $1) will make this change in functions of the variables 7, and
+7, which pertain to the two particles in the two-body problem. An important
+property of the transformation (17.3) is that for times t — to> d/b it is no longer
+time-dependent: for such t — fo, the particles are far apart and move freely with
+constant velocities Vao=pa/m, the values of the rao vary with time as constant
+—Vao(t — fo), and the time dependence in (17.3) disappears. Moreover, if there were
+no interaction between the particles, the transformation (17.3) would reduce to an
+identity: in motion that is free at all times, the right-hand sides are identically equal
+to the left-hand sides. For the same reason, if one of the particles, say particle 1,
+does not interact with particles 2 and 3, then Sy3= S233 the operators Sj. and Sy
+then reduce to unity. It is therefore evident that the operator
+Gay = Si23- S2-$3- S342 (17.4)
+is zero if any one of the three particles does not interact with the other two, i.e. this
+operator separates from the functions the part that is due to the interaction of all
+three particles (whereas the three-body problem also includes, as particular cases,
+pair interactions, with the third particle in free motion).
+With the operator Sj23, (17.2) becomes
+FM, 71, 72, 73) = Sinf Ct, tos TIF M(t, tos TFL tos 73); (17.5)
+where
+F'M(t, to, 7) = f"Uto, — p(t — to)/m, p); (17.6)
+the shift of the argument r in f” compensates that due to the operator $123.
+
+The two-particle distribution f® is obtained by integrating the function f® with
+respect to the variables 73, and integration with respect to 1, and 73 gives the
+distribution function f”:
+
+6, 1,12) = | F%t, tT 79) drs (17.7
+6%, 1) = [ fC, 1, 12.73) dra drs (17.8)
+
+In practice, of course, an analytical solution of the three-body problem can be given onlv in a few
+
+Cases such as that of hard spheres.

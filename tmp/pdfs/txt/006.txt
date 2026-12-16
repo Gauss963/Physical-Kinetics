@@ -1,0 +1,41 @@
+{ Contents Vii
+§ 72. Sound absorption in insulators. Long waves 305
+§ 73. Scund absorption in insulators. Short waves 309
+VII. QUANTUM LIQUIDS
+§ 74. Transport equation for quasi-particles in a Fermi liquid 312
+§ 75. Thermal conductivity and viscosity of a Fermi liquid 318
+§ 76. Sound absorption in a Fermi liquid 320
+§ 77. Transport equation for quasi-particles in a Bose liquid 324
+IX. METALS
+§ 78. Residual resistance 329
+§ 79, Electron—phonon interaction 334
+§ 80. Transport coefficients in metals. High temperatures 339
+§ 81. Umklapp processes in metals 342
+§ 82. Transport coefficients in metals. Low temperatures 346
+§ 83. Electron diffusion on the Fermi surface 353
+§ 84. Galvanomagnetic phenomena in strong fields. General theory 358
+§ 85. Galvanomagnetic phenomena in strong fields. Particular cases 363
+§ 86. Anomalous skin effect 368
+§ 87. Skin effecl in the infra-red range 376
+§ 88. Helicon waves in metals 378
+§ 89. Magnetoplasma waves in metals 381
+§ 90. Quantum oscillations of the conductivity of metals in a magnetic field 383
+X. THE DIAGRAM TECHNIQUE FOR NON-EQUILIBRIUM
+SYSTEMS
+§ 91. The Matsubara susceptibility 39]
+§ 92. Green's functions for a non-equilibrium system 395
+§ 93. The diagram technique for non-equilibrium systems 401
+§ 94. Self-energy functions 404
+§ 95. The transport equation in the diagram technique 408
+XI. SUPERCONDUCTORS
+413
+§ 96. High-frequency properties of superconductors. General formula 49
+§ 97. High-frequency properties of superconductors, Limiting cases 424
+§ 98. Thermal conductivity of superconductors
+XII. KINETICS OF PHASE TRANSITIONS
+§ 99. Kinetics of first-order phase transitions. Nucleation 427
+§100. Kinetics of first-order phase transitions, Coalescence 432
+§101. Relaxation of the order parameter near a second-order phase transition 438
+§102. Dynamical scale invariance 44)
+§103. Relaxation in liquid helium near the A-point 443
+Index 449

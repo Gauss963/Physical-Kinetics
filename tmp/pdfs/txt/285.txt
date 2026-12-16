@@ -1,0 +1,45 @@
+276 Instability Theory
+transparent medium (i.e. when w and k are real), the physical direction of
+propagation is that of the group velocity vector. In particular, in the one-dimen-
+sional case a wave with a positive or negative derivative dw/dk moves in the
+positive or negative x-direction respectively. In a medium with absorption or
+amplification, however, we can say that waves of the k, and k_ groups propagate in
+the positive and negative directions respectively. For real w and k, this general
+formulation is the same as the previous one: small changes in w and k are related
+by
+Yo)
+
+Ok = oldk
+from which we see that, if w acquires an imaginary part im w > 0. k moves into the
+upper or lower half-plane according as dw/dk >0 or <0.
+
+As a simple example of the application of the criteria derived in §$62 and 63, let
+us consider the instability of a cold electron beam in a cold plasma, discussed in
+§61. The dispersion relation for this system is
+
+a2 oP
+St -- =I: .
+w’ (w—kvy I (63.8)
+see (61.6) (for waves propagating in the direction of the beam, k- V=kV). The
+roots k(w) of this equation have, as |w| > », the formt
+k=(wt+0,)/V. (63.9)
+When im w > ~, the two roots are in the same (upper) half-plane, i.e. both are in
+the k,(w) class. In their movement, therefore, they cannot pinch the k-contour as im w
+decreases, so that the instability is convective. The asymptotic behaviour of a
+perturbation created at the initial instant is governed by the frequency w = Q,, near
+which the roots of equation (63.8) tend to infinity according to
+kK? = 0,02 /2V7(w -O,). (63.10)
+Thus, as t > ©, only undamped plasma waves remain from the perturbation.
+
+For real values of w <,, equation (63.8) has two complex-conjugate roots k(w).
+The one for which im k(w)<0 has moved from the upper to the lower half-plane.
+Thus, when waves are propagated from a source with frequency w»<,, they are
+amplified in the direction of x > 0, i.e. “down” the beam.
+$64. Instability with weak coupling of the two branches
+of the oscillation spectrum
+
+Let us apply the general method developed in §§62 and 63 to investigate the
+instability which results from the “interaction” of oscillations with neighbouring
+
+tNote that (63.9) is the same as the dispersion relation for the beam itself in the absence of the plasma
+at rest.

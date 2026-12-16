@@ -1,0 +1,49 @@
+166 Collisionless Plasmas
+
+As k>0, ¢(k) tends to a constant and has no singularity. Hence the asymptotic
+form of the integral in (40.22) as r+ is determined by the singularity of this
+function at hk = 2p. Near that point,
+
+eh? [ a 1
+Ge = a7 114+ 5 é log].
+BpF B lél
+The contribution from this region to the asymptotic value of the integral is
+9(r) = (2e,0/ 7B?r) im(e??F" J),
+J -{ Elog 4 etre dé;
+-« lél
+because of the rapid convergence (see below), the integration with respect to € can
+be taken from —@ to ~.
+
+To calculate the integral J, we divide it into two parts, from —© to 0 and from 0
+to x, and in each part we turn the contour of integration in the complex &-plane
+until it lies along the positive imaginary axis. Then, putting € = iy, we obtain
+
+J= if e~2Prh [tos-- loge |y dy.
+0 —iy iy
+The difference in the brackets is just ia, so that J = ia(h/2ppr)*. The final result is
+2
+e;ah* cos 2perfh
+g(r) > ae aa (40.23
+2B’pr r )
+
+Thus the potential of the screened field far from the charge oscillates with an
+amplitude that decreases according to a power law. This result, derived for a
+degenerate plasma with T =0, remains valid for low temperatures at distances
+r< ho,-| T.
+
+PROBLEM
+
+Determine the spectrum of eleciron oscillations of a degenerate plasma at T = 0 in the quasi-classical
+range of values of k.
+
+SOLUTION. The function w(k) is given by e(w, k) = 0, with e from (40.17), For small k (kop <Q), it
+is found that ku+/w <1: expanding €(w, k) in powers of this ratio, we find
+
+- 3 (ker)?
+w= 0/1495 (BF) | ()
+(A. A. Vlasov (938).t This part of the spectrum corresponds to ordinary plasma oscillations: cf. (32.5).
+For large k (ker > ©, but still #k <p; ), we find that w ~ kur. Solving the equation e = 0 by successive
+approximation, We find
+w = kor[I +2 exp(—2k er 302 — 2] (2)
+tThe condition 42. <er for the frequency 0, to be quasi-classical in a degenerate plasma is the same
+as the condition (40.4) for an ideal plasma.

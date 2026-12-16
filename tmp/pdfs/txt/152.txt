@@ -1,0 +1,38 @@
+§35 Plasma Echoes 143
+since the second modulation creates in the distribution function for t=7 a
+second-order term of the form
+8f” = A\A2cos(kyx — kyvt) cos kx. fo(p), (35.5)
+whose further development at t > 7 changes it into
+8f? = AAzfo(p) cos[kix — k,vt] cos [kox — kyu(t — 7)]
+= A \Aofo(p {cos[(ky — ki)x — (ke — ki)vt + kv7]
++ cos[(ky + k)x ~ (ky + ky)ot + kpvr]}.
+We now see that at t=7’ the oscillatory dependence of the first term on v
+disappears, so that this term makes a finite contribution to the perturbation of the
+gas density with wave number k, — k,. The resulting echo is then damped in a time
+~I/v7(k2— k,), and the final stage of this damping follows a law similar to (35.3).
+Let us now consider this effect in an electron plasma (R. W. Gould, T. M. O’Neil
+and J. H. Malmberg 1967). The mechanism is as before, but the particular law of
+damping is altered by the influence of the self-consistent field.
+We shall suppose that the perturbations are created by pulses from an external
+potential @™, due to “extrinsic” charges, applied to the plasma at times t = 0 and 7:
+o™ = o S(t) cos kx + g25(t — 7) cos kox; (35.6)
+here it is assumed that k,>k, and +> I/k,vz, I/y(k,), with y(k) the Landau
+damping rate.
+The perturbation of the distribution function (f = fo+ 6f) satisfies the collision-
+less transport equation, which with the second-order term is
+oof oof ag dfo ag 0df
++o +e = - eo . 35.7
+at ax +’ axdp © ax ap (35.7)
+The potential ¢ of the field created in the plasma, including the “extrinsic’’ part 9“,
+satisfies the equation
+Aly — 9") =4ne | df dp. (35.8)
+We shall seek the solution of these equations as Fourier integrals:
+= i’x-wry dw'dk'
+of = | fave ‘ Om?
+tkx—wrry deo" dk”
+= i(k’x-w
+Substituting these expressions, multiplying the equations by e“ “”, and integrat-
+ing over dx dt, we obtain
+_ , dfn: dw'dk'
+(kv —w) fz + ekgas dfoldp = —e | (k—k Venera Pat Ge (35.9)
+- Roa =4ze | fa dp — Ped, (35.10)

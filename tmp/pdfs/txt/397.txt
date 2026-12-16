@@ -1,0 +1,44 @@
+388 Metals
+because of the integration over both variables p, and p!, the function a may be
+regarded as symmetrical with respect to them.
+
+The oscillatory part 6,, of this expression is separated by means of the Poisson
+summation formula (cf. SP 2, § 63):
+
+3F(0)+ > F(n) = [ F(x) dx+2re>> [ F(x)e?"™ dx, (90.17)
+n=l 0 t=EI0
+and arises from the sum over [| in this formula, whereas the averaged G,, Comes
+from the first (integral) term.
+
+We shall suppose that the oscillation amplitude is small in comparison with the
+averaged Gy,; this imposes a certain condition on the magnetic field strength (see
+(90.26)). It is then sufficient to take account of the oscillatory part in only one of the
+sums over n and n’ in (90.16). Using the symmetry of a with respect to p, and p;,
+and defining b by analogy with (90.15), we have
+
+- 4 < =
+Oy = pred, > Jun (90.18)
+r=to=st
+where J, is the oscillatory part of the integral
+__ “ ANG Ens) DE 2nim
+Jie — [ dn | b(n D:) ae an (4 dp..
+With e(n, p,) from (90.8) as a variable of integration in place of n, we integrate by
+parts with respect to € (and can regard the slowly varying factor b as a constant).
+The integrated term does not give an oscillatory dependence on the field (and is
+only a small correction to G,,); omitting it, we have
+7 4 af” b(e, p.) on
+Jic = anit [ ea cereraes — 1, IT] +1 ae dp, de. (90. 19)
+Here po = p — oBéB, and
+_¢S(ep:)_1
+n(€, p,) = amehB 2 (90.20)
+(cf. (90.9)); in the argument of the function b(€,., p.), the term BEB has been
+neglected in comparison with the large quantity e.
+
+The integration over p, in (90.19) is carried out in exactly the same way as that
+which occurred in SP 2 (63.8) in the study of the de Haas—van Alphen effect. The
+integral is governed by the ranges near the points p, = pze(€) at which n(e, p,) (te.
+the cross-sectional area S) has an extremum as a function of p,. The result is
+
+= "2aiV | exp{2Tilnex + (1/4)im}bex(e) dn
+Jie = [ ex ex’ ex d ; 90.21
+2 o f{exp[(e— pe)/T]+ 1}. [a?nfap|Y de £ ( )

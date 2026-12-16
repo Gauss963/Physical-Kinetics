@@ -1,0 +1,42 @@
+104 The Diffusion Approximation
+
+where Ae is the change in the excitation energy of the atom im a collision with an
+unexcited atom; the calculation of B(e) from this formula involves solving the
+mechanical problem of the collision and then averaging with respect to the velocity
+of the unexcited atom (see Problem 2).
+
+To find the function foe), we note that the equilibrium distribution with respect
+to momenta and coordinates for an electron in the Coulomb field of a charge ze
+(the ion charge) is given by Boltzmann's formula:
+
+folp,r) =(2amT) Pe", = p'/2m— zelr (24.7)
+(see below concerning its normalization); the motion of the electron with |e] ~ T <
+I is quasi-classical, and this allows us to use the classical expression for the energy
+e. The distribution function with respect to € is therefore
+fole) de = (2amT) eT 7(e) de, (24.8)
+where 7(e) is the volume in phase space corresponding to the range de:
+p> _2e\ 4 3
+rle)= [ a{le+ 2-72) a x d°p. (24.9)
+Replacing d°x d’*p by 4ar’* dr. 4ap? dp and carrying out the integration, we find
+t(e) = V2 (ze m fe”. (24.10)
+
+To formulate the conditions which determine the appropriate solution of equa
+tions (24.4) and (24.5), it is convenient to suppose that the electron density present
+in the gas is N, > Noe; then we can neglect the rate of ionization B m (24.1), so that
+the decrease of N, is due only to recombination. Under these conditions, the
+constant value of the flux s in the stationary solution of (24.4) gives directly the
+value of the recombination coefficient (s = constant = —«) if f(e) is suitably nor-
+malized: at the highest levels (je]<T) the electrons are in equilibrium with free
+electrons, and this means that we must have
+
+f(elfle)>1 as lel, (24.11)
+and the normalization of fo(e) must correspond to one free electron per unit
+volume, as has been ensured in (24.7).
+
+To find the second boundary condition (as e—>—®%), we note that the distribution
+at deep levels of the excited atom is not perturbed by the presence of free
+electrons, and is independent of their number: it is proportional to the equilibrium
+number No, not to the actual number N, When N, > Noe, this situation iS eX
+pressed by the boundary condition
+
+flElfole) 20 as lel>™. (24-12)

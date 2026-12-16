@@ -1,0 +1,43 @@
+§68 The .tal Conduction in Insulators. High Temperatures 295
+wlky)
+/
+/
+. beet ee eee o
+4
+7
+f
+/
+fu | yy,
+a
+I 7
+wee eee Zz
+4
+4
+ly
+(a) Ks
+wlk,)
+/
+/
+/
+/ i
+7) 1
+fu /
+/
+[4
+Kyo ky
+wlk) (b)
+,
+. _
+fu | ti
+| /
+i '
+Kyo k,
+(c)
+FiG, 27.
+wavelength phonons. Writing the condition (68.7) in the form
+vy = dw/ dk, = u(n;),
+we see that the emission of an acoustic phonon is possible if at some point the
+slope of the curve is equal to the speed of sound. The frequencies w(k) and w(k— f)
+of the short-wavelength phonons near this point are then given by the intersections
+of the curve with the broken line, whose slope is u(n,); the difference between the
+ordinates of these points gives the frequency fu.

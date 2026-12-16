@@ -1,0 +1,41 @@
+266 Instability Theory
+the sum of the electron charge densities in the plasma and the beam is equal to the
+ion charge density in the plasma. The system is homogeneous and unbounded, i.e.
+both the beam and the plasma extend throughout space, and the directed velocity V
+of the beam is everywhere the same. We shall assume that V is non-relativistic.
+Let us first suppose that both the beam and the plasma are cold, i.e. that the
+thermal motion of their particles is negligible. The necessary condition for this will
+be ascertained later.
+In the electron oscillation frequency range, the longitudinal permittivity of the
+plasma-beam system has the form
+Qa 2 0,”
+—~|=—--$-—_*+ _.. 61.3
+€(w, k) I w (@—k- Vy" ( )
+The first term on the right corresponds to the plasma at rest; 9, = (4e7N,Jm)'” is
+the corresponding electron plasma frequency. The second term is due to the beam
+electrons. In a frame of reference K’ moving with the beam, the contribution of the
+beam electrons to ¢ ~1 is —(Q,'/w')’, where w’ is the oscillation frequency in that
+frame, and (),' = (4ze’N,'/m)'” (N,' being the electron density in the beam). On
+return to the original frame K, the frequency w’ is replaced by
+wo’ =w-k-V, (61.4)
+and we have (61.3).T
+We shill assume the beam density to be small, in the sense that
+N.'<N., (61.5)
+and so 2,’<),. Then the presence of the beam changes only slightly the principal
+branch of the spectrum of longitudinal oscillations of the plasma, i.e. the root of the
+dispersion relation ¢ =0 for which w=Q,. As well as this branch, however,
+another branch appears, on account of the presence of the beam, which we have
+now to consider.
+In order that the term with the small numerator 0,” should not disappear from
+the dis»ersion relation
+Q 2 Q?
+§ +4 = I, 61.
+‘wo *@-k-w | (61.6)
+this smallness must be compensated by that of the denominator. We therefore seek
+the solution in the form w = k- V+ 5, where 6 is small. The equation then becomes
+Qa 2 QQ
+aot = 61.7
+(k-vy tar (61.7)
+tThe law of transformation for the frequency is easily found by transforming the phase factor of the
+wave. The position vector of a point in the frame K' is r' = r—- Vt. Hence
+k-r~et =k-r'-—(w—k- V)t =ker'— wt.

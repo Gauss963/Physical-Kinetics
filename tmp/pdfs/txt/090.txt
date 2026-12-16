@@ -1,0 +1,44 @@
+§19 Fluctuations of the Distribution Function in an Equilibrium Gas 81
+
+The non-simultancous correlation between fluctuations at different points occurs
+even in the theory which neglects molecular dimensions. That this correlation
+necessarily arises is evident from the fact that particles which participate at a
+certain instant in fluctuations at some point in phase space will already be at other
+points at any subsequent instant.
+
+The problem of calculating the correlation function for t# 0 cannot be solved in
+a general form, but can be reduced to the solution of particular equations. To do so,
+a proposition is needed from the general theory of quasi-steady fluctuations; see SP
+1, §§ 118 and 119.
+
+Let x,(t) be fluctuating quantities (with zero mean values). It is assumed that, if
+the system is in a non-equilibrium state with values of x, beyond the limits of their
+mean fluctuations (but still small), the process of relaxation of the system to
+equilibrium is described by linear ‘‘equations of motion”
+
+Xe = — » AabXp (19.7)
+with constant coefficients A. Then we can say that the correlation functions of the
+x, satisfy similar equations
+
+d
+ae alt) x) = — Diab (xp (#)x-(0)), > 0, (19.8)
+with c a free suffix. Solving these equations for t > 0, we then find the values of the
+functions for t <0 from the symmetry property
+(xy (t)x, 0) = O4,(- 1) x4 (0)), (19.9)
+which follows from the definition of the correlation functions.
+
+In the present case, the equations of motion (19.7) are represented by the
+linearized Boltzmann equation for the small addition 8f to the equilibrium dis-
+tribution function f. Thus the correlation function of the distribution function must
+satisfy the integro-differential equation
+
+(2 tye i care, r,T)8f(0,0,T))=0 for t>0, (19.10)
+where {, is a linear integral operator acting on the variables I, in the function
+following it:
+
+fig) = | wT; Ti, Pofigi+ f'e'- figi—felar dry dr. (19.11)
+The variables [2 in (19.10) are free variables. The initial condition for the equation
+is the value (19.6) of the correlation function for t = 0; that for t <0 is then given
+by (19.4), the condition (19.5) being automatically satisfied by the result. The
+formulae (19.10), (19.11) and (19.4) constitute a set of equations sufficient in
+Principle for a complete determination of the correlation function.

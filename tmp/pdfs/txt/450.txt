@@ -1,0 +1,41 @@
+§ 102 Dynamical Scale Invariance 441
+If the field is assumed periodic,
+h x elke),
+we then obtain
+bm = x(a, k)/h,
+
+with the generalized susceptibility
+
+X(@, k) = yl(ri' — iw). (101.12)
+This expression has a pole at w = —iz,', in accordance with the general statement
+made at the end of §91. When w = 0 and k = 0. it reduces to x(0, 0) = 1/4a(T. — T),
+in agreement with SP 1 (144.8).
+
+According to the fluctuation—dissipation theorem, the generalized susceptibility
+(101.12) determines the spectral correlation function of the fluctuations of the order
+parameter by the formula (in the classical limit iw <T)
+
+(877)ux = (2T]w) im x(@, k) = 2yT Mw? + 7,2). (101.13)
+This is the space-time Fourier component of the correlation function
+(67 (0, 0)Sy(t, r)); the mean values of the products of Fourier components of the
+fluctuations are related to (87°)... by
+
+(SqurSque) = (217)*8(@ + @')8(K + k'WS ux
+Integration of (101.13) over dw/2m gives the spatial Fourier component of the
+single-time correlation function (6(0, 0)5y(0, r)):t
+
+(n= | (nex del2n
+= T/[2gk? + 4a(T. — T)}. (161.14)
+
+§102. Dynamical scale invariance
+
+The theory in § 101 does not take account of fluctuations of the order parameter.
+Its applicability is therefore restricted by the same conditions as for the Landau
+thermodynamic theory of phase transitions. These conditions are not satisfied in a
+neighbourhood of the transition point, the “fluctuation” region.
+
+In this region, the kinetic properties of the body, like the purely thermodynamic
+properties (see SP 1, § 148), can be described by a set of critical indices (or critical
+
++In comparing (101.14) with SP ! (146.8), it must be remembered that the latter formula relates 1o
+components in the expansion as a Fourier series in a finite volume V, not as a Fourier integral.

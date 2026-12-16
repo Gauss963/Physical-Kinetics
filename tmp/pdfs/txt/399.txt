@@ -1,0 +1,49 @@
+390 Metals
+that
+“J> IR 12 >
+ale ~ (hiwpl ep) (hwpl T) . (90.25)
+The requirement that this ratio be small leads to the condition
+hoop <(erT)"”, (90.26)
+PROBLEM
+
+Determine the transverse conductivity of an electron gas with a quadratic dispersion relation
+(e = p?/2m). The electrons are scattered isotropically by impurity atoms, with a cross-section that is
+independcnt of the energy.
+
+SOLUTION. The problem amounts to the calculation of b(p.) in (90,15) and (90.23). With a quadratic
+dispersion relation, p= mv, and p= 0 since the mean velocity along a closed trajectory is ¥ = 0; hence,
+by (90.12), x =cP.Je. According to the discussion in the text, when calculating the mean value of
+(«—«’ we can regard the scattering process as independent of the magnetic field. The difference
+bctween P and p is then unimportant: if the position of the scattering atom is taken as r= 0. we have
+P=p.
+
+In the case under consideration, the scattering probability has the form voydo'/4z, where do’ is the
+solid-angle element for directions of the momentum p’ after scattering, and go is the constant total
+scattering cross-section. This expression may be put in the equivalent form
+
+(aof4am) dp: dg’ 5(e — €') de’,
+where g’ is the azimuthal angle for the direction of Ny in the xy-plane, and it here replaces (90.11).
+Similarly, we write the volume element in p-space as d°p— m dp. dg de, and
+px = (2me— pz)? COS g
+We then find
+ale, px p= £23 [eo pyre se = 206 ame—p2—p2)
+PPD gery Px PY 9h BeTHOME PE P?
+and
+2 V(Qme)
+. pe) = e2 Num dp(2ahy
+bia pd=e fa” puch)
+_ CVG m8) (1 me — ’)
+loa \3 Pp
+where | = I/aaNimp is the mean free path,
+The averaged conductivity is calculated from (90.15):
+yy = c’prN/B'L,
+where N = pr'/37°h’ is the number density of electrons. The cross-sectional area of the Fermi sphere is
+greatest at p: =0, and S..= apr. Hence
+bex = 5c? N/16L
+
+The oscillatory part of the conductivity is, form (90.23),
+
+5 = Bg. -> aM,
+
+On 2% 6Ner JB
+That of the magnetization, M., for the model in question is given by SP | (60.6).

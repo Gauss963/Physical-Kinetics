@@ -1,0 +1,50 @@
+§21 The Fokker-Planck Equation 91
+degree of cancellation than the averaging of quadratic expressions. The later terms
+of the expansion are all small in comparison with the first two.
+
+The only vector on which the coefficients B,g can depend is the momentum p of
+the heavy particles. If the velocities p/M of these particles are on average small
+compared with those of the light particles, they may be regarded as immobile in
+collisions; in this approximation, the Bag are independent of p. Thus the tensor Bag
+reduces to a constant scalar B:
+
+Bog = BSag, B= i | @w(0,q) dq, (21.8)
+and equation (21.7) becomes
+f_ pa. af
+at 2B ap (ser + 7) (21.9)
+
+There is a formal similarity between (21.7) and the equation of diffusion m an
+external field, which is especially evident from the form (21.9). The diffusion
+equation is
+
+ac/at = div(DVc — bcF),
+where c is the impurity concentration, F the force exerted on the impurity particles
+by the external field, D the diffusion coefficient, and b the mobility. The processes
+described by (21.9) may be referred to as diffusion in momentum space, with B
+acting as the diffusion coefficient; the relation between the coefficients in the two
+terms on the right of (21.9) is analogous to the familiar Einstein relation D = bT
+between the diffusion coefficient and the mobility (FM, § 59).
+
+The transport equation in the form (21.2), with the coefficients defined in terms of
+the averaged characteristics of the elementary events by means of (21.4), is called
+the Fokker—Planck equation (A. D. Fokker 1914; M. Planck 1917). The specific
+properties of the variables p, as the momenta of the particles have played no part
+in the derivation given. It is therefore clear that an equation of the same form is
+valid also for the distribution function f with respect to other variables, provided
+that the conditions on which the proof is based are satisfied: the relative smallness
+of the change in the quantities in each event, and the linearity with respect to f of
+the mtegral operator which expresses the change in the function resulting from
+these events.
+
+As an example, let us take the case of a light gas forming a slight impurity in a
+heavy gas. In collisions with heavy particles, the momentum of a light particle
+changes greatly in direction but only slightly in magnitude. Although equation (21.7)
+is invalid under these conditions for the distribution function of the impurity gas
+particles with respect to the momentum vector p, a similar equation can be set up
+for the distribution with respect to the magnitude p only. If the distribution
+function is, as before, taken relative to the momentum space element d?p, so that
+the number of particles having the value of p in a range dp is f(t, p). 4p” dp, the
+Fokker—Planck equation is valid for the function 4zp?f in relation to dp:
+
+a(fp?) _ Ofer Op?
+at ap {fp A+Bz fp }

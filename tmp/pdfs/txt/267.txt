@@ -1,0 +1,52 @@
+258 Plasmas in Magnetic Fields
+
+is the magnetization of the plasma due to the rotation of the charges. The magnetic
+moment (60.10) is independent of the sign of the charges and is in the direction
+opposite to the magnetic field, i.e. corresponds to diamagnetism.
+
+Let us now transform the transport equation to the new variables. Since the
+distribution function f. relates to the same element of phase space as before, which
+is simply put in the different form (60.7), the transport equation again has the form
+df.{dt = C(f.), or, expanding the left-hand side in terms of the new variables,
+
+Se op He Eb AE = CU), (60.11)
+where we have used an obvious notation for the components of the vectors, and
+taken account of (60.5) and (60.6). In this approximation there is no term in 0,,
+since v, does not vary during the drift.
+
+Next, let us express the collision integral in terms of the drift variables.t Note
+first of all that a collision in these variables is an “instantaneous” change in the
+velocities vj and v, and the components R,, perpendicular to the magnetic field, of
+the position vector of the guiding centre. The parallel component Rj is almost equal
+to the corresponding coordinate of the particle itself, and is unchanged in the
+collision.
+
+Collisions occur only between particles which pass at impact parameters p not
+exceeding the screening length a: p Sa. If p is much less than the Larmor radii of
+the colliding particles, the magnetic field has no effect on the scattering process,
+since at such distances the field causes no appreciable curvature of the particle
+trajectories. It is not natural to describe such collisions in terms of the drift
+variables. The use of the collision integral expressed with these variables is
+therefore appropriate only when for at least one of the colliding particles rg <a.
+
+In a Coulomb interaction of particles, with or without a magnetic field present,
+distant collisions, and accordingly small changes in all the variables, are important.
+The derivation of the collision integral in p-space given in §41 therefore remains
+valid in the space of the variables R, =(X,Y), vj, J (with the z-axis along the
+magnetic field), if we now replace the momentum components by the four variables
+etX, Y. v,J} and take Ag, Ago,... to be the changes in these variables in
+collisions.
+
+The collision integral is again brought to the form
+
+4
+c(f) =~ Py ASyl ABs
+
+=~ ds /ARi— dsj/dvuy— dss dF (60.12)
+(the flux s, has, by definition, components only in the plane perpendicular to B).
+Here it is important that the volume element in the space of the variables g
+reduces simply to the product of their differentials; the collision integral is
+therefore an ordinary divergence. The proof given in §41 needs only slight
+tThis was done by FE. M. Lifshitz (1937) for an electron gas, and the result was generalized to plasmas
+
+by S. T. Belyaev (1955).

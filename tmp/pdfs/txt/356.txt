@@ -1,0 +1,40 @@
+§82 T sport Coefficients in Metals. Low Temperatures 347
+It is easy to see that x2 > yi: from the definition of 2, it follows that y2~ @ (the
+integrals in the numerator and denominator differ only by the factor g — y' in the
+integrand), and the order of magnitude of ¢ is governed by the electron transport
+equation,
+Vv. VT anol aT = Teprlp) ~~ Vepr Ot ~ Ve pnpl T,
+whence
+op ~ ve|VT|/vepn-
+The effective electron-phonon collision frequency is estimated in the same way as
+pre above, the only difference being that the integration over d°’k in Ip, is taken
+over a volume ~(T/u)’ in momentum space, instead of ~p?T/vp in the integration
+over d’p in Ipnye:
+Veon ~ T?/O*. (82.7)
+Finally, since y1 ~ |VT|u/yp1,2. we have
+xilx2 ~ UVe phd DEV ph. ~ Te < 1, (82.8)
+as was to be proved.
+
+In calculating the electrical and thermal conductivities (but not the thermoelec-
+tric coefficient; see below) we can neglect the small quantity x,. Substituting
+therefore y ~ x2 from (82.5) in the linearized electron-phonon collision integral in
+the form (79.11), we find
+
+Tepes X) = EG) + Lepre(@)s (82.9)
+where Iepn.(¢) denotes the result of substituting x in the integral 1@,(x). The first
+term in (82.9) is the collision integral for electrons and equilibrium phonons; the
+second term may be called the collision integral between electrons via phonons.
+
+As in §79, we take as independent variables in the function g(p) the quantity
+7 =¢€—p and the vector pr which has the direction of p and ends on the Fermi
+surface. Both terms in (82.9) have in their integrands the difference
+
+(7, PF)— on’, pr), (82.10)
+with
+QH-~7'=+o, Pr—pF=k,
+where « is the projection of Kk on the tangent plane to the Fermi surface at the
+point Pr.
+
+With regard to the variable pr, the function ¢(7, pr) varies considerably over
+
+ranges ~ pr; the difference x ~ k < pp. In this sense, » varies slowly with pr, and in

@@ -1,0 +1,47 @@
+§1 The Distribution Function 3
+quantized, so that the vibrational state of the molecule is specified by the ap-
+propriate quantum numbers. Under ordinary conditions (at not too high tem-
+peratures), however, the vibrations are not excited at all, and the molecule is at its
+ground vibrational level. ; ;
+
+In this chapter we shall denote by TF the set of all variables on which the
+distribution function depends, other than the coordinates of the molecule as a
+whole (and the time t). We separate from the phase volume element dz the factor
+dV = dx dy dz, and denote by dI the remaining factor in terms of the variables
+used (and integrated over the angles on which f does not depend). The quantities I
+have an important common property: they are integrals of the motion, and remain
+constant for each molecule during its free motion (in the absence of an external
+field) between successive collisions; but they are in general altered by each
+collision. The coordinates x, y, z of the molecule as a whole vary, of course, during
+its free motion.
+
+For a monatomic gas, the quantities [ are the three components of the momen-
+tum p= mv of the atom, so that dI = dp. For a diatomic molecule, T includes not
+only the momentum p but also the angular momentum M; accordingly, d! may be
+expressed as
+
+dT = 27 d*p MdM dow, (1.1)
+where doy is a solid-angle element for the direction of the vector Mt. For a
+symmetrical-top molecule, the quantities I include also the angle @ between M and the
+axis of the top; then
+dT = 477? d°p M? dM domd cos 6
+(one factor of 27 comes from integration over the angle of rotation of the top
+about its axis, and another from integration over the angle of precessional rotation).
+The integral
+f(r, Dd = N(t,r)
+is the spatial distribution density of gas particles; NdV is the mean number of
+molecules in the volume element dV. Here the following comments are needed.
+
+An infinitesimal volume element dV really means one that is not mathematically
+but physically small, i.e. a region of space which is very small in comparison with
+the characteristic dimensions L of the problem, but still large in comparison with
+molecular dimensions. The statement that a molecule is in a given volume element
+
+tThis expression can be derived by first writing
+
+d¥ = d*p8(M.n) d*M do,
+= d’p8(M cos 6)M’ dM domd cos 6 dg,
+phere d0.= d cos 6 dg is a solid-angle element for the direction of the molecule axis (0 being the angle
+€tween this axis and M). The delta function expresses the fact that M has only two independent
+Components (corresponding to the number of rotational degrees of freedom of a diatomic molecule): M
+'S perpendicular to the molecule axis. Integration of this formula over d cos @ dg gives (1.1).

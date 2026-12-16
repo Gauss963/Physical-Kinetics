@@ -1,0 +1,52 @@
+352 Metals
+is T/er, and not 7/© as in » », electron—electron collisions can play a predominant
+role only at very low temperatures.
+
+Note also that the laws (82.28) can in principle relate to cases with either open or
+closed Fermi surfaces. Since the electron quasi-momenta are large, the necessary
+existence of Umklapp processes does not in general give rise to any additional
+small factor for closed Fermi surfaces.
+
+PROBLEM
+
+Calculate the thermoelectric coefficient a for a metal with a closed Fermi surface at low temperatures,
+neglecting Umklapp processes.
+
+SOLUTION. The electron transport equation is
+
+ono €—p ON
+-eE-—~--—-—v. VT=C, . 1
+e Op F oe" Cepnlt) (i)
+The phonon transport equation may be written
+w 8No
+Pa VT = Cone), Q)
+since
+yaNo_ 2 No, __w No
+at Tao" Tok’
+Multiplying equations (1) and (2) by p and k respectively, and integrating them over 2d°p/(2z)* and
+d’kiQa) respectively, we add them term by term: the right-hand side is zero, by the conservation of the
+total quasi-momentum of electrons and phonons in the absence of Umklapp processes. The result ts
+ano 2d’p 1 €—p ano 2d°p fz aNo d‘k
+Bopha lyr | Sate ce Ph yy [2 (St. p)S <0;
+fe apPQzny? rf TF ae Pony tt 7 (5K K)o-y 0 G)
+the second and third integrals are written on the assumption that the crystal has cubic symmetry.
+
+The first integral in (3) is transformed as in the derivation of (81.4), and gives ~eE(Ne — Na). The
+
+second integral is calculated as in the derivation of (78.12), and is -ATVT, where
+A -z{2 { aS ] ;
+9 Lde Y-Po am) mer
+the integral is taken over a surface of constant energy e. The third integral, after integration by parts,
+becomes
+VT d’k
+FF [ NeGe +k. Yon"
+the integral over the faces of the reciprocal lattice cell is zero, because of the rapid decrease of No with
+increasing w at low temperatures. For long-wavelength acoustic phonons (the only ones that are
+important at low temperatures), the velocity u and the ratio k=k/w depend only on the directions of k,
+not on w. Using for the integral with respect to w the usual expression, we find that the third integral in
+(3) is —BT°VT, where
+a 1 2 dx
+B => fa + ine. ude”
+and the summation is over the three acoustic branches of the phonon spectrum.
+Equation (3) thus becomes
+— eE(Ne — Nn) = VT(AT + BT’).

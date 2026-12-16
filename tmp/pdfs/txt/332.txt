@@ -1,0 +1,36 @@
+§76 Sound Absorption in a Fermi Liquid 323
+we have
+je? [- (1 = 6 *)5 (xj + x2 ~ x) ~ X2 ~ €) dx, dxp dx} dxy
+- (e+ Nez + Ii +e) +e %4) ;
+Because of the rapid convergence of the tntegral, the range of integration can be
+extended from —© to ~,
+To carry out the integration, we change to variables y,, y2,u;,u2, where y =
+x~-x',u =e’, The integration with respect to u, and u is elementary, and gives
+TU =e) [ [. [f 5(yi + y2+ €) du, duz dy; dy2
+-eJ-xJo Jo Curt 1)(uot D(a, + ey + &)
+=(—es [ [> y28Or+ yt &)
+(ire ff (i—e(i— es) 2 dy
+_{° 1 | dy
+=| y+ ar peas
+To calculate this difference of two divergent integrals, we first put in a fintte lower
+limit —A, writing
+-3,_f{ yéty) -[ y(y - €)
+Ts [. | dy ee Col dy
+x a -4
+= 7 w-{ wr
+2g I, ey ~1 dy i e-!1 dy.
+Intending to take the limtt A>, we neglect e” tn the denomtnator of the second
+integral. The first tntegral ts transformed as follows:
+"Ty y “_y
+ee = —_—_ + a
+| ao if 14 | ea
+0
+=!1,2 _y
+red + aS y) dy
+12 “vy 1,2
+= 67 + oy dy t2A .
+Cancclling terms and then taktng the limit A-> 2%, we have finally
+J=F eT (1+ €7/42°).
+The proportionality factor between y and J is found, as already mentioned, from
+the condition that when <1 we have y = aT* from (76.4). This gives
+y = a(T? + (ha/27)']. (76 8)

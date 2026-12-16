@@ -1,0 +1,40 @@
+410 The Diagram Technique for Non-equilibri | Systems
+which (since f is arbitrary) corresponds exactly to the definition of the classical
+distribution function.
+
+We will now obtain the equations for the Green’s function G~*(X;, X2) which is, by
+(92.5), most closely related to the density matrix. We use for this function the
+“four-dimensional” mixed representation
+
+G"*(X, P) = | e?=G"*(X +48, X —45) d*5, (95.7)
+where P = (,p), X = (1,1), = = (Eu €), t= {ty +t), &o = ty te. Then
+n(t,r,p)=—i | G*(X, P) dal2z; (95.8)
+Hd
+the integration over dw/27 is equivalent to putting t, = to.
+After these preliminary definitions, let us derive the transport equation. We take
+the — + component of equations (94.6) and (94.7), and subtract term by term:
+(Gat - GanGiz = [ @HOR+2FGH + GEN + GEE) AX, O59)
+The operator acting on the function Giz on the left is
+Ant A-+_ _:{ 4 0 ti _
+Goart— Ga = (3+ a) Im (A; Ad
+fai
+. 7 i(s m V. . Ve):
+
+We now take Fourier components (95.7) on each side of (95.9) and put f, = t, (or,
+equivalently, integrate over dw/27). Using (95.8), we find that the left-hand side of
+(95.9) becomes
+
+on, p an
+
+at + m @r
+which is the required form of the left-hand side of the transport equation for the
+distribution function n(t,r, p). The right-hand side of (95.9), after Fourier trans-
+formation, must therefore give the collision integral C(n).
+
+The change to Fourier components on the right-hand side must take account of
+the quasi-classicality conditions. The integral in (95.9) is a sum of terms of the form
+[ 20%, X9GO6, x9 dX,
+
+We express the factors © and G as functions of the differences and averages of the
+“4-coordinates”:
+[20K = Xs 10K + GOK ~ Xa JK + X2) dX.

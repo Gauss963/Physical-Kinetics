@@ -1,0 +1,52 @@
+§81 Umklapp Processes in Metals 343
+(79.9), (79.10) if ne emission or absorption of phonons by electrons takes place
+with conservation of quasi-momentum (p = p’ +k).
+
+At high temperatures, when the quasi-momenta of both electrons and phonons
+are large (~1/d), Umklapp processes take place, in general, with the same
+frequency as normal processes. The need to take account of them therefore does
+not give rise to any specific features of the transport phenomena.
+
+The electron quasi-momenta lie near the Fermi surface, and in this sense are
+almost independent of the temperature. At low temperatures, however, the phonon
+quasi-momenta become small, and Umklapp processes may therefore be impeded.
+th this respect the situation is substantially different for closed and open Fermi
+surfaces.
+
+An open Fermi surface, for any choice of the unit cell in p space (the reciprocal
+lattice), crosses the cell boundaries. In this case, clearly, Umklapp processes are
+always possible with emission or absorption of a phonon with arbitrarily low
+energy: even a small change in the electron quasi-momentum near the cell boun-
+dary can transfer the electron to an adjacent cell. In the course of their diffusion
+over the Fermi surface, all the electrons will ultimately reach the cell boundaries
+and may thus take part in Umklapp processes. Consequently, in this case also the
+probability of such processes contains no additional small factor in comparison
+with normal processes. Indeed, the classification into normal and Umklapp proces-
+ses depends on the choice of the reciprocal lattice cell, and is to that extent
+arbitrary. With an open Fermi surface, the property that there is no additional small
+factor in the frequency of Umklapp processes exists for any choice of cell. It is
+then desirable to avoid any distinction of two types of scattering event, and to
+regard all of them as normal (i.e. conserving quasi-momentum) but allow electron
+quasi-momentum values anywhere in the reciprocal lattice. For the phonons, the
+unit cell is chosen so that the point k=0 is at its centre; then all the long-
+wavelength phonons (the only ones that need be considered when T <®) are ina
+small part of the volume of one cell, near its centre. In this treatment, the spurious
+solution (81.1) is excluded by applying to the electron distribution function the
+condition of periodicity in the reciprocal lattice:
+
+n(p + b) = n(p). (81.2)
+The equilibrium distribution, depending only on the electron energy e«(p), neces-
+sarily satisfies this condition, since €(p) is periodic. As well as no(p), the derivative
+G@n[de is periodic, and so therefore is the factor g(p) in 6A; this requirement
+eliminates the solution (81.1), which does not satisfy it.
+
+Let us now consider a closed Fermi surface. In this case, we can choose the
+basic reciprocal lattice cell in such a way that the Fermi surface nowhere crosses
+its boundaries.t Then Umklapp processes correspond to electron transitions be-
+tween any points on the Fermi surface in the basic cell and its replica in the
+
+TIf, however, the Fermi surface consists of a number of closed cavities, it may be necessary to define
+Ihe basic cell otherwise than as a parallelepiped with plane faces. This is illustrated schematically in Fig.
+28 for the case of a plane lattice with Iwo non-equivalent closed cavities forming the “‘Fermi surface’’.
+The broken line shows the basic cell, which does not intersect these cavities. Intersections could not be
+avoided by any choice of a rectangular cell.

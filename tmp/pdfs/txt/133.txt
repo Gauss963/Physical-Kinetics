@@ -1,0 +1,42 @@
+124 Collisionless Plasmas
+An important result may be noted immediately. The permittivity of a collisionless
+plasma is a complex quantity; the imaginary part of the integral (29.10) is determined
+by (29.7). This important result will be discussed further in § 30; here, we shall consider
+the analytical properties of the function of the frequency w that is defined by the
+integral (29.10). It is known from the general properties of the permittivity that this
+function can have singularities only in the lower half of the complex w-plane (see
+ECM, §62); this is a consequence of the definition (28.5). It is, however, useful to see
+how it also follows directly from (29.10), and to elucidate the relationship between
+these singularities and the properties of the distribution function f(p,).
+With a change of notation for the variable of integration, we can write the
+integral in (29.10) as
+df(z) dz
+mL 29.1
+I. dz z—olk (29.11)
+The integration is taken along the real axis in the complex z-plane, but passing
+below the point z=a/k (Fig. 7a). The integral (29.11) then defines an analytic
+function throughout the upper half-plane of w also: for any such w the pole z = w/k
+is passed beneath, as it should be. In the analytical continuation of this function to
+the lower half-plane, however, the need to pass beneath the pole demands an
+appropriate shift of the contour of integration (Fig. 7b). But the function df(z)/dz,
+which is regular for real z, in general has singularities for complex z (at Zp, say),
+some of which are in the lower half-plane. It is impossible to bring the integration
+contour C away from the pole z = w/k when this pole comes close to one of the
+singularities zy, and C is pinched between the two points. Thus the function (29.11)
+has singularities in the lower half-plane of w at values of w/k that coincide with the
+singularities of df(z)/dz.
+w/k
+rr rs Cy imz-O
+(a)
+c imz-O
+a a
+e
+® 2%
+(b)
+Fic. 7.
+§30. Landau damping
+It has already been noted that the permittivity of a collisionless plasma is a
+complex quantity e, = €/+ ie?. Separating the imaginary part by means of (29.8), we
+have
+” 0 k
+eta —date? [HES 8(@ ~ kW) ap, (30.1

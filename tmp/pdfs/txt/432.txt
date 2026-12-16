@@ -1,0 +1,50 @@
+. . a
+§97 High-frecuency Properties of Superconductors. Limiting Cases 4Z5
+where @ = fiw/A. We shall consider only the imaginary part of this expression.
+which determines the absorption of energy from the field.
+
+The imaginary part of the integrands in (97.11) is separated by means of the rule
+(29.8), and the delta functions are then eliminated by integrating with respect to one
+variable x, Or x2; it is necessary here to verify that the point at which the argument
+of the delta function is zero does in fact lie in the range of integration. A simple
+calculation gives, when w >0,
+
+nis - x(x +@)+1 [ (x+a@)A A
+— = ry 7 Wy yO DT ") ff —_—
+J*=imJ vf G1" toni tanh tanh oF |
+ol x(@-x)-1 xA
+i 72 1\"4 > — ZV pe tanh san aX; .
+
++of GT a aymtanh Fr dx (97.12)
+the second term occurs only when @ > 2. Similarly, we can easily show that
+J"(-@)=J"(@). The integral (97.12) depends on two parameters A/T and fiw/A,
+which may bear various relations to each other and to unity. Let us consider some
+of the possible limiting cases.
+
+Let T =0. Then the first integral in (97.12) is zero; the second is non-zero when
+w > 2A; that is, there is an absorption threshold at the binding energy of the
+Cooper pairs. The presence of this threshold, which is a direct result of the gap in
+the spectrum, is a specific property of a superconductor.
+
+Near the threshold, when @ —2<1, x is close to unity throughout the range of
+integration. Putting @ —2= 6, x — 1 = 26, we find
+
+rr~hab [' aot? = bate = G5 -
+lo VIz(1—-z)} ,
+Collecting the above formulae, we have the following expression for the imaginary
+part of Q at T =0 near the absorption threshold:
+gr= -E NE te (he 1) (97.13)
+4c hurgk \2A . .
+
+If the temperature is not zero, let us consider the case of low frequencies hw <A,
+and assume that A(T) ~ T (thus excluding both temperatures near zero and those
+near T,). The second integral in (97.12) is then absent. In the first integral, the
+important range is x -1~@<1. Expanding the difference of two tanh in the
+integrand in powers of @ and using the variable x — 1 = u, we find with logarithmic
+accuracy
+
+J" ~ Zhe cosh” — i du = The cosh"?-& log #
+27 2T Jo V(ulu+@)) 2T 2T Phe’
+The result is then
+,__37N’P ob LA A
+Q"= 8 me vk T cosh aT log Feo’ (97.14)

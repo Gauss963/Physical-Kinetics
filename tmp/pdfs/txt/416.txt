@@ -1,0 +1,41 @@
+§94 Self-energy Functions 407
+ence on that choice.t But the occurrence of differential operators in the equations
+makes their solutions indefinite. This is manifested by the presence of the functions
+G in the integral equations (94.4).
+
+The set of equations (94.6) has, however, the disadvantage that it does not
+explicitly take account of the linear dependence of the G functions shown by
+(92.7). To avoid this disadvantage we must make a linear transformation of the
+matrix G in such a way that we can use (92.7) to reduce one of its elements to Zero.
+This is done by means of the formula
+
+G'= R™'GR, (94.10)
+where
+_teiod |
+R=a(y i): R°=v2li 1}
+It is easily seen that the transformed matrix is
+,_{ 9 ©")
+G'= (Gr 7) (94.11)
+where
+F=G'*+G"=G*+G". (94.12)
+When the matrices G® and = are transformed in this way, equation (94.4) remains
+invariant.
+The transformed matrix = is
+_ Q =
+'=RUYR= 4.
+
+S'=R'SR (5. a} (94.13)
+
+with the notation
+Q= D745, Deer r4+yt, TaD 7 4+E (94.14)
+
+This may be proved by direct calculation, using the equation
+
+Vt4+ D0 =-( +5"), (94.15)
+which follows from (92.7) and is easily derived by equating to zero the expression
+Gol(G"” + G*t—~ G™* — G*-) formed by means of equations (94.6).
+
+tAn important comment is needed here. When there is no external field, the functions Go depend only
+on the difference X;— X2, and the functions G given by a series expansion in terms of the Go would
+have this property also. After the elimination of Go, however, we can also consider solutions of (94.6)
+that depend on Xi and X2 separately.

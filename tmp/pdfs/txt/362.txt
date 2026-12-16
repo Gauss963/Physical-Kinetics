@@ -1,0 +1,36 @@
+§83 Electron Diffusion on the Fermi Surface 353
+Comparison with (78.1) (for j= 0) gives the thermoelectric coefficient
+a =(AT + BT’)(Ns — Ne). (4)
+The condition j=0 can be mel by means of a suitably chosen term of the form (81.1) in the solution of
+the Iransport equation. In accordance with the discussion in §81, the expression (4) is finite for an
+uncompensated metal, but becomes infinite when Ne = Nw
+§83. Electron diffusiou ou the Fermi surface
+In this section we shall show how the transport equation (82.17) for the problem
+of electrical conduction at low temperatures can be reduced to a diffusion equa-
+tion.t Having only this problem in mind, we shall consider only the part of the
+function ¢ that is independent of 7 = € ~— pw, and denote it by g(ps) instead of a(py)
+as in §82. We shall again have in mind the case of open Fermi surfaces.
+The function
+oi _ _ano_@
+(Qa) de (2a)
+is the non-equilibrium change in the electron distribution in momentum space.
+From this we can go to the distribution over the Fermi surface by writing the
+volume element d?p as de dS/v (74.19), integrating over de = dy, and approximately
+replacing the area element dS on the constant-energy surface, and the speed »,
+which depend on e, by their values dS; and ve on the Fermi surface. The function
+g is, by hypothesis, independent of €, and the integration of the factor —dno/de
+gives unity. The distribution density on the Fermi surface is then
+o(Pr)i(2z) ve. (83.1)
+For clarity in the derivation, we first write the transport equation (82.17) with the
+partial derivative with respect to time on the left-hand side, as if the distribution
+were not stationary:
+ON OE Ono
+———— — eE. vp — = L(g).
+ae at PYF ae ~ Esto)
+Here the term in Lo is omitted which in any case disappears when the equation is
+integrated over dx/vp:
+28 _ [1 (gh =—e8 velop (83.2)
+ot vp UF
+The first term on the left is the rate of change of the electron density on the Fermi
+surface. This equation must have the form of a coutinuity equation, i.e. the second
+tThe proof given below is that of R. N. Gurzhi and A. I. Kopeliovich (1971).

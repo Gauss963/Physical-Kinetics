@@ -1,0 +1,39 @@
+374 Metals
+The function E(x) itself is obtained from (86,19) on multiplying by e” and
+integrating over dk/27. Since (.(k) is even, we have
+Lf
+E,(x)= +/ Cop(k) cos kx dk . (Bo X u)g. (86.21)
+0
+In particular, the field at the boundary of the metal is
+itt
+Esa = fap(Bu% np, bop =| Lap(k) dk (86.22)
+For an actual calculation of the surface impedance, we take the principal axes of
+the symmetrical tensor oug(k) as the y and z axes. The tensor f.g is brought to
+principal axes along with oag, and its principal values are
+co = ~2ie [* dk po = oe’ A®
+ac Iq kK2— ib ]K? ach ”
+where the A“ are the principal values of the tensor Agg- The integration givest
+ce - Qn'Phf ww? \"8
+= (| iV3)"Smr- (ar) (86.23)
+3 ceA
+The quantities A“ depend only on the shape and size of the Fermi surface. The
+impedance (86.23) does not depend at all on the electron mean free path. For an
+order-of-magnitude estimate, we can assume that the radii of curvature of the
+Fermi surface are ~ pr; then A ~ pf’, and
+6~(Bo'|ce’pP)'”. (86.24)
+The real part of the impedance determines the dissipation of the field energy iu
+the metal. In the approximation concerned (where electron collisions are ignored)
+this dissipation is of the Landau-damping type.¢
++The contour of integration (the right-hand half of the real axis) can be turned through —7/6 in the
+complex k-plane without crossing any poles of the integrand. Integration along the line k = ue" gives
+ref kdk _ mf udu
+ok-ib © Jo wtb?
+and on substituting u° + b = b/é, ib pt
+-£ “3p p13
+1= Fl e*U- 9 ae
+_ FO/3)TQ/3) ens
+3b° TQ)
+_ a(V3+i)
++The pheromena which are the essence of the anomalous skin effect were first noted by H. London
+(1940). The qualitative theory of the effect is due to A. B. Pippard (1947), and the quantitative theory
+given here is due to G. E. H. Reuter and E. H. Sondheimer (1948).

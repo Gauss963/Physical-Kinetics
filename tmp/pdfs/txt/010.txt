@@ -1,0 +1,47 @@
+|
+CHAPTER I
+KINETIC THEORY OF GASES
+
+$1. The distribution function
+Tus chapter deals with the kinetic theory of ordinary gases consisting of electric-
+ally neutral atoms or molecules. The theory is concerned with non-equilibrium
+states and processes in an ideal gas. An ideal gas, it will be recalled, is one so
+rarefied that each molecule in it moves freely at almost all times, interacting with
+other molecules only during close encounters with them. That is to say, the mean
+distance between molecules, 7~ N~'? (where N is the number of molecules per
+unit volume), is assumed large in comparison with their size, or rather in com-
+parison with the range d of the intermolecular forces; the small quantity Nd? ~
+(d/ry is sometimes called the gaseousness parameter.
+
+The statistical description of the gas is given by the distribution function f(t, q, P)
+of the gas molecules in their phase space. It is, in general, a function of the
+generalized coordinates (chosen in some manner, and denoted jointly by q) and the
+corresponding generalized momenta (denoted jointly by p), and in a non-steady
+state also of the time t. Let dt = dq dp denote a volume element in the phase space
+of the molecule; dq and dp conventionally denote the products of the differentials
+of all the coordinates and all the momenta respectively. The product f dz is the
+mean number of molecules in a given element dt which have values of q and p in
+given ranges dq and dp. We shall return later to this definition of the mean.
+
+Although the function f will be everywhere understood as the distribution
+density in phase space, there is advantage in expressing it in terms of suitably
+chosen variables, which need not be canonically conjugate coordinates and
+momenta. Let us first of all decide on the choice to be made.
+
+The translational motion of a molecule is always classical, and is described by
+the coordinates r= (x, y,Z) of its centre of mass and by the components of the
+Momentum p (or the velocity v= p/m) of its motion as a whole. In a monatomic
+Bas, the motion of the particles, which are atoms, is purely translational. In
+Polyatomic gases, the molecules also have rotational and vibrational degrees of
+freedom.
+
+The rotational motion of a molecule in a gas is almost always classical too.t It is
+described in the first place by the angular momentum vector M of the molecule.
+For a diatomic molecule, this is sufficient. Such a molecule is a rotator turning in a
+Plane perpendicular to M. In actual physical problems, the distribution function
+
+tThe condition for the rotation to be classical is #2/2I <T, where I is the moment of inertia of the
+hedcue and T the temperature of the gas. This condition can be violated in ordinary gases only for
+
+gen and deuterium at low temperatures.
+1

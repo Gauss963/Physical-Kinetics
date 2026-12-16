@@ -1,0 +1,45 @@
+§103 Relaxation in Liquid Helium Near the d-point 445
+
+As T — T,. the density p, tends to zero according to
+
+ps *(T,— T)?™, (103.4)
+where a is the critical index for the specific heat:
+
+C, x IT. - Tl; (103.5)
+see SP 2 (28.4). The way in which uz, tends to zero depends on the sign of a. If
+a> 0, so that C, > *, we have
+
+un © (T,- TYP, a > 0.
+If w <0, C, tends to a finite limit (the critical index defines the behaviour of only
+the singular part of the specific heat near the transition point); then
+
+uy, « (T, — T)7 OO", a <0. (103.6)
+We shall suppose here that a <0, as in fact seems to be true for liquid helium
+(a ~ — 0.02).
+
+The damping of second sound is governed by the imaginary part of the
+frequency. Far below the A-point, this imaginary part is small, but it increases as
+the A-point is approached, and in its immediate neighbourhood (kr, ~ 1) becomes of
+the order of unity (im w ~ |w|). At a sufficient distance above the A-point, we have
+an ordinary damped thermal wave (the solution of the thermal conduction equa-
+tion), with the dispersion relation
+
+w= ixk?/pC,, (103.7)
+where x is the thermal conductivity.
+
+We now apply the hypothesis of scale invariance, according to which the
+dispersion relation near the A-point must have the form
+
+@ = k’f(kr.).
+This may also be written ast
+
+w=kf (Fae), (103.8)
+with a different function f, v being the critical index for the correlation radiv's.
+
+The validity of the dispersion relations (103.2) and (103.7) is not restricted by any
+condition of distance from the A-point, but at a given temperature it is limited by
+
++These relations must be valid in the fluctuation region, which means that the inequality |T -— T,| << Th
+must always be satisfied. There is evidence, however, that in liquid helium this inequality must actually
+be satisfied with plenty to spare, implying that the theory should involve some small numerical
+parameter.

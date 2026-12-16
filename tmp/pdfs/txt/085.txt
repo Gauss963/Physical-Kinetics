@@ -1,0 +1,57 @@
+76 Kinetic Theory of Gases
+
+The integral (17.16) is the same as (16.12);+ it has been shown in §16 how this
+integral is reducible to the ordinary Boltzmann form by carrying out one of the
+three integrations with respect to spatial coordinates.
+
+Let us now consider the three-body collision integral (17.14). To include ‘“non-
+localness”’ in this integral would be to go beyond the assumed accuracy, since the
+integral itself is a small correction. Hence, in the arguments of the three functions
+f, all the radius vectors r),4r2, 46; are to be taken as the same r,, and moreover we
+must assume that the operator Rj23 does not act on these variables at all:
+
+oa 1 faUpn a 52
+
+CO F(t. 41, pi) = W) an 3p {Rinf(t, ri, pif (t, ri, padf(t, ri, ps)} dt2 dz3, (17.18)
+Let us next examine in somewhat more detail the structure of the operator R23, in
+order to elucidate the nature of the collision processes covered by the integral
+(17.18).
+
+First of all, the operator Rj23, like G,23 in (17.4), is zero if any one of the three
+particles does not interact with the others. However, the processes for which
+Rj, #0 include not only three-body collisions in the literal sense, but also com-
+binations of several pair collisions.
+
+In genuine three-body collisions, three particles come simultaneously into the
+“sphere of interaction’, as shown diagrammatically in Fig. Sa. But the operator Rj2
+is also different from zero for “three-body interactions” which consist of three
+successive pair collisions, one pair colliding twice; Fig. 5b shows diagrammatically
+an example of such a process, for which S,,=1, so that Ryo3= Sy23— Si28o3.8
+Moreover, the operator Rj; also takes account of cases where one (or more) of the
+three collisions is ‘imaginary’, i.e. occurs only if the influence of one of the real
+collisions on the path of the particles is ignored. An example is shown in Fig. 5c,
+
+| 23 | 2 3 | 2 3
+- Ke vh
+or k6) Z
+pay Ot
+y
+“7% /
+. [/
+Le
+a
+x
+] 2 3 | 2 3 | 2 3
+(a) (b) (c)
+Fig. 5.
+
+tlt differs in thal Ip 1s replaced by 1 in the arguments of the functions f, bul the right-hand equation
+(16.13) is then still valid, since the dependences on ri, r2, pi, pz enter only through pio and p20, which are
+integrals of the motion,
+
+tll should be stressed, to avoid misunderstanding, that these simplifications do not imply that the
+inlegrand no longer depends on rz and r3; a dependence on these variables still occurs through the S
+operators. which transform the momenta pa into functions po(r, 12, rs, pr. P2, P3)-
+
+§The operator Riz, unlike Giz, is zero for a sequence of two Collisions. For instance, in a process
+consisting of collisions 2-3 and [-2, we should have Sia = SS, Su = b, and so Ria = 0.

@@ -1,0 +1,31 @@
+§9 Symmetry of the Kinetic Coefficients 29
+and w’). With the change ['',T\’,...2I,I),... in this integral, and the principle of
+detailed balancing (2.3), we have
+[ toy "1(@") ar
+I Ot +e ott raat
+= 4 | fofulw(y +W)— wh + WDI('+e)-@ + ol aT, (9.9)
+where the equation f,(I'')=f,(I) has also been used. Expanding the square
+brackets in (9.8) and (9.9), and comparing corresponding terms, we see that the two
+integrals are equal. In making the comparison, it is necessary to take account of the
+unitarity relation (2.9), which gives, for example,
+{ fof wh + Wo +g) dT = { fofw'(h + Wo +o) aT;
+the relation (2.9) is applied here to the integration over the variables I’ and Tj, on
+which only w and w’ depend in the integrand.
+Thus we reach the equation
+[ footw) ar = f soyTI(@T) ar. (9.10)
+If the principle of detailed balancing is valid in its simple form (2.8), w = w’, then
+(9.10) reduces to a literal self-conjugacy of the operator I:
+
+[ footy ar = [ fout(oyar, (9.11)
+where both integrals contain functions ¢ and w of the same variables JT’; this is
+immediately evident when w = w’, from the expression (9.8).
+
+Returning to the kinetic coefficients, we make in the first integral (9.7) the change
+TT", and note that
+L.I7)=+L, (1), (9.12)
+the upper and lower signs relating to viscosity and thermal conduction respectively.
+We now use the relations (9.5) and (9.10). In the latter, we can integrate over I’? in
+Place of I; this clearly does not affect the value of the integral. We have
+[ fosota ar = + | fogs™I(ge) at”
+= + [ fose"T(gs) at”
+=+ foge"Ly (I) a7.

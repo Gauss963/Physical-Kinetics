@@ -1,0 +1,51 @@
+§92 C 1's Functions for a Non-equilibrium System 395
+half-plane and closest to the real axis. In particular, the relaxation of x by a simple
+exponential law x xe" with relaxation time 7 corresponds to a simple pole of
+a(w) at w = — ift.
+
+§92. Green’s functions for a non-equilibrium system
+
+Problems in physical kinetics always involve the consideration of non-equili-
+brium states. Nevertheless, the application of the method described in §91 allows,
+in some cases, the calculation of kinetic quantities to be reduced to that of Green's
+functions for systems in thermodynamic equilibrium, and this shows the possibility
+of using a diagram technique (e.g. the Matsubara) which is essentially -pplicable to
+equilibrium states. Of course, this possibility is always limited to physical problems
+relating to states not far from equilibrium.
+
+We will now proceed to set up a diagram technique that is in principle suitable
+for calculating the Green’s functions of systems in any non-equilibrium states. The
+equations then obtained for the Green’s functions are similar to the transport
+equations as regards their significance. As applied to equilibrium systems, however,
+the same technique makes it possible to obtain the Green’s functions and the
+generalized susceptibilities (at non-zero temperatures) as functions of continuous
+real frequencies directly, without any need for analytical continuation; for this
+reason it may prove, in complex cases, more useful than the Matsubara technique.t
+
+Green's function for a non-equilibrium system is defined in the same way as in
+the equilibrium case:
+
+IGoyoy(X1, Xo) = (nl TH (XV 2 (X2)|n)
+_ {cag Qoe Cale ty> ia (92.1)
+¥(n[V5(X)Y,,(X dln), ty< fo. .
+
+The only difference is that the averaging (denoted by (|... |)) is now taken over
+any quantum state of the system, and not necessarily over the stationary state as in
+the equilibrium case.t The upper sign here and below refers to Fermi statistics, and
+the lower sign to Bose statistics; in the latter case (for a system of spinless
+particles) the spin suffixes o,, o2 must of course be omitted. In the case of Bose
+Statistics it is assumed that there is no condensation. i.e. that the systems con-
+cerned either do not have a conserved number of particles (phonons or photons), or
+are at temperatures above the point at which condensation begins. In an in-
+homogeneous non-equilibrium system, the function (92.1) depends on the pairs of
+
+tThis technique is due to L. V, Keldysh (1964), In some respects it resembles that developed by R.
+Mills (1962) for equilibrium states.
+
+The definition of G in SP 2, $36, for an equilibrium system with T= 0 also involved averaging over
+the Gibbs distribution. Let us here mention once more that, according to the fundamental principles of
+statistical physics, the result of a statistical averaging for an equilibrium system is independent of
+whether it is carried out with respect to the exact wave function of the stationary state of a closed
+system or by means of the Gibbs distribution for a system ina “thermostat”. The only difference is that
+in the first case the result of the averaging is expressed in terms of Ihe energy and number of particles in
+the system, and in the second case in terms of Ihe temperature and the chemical potential.

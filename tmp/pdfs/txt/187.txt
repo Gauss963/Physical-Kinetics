@@ -1,0 +1,36 @@
+178 Collisions in Plasmas
+Noting also that df,/dp = — vf /T. we therefore have
+8f =—(elT)E. vfgllv(v) — iw). (44.5)
+The permittivity is found by means of the relation (29.4): — iwP = j, or
+—ia(e— NE/47 = —e | vof d’p. (44.6)
+Substitution of (44.5) and averaging over the directions of v (with (v,vg) = $5ag0”),
+we obtain
+_, 4e" [ v7fod’p
+e(w) = 1-30 \Peares (44.7)
+In the limit w > v,f this gives
+_, _47e?Ne , .477€7Ne 2
+€(w) = 1 no? 1! 36°F {v°v(v)), (44.8)
+where the averaging is over the Maxwellian electron distribution. Calculating the
+mean value for v(v) as in (44.3), we obtain
+2 .4V (27) ze*LN, 02
+€(w)= lott tc (@ > pv). (44.9)
+However, the range of validity of this formula also has an upper limit given by the
+general condition (41.4) for the logarithmic approximation in the collision integral
+to be applicable, w <v7da, =, (the frequency must be small in comparison with
+the electron plasma frequency).+
+Formula (44.9) has a special significance, since it is valid for any (not only large)
+values of z. When w > », the collisions cause only small corrections, and so the et
+and ee collisions may be treated independently. In the absence of ions, a unif6rm
+electric field would cause only a shift of the electrons as a whole, and collisions in
+such a system could not cause dissipation (represented by the imaginary part e" of
+the permittivity); under such conditions, the dissipation is due only ia the ei
+collisions taken into account in (44.9).
+In the opposite limiting case, when w <v, the permittivity is
+€=i.4rolw, o =(e’NA3T vl v(v)). (44.10)
+The quantity o in this limiting expression is the static conductivity of the plasma:
+see ECM, §58. The calculation with v(v) from (44.3) gives
+4Vv2_ 7”
+o = oT Lm (44.11)
+tThe symbol v (without argument) means the value of »(v) for ¢= v7. In the present case,
+v= 4nze'NeLim'?T 2.
++The calculation of e" for w > 2, is discussed in § 48.

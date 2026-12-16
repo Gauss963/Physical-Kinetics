@@ -1,0 +1,41 @@
+102 The Diffusion Approxima
+
+In the general case, equation (23.20) is very complicated. As an illustration, let us
+take the case of low frequencies (wz, <1) and strong fields satisfying the condition
+y21, where y is the parameter (22.13). Because of the latter condition, the
+function fo(p) is given by the expression (22.18). The calculation of the integral in
+the first term in (23.22) gives
+
+23l2 N,e?1 eEl V2 M 14
+sexe 1 (im) Gm):
+P3"T 3/4) V \m m
+In the second term in (23.22), we shall make only an estimate without numerical
+factors. Equation (23.20) (without the term — iwgo) gives
+8o0~ (eEPMIVp’)fo.
+The integral can then be estimated as
+e°IE (gol p)p°.
+The resulting expression for the current correlation function 1s
+. Nel (eEl\'? (M\"4 EE,
+Cisip)s = “= (22) (MY [0.65.5 - 8 “2r# |, (23.23)
+where B ~ 1 is a numerical constant.
+§24. Recombination and ionization
+
+The equilibrium degree of ionization in a partly ionized gas is established by
+various collisional ionization events and the converse recombination events be-
+tween colliding charged particles. In the simple case where the gas contains, apart
+from electrons, only one type of ion, the process of establishment of ionization
+equilibrium is described by an equation of the form
+
+dNJdt = B— aN.Ni, (24.1)
+where B is the number of electrons formed per unit volume and per unit time in
+collisions of neutral atoms or through photo-ionization of atoms; this number is
+independent of the electron density N, and ion density N; present. The second
+term gives the decrease in the number of electrons due to recombination with ions;
+a is Called the recombination coefficient.
+
+The recombination process is usually very slow im Comparison with the other
+processes of establishment of equilibrium in a plasma. This is because the for-
+mation of a neutral atom in an ion-electron collision requires the removal of the
+energy released (the binding energy of the electron in the atom). The energy may be
+radiated as a photon in radiative recombination; the sLowness of the process is then
+due to the small quantum-electrodynamical emission probability. The energy

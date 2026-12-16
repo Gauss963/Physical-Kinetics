@@ -1,0 +1,32 @@
+811 Diffusion of a Light Gas in a Heavy Gas 37
+particles per unit time acquire by collisions a momentum p’ directed into do’. Thus
+the total number of particles whose momentum changes direction is
+ap | Nooflp.6,x)F(0, a) do’
+Conversely, of the particles in d’p’ =p” dp’ do’,
+f(p', 0’, x)p dp’ do’. Nov'F(p'’, a) do
+acquire a velocity directed into do. Since p’= p, the total number of particles that
+acquire a velocity in d‘p as a result of collisions is
+dp | N2vf (p, 6', x) F(p, a)do’.
+Thus the change in the number of particles in d3p is the difference
+Gp. Now | F(p, a)Ef(p, 0’, x) — f(p, 8, x)Jdo’.
+This must equal the total time derivative
+d'p(df{dt) = @pv . Vf = d‘p(aflax)v cos 0.
+Equating the two expressions gives the required transport equation
+v cos 6 affax = Nzwv | F(p, a)[f(p, 6’. x) —f(p, 0, x)] do’ =C(f).. (1.1)
+
+The right-hand side is zero for any function f that does not depend on the direction
+of p, and not only for the Maxwellian function f, as in the case of the Boltzmann
+equation. This is because of the assumption that the magnitude of the momentum is
+unchanged in the scattering of light particles by heavy ones: such collisions
+evidently leave steady any energy distribution of light particles. In reality, equation
+(11.1) corresponds only to the zero-order approximation with respect to the small
+quantity m,/m2, and energy relaxation occurs in the next approximation.
+
+If the concentration and temperature gradients are not too large (these quantities
+varying only slightly over distances of the order of the mean free path), f may be
+Sought as the sum
+
+f = folp. x) + df (p, 8, x),
+Where 8f is a small correction to the local-equilibrium distribution function fo and is
+linear in the gradients of c and T. In turn, we seek 8f in the form
+df = cos @. g(p, x). (11.2)

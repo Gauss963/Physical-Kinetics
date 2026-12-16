@@ -1,0 +1,43 @@
+CHAPTER VII
+INSULATORS
+
+§66. Interaction of phonons
+
+THE physical nature of transport processes such as thermal and electrical conduc-
+tion in gases consists in transfer by the thermal motion of the gas particles; in
+solids, the particles are replaced by quasi-particles. In going on to study these
+processes, we shall begin with thermal conduction in non-magnetic insulators. The
+relative simplicity of the physical picture here, as compared with transport proces-
+ses in solids of other kinds, arises from the presence of quasi-particles of only one
+sort, namely phonons.
+
+The concept of free phonons is the result of quantization of the vibrational
+motion of atoms in the crystal lattice in the harmonic approximation, i.e. with only
+the quadratic terms (in the displacements of the atoms) included in the Hamil
+tonian; see SP 1, §72. The various phonon interaction processes result when
+terms of higher orders of smallness are considered: the anharmonic terms of the
+third and subsequent orders in the displacements.t
+
+The first anharmonic (the cubic) terms in the classical lattice energy are
+
+HO=LY ays Una (1) Ung (na) U 66.1
+= 6 oe, Nebr (ny — na, ny — 3) Ug, (m1) Us,(2) Us, (ns). (66.1)
+Here U,(n) are the atomic displacement vectors in the lattice; a, B, y are vector
+suffixes taking the values x, y, Z; 5, S2, 5; number the atoms in the unit cell; mn, nz. n;
+are integral “vectors” giving the position of the cell in the lattice; (n, s) under the
+. summation sign denotes summation over all n and s. Because the crystal is
+homogeneous, the functions A depend only on the relative positions ni ~ ns, na— n3
+of the cells, not on their absolute positions in the lattice.
+
+The second-quantized Hamiltonian is found by replacing the displacement vec-
+tors in (66.1) by the operators U,(n) expressed in terms of the creation and
+annihilation operators Cig, Cg for phonons of type g (i.e. branch g of the phonon
+spectrum) with quasi-momentum k:
+
+U,(n) = & [(2MNo, (kK) {ee (ket + Cygek*(k)e "5h, (66.2)
+gk
+
+tThe need to take account of the anharmonicity of atomic vibrations in the lattice in considering
+thermal conduclion in a crystal was first noted by P. Debye (1914) and M. Born (1914).
+
+284

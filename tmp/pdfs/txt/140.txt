@@ -1,0 +1,38 @@
+§31 Permittivity of a Maxwellian Plasma 131
+the permittivity. The calculation of the transverse permittivity is of less interest,
+because the transverse field usually reduces to ordinary electromagnetic waves for
+which the frequency and the wave number are related by wf/k = ciVe; then
+wlk >C > vz, i.e. w > kvze, so that the spatial dispersion is small and the permit-
+tivity is given by (31.9). For these waves there is also no Landau damping; since
+the phase velocity of the wave exceeds the speed of light, the plasma contains no
+particles capable of moving in phase with the wave. (The proof of this statement
+requires, strictly speaking, a relativistic treatment; see Problem 4.)
+PROBLEMS
+PROBLEM |. Find the potential of the electric field due to a small test charge e1 at rest in the plasma.
+SOLUTION. When the plasma polarization is taken into account, the field is determined by the
+equation div D= 47e5(r). For a constant field, the Fourier components of the induction and the
+potential are related by Dy = (0, k)E, = —ika(O, k)px. Hence we have for gx the equation
+ik. De= ke (0. k)ex = 47e.
+Taking «1(0, k) from (31.13), we have
+__ Ame 2,2 2
+> ETE a? Ufla*= Nae + Vaz.
+The corresponding function of the coordinates is
+@=(edrje™;
+thus the permittivity (31.13) describes the screening of a static charge in accordance with SP 1, §78. The
+condition for the charge to be small is e: << Na’e, i.e. e must be small in comparison with the charge on
+the plasma particles in a volume ~a°.
+PROBLEM 2. Calculate the transverse permittivity of a plasma.
+SOLUTION. With the electron polarization P = —j/iw calculated by using j from (29.3), we obtain for
+the permittivity tensort
+_ _ Ane? Ue af 3
+€op = Sup wo fatale (1)
+The transverse part of €,g is separated as
+€ = Hea — Enpkokglkl,
+and is given by the integral
+_ | 2ne? af d’p
+a= w Ju ote (2)
+where pi = mv, is the momentum component transverse to k. For a Maxwellian distribution f. integration
+over d’ps gives finally
+a2 w
+a= F(T) @)
++This expression does not assume that the plasma is isotropic.

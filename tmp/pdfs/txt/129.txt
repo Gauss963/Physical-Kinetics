@@ -1,0 +1,48 @@
+120 Collisionless Plasmas
+
+and the magnetic field B. The field B can be expressed in terms of E by means of
+the first pair of Maxwell’s equations (28.2), which contain only these two quantities,
+ie. (for a plane wave) from kXE=wB/c and k.B=0. The polarization P is
+thereby expressed in terms of E alone, as is implied in the definition of €,g by
+(28.3}+(28.5).
+
+The dependence on the wave vector creates a distinctive direction in the function
+€.g(@, k), namely that of its argument k. Hence, when spatial dispersion is present,
+the permittivity is a tensor even in an isotropic medium. The general form of sucha
+tensor may be written
+
+€ng(@.k) = & (ew, K)(Sag — Kakyl k?) + €(w, k)Kakylk*. (28.7)
+On multiplication by Eg, the first term in (28.7) gives a contribution to the induction
+D that is perpendicular to the wave vector, and the second term a contribution that
+is parallel to k. For fields E perpendicular or parallel to k, the relation between D
+and E reduces respectively to D = «E or D= eK. The scalar functions e, and e are
+called the transverse and longitudinal permittivities. They depend on two in-
+dependent variables: the frequency w, and the magnitude k of the wave vector.
+When k—0, the distinctive direction disappears, and the tensor €,g must then
+reduce to the form e(w)8,s, where €(w) is the ordinary scalar permittivity, which
+takes account only of frequency dispersion. Correspondingly, the limiting values of
+the functions «& and e are equal:
+€,(w, 0) = E(w, 0) = E(w). (28.8)
+According to (28.6), the scalar functions e¢ and e, have the property
+e(—w, k)= ef(w,k),  e(-—w, k) = eF(a, k). (28.9)
+The spatial dispersion does not affect the properties of e and ¢; as functions of the
+complex variable w. All the results (see ECM, §62) for the permittivity e(w) of
+ordinary media without spatial dispersion remain valid for these functions.
+
+In this chapter, we shall consider only isotropic plasmas. It must be emphasized
+that this implies not only the absence of an external magnetic field, but also the
+isotropy of the momentum distribution of the particles (in a plasma unperturbed by
+a field). Otherwise, further distinctive directions appear, and the tensor structure of
+€4g iS more complicated.
+
+It has already been mentioned that the origin of the spatial dispersion in the
+plasma is related to the dependence of the “free” movement of the particles on the
+field values along their trajectories. In practice, of course, the movement of 3
+particle at any point is significantly affected by the field values not along the whole
+trajectory but only along fairly short sections of it. The order of magnitude of thes¢
+lengths may be governed by two processes: collisions, which perturb the free
+movement along the trajectory, and averaging of the oscillating field during the
+time of flight of the particle. The characteristic distance for the first process is the
+mean free path | ~ d/v of the particle, and that for the second process is thé
+distance i/w which a particle moving with mean speed 6 traverses in one period of
+the field.

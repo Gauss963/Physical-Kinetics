@@ -1,0 +1,48 @@
+the exponential
+€(p) = €(pm) + [deldp |, -».(p — pm)
+= €(pm) + (wik)(p — pm),
+
+and in the coefficient of the exponential p ~ pm, v ~ w/k, and integrating with respeet to p — pm from 0 to
+x, we obtain
+
+c= 2 wo? ey. | 1 -1}
+
+© V2 (kere T= (wlkey PL Te EVE (olkey SS
+
+This gives the form in which e¢ tends to zero as w/ke > |.
+§32. Longitudinal plasma waves
+
+Spatial dispersion makes possible the propagation of longitudinal electric waves
+in plasmas. The dependence of the frequency on the wave number (the dispersion
+relation) for these waves is given by the equation
+
+€(w, k)=0. (32.1)
+For, when e, = 0, the longitudinal electric field E has D = 0. Putting also B = 0, we
+satisfy identically the second pair of Maxwell’s equations (28.2). There remains
+from the first pair curlE=0, which is satisfied because the field is longitudinal:
+curlE=ikxE=0.
+
+The roots of (32.1) are complex (w = w'+iw”). If the imaginary part of the
+permittivity «7 >0, they lie in the lower half of the complex w-plane, i.e. wo” <0.
+The quantity y=—w” is the damping rate of the wave, since the damping is
+proportional to e“. Of course, a propagating wave exists only if y<w’: the
+damping rate must be much less than the frequency.
+
+Such a root of equation (32.1) is obtained if we assume that
+
+w > kvz, > kvz;. (32.2)
+
+Then the oscillations involve only electrons, and the function €,(w, k) is given by
+(31.7). The equation ¢=0 is solved by successive approximation. In the first
+approximation, omitting all terms which depend on k, we find thatt
+
+wo=0,, (32.3)
+i.e. the waves have a Constant frequency independent of k. These are called plasma
+Waves or Langmuir waves (I. Langmuir and L. Tonks 1926). They are long waves,
+in the sense that
+
+ka, <1, (32.4)
+48 follows from (32.2) with w = Q,.
+ot ihe, inelusion of ion oscillations would give only a slight shift of this frequency according to
+
+SM) +0,

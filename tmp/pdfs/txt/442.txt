@@ -1,0 +1,32 @@
+§ 100 Kinetics of First-order Phase Transitions. Coalescence 433
+change of the grain radius:
+da/dt = D[dc/ar), <a
+where D is the solute diffusion coefficient. Because the concentration is assumed
+small, this rate is so small that the concentration distribution round the grain can be
+regarded as equal, at each instant, to the steady distribution c(r) corresponding to
+the relevant value of a:
+c(r)= c —(C ~ Coa) alr,
+where c is the mean concentration of the solution. Hence the diffusive flux
+i(r) = Da(c — Coq)/r? and, with (100.1),
+i(a) = da/dt
+= D(c — Coa)/a
+a a
+where the parameter o = 2av'co./T and the quantity A=c—cox is the super-
+saturation of the solution. The quantity
+a(t) = of A(t) (100.2)
+is the critical radius: when a > a,,, the grain becomes larger (da/dt >), and when
+a <a,, it dissolves (da/dt <0). In the following analysis, up to the final result, we
+shall measure time in units of a3(0)/Do, where a,,(0) is the critical radius at the
+point where coalescence begins. Thus we have the equation
+da azi0) ( 1 t)
+— = |, 0.3
+dt a aay a (100.3)
+Next, let f(t, a) be the grain size distribution function normalized so that the
+integral
+N«w=| f(t, a)da
+0
+is the number of grains per unit volume. Regarding v, = da/dt as the rate of
+movement of the grain in size space, we can write the continuity equation in that
+space as
+of. @ _
+at * ba (fv,) = 0. (100 4)

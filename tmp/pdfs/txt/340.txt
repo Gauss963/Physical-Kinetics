@@ -1,0 +1,34 @@
+§78 Residual Resistance 331
+The first term gives the conductivity tensor
+__ a dng 2d’p
+Oop = ~€ [ vate ae (2ah)* (78.9)
+Ina crystal with cubic symmetry, ogg = ogg, and the conductivity is
+= — 1,2 Ang 2d*p
+ome fay de (2ah)”
+or, transforming the integral as in (74.18)-(74.20),
+o=3eJ, I= | Lev dS/v(2ah)’. (78.10)
+The integration in Jp is taken over all sheets of the Fermi surface within one unit
+cell of the reciprocal lattice.
+Similarly, the second term in (78.8) gives on comparison with (78.1)
+_2e | ang_d’p
+ao = 35] MVD Onhy
+where 7» =e—p. The integration over d’p is replaced by integration over the
+constant-energy surfaces 7 = constant and over 7. Again with J as in (78.10), we
+find
+Ze f 7, ano
+ao = $2. [4n an dn, (78.11)
+The function
+Ono 1
+oe ay ae
+de T(e™’ +1)(e7™' +1)
+decreases exponentially as 4 > +; the integration with respect to 7 can therefore
+be extended from —< to +. The integral is governed mainly by the range |y| ~ T;
+J(m), on the other hand, varies significantly only in the range 7 ~ p> T. It is
+therefore sufficient to write
+JI~Jp+7 dJ3lder.
+On substitution in (78.11), the integral of the first term is zero, because the
+integrand is an odd function of 7; the second term gives
+= 2€ at 4 (* 2ANo
+00 = des? | Wan a0
+= Pana
+3T der Jy VOO™

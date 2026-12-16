@@ -1,0 +1,45 @@
+82 Kinetic Theory of Gas:
+
+What is usually of interest is not the correlation function itself but its Fourier
+transform with respect to coordinates and time, denoted by (8f,6f2).., where the
+suffixes 1 and 2 refer to the arguments I, and I}:
+
+(afi frdan= [at [ f(t, x, PVOFO,0,T ae ax, (19.12)
+the spectral function or spectral correlation function of the fluctuations. If a
+fluctuating function is expanded as a Fourier integral with respect to time and
+coordinates, the mean value of the products of its Fourier components is related to
+the spectral correlation function by
+(8fon(P i) Sfare(l2)) = (271)8(w + w(K + k')(8f 1 Sf don: (19.13)
+ef. SP 1, §122.
+It is easy to derive an equation which in principle allows a determination of the
+spectral function of the fluctuations without previous calculation of the space-time
+correlation function. Dividing the range of integration with respect to t in (19.12)
+into two parts, from —© to 0 and from 0 to , and using (19.4), we have
+(8f 8f2)ux = (Sf 5f2)S2 + (8f25f)) 2-4, (19.14)
+where
+(Sf 5f2)2 = i dt | (Sf (t, r, P)SF(O, 0, T2)pe7 7 Px. (19.15)
+0
+
+To the equation (19.10) we apply the one-sided Fourier transformation (19.15). The
+terms containing derivatives with respect to t and r are integrated by parts, using
+the facts that the correlation function must tend to zero as r> © and as f > ©, and must
+
+be given by (19.6) when t = 0. The required equation is then found to be
+Lik . vy ~ w) — LCSf5f.)S2 = FSC - 1). (19.16)
+
+If we are interested in the fluctuations of the gas density, and not in those of the
+
+distribution function itself, it is appropriate to integrate equation (19.16) over dl:
+
+[i(k . v— w) — L)(8f(M)SN)G2 = FT). (19.1/)
+The spectral function (65N”),,, sought is found from the solution of this equation by
+a single integration, not a double one as in (19.3).
+
+Another inethod of finding (&N7).x is based on the relation between the density
+correlation function and the generalized susceptibility with respect to a weak
+external field of the form
+
+U(t,r) = U,ye rr; (19.18)
+see SP 2, 886.1 If this field causes a density change
+bNux= ao, kK)U (19.19)
+TThis relation exists only in the equilibrium case.

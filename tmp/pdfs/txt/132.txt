@@ -1,0 +1,47 @@
+§29 The Permittivity of a Collisionless Plasma 123
+of such a term on the right of (29.1) is equivalent to the change ww + iv in the
+term d6f/at = —iw6f; then, as v0, we again have the rule (29.6).t
+
+The integrations using the rule (29.6) involve integrals of the form
+
+[12H 530
+-~ 2-16’ ,
+In such an integral, the path of integration in the complex z-plane passes below the
+point z= i6; as 6-0, this is equivalent to an integration along the real axis but
+passing along an infinitesimal semicircle below the pole z =0. The contribution to
+the integral from this semicircle is given by half the residue of the integrand, and
+the result is
+* f(z) [ f(z) .
+= dz = A= dz + .
+[3 i902 =P YS az + inf), (29.7)
+where P denotes the principal value of the integral. This may also be written
+symbolically
+I I.
+10> P z + i76(z), (29.8)
+where P now denotes that the principal values are taken in subsequent integrations.
+
+Let us calculate the longitudinal part of the plasma permittivity, using the first
+
+relation (29.4), in which we substitute 5p from (29.3) and (29.2):
+. Ofo dp
+k.p=—erR. | Se oP
+'k-P ek op i(k. v—w— 10)
+Let the field E, and therefore P, be parallel to k. Then 47P=(e — 1I)E. We thus
+arrive at the following formula for the longitudinal permittivity of a plasma having
+any stationary distribution function f(p) (the suffix 0 to f will be omitted):
+4ne* af ap
+=|—- eo AL 29.9
+“ K? fx dp k.v—w—i0 (29-9)
+We take the x-axis along k. Only f in the integrand in (29.9) depends on p, and p,.
+The formula may therefore be written differently by using the distribution function
+only with respect to py = mp:
+§(p.)= | (9) dy dp.
+Then
+14a" (” df(p.)_—_ dx
+e=1 k I. dp, ke,-w 10° (29. 10)
+In an isotropic plasma, f(p,) is an even function.
+
+‘In this analysis, there are essentially two limits taken: those of small fields (linearization of the
+equation) and of v0. It should be noied that the former limit is taken first. The necessity of this
+sequence arises from that of fulfilling the condition 5f < fo in linearization; when v = 0, the increment 5f
+tends to infinity at k. v=o.

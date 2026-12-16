@@ -1,0 +1,60 @@
+NOTATION
+
+Particle distribution function f (Chapters I-VI); momentum distribution function
+always relative to d°p.
+
+Occupation numbers of quantum states n(p) for electrons and N(k) for phonons
+(Chapters VII and IX-XI); momentum distribution always relative to @plQahy.
+
+Collision integral C; linearized collision integral I.
+
+Thermodynamic quantities: temperature T, pressure P, chemical potential py,
+particle number density N, total particle number NV, total volume 7”
+
+Electric field E, magnetic induction B; unit electric charge e (electron charge —e).
+
+In estimates: characteristic lengths L; atomic dimensions and lattice constant d;
+mean free path 1; speed of sound u.
+
+Averaging is denoted by angle brackets (...) or by a bar over a letter.
+
+Three-dimensional vector suffixes are denoted by Greek letters a, B,...
+In Chapters II-VI:
+
+Electron mass m, ion mass M.
+
+Electron charge —e, ion charge ze.
+
+Electron thermal velocity vz, = (T./m)"”.
+
+Ton thermal velocity vy =(T/M)".
+
+Plasma frequency 1, = (4arN,e7/m)'”, O; = (4a7Niz7e7]M)!”.
+
+Debye length a, = (T./4aN,e")'”, a; = (Tif4aNiz7e")'", a“? = a, 7+ a7.
+
+Larmor frequency we, = eB/mic, wa = zeB/Mc.
+References to other volumes in the Course of Theoretical Physics:
+
+Mechanics = Vol. 1 (Mechanics, third English edition, 1976).
+
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition, 1975).
+
+QM = Vol. 3 (Quantion Mechanics, third English edition, 1977).
+
+RQT = Vol. 4 (Relativistic Quantum Theory, Part 1, English edition, 1971; Part 2,
+
+English edition, 1974); to be reissued (see Preface).
+
+SP 1=Vol. 5 (Statistical Physics, Part 1, third English edition, 1980).
+
+FM = Vol: 6 (Fluid Mechanics, English edition, 1959).
+
+TE = Vol. 7 (Theory of Elasticity, second English edition, 1970).
+
+ECM = Vol. 8 (Electrodynamics of Continuous Media, English edition, 1960).
+
+SP 2= Vol. 9 (Statistical Physics, Part 2, English edition, 1980).
+All are published by Pergamon Press.
+
+xi

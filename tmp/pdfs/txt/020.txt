@@ -1,0 +1,35 @@
+g4 The H Theorem 11
+The mean free path can be expressed in terms of the collision cross-section o
+and the number density N of molecules in the gas. If a molecule travels a unit
+distance in its path, it collides with the molecules present in a volume o (that of a
+cylinder with cross-sectional area o and unit length), the number of which is oN.
+Hence
+1~1/No. (3.10)
+The collision cross-section o ~ d?, where d is the dimension of the molecule. With
+N~ 1/P, 7 being the mean distance between molecules, we find
+1~r(7/dy = d(rdy. (3.11)
+Since in a gas # > d, the mean free path | >.
+The ratio t~I/0 is called the mean free time. For a rough estimate of the
+collision integral, we can put
+Cf) ~ — (fF — fol ~ — IDG — fo). (3.12)
+By writing the difference f — fy in the numerator we have taken account of the fact
+that the collision integral is zero for the equilibrium distribution function. The
+minus sign in (3.12) expresses the fact that collisions are the mechanism for
+reaching statistical equilibrium, i.e. they tend to reduce the deviation of the
+distribution function from its equilibrium form. In this sense, 7 acts as a relaxation
+time for the establishment of equilibrium in each volume element of the gas.
+$4. The H theorem
+A gas left to itself, like any closed macroscopic system, will tend to reach a state
+of equilibrium. Accordingly, the time variation of a non-equilibrium distribution
+function in accordance with the transport equation must be accompanied by an
+increase in the entropy of the gas. We shall show that this is in fact so.
+The €ntropy of an ideal gas in a non-equilibrium macroscopic state described by
+a distribution function fis
+s = | floxteif) av dV; (4.1)
+See SP 1, §40. Differentiating this expression with respect to time, we have
+dS _ { a e
+a= lal log +) dV dT
+__ of
+= J tog f rr dvdI. (4.2)
+one the establishment of statistical equilibrium in the gas is brought about by
+1Slons of molecules, the increase in the entropy must arise from the collisional

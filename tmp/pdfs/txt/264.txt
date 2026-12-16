@@ -1,0 +1,47 @@
+860 The Drift Approximation 255
+often arise, because of the large mass difference between electrons and ions. In
+such a case, we can again formulate equations of the fluid dynamics type, and
+calculate the transport coefficients that occur in them.t
+
+PROBLEM
+
+A plasma inhomogeneous in the x-direction is confined by a magnetic field in the z-direction, With the
+condition wre > vi, determine the density and magnetic field distributions in the plasma, assuming the
+temperature distribution given (I.E. Tamm 1951),
+
+SOLUTION. The gradients of the temperature T and the pressure P are in the x-direction, and so is
+the electric field E (a potential field in the stationary case) which results from the inhomogeneity of the
+plasma. The confinement signifies that there is no movement of the plasma or electric current in the
+x-direction: V, = 0, j, = 0.
+
+Using these results and Maxwell’s equation curl B = 4j/c, we obtain by taking the y-component of
+(58.13)
+
+(cl4m)dB/dx = —j, = .No.B dTIdx.
+Substitution of (59.17) for Vou gives
+d (B 3,, dT
+ax (ee) <3 Ne Ge (1)
+The magnetic field is ‘expelled’ from the hotter parts of the plasma.
+By taking the x-component of (58.3) and neglecting the viscosity terms which make a contribution of a
+higher order of smallness in 1/B, we obtain a second equation.
+d(P. + Pi)/dx = j,Bie,
+which by means of the same Maxwell’s equation can be converted (when z = 1) to
+2N.T + B"/8a = constant. Q)
+Egnation (1) may be put in a more convenient form by eliminating the magnetic field by means of
+equation (2). After integration, we have
+N.T"* = constani. GB)
+The formulae (2) und (3) give the solution. The temperature distribution comes from the equation of
+thermal conduction.
+§60. The drift approximation
+In examining the transport coefficients of a plasma in a strong magnetic field
+(§59), we used the Landau collision integral, which assumes the inequality rg > a
+(59,10). We shall now show how this limitation may be removed, i.e. how formulae
+may be obtained which are suitable even for fields so strong that the opposite
+inequality holds for electrons:
+pe <a. (60.1)
+Here it is convenient to make use of a particular approximation called the drift
+approximation, Made in the transport equation itself and not only in the solving of
+
+This topic is dealt with by S. I. Braginskii, Transport processes in a plasma. Reviews of Plasma
+
+Physics «, 205, Consultants Bureau. New York, 1965.

@@ -1,0 +1,37 @@
+128 Collisionless Plasmas
+§31. Permittivity of a Maxwellian plasma
+We can apply formula (29.10) to an electron plasma with an equilibrium (Max-
+wellian) electron distribution
+f(p yo Ne, nexp( - 325) (31.1)
+*! (2amT,)” 2mT, }* .
+where T, is the temperature of the electron gas; the quantities pertaining to
+electrons are given the suffix e with a view to the later consideration of the ion
+component also. The result is
+(wo, k= 144, [1+ P( w )| B12
+ERO, (ka.) V2kvre/ |" 2)
+where the function F(x) is defined by the integralt
+x [~ edz
+x)= —_
+FQ) Ja) sox
+x * edz iV axe?
+=a J-x ti Xe (31.3)
+and the parameters used are
+Ure = V(T.dm), Ge = V(Tel 4 Ne”). (31.4)
+The quantity vz. is a mean thermal speed of the electrons; a, is the Debye length,
+determined by their charge, temperature and density.
+The limiting expressions for the function F(x) for large and small x are easily
+found directly from the definition (31.3). For x > 1, we write
+x *e? dz 1 [. *( zz )
+eT e7(1+—+=3+--- } dz.
+sar | S$ Vir Jen x x?
+The integrals of the terms odd in x are zero; the remainder give
+F(x) + 1=—-2,- Sat iV axe, xP. (31.5)
+2x" 4x
+For x <1, we first make the change of variable of integration z = 1 +x, and then
++The various representations of F(x), and detailed numerical tables of it. are given by V. N. Faddeeva
+and N. M. Terent’ev, Tables of Values of the Function w(z) = e~"[t— (2i/V 7) fi e* dil for Complex
+Argument, Pergamon. Oxford, 1961. The function w(x) which they tabulate is related to F(x) by
+FQx)= iV axw(x). See also M. Abramowitz and 1. A. Stegun, Handbook of Mathemalical Functions.
+National Bureau of Standards, Washington, 1964; Dover Publishing Company, New York. 1965.
+Another convenient, and more comprehensive, tabulation is that of Z(x) = F(x)/x by B. D. Fried and S.
+D. Conte, The Plasma Dispersion Function, Academic Press, New York, 1961.

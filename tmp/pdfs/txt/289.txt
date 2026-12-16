@@ -1,0 +1,47 @@
+280 Instability Theory
+
+SoLu rion. To establish the dispersion relation, we first write it for the beam electrons only, in a
+
+frame of reference for which the beam is at rest. According to (56.9), we have in this frame
+Ke? — w? = ~ OP ol(w + wre),
+where ©," is the plasma frequency corresponding to the beam density. On returning to the Jaboratory
+frame, in which the beam moves wilh velocity v (which we take to be in the x-direction), we must
+replace w by w — kV on the right of the equation; the difference k*c*— w” is invariant with respect to a
+Change in the frame of reference. Now adding, in the laboratory frame. the terms due to the plasma
+electrons and ions, we obtain
+Ket ot= — OF@~kV) 2A aw
+
+wo-kV +n wtwpre wFwr
+Neglecling here (in accordance with the conditions of the problem) w in comparison with ck and wre,
+and noting also that 0, lone = OF Jw, we bring the dispersion relation to the form
+
+[k?c? - O20 7fonlon, ¥* w)\(w — kV + wre)
+
+= -07(m— kV). (1)
+The first factor On the left corresponds to the “principal” oscillation branch, and the second to the beam
+branch; the nght-hand side describes the “interaction” of these branches.
+
+With the upper signs in (1), the dispersion relations for the two independent branches are shown by
+the conlinuous Curves in Fig. 24; it is, as always, sufficient to consider the branches with w > 0. Near the
+point wo, ky, where they intersect, the expansion of equation (1) is
+
+2koe*[k — kn— (cw ~ en) vi] [wo — on ~ V(k ~ ko) = OF one
+with a positive Coefficient v1 (as is clear from the slope of the curves in Fig. 24). Comparison with (64.3)
+shows that we have case C, convective instability. The broken curves in Fig. 24 show the form of the
+branches when their interaction is taken into account.
+
+Similar diagrams for the lower signs in (1) are given in Fig. 25. Near the point of intersection, the
+dispersion relation 1s
+
+2koc*[k ~ ko + (w@ — wo)fvilleo — wo~ Vik ~ ko)] = ~ OF wee,
+
+where again vu: >0. We now have case D, absolute instability. The second intersection in this case is
+seen from the diagram to occur at w = wpe, Which contradicts the conditions of the problem.
+
+Ww
+
+4
+a a
+K
+—Wge
+Fic. 24.

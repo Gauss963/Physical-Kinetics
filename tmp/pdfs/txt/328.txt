@@ -1,0 +1,47 @@
+density of the ltquid.t The speed 0 ~ vp, where vp ts the temperature-independent
+speed on the Fermi surface. The mean free path | ~ vet, where 7 is the time
+between quasi-particle collisions. This time varies with temperature as T~? (see SP
+2, §1), so that for the viscosity also
+
+n« TT, (75.1)
+
+The thermal conductivity is estimated from (7.10): «x ~ cNil, where c is the
+specific heat per particle. For a Fermi liquid c x T, and so
+
+Ka TO, (75.2)
+
+For an exact determination of 7 and x, we have to use the transport equation.
+The sequence of calculation for the conductivity is as follows.
+
+The left-hand side of the transport equation (74.4) is transformed in a stmilar way
+to the procedure in §7 for the thermal conductivity of a classical gas.
+
+Let there be a temperature gradient in the liquid, which ts macroscopically at
+rest. The latter condition tmplies that the pressure ts constant throughout the liquid.
+and the temperature distribution is steady. On the left of (74.4), we substitute for n
+and e€ thetr local equilibrium values with a temperature varying through the liquid.
+Then de/dr = 0, and only the term v . dno/dr remains (we omit the suffix 0 to € and
+y). The function n involves only the combination (€ — 4)/T, and since we shall seek
+only the limiting forms as T +0, the chemical potential p(T) may be taken to have
+its value at T = 0 (which ts the same as the limittng energy e,-). Then
+
+vy. Onof ar = (nl AT )v . VT
+nol no) €—p
+= ev.
+T TY
+and the transport equatton becomes
+€~p
+no(l ~ No) RE Y VT =I), (75.3)
+with I(¢~) from (74.24). The solution of this equation must be subjected to a further
+condition which expresses the absence of any macroscopic mass transfer:
+fv no _d*p_ =0 (75.4)
+? ae (Qnhy
+Because of this condition, only the second term remains in the energy flux (74.23).
+
+As already noted in §74, equations (75.3) and (75.4) do not explicitly contain the
+quasi-particle tnteraction functton, so that the problem of thermal conduction in a
+Fermi liquid (and the same applies to the viscosity problem) is formally identical
+with that for a Fermi gas.
+
+tSince we shall seek the limiting form of the function 7(T) at low temperatures, this limit is of course
+meant for all quantities which tend to a finite value as T > 0.

@@ -1,0 +1,50 @@
+§73 Sound Absorption in Insulators. Short Waves 309
+A corresponding estimate of the integral (72.9) then leads to the result that the
+dissipative function, and therefore the viscosity part of the sound absorption
+coefficient, are inversely proportional to T. Thus
+
+yi % w/T when T <9. (72.10)
+The absence of any need for Umklapp processes has the result that this part of the
+absorption coefficient increases only by a power law with decreasing temperature,
+not exponentially.
+
+The use of the dissipative function in the foregoing analysis has made it possible
+to avoid expressing the viscous stress tensor in the crystal in terms of the phonon
+distribution function. This is not a trivial problem, because the actual momentum
+flux tensor is involved, and this momentum is not the same as the quasi-momentum of
+the phonons. We shall show how this expression can in turn be derived from the form
+of the dissipative function. ;
+
+To do so, we again start from the integral (72.8), and now write N in it as the
+expression on the left of the transport equation (72.6). The logarithm in the
+integrand is written in the form (see (67.16))
+
+N No x )] w-X
+
+—log =~ = — log] ——* (14+ X) [= 2%
+een los| eer ( T T
+
+The result is
+
+TS = © [ ot poN ak, Uap (72.11)
+
+. e Quy
+
+where 6N = — x@No/ dw; the term with the factor w in place of x is identically zero,
+by the definition of A,g. Instead of Acg = Aap — Aap, WE Can here put simply Acg,
+since the integral containing the constant factor d,, is Zero by the further condition
+(67.14) imposed on 5N.
+
+The dissipative function (per unit volume) can be expressed in terms of the
+viscous Stress tensor 04, aS oipU.g; cf. TE, §34. A comparison with (72.11) thus
+gives the following expression for the viscous stress tensor:
+
+on=> | whap SN PK|(2m)? (72.12)
+a ‘
+(V. L. Gurevich 1980).
+§73. Sound absorption in insulators. Short waves
+
+In the opposite case of short wavelengths, fl>1, the process of sound wave
+damping may be regarded as the result of absorption of individual sound quanta
+_When they collide with thermal phonons (L. D. Landau and Yu. B. Rumer, 1937).
+For this treatment to be permissible, the energy and momentum of the thermal

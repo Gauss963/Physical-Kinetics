@@ -1,0 +1,17 @@
+§40 P _ittivity of a Degenerate Collisionless Plasma 167
+w
+A
+““
+a
+Q. a7 ut
+a wl
+a“
+or
+os
+a
+k
+Fic. 2,
+(I. 1. Godman, 1947). This part of the spectrum is analogous to zero sound in an uncharged Fermi gas;
+cf. SP 2 (4.t6).
+Figure (2 shows diagrammatically the form of the spectrum. We have everywhere w/k > ur: since
+T =0, there are no particles with v > vr, and the Landau damping is exactly zero.

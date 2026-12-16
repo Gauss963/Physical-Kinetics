@@ -1,0 +1,37 @@
+§16 :amical Derivation of the Transport Equation 71
+From this, we express the derivative with respect. to p; in terms of those with
+respect tor, m2 and p2, and substitute in (16.12). The term containing the derivative
+a/ap2 disappears when the integral is transformed to a surface integral in momen-
+tum space. We then find
+0
+COC pd) = [ver ZF Cos Prof (to, Pao} 2x AP, (16.14)
+with the relative velocity of the particles v,.;=v,— V2, taking into account the fact
+that pio and pr (and therefore the whole expression in the braces) depend on r, and
+r only through the difference r=r,—r,. Replacing r= (x, y, z) by cylindrical polar
+coordinates z, p, ¢ with the z-axis along v,., we have vj. d/dr= v,19/0z, and the
+integration over dz converts (16.14) intot
+CFC PO) = | [7 lo Prd flo Pad ]E=Zteap dp de dp. (16.15)
+We now use the fact that pio and py are the initial (at time t)) momenta of
+particles which at the final instant t have momenta p; and p:. If at the final instant
+7=27—-2=—%, it is clear that at the initial instant the particles were “even
+further” apart, i.e. there has been no collision. In this case, therefore, the initial and
+final momenta are the same:
+Po=Pi, Po=P2 for z=—-«&.
+If z= +, pjo and px act as the initial momenta for the collision which gives the
+particles momenta p, and p2; in this case, we write
+Po= pile), Po=pp) for z=+x.
+These are functions of the coordinate p, which acts as the impact parameter for the
+collision. The product
+pdpdy = da
+is the classical collision cross-section.
+Lastly, it is to be noted that the explicit dependence of the functions f(to, pio) and
+f (to, poo) On fo can be replaced in this approximation by a similar dependence on 1.
+The validity of (16.11) requires only the inequality t — to > d/v to be satisfied: at the
+instant fo, the distance between the particles must be large in comparison with the
+range d of the forces. The difference t — tf, however, may be so chosen as to
+satisfy also the condition t — to <I/x, where | is the mean free path; the ratio I/z,
+which is the mean free time, is just the characteristic quantity that determines the
+The limits z = + « are to be understood as distances large compared with d, but small compared with the
+mean free path {+ if they were taken literally, the result would be zero, since f =0 outside the region
+occupied by the gas. This has arisen because in going from (16.12) to (16.14) we used equation (16.13), which
+Is Valid only until the particles in question undergo their next collisions.

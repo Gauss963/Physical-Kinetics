@@ -1,0 +1,48 @@
+226 Plasmas in Magnetic Fields
+The equations
+Exy F TE yxy €xz = Exxy  €yz = Ezy (54.7)
+
+are evident as follows: with fixed coordinates, Onsager’s principle gives €,g(Bo) =
+€ga(—Bo), and with the above choice of axes tied to the directions of Bo and k, the
+y-and z-axes are reversed when By —Bo. With these axes, therefore,
+
+€y(Bo) = —€x(—Bo),
+
+E€xz (Bo) =~ €zx (—Bo) ’ (54.8)
+
+€yz (Bo) = Ey (—Bp)-
+Now Bp (the direction of the z-axis) is a pseudovector; k, and ByXk, (the
+directions of the x-and the y-axis) are true vectors. Hence, because of the
+requirement of invariance under inversion of the coordinates, the components €,; and
+€,., Which contain one suffix z, must be odd functions of Bo, and all other components
+must be even functions. Hence equations (54.8) imply (54.7).
+
+Because of the relations (54.7), the Hermitian and anti-Hermitian parts of the
+various components egg = €4g + ies are differently expressed in terms of their real
+and imaginary parts. The division into Hermitian and anti-Hermitian parts is
+expressed by the sum
+
+€xx  eXy Ez lex xy LC kz
+(e.g) = | ~iet, ey tej, | + [ery fely ey] » (54.9)
+Cad (oe ies, Ey: i€z
+
+Although all the calculations have been made for the electron part of the
+permittivity, exactly similar formulae are valid for the ion contribution. The change
+to the latter is made by putting 0,, vy, 20, vq and wee > —w,, and simultaneously
+changing the upper limit of the integral in (54.5) to —%; see the third footnote to
+§53. Then, with the change of the variable of integration 7 — 7, we return to the
+previous expressions (54.5), (54.6) with 0; v7, we instead of 0, vr, wp, and a
+change in sign of k,y and «,,. Thus the rule for going from the electron contribution
+to the ion contribution to the permittivity is to replace the electron parameters by
+ion parameters and at the same time to change the sign of the components e, and
+€yz-
+
+§55. Landau damping in magnetoactive plasmas
+
+When the thermal movement of plasma particles is taken into account, the tensor
+€,p acquires an anti-Hermitian part. In a collisionless plasma, since there is no true
+dissipation of energy, this part of the tensor is due to Landau damping.
+
+We have seen in §30 that the mechanism of Landau damping depends on the
+transfer of electromagnetic field energy to particles moving in phase with the wave:
+the damping involves particles for which w=k.v, ie. the component of the

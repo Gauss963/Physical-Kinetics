@@ -1,0 +1,45 @@
+§15 Phenomena in Highly Rarefied Gases 59
+Adding the derivatives of S; and S2, and then putting (for small 7) T,; + T,= T, we
+finally have as the rate of change of the total entropy of the system
+
+» ffat, FV,  F-V,
+
+s=[[%+oh + | af (15.5)
+
+We take as the quantities X,, X2, %3,%, in the general formulation of Onsager’s
+principle (§ 9) respectively q, F, and the two components of the vector F, at any
+given point on the surface of the body. To find the corresponding quantities X,, we
+compare (15.5) with the general expression (9.3) for the rate of change of the
+entropy, and see that X,, X2, X3, X4 are respectively ~7/T’, —V,/T and the two
+components of the vector —V,/T at the same point. The kinetic coefficients (ie.
+those in the relations (9.1)) are
+
+yn=aT’, ye=8T, y= yu= OT,
+y= BT, ya= yT?.
+The symmetry -yi2= yx thus gives the required relation:
+B= yT. (15.6)
+
+Moreover, from the condition that the quadratic form (9.3) is positive (S >0). we
+
+have the inequalities a, B, 8 >0 already mentioned, and also the inequality
+Tad > B’.
+
+To calculate the coefficients in (15.4), we need to know the specific form of the
+law of scattering of gas molecules by the surface of the body, expressed by the
+function w(I"', I) defined above. As an example, let us derive a formula which in
+principle allows a to be calculated.
+
+The energy flux from the gas to the body is given by the integral
+
+q= | (c—e'fu,lw(l", PYF) dP dr", (15.7)
+taken over the ranges v, <0, v;>0, since an amount of energy € — e' is transferred
+to the wall at each collision of a molecule with the wall.
+
+Let us transform this expression by means of the principle of detailed balancing,
+according to which, in equilibrium, the number of transitions fF” in the scatter-
+ing of molecules by the wall is equal to the number of transitions [7 >['. This
+means that
+
+w(E", Pe exp(#=* = <) = wT Pye exp(E* —€ ); (15.8)
+Ti Ti
+in equilibrium, the temperatures of the gas and the wall are equal.

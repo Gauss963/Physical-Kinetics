@@ -1,0 +1,32 @@
+32 Kinetic Theory of Gases
+obtain a set of algebraic equations
+= 15
+> awh, =F bu, 1=1,2,---5 (10.9)
+sl
+with
+ay =~ (BIN) | fov Sha WS3n)¢p
+= (B'/4N°*YvS\y2, VSip}, (10.10)
+the notation being
+(F,G}= [ faorfelonlv— vJF)A(G) dp d'p de, |
+10.11
+A(F)= F(v')+ F(vj) — Fw) - F(w)). (10.11)
+There is no equation with | = 0 in (10.9), since ao, = 0 because of the conservation
+of momentum: A(vS$,)= A(v) = 0. The thermal conductivity is calculated by sub-
+stituting (10.7) in the integral (7.7). The condition (7.4) shows that this integral (with
+e= 3mv’) can be put in the form
+I
+K=—5 | foSin(BoWv ed?
+and the result is
+x =5A,/4. (10.12)
+The advantage of expanding m Sonine polynomials is shown by the simplicity of
+the right-hand side of equations (10.9) and the expression (10.12).
+The calculations are entirely similar for the viscosity. The solution of (8.6) is
+sought in the form
+Bop = —(B'IN?\(vabs —30°Bop) 2 BsS3n(Bv’). (10.13)
+Substitution in (8.6), multiplication by
+fo(v) S5n(Bv?vavg ~ 30 Sag),
+and integration over dp leads to the set of equations
+> dB, = 580, 1=0,1,2,..., (10.14)
+s-0
+where
+bi. = (B3/N?{(vavg — 307Sag)S5p, (vada — }075ag)S 3h. (10.15)

@@ -1,0 +1,49 @@
+§13 T sport Phenomena in a Gas in an External Field 47
+where C,,og and apy are tensors of rank three symmetric in the pair of suffixes
+separated by the comma. With x, and X, chosen as in §9, the kinetic coefficients
+yoo and yoo are TCyag and T’aqg,y. Onsager’s principle thus shows that in the
+presence of a magnetic field we must have
+Tag. (B) = Cy, ag(— B). (13.20)
+
+The general form of such tensors is
+
+Qop,y = A bDabgb, + 2b Bap + a3(Dabpy + bgSay) + As(baybp + bgyba)- (13.21)
+All the terms here are pseudotensors, and so the relations (13.19) with these
+coefficients are not invariant under inversion.
+
+Let us now briefly consider transport phenomena in a gas in an electric field. We
+take a gas consisting of polar molecules (i.e. having a dipole moment d) of the
+symmetrical-top type. In an electric field, a polar molecule is acted on by a torque
+dE, so that the transport equation contains a term
+
+M. affaM=daXE. af/aM.
+
+The direction of d is along the axis of the molecule and is unrelated to that of the
+rotational angular momentum M. However, as a result of averaging with respect to
+the rapid precession of the top’s axis about the direction of the constant vector M,
+there remains in the above term only the component d along M, and it becomes
+
+yM XE. affaM, (13.22)
+where y = od/M; the variable o (the cosine of the angle between d and M) now
+takes a continuous series of values from —| to +1. The expression (13.22) differs
+from the corresponding term in the magnetic case only in that B is replaced by E.
+Thus all the above transport equations and the conclusions drawn from them remain
+valid.
+
+There is, however, a difference arising from the fact that the electric field E is « true
+vector, not a pseudovector, and is unaffected by time reversal. For this reason,
+Onsager’s principle for the thermal conductivity and viscosity tensors is here
+expressed by
+
+Kug(E) = Kga(E),  upys(E) = nysap(E), (13.23)
+instead of (13.11) and (13.16). Correspondingly, x; = 0 and 9; = ns = 0 in (13.10) and
+(13.18) (where now b = E/E).¢ On the other hand, cross-effects are possible not only
+in a stereoisomeric gas, for which (13.21) is fully valid, but also in a gas of non-
+stereoisomeric molecules: the expression (13.21) with a,=0 ts then a true tensor.
+
+tDiatomic molecules rotate in a plane perpendicular to M: hence o = 0 for a diatomic polar molecule.
+In such a case the effect of the electric field on the motion of the molecules appears in the transport
+equation only in the quadratic approximation with respect to the field.
+
+#In a gas of non-stereoisomeric molecules, the absence of the terms in «>. 73. N« in an electric field is
+also required by the condition of invariance under inversion.

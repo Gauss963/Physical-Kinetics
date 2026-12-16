@@ -1,0 +1,34 @@
+148 Collisionless Plasmas
+Ux)
+x
+{a)
+Uta)
+x
+sph —— SX
+x 42
+(b)
+Fic. th.
+
+From the condition (36.1), the field varies only slightly during the period of the
+finite motion of the trapped particles. In such cases there is a conserved adiabatic
+invariant, the integral
+
+Xz +
+I(t,e)= a 2{ (2m(e — U(1, x))]}'" dx, (36.6)
+2a x
+taken between the limits of the motion (for given € and t). This quantity acts here
+as an integral of the motion, in terms of which the trapped particle distribution
+function is to be expressed:
+fu = fur T(t, €)), (36.7)
+the energy e in turn being assumed expressed in terms of x and p, by (36.2). The
+form of the function (36.7) is determined by the fact that the distribution function is
+a continuous function of « when the field is applied slowly. Hence, for the limiting
+value of the trapped particle energy, the function f,(I) must be the distribution
+function for particles executing an infinite motion above the well.
+
+The case of the potential well as shown in Fig. 11b is, however, particularly
+simple because the limiting energy has the constant value zero if the field is applied
+gradually. It then follows from the boundary condition stated that fy reduces to 4
+constant:
+
+fue = fO), (36.8)

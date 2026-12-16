@@ -1,0 +1,51 @@
+154 Collisionless Plasmas
+Equation (38.4) gives p” = —4ae(N;— N,) or, after multiplication by 29’ and in-
+tegration.
+P
+
+g? = ~Bne [" [N(o) — Ne(o)lde. (38.10)
+The function Nj(¢) is taken from (38.9), and N.(¢) is given by the formulae in § 36,
+In the wave considered, we everywhere have ~ >0, as is seen from (38.8). The
+potential energy of an electron in such a field is U = —ep <0, i.e. the field forms a
+potential well for electrons.
+
+Equation (38.10) reduces to quadratures the problem of determining the wave
+profile p(é). The speed u is directly related to the wave amplitude, i.e. the maximum
+value of o(€), which we denote by og, When » =¢@,,, we must have g’=0,
+Equating to zero the integral on the right of (38.10) (and carrying out the integration
+of the first term), we obtain
+
+Mu? 2e ry { em
+a [1-(1-x7eremn) Jaze” Ne@ ae, (8.11)
+which in principle determines u as a function of ¢,,. Here it is evident that we must
+have
+eel Mu? <1. (38.12)
+This condition in general places an upper limit on the possible values of the wave
+amplitude y,,, and therefore of the speed u.
+
+For collisions to be entirely negligible, it is necessary that the field frequency w be
+large in comparison with the characteristic collision frequencies of both electrons
+(%) and ions (1). Since v, ~(M/im)'?1, > v4; (see §43), a situation can occur in
+which pv, > w > v; The collisions then again have no effect on the motion of the
+ions, but the electrons may be regarded as having a Boltzmann distribution even
+when there are potential wells present.
+
+PROBLEM
+
+Determine the profile and speed of a weak solitary wave (e¢m/T. <<) in a plasma of electrons
+distributed according to (36.11) (A. V. Gurevich, 1967).
+
+Salt rion. In (36.51, all terms must be retained, since thc formation of the solitary wave is due to
+the final non-linear term there. A calculation with (38.11) gives
+
+2 Te fy, 16 (egmy'”
+wu [1 +19 (S$) |
+The wave profile is found by integration of (38.10):
+4
+- -f Xx _ (60m
+— = Gm Cosh (sa (<#) ]
+§39. Solitons in a weakly dispersing medium
+
+The existence (in a medium without dissipation) of non-linear waves with a
+stationary profile is closely related to the presence of dispersion. In a non-
+dispersing medium, the wave cannot be stationary if non-linearity is taken into

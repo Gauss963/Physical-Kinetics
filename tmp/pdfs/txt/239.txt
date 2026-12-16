@@ -1,0 +1,48 @@
+230 Plasmas in Magnetic Fields
+to which the frequency o at a pole is to be taken as w + i0. Thus the pole factors in
+(52.11) are really to be understood as follows:
+1d [ 1 _ 1 |
+we Whe 2wee LW — Wee tid wtwe tid)’
+
+and according to the rule (29.8)
+
+tp - F™ [5 — wn) — 8(o + Wee)}. (55.11)
+
+w’ — W Be W'~— Wee 2WBe
+Making this change in (52.11), we obtain (55.10).
+
+When k, = 0 (i.e. k L Bo), there is no Landau damping in a magnetoactive plasma:
+the speed of the particles no longer appears in (55.1) and (55.2), and these
+conditions cannot be satisfied except when w coincides exactly with some nwg.t
+This property is due to the non-relativistic approximation; in a relativistic plasma,
+the Landau (cyclotron) damping can occur even when k, =0. The frequency of
+rotation round the direction of By for a relativistic charged particle with energy € is
+
+wpmc’le = weV (1— Ic”),
+with wy defined as before. This value is to be used in place of wg on the right-hand side
+of the condition (55.2). In particular, for k, = 0 we have
+w = nog V(1- v7/c); (55.12)
+to allow this condition to be satisfied, it is necessary only that w < nwg.
+
+Landau damping in a magnetoactive relativistic plasma can occur even in the
+limit k-—0 (unlike the cases of a magnetoactive non-relativistic plasma and a
+relativistic plasma with no magnetic field). It is due to particles in simple cyclotron
+resonance with a uniform variable field—the condition (55.12) with n = 1—and
+therefore exists at frequencies w < wy; see Problem 2.
+
+PROBLEMS
+
+PROBLEM I. Find the permittivity tensor for a magnetoactive plasma at w <Jk.|vre; the conditions
+(55.4) also are assumed satisfied,
+
+Sorurion. In the zero-order approximation with respect to the small parameter kivredwp., the
+distribution function for this case (the s = 0 term in the Fourier series (53.14), (53.15)) is
+
+8f = Qowredi(kiv: ~— w),
+where
+___efo | _ _ eurEy
+Qo= opel 27 if Ee dy ws opel fo.
+
+tin the limit Bo-»0, the damping of course reappears because of electrons that sutisfy the condition
+
+w=k.v=k,-vi.

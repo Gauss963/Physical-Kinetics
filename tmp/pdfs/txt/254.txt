@@ -1,0 +1,38 @@
+§59 Transport Coefficients of a Plasma in a Strong Magnetic Field 245
+monatomic gases such as plasmas. The reason for the absence of the £, term is
+explained in §59.
+The remaining terms in (13.18) may conveniently be rearranged for application to
+a plasma, since in general the magnetic field there has a strong influence on the
+viscosity, not a weak one as in a neutral gas; there is therefore no sense in
+distinguishing the ordinary viscosity coefficient n. Here we put ogg in a form
+differing from (13.18) only in that the n term is replaced by
+No(3babg — Sap)(bybsVys —3 div V), (58.15)
+where (instead of h) b=B/B; see the penultimate footnote to §59 regarding the
+desirability of this definition of no.
+If the z-axis is taken parallel to b, the stress tensor components are
+Orx = — V:: a j div Vv) + m(Vix ~ Vy) + 273Viy,
+Oyy = — nol Ve ~ 5 div Vv) + ni Vix ~ Vyy) ~ 2n3 Viy,
+1. =2na(V..—4 div V),
+Ox Thal zw 3 di ) (58.16)
+Ory = 2M Vay — 13(Vx — Vy),
+On = 22 Viz + 2naVy,
+Oy = 2m Vy. ~~ 2naViu2-
+§59. Transport coefficients of a plasma in a strong mzgnetic field
+To calculate the transport coefficients of a magnetoactive plasma we must, as
+usual, seek the particle distribution functions in the form f = fot 5f, where 5f is a
+small correction to the local-equilibrium distribution and is proportional to the
+corresponding gradient of the thermodynamic quantities. On substituting this
+eXpression in the transport equation, e.g. for electrons,
+of. of. of. é ofe
+ty y.7e— -~t£--yxB- t= , 59,
+att’ or eE ap ov ap CG.) (59.1)
+we put f,=fo, in the four terms on the left; the fourth term then vanishes,
+since df/dp is parallel to v, so that the term in &f. must be retained there, and we
+find as the equation for 6f.f
+Ofoe Ofoe Ofve e a5fe
+Ey y- te ~——f=-—yxB-—tt+ e)s 2
+att" ar eE ap cv B ap 1(5f.) (59.2)
+where [I is the linearized collision integral.
+TIn the calculation of the permittivity of a plasma in §29, the magnetic-field term in this equation was
+Omitted because it is a second-order small quantity when E and B are small. In the present problem, the
+Magnetic field B (unlike the electric field E) is not assumed to be small.

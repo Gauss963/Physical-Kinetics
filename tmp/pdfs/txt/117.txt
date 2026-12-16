@@ -1,0 +1,42 @@
+108 The Diffusion Approximation
+
+The final relaxation of the electron and ion density perturbations takes place
+
+according to (25.8). which after the substitution of (25.12) becomes
+
+oN,fat = 2D, A Ni. (25.13)
+Thus, during a time ~7,, the electrons and ions diffuse together (8N, ~ 5N;) with a
+diffusion coefficient twice that of the ions; this process is called ambipolar
+diffusion. Half of the coefficient is due to the intrinsic diffusion of the ions, and half
+to the electric field resulting from the accelerating electrons.
+
+Lastly, let us note that equation (25.13) has a broader range of applicability than
+follows from the proof given. Even if the perturbation is not weak, the movement
+of the electrons quickly gives them a Boltzmann distribution in the field and
+equalizes the electron and ion densities, i.e. leads to quasi-neutrality. Then
+
+N, = N; = Noe™, ep = T log(N;/No). (25.14)
+Substitution of (25.14) in (25.5) again gives (25.13), but without the assumption that
+the perturbation is small.
+§26. Ion mobility in solutions of strong electrolytes
+
+The equations given in §25 are easily generalized to the case where ions of
+different kinds are present. They are also applicable to the movement of ions in
+solutions of strong electrolytes.} In the limit of infinite dilution of the solution (..e.
+as its Concentration tends to zero), the mobility of each kind a of ions tends to a
+constant limit b®, and the diffusion coefficient correspondingly tends to
+
+D? = Tb”. (26.1)
+
+The present section is concerned with the calculation of the correction terms in
+the first order (with respect to the small concentration) for the ion mobilities in a
+weak solution.f This also gives the correction terms for the conductivity of the
+solution. In an electric field E, a force ez,E acts on each ion, which thereby
+acquires a directed velocity b,ez,E. The current density in the solution is therefore
+
+j=ED ez.Na- bueZa,
+where N, is the concentration (number per unit volume) of ions of type a; the
+conductivity is thus
+o =e? > Naza ba. (26.2)
++These are substances which dissociate completely into ions when dissolved
++The theory given below was worked out by P. Debye and E. Hiickel (1923) and L. Onsager (1927).

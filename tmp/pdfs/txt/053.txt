@@ -1,0 +1,40 @@
+44 Kinetic Theory of Gases
+We shall first show that a term in afo/9M does not occur in the transport equation.
+Since fy depends only on the energy e(I) of the molecule, and de/aM is equal to the
+angular velocity ©, we have
+
+yM XB. dfoldM = yMXB.Q Ofo/de. (13.6)
+For molecules of the rotator and spherical-top types, M and 2 are parallel, and the
+expression (13.6) is zero identically. In other cases, it becomes zero after averaging
+over the rapidly varying phases, the necessity for which has been explained in § 1.
+When molecules of the symmetrical-top or asymmetrical-top type rotate, there is a
+rapid variation both of the direction of the axes of the molecule itself and of that of
+its angular velocity Q. After the averaging mentioned, © can retain only the
+component Qy along the constant vector M, and for this component the product
+M.Bx Quy = 0.
+
+The remaining terms in the transport equation are transformed in the same way
+as in §7 or §8. For instance, in the thermal conduction problem we find the
+equation
+
+(O-GT, op =—ymxB-2X+1(y). (13.7)
+T oM
+The solution of this equation is again to be sought in the form x = g. VT, but there
+are now three vectors v, M, B, not two, available to construct the vector function
+g(f). The external field creates a distinctive direction in the gas. The process of
+thermal conductior.therefore becomes anisotropic, and the scalar coefficient k has
+to be replaced by « thermal conductivity tensor kag, Which determines the heat flux
+by
+Ga = — Kap aT/Aaxg. (13.8)
+The tensor Keg is calculated from the distribution function as the integral
+_ it
+Kap = — T foevage aT (13.9)
+cf. (7.5).
+The general form of a tensor of rank two depending on the vector B is
+Kap = KOap + KiDabp + K2€apyby, (13.10)
+where b=B/B, ecg, is the antisymmetric unit tensor, and x, Ki, Kz are scalars
+depending on the field strength B. The tensor (13.10) obviously has the propertyt
+Kag(B) = kga(— B). (13.11)
++This property expresses the symmetry of the kinetic coefficients in the presence of a magnetic field.
+In the present case. it necessarily follows from the existence of only the one vector b from which the
+tensor Kag Can be constructed.

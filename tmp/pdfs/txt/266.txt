@@ -1,0 +1,42 @@
+§60 The Drift Approximation 257
+
+From now on, we shall use this approximation, neglecting terms arising from the
+non-constancy of the fields E and B, i.e. shall regard these fields as constant.
+Accordingly, the suffix 0 will be omitted from all quantities.
+
+The essence of the drift approximation is to change, in the transport equation, to
+the slowly varying quantities R, o, and v, =|]. These together constitute five
+independent variables in the distribution function.
+
+The phase volume element in the new variables is
+
+dx d’p = dR. 2am dy. v, dv,
+= 2am’ d'R dydJ, (60.7)
+where the quantity
+J = qv, (60.8)
+will be convenient later. As regards the derivation of (60.7) it must ve remembered
+that in the approximation used the fields may be regarded as constant.
+
+The electron current density can be expressed in terms of the new variables. Fur
+one electron, the current density is —ev5(r—r,), where r denotes variable coor-
+dinates in space, and r, the position of the electron. Putting v= V+ andr, =R+{,
+we write
+
+—ev8(r—r.) = —e(V + &)[5(r— R)— ¢ - V(r— R)].
+We average this expression over the angle of rotation by means of the obvious
+relation
+wpe (La (DX Q)p) = (ff) = 10, Sap.
+where a and B are two-dimensional vector suffixes in the plane pe: pendicular to
+the magnetic field. The result is
+—eV8(r— R) + (incJ/B)b X V,5(r — R).
+Multiplying this by the electron distribution function f, and integrating over
+dp = 2am’ dvjdJ, we find the current density in R-space:t
+i= ~e | Vf. ap -(mclB) curt(b { sf. 4°p)). (60.9)
+The first term here corresponds to charge transfer with the moving Larmor
+orbits; the second term takes account of the rotation of particles in these orbits,t
+and has a simple physical significance: if it is written as c curl M, the vector
+M= —(mb/B) | f° (60.10)
++With integration by parts in the second term, which transfers the operator V, to bf. 3
++A similar averaging of the charge density —ed(r—r,) gives the usual expression —e f f.d/p:
+Correction ierms due to the rotation of the parlicles would appear here only when second-erder sniall
+quantities (second derivatives with respect to the coordinates) were taken into account.

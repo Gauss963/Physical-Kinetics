@@ -1,0 +1,57 @@
+§39 Solitons in a Weakly Dispersing Medium 155
+account; the rate of propagation of various points on the profile is dependent on the
+amplitude at those points, which causes a distortion of the profile. For example, in
+the dynamics of an ideal compressible fluid, non-linear effects cause a gradual
+increase in the slope of the forward edge of the wave; see FM, §94. The dispersion,
+for its part, causes a gradual smoothing-out of the profile, and the two effects may
+cancel out, leaving a Stationary profile.
+
+In this section, the phenomena concerned will be investigated in a general form
+for a fairly wide class of cases of wave propagation in a non-dissipative weakly
+dispersive medium, including weak non-linearity.
+
+Let uo be the rate of wave propagation in the linear approximation, when
+dispersion is neglected. In this approximation, for a one-dimensional wave pro-
+pagating in one direction parallel to the x-axis, all quantities depend on x and t only
+in the combination & = x ~ uot. This property can be expressed in differential form
+as
+
+db] at + updb] ax = 0,
+where b denotes any of the quantities oscillating in the wave.
+
+A constant speed uo Corresponds to a wave dispersion relation w = uyk. In a
+dispersive medium, this relation is just the first term in the expansion of the
+function w(k) in powers of the small quantity k. Including the next term, we havet
+
+w = ugk — Bk’, (39.1)
+where f is a constant that may in principle be either positive or negative.
+
+The differential equation which describes (in the linear approximation) the
+propagation, in one direction, of a wave in a medium with such a dispersion is
+
+db ab |, a°b
+at Hoa +B ax
+since this gives (39.1) for a wave in which b « exp(—iwt + ikx).
+
+Lastly, the inclusion of non-linearity causes terms of higher order in b to appear
+in the equation. These terms must certainly satisfy the condition of vanishing for a
+constant b (independent of x), corresponding simply to a homogeneous medium.
+Considering only the term containing the derivative of lowest order (k is small), we
+write the equation of propagation of a slightly non-linear wave as
+
+3
+ue + BOR + ab Bao, (39.2)
+where a is a constant parameter which again may in principle have either sign.¢
+iThe fact that w(k) can be expanded in odd powers of k follows from a consideration of quantities
+that must be real. The initial set of physical equations of motion for the medium contains only real
+quantities and parameters. The imaginary unit i occurs only through the substitution in these equations
+of a solution proportional to exp(—iwt + tkx). The dispersion relation resulting from this substitution
+therefore determines iw as a function of ik with real coefficients; the expansion of such a function must
+Contain only odd powers of ik. In the generat case of a dissipative medium, w(k) is complex:
+w =w'+iw", and the statement made then refers to the expansion of the reat part w'(k) of the
+frequency. The expansion of w"(k) will, for the same reasons, contain only even powers of k.
+
+#lt must be emphasized, however, to avoid misunderstanding, that this form of slight non-linearity is
+Not at all universal. For example, the slight non-linearity in wave propagation in plasmas that results
+from the last term in the electron distribution (36.11) (used in §38, Problem) would correspond to a term
+x Vb ab/ax in an equation such as (39.2).

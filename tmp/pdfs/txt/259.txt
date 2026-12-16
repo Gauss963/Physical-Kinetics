@@ -1,0 +1,39 @@
+250 Plasmas in Magnetic Fields
+In the first approximation with respect to l/wg., substitution of (59.5) gives
+gé? = — (n/2wp. (db X Vi. (vv?) Ne
+= — (mf6wp-)b X ViN-Av’),
+whence
+qé” = — (Sc[2eB)b X ViP.T
+= — (w,le)j — (ScP.{2eB)b X V.T, (59.20)
+where w, = 5T/2 is the electronic heat function per electron. Comparison with the
+definition of the coefficient ¥ in (58.14) shows that
+£, = —5cN,T|2eB’. (59.21)
+In the next approximation, the integral (59.19) is to be calculated with the
+distribution function (59.11). However, both ei and ee collisions contribute to the
+heat flux. For the former, we again use (59.11) and (59.12), obtaining
+ge = — (MN [60 5.)Vi(v'va(v)),
+whence
+4V 27) ze*N-L
+(ei) — _ 2 V NET) ene . .22
+Ge 3 nae, VilPdV T) (59.22)
+To find from this the corresponding part of the thermal conductivity «,, however,
+we must also use the condition j= j” + j? = 0, since by (58.14), is defined in terms
+of the heat flux in the absence of a current. With (59.7) and (59.13), we find that this
+condition leads to the following relation between the pressure and temperature
+gradients:
+(cl Byb x VP, = 2N@* v7:
+ue V (271) mw he “>
+in the calculations, we everywhere neglect terms above the second order in 1/wep..
+Using this relation to calculate the sum q¢” + q<“", we find
+; 13. N,Ty,
+HES rt, 23
+Kite 6V (271) made 09.2)
+This formula has a simple physical significance. In order of magnitude, the
+thermal conductivity must be «;~ C,D,, where C, ~ N, is the specific heat of the
+electrons per unit volume, and D, the electron diffusion coefficient across the
+magnetic field. The latter in turn is estimated as ((Ax)*)/5t, where ((Ax)’) is the
+mean square displacement in the time dt. In a magnetic field, the transverse
+displacement is due only to collisions, and the electron moves a distance ~ rpe.
+Hence D, ~ wir, which leads to (59.23).
+Let us now deal with the contribution from ee collisions. The calculations here are
+more laborious, and we shall only outline them.

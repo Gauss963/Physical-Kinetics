@@ -1,0 +1,49 @@
+418 Superconductors
+fact that G4 and G*® are analytic in the corresponding half-planes. Now putting
+it, = w, we have for the analytically continued functiont
+J(w) = Ju(— iw)
+= i | tanh wo {[G8(w’) _ G4(o)|G4(o' _ w)
+4n 2T * ~
++ [G8 (ow) — G4(@)GR(w' + w)} do’. (96.22)
+
+The second term in the integrand in (96.18) is analytically continued in a similar
+way, and the result differs from (96.22) only in that G® and G4 are replaced by F*®
+and F*4.£ These functions are (see SP 2, § 41)
+
+ue ve
+R = —~P — + ——_2___
+G'@,P) @-eti0 wtetid’
+(96.23)
+A 1 1
+FR = loxexio > or |
+(, p) 2elotet+i0 w-—eti0)
+where
+2
+u
+ra} 10 ale).
+Up
+The functions G* and F* are the same with the sign of i0 changed. Hence
+G® —G4=2im G* = — w[uZ8(w — €) + vf 8(w + €)},
+Ft — F*4 & (7 A/2€)[6(w — €) — 8(w + €)],
+and the integration in (96.22) amounts to the removal of the delta functions.
+After some simple but laborious algebra we arrive at the final expression§
+Ne 2 | 222 €+
+k) =—-- 7 sin’ 6 tanh = Xx
+Q(e, k) me 4mcj? * am oT
+2
+x {fi enaet || t+ ta
+€+€- €é,-€.—-@w-i0 €,-€.+wti0
+-+B? 1 1 d’p
++), -a | ers po i Went 96.24
+€+€ €é,te-—@-i0 exte +twtid)) (27)” ( )
++This method of analytical continuation is due to G.M. Eliashberg (1962). _
+
+£The definition of the Green's function F~ (corresponding to the temperature function ¥) is given in SP
+2, §41. The definitions of F** and F*“ differ from that of F* in that the T product is replaced by the
+commutator, the relationship being similar to that between G*, G“ and G.
+
+§Mention has been made (SP 2, §51) of the need for caution in calculating sums and integrals of the
+form (96.18), because of the slowness of decrease of the integrand. With the order of operations used
+here, this difficulty is avoided, as is confirmed by the fact that the final expression (96.24) satisfies the
+necessary condition: Q=0 when A=0 and w =O (a normal metal in a static field); see ihe second
+footnote to §97.

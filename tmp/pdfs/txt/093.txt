@@ -1,0 +1,41 @@
+84 Kinetic Theory of Gases
+The presence of even a small number of collisions changes the asymptotic behaviour of the spectral
+correlation function of the density al high frequencies, w > ki, j-e. for fluctuations with a phase velocity
+much greater than the thermal speed of the molecules: in this limit,
+
+(SN7)un = 2N/t0?, (4)
+ie. the correlation function decreases with increasing frequency according to a power law, instead of
+exponentially as in (2).
+
+§20. Fluctuations of the distribution function in a non-equilibrium gas
+_ Leta gas be in a steady but non-equilibrium state with some distribution function
+f(r. 1) which satisfies the transport equation
+v. oflar = C(f); (20.1)
+the function f may deviate greatly from the equilibrium distribution function fo,
+and so the collision integral C(f) is not assumed linearized with respect to the
+difference f — fo. The steady non-equilibrium state has to be maintained in the gas
+by external interactions: the gas may, for example, contain a temperature gradient
+supported by external sources, or it may execute a steady motion (which does not
+consist in a motion of the gas as a whole).
+_ Let us seek to calculate the fluctuations of the distribution f(t, r, IT) relative to
+f(x, T). These fluctuations will again be described by a correlation function (19.1), in
+which the averaging is carried out in the usual way with respect to time for a given
+difference t =t,;—t,, and the correlation function depends only on t. Since the
+distribution f(r, I’) is not uniform, however, the correlation function now depends on
+the coordinates r, and r, separately, and not only on their difference. The property
+(19.4) becomes
+(f(t) 8f2(0)) = (Sf2(—t) 5f1(0)), (20.2)
+where fi(t)=f(t,11,1), f200) =f(, ra, Ts).
+The relation (19.5) involving time reversal does not apply in general in the
+non-equilibrium Case.
+The correlation function of the distribution function again satisfies the equation
+(19.10):
+a a 2
+stv st TA Sf i(t) df2(0)) = 0, (20.3)
+ot or,
+where [, is the linear integral operator (19.11), which acts on the variables I’,.t The
+problem of the initial condition on this equation, i.e. the form of the single-time
+correlation function, is considerably more complex than in the equilibrium case,
+where it was given simply by (19.6). In a non-equilibrium gas, the single-time
+correlation function is itself determined from a transport equation whose form can
+tThe use of this equation in the non-equilibrium case is due to M. Lax (1966).

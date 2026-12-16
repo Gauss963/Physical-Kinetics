@@ -1,0 +1,46 @@
+§81 Umklupp Processes in Metals 345
+mal conductivity «x defines the heat flux in the absence of an electric current, and
+the condition j = 0 necessarily excludes the spurious solution (81.1). The inclusion
+of Umklapp processes can alter the value of « only if it is small. The same applies
+to the thermoelectric coefficient a, which, by the definition (78.1), relates the
+temperature gradient and the electric field, again with the condition j= 0: see § 82,
+Problem.
+
+The above remarks, however, do not apply to compensated metals having closed
+electron and hole Fermi surfaces, i.e. to metals with equal numbers of electrons
+and holes, Ne= Nn (see SP 2, 861). The reason is that in this case the solution
+(81.1) is not dependent on the presence of an electric current. The current density
+corresponding to this solution is
+
+. ang 2d'p
+j=efy ae p-8Vary
+_ fan 2d*p
+= e| ap p- Vor
+_ fan? 2d°p ang? 2d°p
+=f BPP Maa ef Gp PV aay
+The two integrals are taken over the electron and hole cavities respectively of the
+Fermi surface; in the second, the hole distribution used is n™ = I—n. We can now
+integrate by parts; the resulting integrals over the surfaces of the cell faces are zero
+because of the rapid deciease of n{) and nf away from the respective Fermi
+surfaces. The result is
+j= e5V(N, — Ne). (81.4)
+For a compensated metal, j= 0.
+
+This means that the electrical conductivity of a compensated metal is finite even
+when Umklapp processes are not taken into account. The thermal cor Juctivity aud
+the thermoelectric coefficient, on the other hand, are governed by the Umklapp
+processes and would be infinite if these were ignored, since the condition j= 0 then
+does not exclude the spurious solution (81.1).
+
+In the arguments and estimates in §§81 and 82, we are essentially implying the
+simplest assumptions as to the form of the Fermi surface, namely that it is either
+closed or open, with all its characteristic dimensions of the order of I/d. The Fermi
+surfaces of actual metals, however, in general have a complex form, and may
+consist of several different sheets; we shall not pause to analyse the resulting
+complications in the behaviour of the transport coefficients. For example, the
+sheets of open Fermi surfaces in different cells of the reciprocal lattice may be
+connected by narrow bridges (of width Ap <pr). The presence of the small
+parameter Ap/pr in the problem may create new intermediate temperature ranges
+with a different temperature dependence of the transport coefficients. The sheets of
+closed Fermi surfaces may come “anomalously” near together, and this may move
+the exponential law (81.3) into the range of “anomalously” low temperatures.

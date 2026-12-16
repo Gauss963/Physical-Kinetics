@@ -1,0 +1,38 @@
+422 Superconductors
+see SP 2 (51.21). We can therefore write Q(w, k) in the form
+c
+Qo, kK) = 7 [B + y)], (97.10)
+where y(w) is a function that may be calculated and is zero when w = 0. Because of
+this dependence on k, the formula SP 2 (52.6) for the penetration depth 6 remains
+valid, if we replace B by B + y(w). However, since y(w) is complex (see below), it
+is natural to use here not 6 itself but the related surface impedance {(w) = — iwé/c.
+In the integral which gives the difference Q(@, k)— Q(0,k), the important range
+is that of small values of cos 6, as in the calculation of Q(0, k) in SP 2, §51, and the
+integral converges rapidly as cos @ increases; we can therefore put sin 6 = 1, and
+extend the integration with respect to cos 6 from ~@ to ©,
+The integral is transformed by means of
+d’p = 2ap? dp d cos 6 ~2apr'm dy d cos @
+(n = p?/2m — p), and new variables of integration are used:
+xj=e/A, x2=6_/A.
+We have
+netn=2n, n+ n-~ hkore cos 0.
+The integration over dy d cos 6 can therefore be replaced by one over dy.dy [kur
+from —© to © for each of the variables y+ and 7-. All terms in the integrand which
+contain the product y+- and are therefore odd functions of these variables then
+give zero on integration. We can then change to integration from 1 to » with
+respect to each of the variables x, and x2, putting
+. €+€_
+dnd cos 6 > 4Fkoenen dede_
+_ 4Ax,x2 dx,dx,
+= Fx ler DE
+fikog ((xi— 1)(x3- I]
+These transformations lead to the result
+_ Ne? A
+y(o) = -3a7 me? fu, J,
+=e dx,dx2 xiA
+J =| i oy on te nh = Xx
+1 J (G7=DGE~ NYP aT
+x {¢ +1) Presear'sss's +——_l___ p_=_ |
+xP N= my —-@—-10'X;-m+tGt0 | x1—X
+' “1 ate tee 2} (97.11)
+(xix2 X;¢xX2-G-i10) X,+Xt+GHtH+IO x, +X)

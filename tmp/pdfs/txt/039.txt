@@ -1,0 +1,42 @@
+30 Kinetic Theory of G
+Now, changing ©’ +1! on the right-hand side, and using (9.12), we have the
+required result (9.7).
+
+The kinetic coefficients must also satisfy conditions which follow from the law of
+increase of entropy; in particular, the ‘‘diagonal” coefficients aq must be positive.
+Since the transport equation guarantees the increase of entropy, these conditions
+are of course necessarily satisfied when the kinetic coefficients are calculated from
+that equation.
+
+The increase of entropy is expressed by the inequality
+
+- [tog Feu) ar > 03
+see §4. Substituting
+
+f=foll+x/T) CU)=(UdT)IC),
+we have
+1
+— f tog fo CY) a — = | foloe(1 + xI TG) at > 0.
+The first integral is identically zero; in the second integral, since x is small,
+log(1 + x/T) ~ x/T, and so we find
+~ [ foxto ar >. (9.13)
+
+This inequality ensures the necessary properties of the kinetic coefficients. In
+particular, when x = g, it expresses the fact that yo, is positive.
+§10. Approximate solution of the transport equation
+
+Because of the complexity of the law of interaction of molecules (especially
+polyatomic ones), which determines the function w in the collision integral, the
+Boltzmann equation cannot really be even written down in an exact form for
+specific gases. However, even with linearization and some simple assumptions
+about the nature of the molecular interaction, the complexity of the mathematical
+structure of the transport equation makes it generally impossible to solve in an
+exact analytical form. Fairly efficient methods for the approximate solution of the
+Boltzmann equation are therefore of particular significance in the kinetic theory of
+gases. The principle as applied to a monatomic gas is as follows (S. Chapman 1916).
+
+Let us first take the problem of thermal conduction. For a monatomic gas, the
+specific heat c, = 5/2, and the linearized equation (7.3) becomes
+
+5 2
+~v\{5— Be = I(g), (10.1)

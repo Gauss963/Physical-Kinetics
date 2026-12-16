@@ -1,0 +1,35 @@
+114 The Diffusion Approxima.
+Taking Fourier components in (26.25) and (26.26), we have
+k.v,=0, ~ kv, — ikP, + E8p, = 0.
+Multiplying the second equation scalarly by ik, we find P, = —ik. E6p,/k’, and so
+5p, K7E — k(k . E
+
+‘= Fee (26.27)
+The Fourier component of the charge density (26.24) is
+
+5p; = — €2p/(a7k? + 1). (26.28)
+
+The required velocity of the liquid at the point r=0, where the central ton is
+
+situated, is given by the integral
+
+v(0) = [vs @kiQzry.
+Substitution of v, from (26.27) and (26.28), and integration over the direction of k,
+gives
+
+__. €Zp 8a = dk
+
+MO= Be | eater
+
+and finally
+
+v(0) = —-(ez,/6ana)E.
+
+This velocity is added to the velocity ez,b{E acquired by the ion through the
+direct action of the field. It is therefore clear that the required electrophoretic
+correction to the mobility is
+
+De-ph =— 1/67an, (26.29)
+the same for ions of all types. The total correction is given by the sum of the two
+expressions (26.23) and (26.29). Both are negative, and through the factor I/a are
+proportional to the square root of the concentration.

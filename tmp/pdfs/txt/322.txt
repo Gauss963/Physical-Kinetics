@@ -1,0 +1,49 @@
+§74 Transport Equation for Quasi-particles in a Fermi Liquid 313
+the equation contains a term involving the derivative de/@r even in the absence of
+an external field, because of the coordinate dependence of € (74.3).
+
+The collision integral on the right of (74.4) has the form
+
+C(n)= | w(p, pis p’, poLn mit — ny(t — ny) — nny(t— n'y — nj] x
+
+x &(e +€,~ €'— 1) d’p, d‘p'I(2ah)*, (74.5)
+where n,m, n',ny are functions of the momenta p,pi,p’,pi of the colliding
+quasi-particles. The law of conservation of momentum in collisions is assumed
+already taken into account, so that pt+p,=p’+pi; the integration in (74.5) is
+therefore taken over only two momenta, not three. The conservation of energy is
+ensured by the explicitly written delta function. Lastly, w is a function of the
+momenta which gives the collision probability. The two terms in the square
+brackets give respectively the numbers of quasi-particles entering and leaving a
+particular quantum state as a result of collisions. They differ from tne correspond-
+ing terms in the Boltzmann gas collision integral by the factors (I—n), etc. The
+presence of these factors is due to the Fermi statistics, whereby collisions can take
+quasi-particles only into unoccupied states.
+
+The Born approxiniation is in general not applicable to collisions of quasi-
+particles in a Fermi liquid. Nevertheless, the probabilities of direct and reverse
+scattering processes may be assumed to be the same. We are conside1ing quantities
+already averaged over the directions of the quasi-particle spins. Under these
+conditions, the scattering probability depends only on the initial and final momenta
+of the colliding quasi-particles. This enables us to apply the same arguments as
+were used in §2 when deriving the principle of detailed balancing in the form (2.8).
+Here it is important that in a Fermi liquid there is again invariance under spatial
+inversion, We thus arrive at the equation
+
+w(p', pis p, Ps) = (p, pi; p’, pi),
+already used in the collision integral (74.5). The function w depends in general on
+the state occupation numbers, and therefore on the temperature. However, since
+the temperature is low (an important point in the whole theory of Fermi liquids), w
+in the collision integral is to be taken as the function calculated for T = 0.
+
+The integral (74.5) vanishes identically, as it should, when we substitute for 1 the
+
+Fermi equilibrium distribution function
+_ -1
+Nno(e) = [exe($5-*) + | : (74.6)
+For, since
+No _€-p
+Ton (5):
+we see at once that the law of conservation of energy leads to the equation
+Noor nono
+~ ~. 74.7)
+Cnn) (l- nol = na) (

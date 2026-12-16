@@ -1,0 +1,39 @@
+398 The Diagram Technique for Non-equilibri Systems
+where Gy"! denotes the differential operator
+AH a) . 0 A
+1 : =
+=i—~¢(-iV)tp=it+—+ .
+Go in e(- iV)+p=i at t 2m B, (92.15)
+e(p) = p’/2m, and
+8(X1— X2) = 8o,0,6 (ti ~ 2)8(r4— 2); (92.16)
+the superscript (0) to G indicates that this function pertains to an ideal gas, and the
+suffix 1 to Go! indicates that the differentiation is with respect to the variables f¢,
+and r;. The delta function on the right of (92.14) arises from the discontinuity of the
+function G~ at t;= t).t The functions G® and G* have a similar discontinuity, and
+therefore G® and G® satisfy a similar equation. The function G** has a
+discontinuity of the opposite sign at t,= ft), and therefore
+GolGQ"* = — 8(Xi— X2). (92.17)
+Lastly, the functions G* and G** are continuous at t; = f2, and so, for an ideal gas,
+they satisfy the equations}
+GuG? =0, GoG?*=0. (92.18)
+We shall calculate all G functions for a stationary homogeneous state of an ideal
+gas, with some (not necessarily the equilibrium) momentum distribution n, of the
+particles. To simplify the formulae, we shall suppose that this distribution is
+independent of the spin. The spin dependence of the G functions (in Fermi
+Statistics) then separates as a factor 6,,.,, and we shall omit this factor together
+witb the spin suffixes.
+The V-operators for an ideal gas are written as ordinary expansions
+* |
+V(t, r) = a, exp{i[p.r— t+ .
+dtr) = 797 D dp expfilp.r— e(p)t + HAT}, (92.19)
+and similarly for Yo"; see SP 2 (9.3). When these expressions are substituted in the
+definitions of the G functions, it must be remembered that the only non-zero
+diagonal matrix elements are those of products of particle annihilation and creation
+Operators with the same p:
+(Gp 4,)= np, (G,4,*) = 1¥ ny,
++See SP 2, §9. The derivation given there does not depend on the assumed averaging over the ground
+state of the system, and remains valid for averaging over any quantum state,
+fIf the differentiation is with respect to the second, not the first, variables in the G functions, the sign
+of iafat must be changed, ie. the operator Gor must be replaced by Gut”:
+Got*G = &(X1— Xd), (92. 14a)
+and so on,

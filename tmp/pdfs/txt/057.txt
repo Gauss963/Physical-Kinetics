@@ -1,0 +1,45 @@
+48 Kinetic Theory of Gases
+§ 14. Phenomena in slightly rarefied gases
+
+The dynamical equations of motion of a gas, including thermal conduction and
+internal friction, contain the heat flux q’ (the dissipative part of the energy flux q)
+and the viscous stress tensor og (the dissipative part of the momentum flux II,g).
+These equations acquire real meaning when q’ and og have been expressed in
+terms of the temperature and velocity gradients in the gas. However, the usual
+expressions linear in these gradients are just the first terms of expansions in powers
+of the small ratio I/L of the mean free path to the characteristic dimensions of the
+problem (called the Knudsen number K). If this ratio is not very small, it may be
+reasonable to make corrections based on the terms of the next order of smallness in
+I/L. Such corrections arise both in the equations of motion themselves and in the
+boundary conditions on these equations at the surfaces of bodies in the gas flow.
+
+The successive terms in the expansions of the fluxes q' and o/g are expressed
+by means of the spatial derivatives of temperature, pressure and velocity, of
+various orders and raised to various powers. These terms must in principle be
+calculated by going to ‘further approximations in the solution of the transport
+equation. The zero-order approximation corresponds to the local-equilibrium dis-
+tribution function fy and the dynamical equations of an ideal fluid. The first-order
+approximation corresponds to the distribution function f = fo(1 4 x'"/T) considered
+in §§6-8, and the Navier-Stokes equations of fluid dynamics,and the equation of
+
+. thermal conduction. In the second-order approximation, the distribution function is
+to be sought in the form
+f= fol lq x4 x” (14.1)
+T T
+and the transport equation is to be linearized with respect to the second-order
+correction x. The resulting equation is
+T (Geyy.g) fo, Pary
+fo\at T  fyat°®
+— 2 | wFeabe = I ar, ar’ dT; =F 1x, (14.2)
+where [ is again the linear integral operator (6.5). The symbol do/dt signifies that the
+time derivatives of macroscopic quantities which appear as a result of differentiat-
+ing fox /T are to be expressed in terms of spatial derivatives by means of the
+zero-order equations of fluid dynamics (Euler’s equations). The symbol 4,/dt
+signifies that the time derivatives are to be eliminated by means of the first-order
+terms in the Navier-Stokes equations and the equation of thermal conduction (the
+terms containing 7, £ and x).
+
+We shall not write out all the numerous terms in q’ and ojg that arise in the
+second approximation and are called Burnett terms (D. Burnett, 1935). In many
+cases these terms make a contribution to the solution that is small in comparison
+with the corrections in the boundary conditions, to be discussed below. In such

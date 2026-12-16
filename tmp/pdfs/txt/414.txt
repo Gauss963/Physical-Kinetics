@@ -1,0 +1,33 @@
+§94 Self-energy Functions 405
+This concept arises (SP 2, § 14) in considering Green’s function diagrams that
+cannot be divided into two parts joined only by one continuous line. We can
+separate the factors iG corresponding to the two end lines of such a diagram and
+express it (in the coordinate representation as a function of the two arguments X,
+and X.) in the form
+[ ica izwice ax, ax.
+The function —iXy, which stands for the whole of the inner part of the diagram, is
+called a self-energy function. The exact self-energy function, denoted by —iz, is the
+sum of all possible diagrams of this type. In accordance with the fact that in this
+technique each vertex in the diagram has to be given the sign + or —, there are four
+exuact self-energy functions, corresponding to the signs of their “exit’’ and “entry”
+vertices: they are denoted by © ,2**, = * and =".
+The exact G functions are expressed in terms of the exact = functions by
+identities which may be written graphically for Gas
+oe Chr + + + —
+sot Ot Os tt OO
+(94.1)
+and similarly for the other functions; the thick lines are exact G functions and the
+ovals © functions (cf. SP 2 (14.4)). In analytical form.
+Gir= GY + | {GW sxe +GR-SECH
++ GIP Sys Gy + GPS Gy} d'X; d*X, (94.2)
+with three more equations for the other G functions.
+These equations may be compactly written by means of the matrices
+G Gt Sc rt 5
+G=(Ge Ge = (Ee Se): (94.3)
+Then the four equations such as (94.2) can be written jointly as one matrix equation
+Ga= G2+ [ GREaGn dX dX, (94.4)
+the factors in the integrand being combined by the rule of matrix multiplication.
+The equations (92.14)}-(92.18) satisfied by the ideal-gas G functions are similarly
+written jointly as
+Gol GY = 0.8(X)— X2), (94.5)
+Pa

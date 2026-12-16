@@ -1,0 +1,58 @@
+64 Kinetic Theory of Gases
+where fo is the distribution function with V=0. The number of molecules colliding with unit area of the
+surface per unit time is
+P PV;
+= dP = +>.
+» [re VQnmT) 2T
+The x-component of momentum contributed by these molecules is
+I mv2f d?=4P + PV,.V(2m/nT).
+The molecules reflected from the bounding surface have the distribution function with V, =0, nor-
+malized so that the integral f fur dt is equal to the number v of incident molecules determined above.
+The x-component of momentum carried away by these molecules is
+—syV(2amT) = —3P ~iPVeV (am]2T).
+The normal force additional to the pressure is F, = 60V,, where
+is 1 1
+=P; 2+ dar) = 3004 + 77).
+So In ¢ 27) o(4 + a7),
+
+PROBLEM 7. Assuming complete accommodation, determine the temperature of a plate moving in its
+own plane with speed V in a rarefied gas. ' .
+
+SOLUTION. Proceeding as in Problem 4, we have for the energy contributed v(c. T2 + 2T2+ 2m V?), and
+for that carried away vTi(c, +3). Equating these gives
+
+Ti- Tr = mV? [(2ce + 1).
+
+PROBLEM 8. Determine the quantity of gas flowing per unit time through the cross-section of a
+cylindrical tube of radius R as a result of pressure and temperature gradients. The gas is so rarefied that
+the mean free path 1 > R.ft There is complete accommodation in collisions of molecules with the tube
+walls.
+
+SOLUTION. The speed distribution of the molecules reflected from the wall with complete accom-
+modation is vf d’p, where f is the Maxwellian distribution function and the x-axis is perpendicular to
+the surface. If 3 is the angle between the velocity of a molecule and the x-axis, we find that the
+distribution of the reflected molecules with respect to their directions of motion (whatever their speed)
+1s
+
+(v[ 7) cos & do,
+this function being normalized so as to give v on integration over all solid angles on one side of the
+plane.
+
+We take the z-axis along the axis of the tube, and the origin in the cross-section considered.
+Molecules last reflected from various parts of the tube surface pass through this cross-section. Of those
+Scattered by an element df of the wall surface at a distance z, the ones that pass through the
+cross-section concerned are those reflected in directions lying in the solid angle subtended by this
+cross-section at the relevant point on the surface of the tube; their number is thus df. v f cos 8 dof7,
+with integration over the angle range mentioned.
+
+This integral is evidently the same for all points lying at the same distance from the cross-section
+concerned. The total number of molecules passing through this cross-section per unit time is therefore
+obtained by replacing df by the annular surface element 27R dz and integrating along the whole length
+of the tube; multiplying also by the mass m of a molecule, we get the mass flow rate of the gas through a
+cross-section of the tube:
+
+Q=2mR v( [ cos 840) dz.
+The number », being a function of pressure and temperature, varies along the tube. If the lengthwise
+gradients of pressure and temperature are not too great, we can write
+v(z) = v(0) + z[ def dz], =0.
++Gas flow of this type is called free-molecular flow.

@@ -1,0 +1,45 @@
+§56 Electromagnetic Waves in a Magnetoactive Cold Plasma 233
+yields two values of k’, so that in general two types of wave can propagate in the
+plasma.t
+Let us first consider the cases of wave propagation exactly along (6 =0) and
+exactly across (0 = jr) the magnetic field. These have special features.
+When 6 = 0, the roots of the dispersion relation are
+kc\ a2 QO?
+(%) =e,tg=1-——s (56.9)
+@ w(w twp.) w(w F Wz)
+It is easy to see from (56.3) that these waves are transverse (E, = 0) and circularly
+polarized (E,/ E, = +1). The infinity of (56.9) at w = wre Or w = wa; Corresponds to
+resonance: the frequency and direction of rotation of the vector E coincide with
+those of the Larmor rotation of the electrons or ions. Figure 17 shows, aS an
+ne |
+| |
+| |
+| |
+| |
+| |
+| |
+| |
+| p——— = Fe —--4
+|
+leg, weel
+a / e
+7
+l vo | /
+| Z 1 Z
+| Yo | /
+| 7 | /
+|“ i/
+| if
+Fic. 17.
+illustration, the approximate variation of n? =(ck/w)’ with w. As w>0, the values
+of n? tend to the limit 1+ 02/w3; = 1+ c?/u,?, where wp; is neglected 1 comparison
+with w,p,; us is defined by (56.18) below. The propagation of undamped waves
+corresponds, of course, only to those parts of the curves (shown by continuous
+lines in Fig. 17) for which n?> 0.
+When 6 =0, equation (56.5) is satisfied also if ¢;= 0, corresponding to ordinary
+longitudinal plasma waves whose frequency w ~ 2, is independent of k.
+“When @ = 31, the two roots of the dispersion relation are
+(cklw) = @, (ck/w)’ = €,— gles. (56.10)
+tThe waves concerned are usually distinguished as ordinary and extraordinary. These terms do not,
+however, mean the same thing here as in the optics of uniaxial crystals; neither of the waves behaves
+like a wave in an isotropic medium.

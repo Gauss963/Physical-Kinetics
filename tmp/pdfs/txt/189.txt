@@ -1,0 +1,43 @@
+180 Collisions in Plasmas
+j=—aoVT with E+ Vu/e =0. We write
+j=-e | vif d’p
+= - 6 | meu .VT) dp,
+T v(v)
+and find after the averaging over directions
+Nee (tu = o)) 1 { guia}
+a= =— -et 44.17
+3oT"\ ve) | eF YH (vFv(0)) (44.17)
+Calculation with v(x) from (44.3) givest
+a=5 (Ka), (44.18)
+e\T
+To calculate the thermal conductivity we note that for j=0 we must have
+E+Vyle = aVT. Substituting this value in (44.16), with a from (44.18), gives
+f € )
+6f =a [4 - SW. VT.
+f Tv(v) ( T Vv
+With this function. the calculation of the energy flux
+qg= | vedf d°p
+leads to
+N, /ve(4T — 9)
+=s55 (-———_—— 44.19
+«~°3T ( u(r) ( )
+and finally
+16V2_ 7?
+K= . 44.20
+a ze*Lm™ ( )
+PROBLEM
+
+Find the collisional part of the damping of electron plasma waves.
+
+SOLUTION. If the imaginary part of the permittivity is small. the contributions to it from Landau
+damping and from collisions are additive. Then e€ is given by (44.9). and equating it to zero gives w = 2, — ty,
+where the damping ratio is
+
+_ va _ 2V (2a) ze*LN.
+Y"3VGn) 3) m™ 7
+
++In classical statistical physics, the chemical potential contains a term of the form £T with an indefinite
+constant Z (corresponding to the indefinite addilive constant in the entropy). This in turn gives an indefinite
+constant Je in a. The indefiniteness does not, however, influence any observable effects. since such terms
+(Z/e)VT cancel on the two sides of (44.12). If fo is written in the form (44.15), this fixes the choice of the
+constant £: p = T loglNd(2mmTyY”].

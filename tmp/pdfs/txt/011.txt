@@ -1,0 +1,53 @@
+2 Kinetic Theory of Gases
+
+may be regarded as independent of the angle @ of rotation of the axis of the
+molecule in this plane, all orientations of the molecule in the plane being equally
+probable. This is because the angle » changes rapidly as the molecule rotates, and
+the result may be understood as follows.
+
+The rate of change of (the angular velocity of rotation of the molecule) is
+¢ == MIL. Its mean value 1 ~ o/d, where d is the molecular dimension and @ the
+mean linear speed. Different molecules have various values of , distributed in
+some way about ©. Thus molecules which initially had the same » very soon
+acquire different values; there is a rapid “‘mixing’’ with regard to angles. Let the
+distribution of molecules in angle ¢ = gp (in the range from 0 to 27) and in € at the
+initial instant t = 0 be given by a function f(g, 0). We separate from it the mean
+value independent of ¢:
+
+f= FO)+F'@o,,
+
+_ 1 2a
+
+HO) =5- | fe, de
+so that f’(@o, ) is a function periodic in go with period 27 and zero mean. In the
+course of time, the free rotation of the molecules (¢ = Ot + go) changes the distribu-
+tion function:
+
+f(g, O, t) = f(Q) + fe — t,.O);
+
+In the course of time, f’ becomes a more and more rapidly oscillating function of ©: the
+characteristic period of oscillation AQ ~ 2a/t, and becomes small in comparison with
+even during the mean free time of the molecules between collisions. All observable
+physical quantities, however, involve some averaging of the distribution function with
+respect to 0; the contribution of the rapidly oscillating function f' to such mean values
+is negligible. This enables us to replace the distribution f(g, 2) by the angle-averaged
+function FO).
+
+The above arguments are, of course, general ones, and apply to any rapidly
+varying quantities (phases) which take values in finite ranges.
+
+Returning to the rotational degrees of freedom of molecules, let us note that in
+polyatomic gases the distribution function may also depend on the angles which
+specify the fixed orientation of the axes of the molecules relative to the vector M.
+For example, in molecules of the symmetrical-top type this is the precession angle
+between M and the axis of the top, whereas the distribution function may again be
+regarded as independent of the rapidly varying angles of rotation of the top about
+its own axis and precession of this axis about M.t
+
+The vibrational motion of the atoms within the molecule is practically always
+
+tIn the rotation of a spherical-top molecule, such as CHa, the two angles remain constant which define
+the orientation of the molecule relative to M (i.e. the direction of the angular velocity ). In the rotation
+of an asymmetrical-top molecule, a combination of angles remains constant which represents the
+rotational energy Fro: = MZ/2h+ M,7/2h+ M?/2Is, where Ms, M., Mz are the components of the
+constant vector M along the rotating principal axes of inertia of the molecule,

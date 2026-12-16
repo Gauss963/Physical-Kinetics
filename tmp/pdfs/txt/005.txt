@@ -1,0 +1,46 @@
+vi Contents \
+§ 32. Longitudinal plasma waves 133
+§ 33. Ion-sound waves 136
+§ 34. Relaxation of the initial perturbation 138
+§ 35. Plasma echoes 142
+§ 36, Adiabatic electron capture 146
+§ 37. Quasi-neutral plasmas 149
+§ 38. Fluid theory for a two-temperature plasma 152
+§ 39. Solitons in a weakly dispersing medium 154
+§ 40. Permittivity of a degenerate collisionless plasma 161
+IV. COLLISIONS IN PLASMAS
+§ 41. The Landau collision integral 168
+§ 42. Energy transfer between electrons and ions 173
+§ 43. Mean free path of plasma particles 175
+§ 44. Lorentzian plasmas 177
+§ 45. Runaway electrons 18]
+§ 46. Convergent collision integrals 184
+§ 47. Interaction via plasma waves 193
+§ 48. Plasma absorption in the high-frequency limit 196
+§ 49. Quasi-linear theory of Landau damping 199
+§ SOQ. The transport equation for a relativistic plasma 205
+§ 51. Fluctuations in plasmas 209
+V. PLASMAS IN MAGNETIC FIELDS
+§ 52. Permittivity of a collisionless cold plasma 217
+§ 53. The distribution function in a magnetic field 220
+§ 54. Permittivity of a magnetoaclive Maxwellian plasma 224
+§ 55. Landau damping in magnetoactive plamas 226
+§ 56. Electromagnetic waves in a magnetoactive cold plasma 231
+§ 57. Effect of thermal motion on electromagnetic wave propagation in magnetoactive
+plasmas : 238
+§ S8. Equations of fluid dynamics in a magnetoactive plasma 241
+§ 59. Transport coefficients of a plasma in a strong magnetic field 245
+§ 60. The drift approximation 255
+VI. INSTABILITY THEORY
+§ 61. Beam instability 205
+§ 62. Absolute and convective instabilities 268
+§ 63. Amplification and non-transparency 273
+§ 64. Instability with weak coupling of the two branches of the oscillation spectrum 276
+§ 65. Instability in finite systems 281
+VII. INSULATORS
+"§ 66. Interaction of phonons 284
+§ 67. The iransport equation for phonons in an insulator 288
+§ 68. Thermal conduction in insulators. High temperatures 292
+§ 69. Thermal conduction in insulators. Low temperatures 297
+§ 70. Phonon scattering by impurities 301
+§ 71. Phonon gas dynamics in insulators 302

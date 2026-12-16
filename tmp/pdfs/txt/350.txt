@@ -1,0 +1,34 @@
+§80 Transport Coefficients in Metals. High Temperatures 341
+Thus
+Ipnoi(X) ~ —(T?/0°)V (in */M )y ~ T?x/Oep. (80.6)
+Comparison of (80.5) and (80.6) shows, first of all, that
+Tihe(x) Iohon(x) ~ O/T <1:
+the effective frequency of phonon-electron collisions (for equilibrium electrons, i.e.
+with » = 0) is small relative to the phottion—phonon collision frequency. We can
+therefore neglect the second term in (80.4). Comparison of the two remaining terms
+gives
+xXle ~ OIT «1, (80.7)
+and this justifies neglecting x in the electron-phonon collision integral. It is easily
+seen that the same result (80.7) is obtained when a temperature gradient is present.
+The neglect of the function y in the electron transport equation may, however,
+be impermissible in the treatment of thermoelectric phenomena.
+According to (78.12), the derivation of which was based only on the assumption
+of elastic scattering of electrons, the thermoelectric coefficient is
+al~ T/eep; (80.8)
+the meaning of the superscript | will be explained later. This quantity is
+“anomalously” small in the sense that the order of magnitude of the integral in
+(78.8) (the second term) was reduced in the ratio T/er because
+o!= (nT). VT (80.9)
+is an odd function of 7 =¢€— jp. This property is in a sense accidental, and may
+have the result that a comparatively small addition to ¢ due to the non-equilibrium
+of the phonons yields a contribution te a that is comparable with (80.8).
+We shall seek the solution of the electron transport equation
+on an 5
+anv: VT = serv VT =I2 (ge) + Inv) (80.10)
+as a sum g = yg! +g", where g! is the solution of the equation without the second
+term on the right, and »" is the solution of the equation
+/ T2249) + Fax) = 0. (80.11)
+Here g' is the “major” part of g; because the operator J‘, is even with respect to
+the variable » (879), this part has the form (80.9) and is an odd function of 7.
+Equation (80.11) shows that go! ~ y, and therefore
+o"le'~ xlo'~ O/T «1.

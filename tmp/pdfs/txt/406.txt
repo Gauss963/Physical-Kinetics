@@ -1,0 +1,31 @@
+§92 Green's Functions for a Non-equilibrium System 397
+The four G functions thus defined are not independent. They are linearly related
+in a way that is obvious from their definitions:
+G -+G**=G~*+G* (92.7)
+The functions G7 and G** are also connected by the relation of ‘‘anti-Hermitian
+conjugacy” when their arguments are interchanged:
+Gi =—Gy*. (92.8)
+The functions G * and G* are themselves anti-Hermitian:
+Git =—-Gi'*, Gi =-Gi*. (92.9)
+The relation between these functions and the retarded or advanced Green's
+functions will be important in the following discussions. These latter functions are
+defined similarly to those in the equilibrium case (cf. SP 2, § 36):
+iGR= fer" 20h), tr >h,
+® 0, fp <to;
+(92.10)
+iG&={ 2 OF > ts
+Ue yt th), tin.
+These two are Hermitian conjugates:
+Gi = Git. (92.11)
+Direct comparison of the definitions (92.2)-(92.4) and (92.10) gives
+G? =G °~G"*=G*-G",
+Gang oe net ey} (92.12)
+In the steady state with spatial homogeneity, when all functions depend only on
+the differences t = t;— t, and r=r,—Yr, they can be Fourier-expanded with respect
+to these variables. From (92.8) and (92.11) the Fourier components satisfy the
+equations
+G~(e, p) = —[G**(a, p)*, G*(w, p) =[G*(e, p)}*, (92.13)
+and it follows from (92.9) that the Fourier components G* (w, p) and G~*(w, p) are
+imaginary.
+For a system of non-interacting particles the function G~ satisfies the equation
+GaGQ” = &(Xi— X2, (92.14)

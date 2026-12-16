@@ -1,0 +1,43 @@
+§90 Quantum Oscillations of the Conductivity of Metals in a Magnetic Field 387
+only be changed tu .ariables which remain meaningful for motion in the field:
+W(P3, Pi, €'s Pr Dos €)8(€ — €') AP, dp, del(2th)'v, ; (90.11)
+the derivative v, = de/dp, also is understood to be expressed in terms of the new
+variables. The y-coordinate in motion in a quasi-classical trajectory is related to the
+generalized quasi-momentum by P, = p, + eBy/c; hence the mean value over the
+trajectory is
+y = (cfeB)[P, — p,(€, p-)] = K/B. (90.12)
+The conductivity G,, averaged over the oscillations is found from (90.6) by
+replacing the summation over the discrete variable s by integration over the
+continuous variable ¢. Using for brevity the notation
+
+a(é, p:, pz) = 5 | (« — x')w dP, dPtfoyv\(2ah), (90.13)
+we find
+
+_ e*Nim | Ono r 2 dp, dp:.
+
+Cy = aa a Fe 5(e —') de de “Onhye ; (90.14)
+the factor 2 comes from the two directions of the electron spin, and the scattering
+probability is assumed independent of the spin, so that the spin component is
+unchanged. The delta function is removed by the integration over e'; in that over e,
+we can regard the slowly varying factor a as constant, and equal to its value for
+€ = p, and integrate only the derivative dno/de. The result is
+
+— _ Nun 2dp,dp;_ 1
+
+i, = | a Oni me =3 | b(p:) .2 dp. (90.15)
+
+Let us now take into account the discreteness of the levels. The integration in
+(90.14) over the continuous variable € (with fixed P, and p,) must then be replaced
+by a summation over n, with
+
+| +» de> hop >. oo,
+where
+hwp = de(n, p,)/ dn,
+as is clear from (90.9) and the definition of the cyclotron mass m*, With the
+notation given above, we have
+e’Nimp 1. \ ON Ene
+OF = | > A(Enos Px Pz) of ) x
+B nate de
+dp. dp;
+x ee. .
+8 (Eno En Moskos orn (90.16)

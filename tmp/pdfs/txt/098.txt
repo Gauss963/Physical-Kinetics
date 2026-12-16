@@ -1,0 +1,44 @@
+CHAPTER II
+THE DIFFUSION APPROXIMATION
+
+§21. The Fokker~Planck equation
+
+A CONSIDERABLE class of transport phenomena is constituted by processes in
+which the mean changes of quantities (on which the distribution function depends)
+in each event are small in comparison with their characteristic values. The
+relaxation times for such processes are long in comparison with the times of the
+individual events which constitute their microscopic mechanism; in this sense, they
+may be called slow processes.
+
+A typical instance is the problem of momentum relaxation of a small admixture
+of a heavy gas in a light one, the latter bemg regarded as itself in equilibrium.
+Because of the low concentration of heavy particles, their collisions with one
+another may be neglected, and only those with the particles of the light gas
+considered. When a heavy particle collides with light ones, however, its momentum
+undergoes only a relatively small change.
+
+We shall refer to this specific example, and derive the transporf equation satisfied
+m such cases by the momentum distribution function f(t, p) of the impurity
+particles.
+
+Let w(p, q)d*q denote the probability per unit time of a change p> p-—q in the
+momentum of a heavy particle in an individual collision with a light particle. Then
+the transport equation for the function f(t, p) is
+
+af(t, p)/at = foe +, af (t, p +q)— w(p, af (t, p)}d?q, (21.1)
+where the right-hand side is the difference between the numbers of particles per
+unit time that enter and leave a given momentum space element d?p. According to
+the hypotheses used, the function w(p, q) decreases rapidly with increasing q, and
+So the most important values of q in the integral are those which are small
+Compared with the mean momentum of the particles. This allows the following
+expansion to be used in the integrand:
+
+0
+w(p+q, af (t. p+ q) = w(p, DFP) +455. OFC P)
+I a?
++72 4a985- 5. W(p, t, p)-
+2 048 3p ap, (p, af (t, P)
+The transport equation then becomes
+of +| 4 p42
+at ape lou + ap, (Baaf)}, (21.2)
+89

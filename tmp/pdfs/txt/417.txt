@@ -1,0 +1,48 @@
+Now expanding the transformed matrix equation (94.4), we obtain three equa-
+
+tions. One of them is
+
+Gh= G+ | GREAGE dX dX (94.16)
+The corresponding equation for G*® gives nothing new, since it is simply the
+Hermitian conjugate of (94.16). That equation, although it contains the function
+G°"* pertaining to an ideal gas, does not depend on the “zero” state. since GO“
+does not do so, as noted in §92.
+
+Lastly, the third equation derived from (94.4), for the function F, contains terms
+involving the function F™, which does depend on the “zero” state. These,
+however, are reduced to zero by the differential operator Gui, since Goi F = 0. The
+resulting equation is
+
+Gol Fp = | {0.Giy+ LiFe} d*X. (94.17)
+
+Equations (94.16) and (94.17) constitute a complete description in principle of the
+behaviour of a non-equilibrium system. The second of them is an integro-differen-
+tial equation, and forms a generalization of the Boltzmann equation: here it should
+be remembered that by (92.5) and (92.6) the functions G * and G* , and therefore
+F, are directly related to the particle distribution function in the system. The
+solution of (94.17) is arbitrary to the same extent as that of the transport equation.
+However, (94.16) is a purely integral equation and therefore brings no further
+arbitrariness into the solution.
+
+There is nevertheless a fundamental feature of equations (94.16) and (94.17) by
+which they differ in general from the ordinary transport equation: they contain not
+one but two time variables, t; and t2. We shall show in 895 how this difference is
+removed in the quasi-classical case.
+
+§95. The transport equation in the diagram technique
+
+We shall use a simple example to show how the passage is made from equations
+of the type (94.16), (94.17) to the ordinary quasi-classical transport equation. Let us
+consider a slightly non-ideal Fermi gas at temperatures T ~ er, assuming the
+quasi-classicality conditions to be satisfied: the time intervals 7 and distances L over
+which all quantities vary significantly satisfy the inequalities
+
+Té- > 1, Lpr> 1; (95.1)
+cf. 840. Although no new result is obtained in this case, of course, the analysis has
+some instructive features that will be useful in more complicated cases.
+
+The quantized transport equation must determine the one-particle density matrix
+p(t,r},12).1 To go to the quasi-classical case, it is appropriate to use the mixed
+
+tAs in §40, we assume that the eleclron distribution is independent of the spin. and omit the spin
+factor 6.,.. from p.

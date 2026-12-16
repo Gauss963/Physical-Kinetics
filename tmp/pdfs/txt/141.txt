@@ -1,0 +1,57 @@
+7 een
+132 Collisionless Plasmas
+with the function F given by (31.3); the ions make an analogous contribution to & — 1. In the limiting
+cases, ‘
+__ De (A ‘ iVz oO, (- ow )
+eo ls— [: VO ) TING Oka PL OR 4)
+(w > kur > ken),
+-jJ=- ] _ ! +i Oe 6
+« (kay? (kay *'V2 oka, )
+(wm <kun <krre).
+
+PROBLEM 3. Determine the permittivity of an ultra-relativistic electron plasma, with the temperature
+> mce- (V. P. Silin, 1960).
+
+SOLUTION. The transport equation retains its form (27.9) even in the relativistic case. \ccordingly,
+such formulae as (29.9) and (2) in Problem 2 remain valid. In the ultra-relativistic case, the electron
+speed v = c, the electron energy is cp, and the equilibrium distribution function is
+
+f(p)=(Nc 'BaTeye P™,
+The longitudinal permittivity is found to be
+; _ a Amere [ [ fp) cos @. 2p’ dpd cos 0 6
+' kT Judo ke cos 0-—w—i0 , )
+where @ is the angle between k and v. Integration of f over 2mp" dp gives 'N,. and then integration over
+d cos @ passing below the pole cos @ = w/k, leads to the result
+, 4aNie’ wo [25 4||
+— =-——,— 4+— —_—__——
+
+cla, 1 re [ ake 8 lark |
+7
+€i(w, k) = mw/2ke when wlk<c, 0
+
+=0 when wlk>c.
+Similarly, starting from (2), we find for the transverse permittivity
+2 2
+tre Nic o w—ch}] 2w
+(w, k)- 1 = 7 1 (1--S Sama ase
+€i(o, k) wkT. [( ae) wos [24 =|
+(wo, k)= T—w'le"k’) when wfh<c, (8)
+=0 when w/k>c.
+
+PROBLEM 4. Find the imaginary part of e for a non-relativistic (Te <mc’) electron plasma when
+wlk ~c > vie (V. P. Silin 1960).
+
+SOLUTION. From (29.9), which is valid for any electron speeds, we find by integration over d cos @
+
+Br e*w [ f(p)p" mcw
+” - PIP = 9}
+OT Juv Pe Pm Ra °
+(the pole cos @ = w/ku lies on the contour of integration with respect to cos @ only if aykr < 1; the lower
+limit of integration over dp therefore corresponds to v = w/k). The distribution function for Te <mec",
+valid for all electron speeds, is
+___Ne me__s{p))
+f(p)= Tame ( tr 1.)
+e=c(p?+ me)”,
+
+the value of the normalization integral being governed by the range € ~ mc? =~ p"/2m ~ T,<me’. In the
+integral (9), with w/k ~ c > vr, the important range of values of p is that near the lower limit. Putting in

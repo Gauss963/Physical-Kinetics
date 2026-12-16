@@ -1,0 +1,52 @@
+294 Insulators
+the integral (67.4) taken over a volume ~ f*. This integral,
+
+| ou BN f(a) « | Pflv(f), (68.5)
+diverges as I/f for small f, however. Thus the three-phonon processes between
+only long-wavelength acoustic phonons would lead to an infinite thermal conduc-
+tivity; to arrive at a finite conductivity, collisions between these and short-
+wavelength phonons are necessary (I. Ya. Pomeranchuk 1941).
+
+*Let a short-wavelength phonon with quasicmomentum k decay into a long-
+wavelength acoustic phonon f and a short-wavelength phonon k — f — b belonging to
+the same branch of the spectrum w(k) as the phonon k; in the following analysis,
+the absolute value of k is less important than the fact that k > f. Since w(k) is
+periodic in the reciprocal lattice, we have w(k~—{f{—b)=w(k~—f), and the law of
+conservation of energy states that
+
+w(k) = w(k—f) + u(n)f. (68.6)
+
+The second term on the right, the acoustic phonon frequency, is a linear function of
+
+f; u(n) = o(f)/f is the phase velocity of sound, which depends on the direction
+
+n= f/f. Pxpanding w(k—f) in powers of the small vector f, we can put this equation
+in the form
+
+f . dw/dk = fu(n). (68.7)
+
+It can be satisfied only if the speed of the short-wavelength phonon exceeds that of
+sound:
+
+|dw/ak| > u(n). (68.8)
+
+In this sense, the most “dangerous” acoustic branch is that with the highest speed
+of sound, and this is the branch we shall have in mind when referring to acoustic
+phonons.t
+
+Other possibilities for three-phonon processes occur when there are
+points of degeneracy in k-space, where the energies of two or more branches of the
+phonon spectrum coincide (C. Herring 1954); the presence of such points (either
+isolated, or forming a line or plane) is in many cases a necessary consequence of
+the crystal lattice symmetry. The resulting possibilities are illustrated by a graphical
+construction which we shall first give for the case already discussed, that of emission
+by a “supersonic” short-wavelength phonon.
+
+For a given direction of f, we take that direction as the x-axis; in Fig. 27a, the
+continuous curve represents the function w(k,) (with given k, and k,) for short-
+
+tn an isotropic solid, one branch of the acoustic spectrum corresponds to longitedinal vibrations, and
+the other two to transverse ones; the speed of longitudinal sound waves exceeds that of transverse
+waves. In an anisotropic crystal, the diviston of the waves into longitudinal and transverse has in gencral
+no meaning. However, in the literature the branch with the highest speed of sound is often arbitrarily
+called longitudinal.

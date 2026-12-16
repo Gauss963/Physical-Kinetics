@@ -1,0 +1,48 @@
+§58 Equat of Fluid Dynamics in a Magnetoactive Plasma 243
+Equations (58.2)-(58.4) must be supplemented by Maxwell’s equations for a
+quasi-stationary electromagnetic field (the displacement current being then
+omitted):
+_ _10B : ye
+curl E = irre divB=0, curlB=47jlc. (58.5)
+To say the field is quasi-stationary means that its frequency of variation w <c/L.
+The electric field induced by the variable magnetic field is E ~ wLB/c <B:; for this
+reason, we need include in (58.4) only the magnetic, and not the electric, field
+energy density. The neglect of the displacement current is, moreover, in ac-
+cordance with the assumption that the plasma is quasi-neutral: the last equation
+(58.5) implies that div j= 0.
+
+Lastly, the “generalized Ohm’s law’ equation is needed:
+
+E+VxBilc =F, (58.6)
+where F is some linear combination of the current j and the gradients of the
+thermodynamic quantities. The combination of E and B on the left of (58.6) arises
+(cf. ECM, §49) from the transformation of E when we go from the rest frame of a
+given volume element in the medium to a frame in which the element is moving
+with velocity V.
+
+In a quasi-neutral plasma, the relative concentration of the electron and ion
+components is a given Constant (N./N; = z). Hence only the temperature and the
+pressure are independent thermodynamic variables; the problem of expressing F
+and q in terms of the gradients of these variables (and the current j) is formally the
+same as in the theory of thermogalvanomagnetic effects in metals (see ECM, §25).+
+
+The relations between j and q, and between the field and the gradients of
+thermodynamic quantities, are written as generalizations of (44.12) and (44.13):
+
+1] Ose ng oT
+F, + @ ax, Oogles + Gop axp (58.7)
+
+=— He; vs — Keg OE
+qa e Jo + Baple Kop axe" (58.8)
+Here yu, is the chemical potential of the electrons; the tensors og. Gop, Bop depend
+on the magnetic ficld B as a parameter. The absence of the term —qj (cf. (44.13)) on
+the left of (58.8) is due to the fact that this has already been included in (58.4) by
+means of the Poynting vector in the energy flux, as is easily seen by using
+Maxwell’s equations (58.5) to transform its divergence. In the stationary case (§ 44),
+
+we have
+— div cE X Bl4a =j. E= — div(gj).
+
+*We must repeat that the discussion refers to a fully ionized plasma. The presence of several types of
+heavy particle (various ions, neutral atoms) would make it necessary to consider the corresponding
+diffusion processes.

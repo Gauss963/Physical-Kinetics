@@ -1,0 +1,38 @@
+172 Collisions in Plasmas
+The Coulomb field of a particle in a plasma is screened at distances of the order
+of the Debye length a. In the classical CASE, Xmin is defined as the scattering angle
+for a passage at impact parameter ~ a. The corresponding momentum change
+q~ |ee'|/ai.a, the product of the force ~|ee'|/a? and the transit time ~ afd,q.t
+Dividing q by the momentum ~pi,1, we have xmin~ lee'l/ap07a. The condition for
+classical scattering is |ee‘|/fid,1 > 1; see QM, §127. Thus we have
+L=log(apitzJlee'|) with |ee'|[hi > 1. (41.10)
+In the opposite limiting case |ee'|/hi,1<1, the scattering must be treated quan-
+tum-mechanically, using the Born approximation. The scattering cross-section in
+this case is expressed in terms of the Fourier component of the scattering potential
+with wave vector q/fi. The contribution to this component from the screening
+charge “cloud” (with dimensions ~ a) becomes small when qa/h 2 1; this is then
+the condition for purely Coulomb scattering. The angle Xmmn is therefore found from
+the condition
+minal h ~ ptymintlh ~ 1.
+In this case, then,
+L=log(uatdh) with |lee'|/fi.a <1. (41.11)
+When |ee'| ~ fid,, the expressions (41.10) and (41.11) coincide, of course.
+Let us now write the final expression for the fluxes in momentum space by
+substituting (41.8) in (41.3):
+2 of’ of \V~—V'Y 8.3 — (va — v5)(¥g — v5)
+Sa = D, 2r(ee’)"L | (65 - Fe ee rr ap’. 41.12
+> ap) f @Pp lv—v P p ( )
+The corresponding transport equations are
+of of af .
+— fy. x Stee
+art Y apt (Et Bic) ap div,s, (41.13)
+where e¢ is the charge on the particles to which f relates, i.e. — e for electrons and ze
+for ions. The collision integral in the logarithmic approximation for a gas with
+Coulomb interaction between the particles was determined by L. D. Landau (1936).
+The validity of the Landau collision integral depends on the fulfilment of certain
+conditions. The characteristic lengths 1/k over which the distribution function
+varies significantly must be large compared with the screening radius a, and the
+characteristic times 1/w must be large compared with a/d,«; in the logarithmic
+approximation, however, it is sufficient in practice if these conditions are satisfied
+t+Here, and in all analogous places below, é;e is Ihe mean relative velocity |v — v'] of the two particles. If
+they are of the same type it is the mean value ¢; if they are of different types, il is the larger of & and @’.

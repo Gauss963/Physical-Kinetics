@@ -1,0 +1,47 @@
+218 Plasmas in Magnetic Fields f
+Separating the Hermitian tensor into real and imaginary parts, eo = €1g + ie%s, We
+have from (52.2) and (52.3)
+€2p(W; B) = €f.(w; B) = €2(w; —B), } (52.5)
+€cp(w; B) = —ep.(w; B) = —€ag(w; —B). °
+Thus, in a non-dissipative medium, the ei, are even functions of the field, and the
+€cp are odd functions.
+
+We shall suppose that the anisotropy of the plasma is due only to the presence of
+a cgnstant and uniform magnetic field, whose induction within the plasma is
+denoted by Bo. In such a case, the general linear relation between the induction and
+strength of a weak monochromatic electric field is
+
+D = €,E+(q— €,)b(b. E) + igE xb, (52.6)
+where b = Bo/ Bo; €1, «| and g are functions of w and Bo. This relation is written in
+tensor form as D, = €&gE,, where
+
+€ap = €: bap + (q _- €1)b,.bp + 12 Capyby- (52.7)
+If the z-axis is taken along Bo, the components of this tensor are
+
+Ex = Gy =€1, Es = Ep 52.8
+
+Exy = TEx = ig, &:= ey * 0] 628)
+From the condition for the tensor (52.7) to be Hermitian, it follows that €,, e and g
+are real, and from (52.4) it follows that «| and «& are even functions of the
+frequency, g an odd function. The expression (52.7) necessarily satisfies Onsager’s
+principle.
+
+In weak fields the tensor €,g must be expandable in integral powers of the vector
+Bo. Hence, as Bo 0, the coefficient €, tends to a finite limit, the permittivity in the
+absence of the magnetic field. The difference e_— « % Bo’, and g % Bo.
+
+The calculation of ¢,g, in this approximation can be made directly from the
+equations of motion of particles in a variable field E and a constant field Bo, aS in
+the derivation of (31.9). For example, for electrons
+
+m dy/dt = —eE— ev X Bic. (52.9)
+The velocity vy varies with time in the same way (= e~““) as the field E. Neglecting
+the spatial variation of E in the region of motion of the particle, we have from
+(52.9)
+iwv = eE/m + ev X Borne.
+The solution of this algebraic vector equation contains terms parallel to E, b and
+Ex b; if the coefficients in these terms are apppropriately chosen, we obtain
+. 2 .
+1€w W Re IW Be
+= -_— . -—-—Exb > 52.
+Vv m(a?— we) ws) {E wo? b(E . b) © E } (52. 10)

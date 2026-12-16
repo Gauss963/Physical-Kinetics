@@ -1,0 +1,40 @@
+122 Collisionless Plasmas
+the momentum. For such a function, the direction of the vector dfo/dp is the same
+as that of p= mv, and its scalar product with vxB is zero. In the linear ap-
+proximation, therefore, the magnetic field does not affect the distribution function.
+The resulting equation for df is
+08f ,  28f _ op. afo
+at +y ar =eE ap (29.1)
+The function 6f is assumed to be proportional to exp[i(k.r— wt)], like the field
+E. Then (29.1) gives
+eE afo
+=F 29.2
+of i(k.v-—qw) op ( )
+The condition for the field to be small results from the requirement that 6f be small
+in comparison with fo. The coefficient of dfo/ap in (29.2) is the amplitude of the
+momentum acquired by the electron in the field E. This must be small in com-
+parison with the mean momentum mé determined according to the distribution fo.
+In an unperturbed plasma, the electron charge density is balanced at every point .
+by the ion charges, and the current density is identically zero, since the plasma is
+isotropic. The charge density and current density in the plasma perturbed by the
+field are
+p= -e | fa’, j= ~e | vafa’p. (29.3)
+These quantities, like 6f, are proportional to exp[i(k.r—t)], and according to
+(28.1) their relation to the dielectric polarization is given by
+ik.P=—p, —iwP =j. (29.4)
+The method of taking the integrals in (29.3) requires more precise specification,
+however, since the function &f has a pole at
+w=k.v. (29.5)
+In order to attach a meaning to the integral, we shall consider not a suictly
+harmonic field ( « e““") but one which is applied with infinite slowness from t = —©
+onwards. This description of the field corresponds to adding to its frequency an
+infinitesimal positive imaginary part, Le. replacing w by w+i6 with 6>+0: we
+then have E « e'e® +0 as t>—, and the unlimited increase of the field caused
+by the factor e” is unimportant as t >, since the causality principle shows that it
+cannot affect what is observed at finite times t (whereas with 6 <0 the field would
+have been large in the past, and this would prevent the use of the approximation
+linear in the field). Thus the rule for avoiding the poles (29.5) is expressed by
+w>w +i0; (29.6)
+this was first established by L. D. Landau (1946).
+The rule (29.6) can also be arrived at from a different standpoint, by including in
+the transport equation an infinitesimal collision integral C(f) = —vdf. The addition

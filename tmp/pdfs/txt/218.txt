@@ -1,0 +1,47 @@
+§51 Fluctuations in Plasmas 209
+
+SOLUTION. The calculations in §42 remain valid as far as (42.3). We take the B‘G from (50.4) and
+(50.6) with v' = c:
+
+BIS) = dare*z* Lic.
+The result is
+dE __ dE _(, -2) 4uz"e*NiNeL
+dt dt ( Te Mc .
+Expressing the energy Of ultra-relalivistic electrons in terms of their temperature by FE. = 3T.Ne (sec SP
+I, §44, Problem), we oblain
+dT. _ 4az7e*N,L
+a eT Scr
+
+PROBI.EM 2. Find the elecitical conductivity of a relativistic Lorentzian plasnia.
+
+SOLUTION. When we neglect ce collisions and go to the limit M > ~, the process of solution in the
+relitivistic case is Ihe same as for the non-relativistic problem in §44, The correction to the distribilion
+function in a constant (w = 0) electric field is again
+
+6f = — [eE. vi T.va(p fo
+(cf. (44.5), the only difference being that the collision frequency is now determined by the relativistic
+Ruiherford scattering cross-section:
+re(p)= Nwon O14 ~ [ix'do = 4arz7e*L]v’p’.
+Calculating the current as the integral — e J vif d‘p, we find as the conductivity
+o =(v'p Mrz TeL.
+In the ultra-relativistic case, v ~ c, (p’) = 12( Tle)’, and so
+o = cTdaze’L.
+
+§51. Fluctuations in plasmas
+
+The theory of fluctuations in plasmas is in principle constructed in the same way
+as for an ordinary gas (§§ 19 and 20). The different-time correlation functions such
+as
+
+(8fa(ti, Ti, pi of, (to, r2. P2)), (8e(t, r)5fa(ta, r2, P2))
+
+where o is the electric field potential and a, b distinguish the types of particle,
+satisfy (when t = t,—t,>0) the same equations, namely the linearized transport
+equation and the linearized Poisson’s equation, as the distribution functions f, and
+the potential ¢. To solve these equations, the corresponding single-time correlation
+functions are needed as an initial condition. But, in contrast to an equilibrium gas
+of neutral particles, there is in a plasma a Single-time correlation between the
+positions of different particles due to their Coulomb interaction and extending to a
+large distance (~ a). In the equilibrium case, this correlation is described by the
+density correlation functions calculated in SP 1, §79. In non-equilibrium cases, the
+determination of the single-time correlation functions is a difficult problem.

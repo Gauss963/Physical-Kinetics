@@ -1,0 +1,39 @@
+§99 Kinetics of First-order Phuse Transitions. Nucleation 429
+where s is the flux in “size space”:
+s= —B dffda + Af. (99.5)
+The quantity B is a “nuclear size diffusion coefficient”; A is connected with B by a
+relationship which follows from the fact that s is zero for the equilibrium dis-
+tribution. With the latter in the form (99.1), and neglecting the slow variation of the
+coefficient of the exponential, we find
+A= — BRii(a)T. (99.6)
+Let us now find the stationary solution corresponding to a continuous phase-
+transition process. Then s =constant, and this constant flux (in the direction of
+increasing size) is just the number of nuclei passing through the critical range per
+unit time and unit volume of the medium, i.e. it defines the rate of the process.
+We can rewrite the expression (99.5) for the flux by expressing it, using (99.6), in
+terms of the ratio f/fo instead of f itself. Then the condition of constant flux
+becomes
+— Bfo (fife) = s. (99.7)
+da
+Hence
+da
+= —s | ——+ constant.
+flfo Ss la constant
+The constant here, and s, are found from the boundary conditions for small and
+large a. The fluctuation probability increases rapidly with decreasing size, and small
+nuclei therefore have a high probability of occurrence. The stock of such nuclei
+may be regarded as made up so quickly that their number continues to have its
+equilibrium value, despite the constant depletion by the flux s. This is expressed by
+the boundary condition f/fo > 1 as a > 0. The boundary condition for large a can
+be established by noting that above the critical range the function fo defined by
+(90.1) (which is actually not valid there) increases without limit, whereas the true
+distribution function f(a) of course remains finite. This situation is expressed by
+the condition f/f>=0, imposed somewhere above the critical range; precisely
+where, is of no importance (see below), and we shall arbitrarily apply it as a > ©.T
+The solution which satisfies both the above conditions is
+fifo=s I dal/Bfo, (99.8)
+a
+and s is determined by
+us=[ dal Bfo. (99.9)
+0
++Similar arguments have been used in solving a different problem (§ 24).

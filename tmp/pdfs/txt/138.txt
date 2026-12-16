@@ -1,0 +1,40 @@
+§31 Permittivity of a Maxwellian Plasma 129
+expand in powers of x:
+2 — x2
+x “e* dz_ xe* * -u2-dux AU
+va? {So “Yael i
+x * ufl
+~TH P [ie (- 2x) dit.
+The principal value of the integral of the first term (odd in 1) is zero, and the
+second term gives
+F(x)=—-2x7+iVax, x<1. (31.6)
+These formulae can be used to write down limiting expressions for the permit-
+tivity. At high frequencies, we have
+2 22
+e=1- e(1 +3tn)
+@ @
+. fa o2 w
++iyfo——“y -a > 1. .
+i? Ceo ( Tee) for olkvre (31.7)
+The parameter
+Q, = Ute Qe = V(4aN,e7/m) GB 1.8)
+is the plasma frequency or Langmuir frequency for electrons. In the case w/kvz, >
+1, spatial dispersion leads, as it should, to only small corrections in the permittivity,
+and the imaginary part of « is exponentially small, since in a Maxwelliam
+distribution only an exponentially small fraction of the electrons have speeds
+v, = afk > vz. The limiting value of the permittivity, which is independent of k, is
+e(w) = 1-(Q,/0)’. (31.9)
+This expression applies to both the longitudinal and the transverse permittivity; see
+(28.8). It is easily derived by straightforward arguments without the use of the
+transport equation. As k +0, the wave field may be regarded as uniform, and the
+electron equation of motion mv =— eE then gives v= eE/ima, so that the current
+density due to the electrons is
+j=—(e?NJimw)E.
+We also have
+j=—ioP =—io Lop
+4a
+A comparison of the two expressions gives formula (31.9).
+In the opposite limiting case of low frequencies,
+0, \? oY. \z @
+= =e) | 1-(— i < .
+a=t+(ee) [1- (2) iV FE] tor often <1 61.10)

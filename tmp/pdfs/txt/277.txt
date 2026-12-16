@@ -1,0 +1,52 @@
+268 TST
+we reduce this equation to
+
++e =I (1)
+(taking the particular case where k« V is close to +. not to — Me). All three roots of equation (1) are
+real if 7 > 3.2 *", and this determines the instability region. Two of them correspond to the two roots of
+(61.6), and the other corresponds to the oscillation frequency of the plasma at rest. which is close to
+them if 2. ~k* V.
+
+PROBLEM 2, Investigate the stability of ion-sound waves in a two-temperature plasma (T. > T,) in
+which the electron component moves relative to the ion component with a macroscopic velocity V, and
+Sor orton, With the condition V <vy., the directed motion of the electrons has little effect on the
+dispersion relation for the ion-sound waves, which is again given by (33.4):
+
+wo _ (27: m” t >
+
+k ( M ) (t+ ka" ")
+the electronic purt of the damping rate is found from (33.6) by the change (61.4):
+
+y =(k* V -—w)(7zm/8M)'* 3)
+The instability condiuon is k*V >: for this to be so, we must always have V — w/k. Near the
+instability mit, the fuctor k + V - w in (3) is small, and it may then be necessary to take account in y of
+the ionic part Of the damping, which in ordinary conuitions ts small.
+$62. Absolute and convective instabilities
+
+If the dispersion relation has roots in the upper half-plane of , a small initial
+perturbation in the form of a plane wave will grow, i.e. the system is unstable with
+respect to such a perturbation. In reality, however, any initial perturbation is a
+wave packet of finite extent in space, and the plane waves are only its separate
+Fourier components. In the course of time, the packet spreads out, and its
+amplitude (in an unstable system) increases. Simultaneously it moves in space, like
+any wave packet. Here there are two possibilities.
+
+In one case, regardless of the movement of the packet, the perturbation increases
+without limit at every point in space. This is called absolute instability. In the other
+case, the packet moves so quickly that the perturbation tends to zero as t > © at
+any fixed point; this is convective instability.
+
+We must emphasize immediately that this difference is a relative one, in the
+sense that the nature of the instability has to be defined in relation to a particular
+frame of reference, and may be different in different frames: an instability con-
+vective in one frame becomes absolute in a frame moving with the wave packet,
+and an absolute instability becomes convective in a frame that moves sufficiently
+rapidly away from the packet.
+
+This, however, does not mean that the difference between the two types of
+instability has no physical significance. In actual problems, there is always an
+experimentally preferred frame of reference relative to which the instability is to
+be considered. The permissibility of regarding a physical system as infinite in
+extent does not exclude the fact that it really has boundaries such as walls, which
+constitute a laboratory frame of reference. Moreover, the actual boundedness of
+the system may have the result that in convective instability the perturbation is

@@ -1,0 +1,48 @@
+358 Metals
+
+result in §82. Note that the electron drag by phonons aoes not affect this law,
+though it does affect the form of the transport equation.
+
+§84. Galvanomagnetic phenomena iu strong fields. Geueral theory
+
+The characteristic dimensionless parameter governing the effect of a magnetic
+field on the electrical conductivity of a metal is the ratio rg/l, where rg is the
+Larmor electron orbit radius and | the mean free path.
+
+It is known (SP 2, §57) that the motion of a conduction electron in a magnetic
+field is almost always quasi-classical, because the ratio hwp/ee (where wg is the
+Larmor frequency) is very small. The trajectory in momentum space is then the
+circumference of a cross-section of a constant-energy surface e(p) = constant by a
+plane p: = constant, the z-axis being parallel to the field. Since the energy of the
+electrons is close to the limiting energy e,, the constant-energy surfaces in question
+are close to the Fermi surface. Hence the size of the trajectory in momentum space
+is given by the linear dimension pr of the appropriate cross-section of the Fermi
+surface. The size of the trajectory in ordinary space is
+
+rg ~ cprleB,
+und is inversely proportional to the magnetic field. In galvanomagnetic phenomena,
+theretore, ficlds are to be regarded as weak for which rg >I, and as strong for
+which
+rp <I. (84.1)
+
+For weak magnetic fields, the transport treatment does not (for a general electron
+dispersion relation) lead to anything beyond the results of the purely
+phenomenological theory. The nature of the magnetic field dependence of the
+conductivity tensor components op in this case corresponds simply to an expan-
+sion :n powers of B, taking account of the requirements imposed by the principle of
+symmetry of the kinetic coefficients (see ECM, §21).
+
+In strong magnetic fields, however, the transport treatment is needed in order to
+find this dependence. The condition (84.1) for a strong field is in practice satisfied
+only at low temperatures, where \he mean free path | is sufficiently long. The metal
+is then usually in the range of the residual resistance due to electron scattering by
+imptrity atoms, and we shall have this case in mind. The interaction of the
+conduction electrons with an impurity atom takes place at distances of the order of
+the lattice constant d. If rs <{ but rg >d, the presence of the magnetic ficld does
+not affect this interaction, nor therefore the collision integral. Under these con-
+ditions, the magnetic field dependence of the conductivity tensor is not affected by
+the specific form of the collision integral. It does depend considerably, however, on
+the structure of the conduction electron energy spectrum, i.e. on the form of the
+Fermi surface.t
+
+tThe theory given below is due to I. M. Lifshitz, M. Ya. Azbel’ and M. I. Kaganov (1956).

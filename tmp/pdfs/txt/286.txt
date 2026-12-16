@@ -1,0 +1,43 @@
+864 Instability with Weak Coupling of the Two Branches 277
+values of w and k and belonging to different branches of the oscillation spectrum of
+a non-dissipative system (here denoting one in which both true dissipation and
+Landau damping are absent).
+
+If the two branches w = w,(k) and w = wk) were completely independent, the
+dispersion relation would separate into two factors:
+
+[w — w(k)}[w — w2(k)} = 0. (64.1)
+Near a point of intersection of such branches, the functions wi(k) and w.(k) would
+have the general form
+w(k) = wo t v(k — ko),
+(64.2)
+wk) = wo + vk — ko).
+where v, and v2 are some constants, wo and kp the (real) values of w and k at the
+point of intersection.
+
+Such a case is, however, not realistic in general. The coupling between the two
+branches could be completely absent for (at best) some specific values of the
+system parameters, and would appear when these were very slightly changed.t To
+represcnt an actual situation, therefore, it would be necessary to take into account
+the presence of a weak coupling between branches. This has the effect of sub-
+stituting a small quantity € for zero on the right of (64.1). The dispersion relation
+near the point then becomes
+
+[w — wo — 0,(k — ko) Iw — wo — vk — ko) = €. (64.3)
+The solution for w is
+co(k) — wo = (v1 + v2)(k — Ko) £ [(k — ko)*(v1 — 0)? + 4e7]"7}, (64.4)
+and the solution for k is
+|
+k(w) ~ Ko = 2v.v {(v + v2)(w _ @p) + [(o - woy(21 _- vy + 4ev,0-]""}. (64.5)
+142
+
+The existence of coupling between the branches shifts their point of intersection
+into the complex region. The functions w(k) for real w and k vary in form
+according to the sign of the constant € and the relative signs of the constants v, and
+
+*An exception is the case where the interaction is absent for reasons of symmetry, for example, if one
+
+branch relates to longitudinal waves and the other to transverse waves in anisotropic medium. Since in such
+a medium the longitudinal current cannot induce a transverse field and vice versa, such waves do not
+interact, The situation here is analogous to what is found in quantum mechanics for the interaction of terms
+with different symmetry; see QM, §79.

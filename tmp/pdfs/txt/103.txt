@@ -1,0 +1,35 @@
+94 The Diffusion Approxir ‘ion
+respect to the change in direction of the momentum. In this integral, the molecules
+may be regarded as immovable (N being their number density); the number of
+collisions undergone by an electron per unit time and changing the direction of the
+momentum from @ to 6' (or vice versa) is Nv do, where do is the cross-section for
+scattermg of an electron by a molecule at rest, which depends on p and on the
+angle a between p and p’; we assume that the cross-section 1s already averaged
+over the orientations of the molecule.
+We shall consider a steady state with a time-independent distribution function,
+and accordingly the term df/dt im (22.1) will be omitted.
+To calculate B, we use the equation
+(v _ vy = (v' _ vy,
+which expresses the constant magnitude of the relative velocity of the two particles
+in an elastic collision; v, V and v’, V’ are the imitial and final velocities of the electron
+and the molecule. The change im the velocity of the molecule is small compared with
+that of the electron (AV = — mAv/M); hence, after expanding the above equation, we
+can put V= V’. Then
+WW .(v—v) = v?— v” = 2vAp,
+where Av =v —v’ 1s a small quantity. Thus
+(Apy = m'(Avy = (m7 /v2(V. vr +(V.. vv’? — 2(V.. vy(V - v)]-
+The averaging of this expression is carried out in two stages. First, we average over
+the (Maxwellian) distribution of the molecular velocities V. Because of the isotropy
+of this distribution, (V.V,) = 3 5ap(V’), and (V’) = 3T/M. We therefore have
+(Ap) = (m?T/ Mv?)(v? + v” — 2v . v’) = (2m’T/M)(1 — cos a). (22.2)
+We must now average over the collisions undergone by the electron per unit time;
+this 1s done by integrating over Nudo. The result is
+B = Nm’vo,T/M = pmT/MI, (22.3)
+where o, = J(1 —cos a) do is the transport cross-section, and | the mean free path
+defined as
+1=1/No, (22.4)
+in general a function of p. The flux in (22.1) is therefore
+= BP (of +7 f)
+s MI (of + T ap)" (22.5)
+Note that, according to (22.2), the change in the electron energy im the collision is
+Ae ~ Ap ~ T(m/ M)"? ~ €(m/M)". Hence an appreciable change in this energy

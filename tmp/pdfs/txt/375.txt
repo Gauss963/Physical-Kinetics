@@ -1,0 +1,42 @@
+366 Metals
+
+the dependence of o{} on B is as before. For the inverse tensor, we now have
+p=constant, p®, pY= constant} (85.7)
+p®, p®, ps} a B’, b x B. ,
+
+OPEN TRAJECTORIES
+
+For metals with open Fermi surfaces, which allow open trajectories, several
+cases are possible; we shall here consider only one of these, which illustrates the
+characteristic features of the situation.
+
+Let us take a Fermi surface of the corrugated-cylinder type, passing con-
+tinuously from one reciprocal lattice cell to the next (Fig. 30). If the magnetic field
+is not perpendicular to the cylinder axis, all cross-sections are closed, and the
+asymptotic dependence of o,, on B is again given by (85.3).
+
+If, however, the magnetic field is perpendicular to the cylinder axis, there are
+open cross-sections. As usual, we take the z-axis parallel to the field and the x-axis
+here parallel to the cylinder axis; Fig. 31 shows a cut across the part of the Fermi
+surface in one cell. The trajectories are open when |p,|<|p;|, and are infinite in the
+direction of the p,-axis. The mean velocity values are
+
+0. = (cleB) dp,ldt =0, v, = —(cleB) dp,/dz ¥ 0,
+since p, varies without limit; as always, v, #0. The non-zero components of C™ in
+the solution of the transport equation are now C® and C®; in (85.1), the second
+line is therefore replaced by
+B= CMH Me
+a>
+t\
+AY
+\
+2 WN
+N
+omen
+6 ( W
+NS
+Nj
+y
+4
+C[>
+Fic. 30.

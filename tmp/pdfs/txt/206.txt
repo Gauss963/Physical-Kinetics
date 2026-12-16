@@ -1,0 +1,37 @@
+§48 Plasma Absorption in the High-frequency Limit 197
+in the latter expression, it is assumed that E is expressed as a complex quantity (cf.
+the third footnote to §30). Since the permittivity is nearly unity, we put here e = I.
+Then formula (30.5) may be written
+Q = we'S. (48.2)
+On the other hand, the dissipation is equal to the difference between the energy
+Q.», absorbed in electron-ion collisions and the energy radiated tn these collisions.
+That is, the energy Qy of the stimulated (not the spontaneous) emission, which
+generates photons coherent with the original field and in that sense indistinguishable
+from it.
+The cross-section for spontaneous emission of a photon, ie. the ordinary
+bremsstrahlung, may be written as
+' 3
+= w(p 2 p) a d k tne
+do, D &(e — €'— hw) Qzny d’p', (48.3)
+where k is the photon wave vector, p and p’ the initial and final mamenta of the
+electron. The product Njvdo,,, where N; is the number density of ions, is the
+probability per unit time for the electron to undergo emission of a photon; the
+function w(p', p) depends also on the polarization of the photon emitted. Integrat-
+ing over the directions of p’ and k, and summing over the polarizations of the
+photon, we obtain the frequency-differential bremsstrahlung cross-section do,,; the
+delta function in (48.3) is removed by integration with respect to e' = p”/2m. Thus
+do, = (4m? v'[ a0?) uw" dw,
+where wW(p, p’) is the value of w(p, p’) averaged over the directions of » and p’: this
+value is independent of the polarization of the photon, and hence the summation
+over the latter amounts to multiplication by 2. With the “effective emission” «,,
+defined by
+hw do,, = k, do,
+we can then write
+W = (ave7/4m7v'hw’)k,,. (48.4)
+The stimulated emission cross-section differs from (48.3) only by the factor Ne
+the number of photons in the quantum state with wave vector k, and polarization e
+parallel to E (see RQT, §44). Hence the total energy of the stimulated emission is
+’ ' d’k 3, Qype
+Qa= Nid | Nicheow(', p)f(p)5(e ~ €' — hea) = d"p a’,
+where f(p) is the electron distribution function. We shall take this function to be
+Maxwellian, depending only on the magnitude p. Averaging over the directions of p

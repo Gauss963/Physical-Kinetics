@@ -1,0 +1,40 @@
+§82 Tre ort Coefficients in Metals. Low Temperatures 351
+contains a further term
+T2Quxw) ~ VeprX1ONol do ~ — vepntt|VT | vpneT (82.24)
+which may then be taken to the left-hand side of the transport equation (82.12),
+where it is to be compared with the term
+- Mon, VT. (82.25)
+oT T
+The term (82.24) is small in comparison with (82.25), in the ratio T'7/@*: the estimate
+is analogous to (82.8). The inclusion of it, however, gives a term proportional to VT
+in the solution g of the transport equation, and this is not an odd function of 7.
+Hence, in calculating the relevant contribution to the current, there is no further
+small factor, and the thermoelectric coefficient contains a term
+a" ~ Tee? (82.26)
+(L. E. Gurevich, 1946).+
+As the temperature decreases, so does the electron-phonon collision frequency,
+and ultimately the collisions between electrons and impurity atoms become pre-
+dominant in causing the electrical and thermal resistance. Because of the different
+temperature dependence, the transition to “residual thermal resistance” takes place
+later than that to residual electrical resistance.
+In very pure metals, there can exist a range of temperatures in which the
+transport properties of the metal are governed by collisions between electrons. The
+corresponding mean free path in the electron liquid in a metal, as in any Fermi
+liquid, varies with the temperature as T~?, and the small expansion parameter is the
+ratio Tle, (see §75). When T ~ eg, this mean free path must become ~ d, and so
+lee ~ (el TY. (82.27)
+
+The temperature dependence of the electrical and thermal conductivities is then
+oxT?, xaT! (82.28)
+(L. D, Landau and 1}. Ya. Pomeranchuk 1936). When the temperature falls, the
+effective electron-electron collision frequency v; decreases more slowly than the
+electron-phonon collision frequency v.p,. However, since the small parameter in v¢,
+
+*Here, the following comment is necessary. Since the phonon quasi-momentum is small, the law of
+conservalion of energy gives e(p)—«(p—k)=vr.k ~+w(k), from which we see that the angle @
+between v; and k is almost 277: cos @ ~ w/urk ~ ulvr <1. In the isotropic case Ihe quasi-momentum k
+and the velocity u of the phonon are in the same direction, and so the product u. vr is also small. A
+similar product occurs in the integral which gives the current in terms of the function ¢ proportional to
+u VT; this would cause, in the isotropic case, an additional small factor in a". In an anisotropic crystal.
+however, including those with cubic symmetry, there is in general no reason for such a small factor to
+occur.
