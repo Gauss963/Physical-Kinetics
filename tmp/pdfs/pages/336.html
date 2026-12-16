@@ -1,0 +1,57 @@
+<div data-bbox="48 19 90 35" data-label="Page-Header">§77</div>
+<div data-bbox="187 19 807 37" data-label="Page-Header">Trc vort Equation for Quasi-particles in a Bose Liquid</div>
+<div data-bbox="905 21 949 37" data-label="Page-Header">327</div>
+<div data-bbox="48 50 700 68" data-label="Text">
+<p>where <math>q</math> is the energy flux in the liquid. According to (77.2),</p>
+</div>
+<div data-bbox="329 84 947 104" data-label="Equation-Block">
+<math display="block">E = E_0(\rho) + \langle \epsilon \rangle + v_s \cdot \langle \mathbf{p} \rangle + \frac{1}{2}\rho v_s^2, \quad (77.14)</math>
+</div>
+<div data-bbox="48 121 949 193" data-label="Text">
+<p>where <math>E_0(\rho)</math> is the energy at <math>T = 0</math>, related to the chemical potential by <math>dE_0 = \mu_0 d\rho/m</math>. By differentiating (77.14) with respect to time and using the equations already available for the various quantities, the energy flux can be found. Passing over the calculations, we shall give the final result:</p>
+</div>
+<div data-bbox="182 213 947 247" data-label="Equation-Block">
+<math display="block">q = (\langle \mathbf{p} \rangle + \rho v_s) \left[ \frac{\mu_0}{m} + \left\langle \frac{\partial \epsilon}{\partial \rho} \right\rangle + \frac{1}{2} v_s^2 \right] + \left\langle (\epsilon + \mathbf{p} \cdot v_s) \left( \frac{\partial \epsilon}{\partial \mathbf{p}} + v_s \right) \right\rangle. \quad (77.15)</math>
+</div>
+<div data-bbox="48 256 949 374" data-label="Text">
+<p>The equilibrium quasi-particle distribution function in a frame of reference where the "quasi-particle gas" is at rest as a whole (i.e. the normal velocity <math>v_n = 0</math>) is the ordinary Bose distribution with the quasi-particle energy <math>\bar{\epsilon}</math> given by (77.3). The distribution in a frame where the normal velocity is not zero is obtained on replacing <math>\bar{\epsilon}</math> by <math>\bar{\epsilon} - \mathbf{p} \cdot v_n</math>. Thus the equilibrium distribution of quasi-particles when both motions are present is</p>
+</div>
+<div data-bbox="313 385 947 419" data-label="Equation-Block">
+<math display="block">n(\mathbf{p}) = \left[ \exp \frac{\epsilon + (v_s - v_n) \cdot \mathbf{p}}{T} - 1 \right]^{-1} \quad (77.16)</math>
+</div>
+<div data-bbox="48 439 949 494" data-label="Text">
+<p>By averaging the above equations over this distribution, the equations of two-velocity hydrodynamics (without the dissipative terms, in this approximation) can be derived, but we shall not pause to do so here.</p>
+</div>
+<div data-bbox="433 525 565 542" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="48 555 949 598" data-label="Text">
+<p>Determine the sound absorption coefficient in a Bose liquid at frequencies <math>\omega \gg \nu</math>, where <math>\nu</math> is the quasi-particle collision frequency. The temperature is assumed so low that almost all the quasi-particles are phonons (A. F. Andreev and I. M. Khalatnikov 1963).</p>
+</div>
+<div data-bbox="48 596 949 665" data-label="Text">
+<p>SOLUTION. Under the conditions stated, we can neglect the collision integral in (77.1). We put <math>\rho = \rho_0 + \delta\rho</math>, <math>n = n_0 + \delta n</math> (where <math>\delta\rho</math> and <math>\delta n</math> are small corrections to the equilibrium density of the liquid and the equilibrium phonon distribution function), and linearize equations (77.1), (77.6) and (77.12) with respect to the small quantities <math>\delta\rho</math>, <math>\delta n</math> and <math>v_n</math>. Assuming all these proportional to <math>\exp(-i\omega t + i\mathbf{k} \cdot \mathbf{r})</math>, we find</p>
+</div>
+<div data-bbox="259 664 947 693" data-label="Equation-Block">
+<math display="block">(\mathbf{k} \cdot \mathbf{v} - \omega) \delta n = \frac{\partial n}{\partial \epsilon} \mathbf{v} \cdot \mathbf{k} \left( \frac{\partial \epsilon}{\partial \rho} \delta\rho + \mathbf{p} \cdot \mathbf{v} \right), \quad (1)</math>
+</div>
+<div data-bbox="259 699 947 728" data-label="Equation-Block">
+<math display="block">\omega \delta\rho - \mathbf{k} \cdot \mathbf{v} \cdot \rho = \int \mathbf{k} \cdot \mathbf{p} \delta n d^3 \rho / (2\pi\hbar)^3 \quad (2)</math>
+</div>
+<div data-bbox="241 734 947 763" data-label="Equation-Block">
+<math display="block">\omega v_n - \mathbf{k} u_0^2 \delta\rho / \rho = \mathbf{k} \int \{ n(\partial^2 \epsilon / \partial \rho^2) \delta\rho + (\partial \epsilon / \partial \rho) \delta n \} d^3 \rho / (2\pi\hbar)^3. \quad (3)</math>
+</div>
+<div data-bbox="48 776 472 792" data-label="Text">
+<p>Here we have used the thermodynamic relations</p>
+</div>
+<div data-bbox="379 802 614 819" data-label="Equation-Block">
+<math display="block">d(\mu_0/m) = dP_0/\rho = u_0^2 d\rho/\rho,</math>
+</div>
+<div data-bbox="48 830 940 847" data-label="Text">
+<p>where <math>u_0</math> is the speed of sound at <math>T = 0</math>; the subscript 0 to <math>\rho</math> and <math>n</math> is omitted here and henceforward.</p>
+</div>
+<div data-bbox="48 845 949 874" data-label="Text">
+<p>Since the number of phonons is small at temperatures near zero, the expressions on the right of equations (1)–(3) are small corrections. Omitting them altogether, we have from (2) and (3)</p>
+</div>
+<div data-bbox="381 885 947 901" data-label="Equation-Block">
+<math display="block">\omega = u_0 \mathbf{k}, \quad v_n = u_0 (\delta\rho/\rho) \mathbf{k}/k. \quad (4)</math>
+</div>

@@ -1,0 +1,37 @@
+<div data-bbox="31 19 74 36" data-label="Page-Header">§66</div>
+<div data-bbox="339 19 587 36" data-label="Page-Header">Interaction of Phonons</div>
+<div data-bbox="864 19 909 35" data-label="Page-Header">285</div>
+<div data-bbox="31 49 910 176" data-label="Text">
+<p>where <math>\mathcal{N}</math> is the number of cells in the lattice, <math>M</math> the total mass of the atoms in the cell, <math>e_i^{(p)}(\mathbf{k})</math> the phonon polarization vectors, and <math>\omega_{\mathbf{k}}(\mathbf{k})</math> the energy of phonons of type <math>g.\dagger</math> The substitution gives rise to terms which contain the operators <math>\hat{c}</math> and <math>\hat{c}^\dagger</math> in sets of three. These terms represent processes involving three phonons: products of the form <math>\hat{c}^\dagger \hat{c}^\dagger \hat{c}</math> for the decay of one phonon into two, and <math>\hat{c}^\dagger \hat{c} \hat{c}</math> for the coalescence of two colliding phonons into one; terms <math>\hat{c} \hat{c} \hat{c}</math> and <math>\hat{c}^\dagger \hat{c}^\dagger \hat{c}^\dagger</math> would correspond to processes that are prohibited by the law of conservation of energy.</p>
+</div>
+<div data-bbox="31 175 910 247" data-label="Text">
+<p>Les us write down, for example, the terms corresponding to the decay of a phonon <math>\mathbf{k}_1</math>, <math>g_1</math> into two phonons <math>\mathbf{k}_2</math>, <math>g_2</math> and <math>\mathbf{k}_3</math>, <math>g_3</math>. Changing in (66.1) from summation over <math>\mathbf{n}_1</math>, <math>\mathbf{n}_2</math>, <math>\mathbf{n}_3</math> to summation over <math>\nu_1 = \mathbf{n}_1 - \mathbf{n}_3</math>, <math>\nu_2 = \mathbf{n}_2 - \mathbf{n}_3</math>, <math>\mathbf{n}_3</math>, we can put these terms in the form</p>
+</div>
+<div data-bbox="211 264 910 301" data-label="Equation-Block">
+<math display="block">\hat{H}_{\text{dec}}^{(3)} = \Omega \frac{\hat{c}_1 \hat{c}_2^\dagger \hat{c}_3^\dagger}{\mathcal{N}^{3/2}(\omega_1 \omega_2 \omega_3)^{1/2}} \sum_{\mathbf{n}_3} \exp\{i(\mathbf{k}_1 - \mathbf{k}_2 - \mathbf{k}_3) \cdot \mathbf{r}_{\mathbf{n}_3}\}. \quad (66.3)</math>
+</div>
+<div data-bbox="34 319 104 336" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="156 352 911 411" data-label="Equation-Block">
+<math display="block">\Omega = (2M)^{-3/2} \sum_{\nu, \beta} \Lambda_{\alpha\beta\gamma}^{3/2}(\nu_1, \nu_2) e_{1\alpha} e_{2\beta}^* e_{3\gamma}^* \exp\{i(\mathbf{k}_1 \cdot \mathbf{r}_{\nu_1} - \mathbf{k}_2 \cdot \mathbf{r}_{\nu_2})\}, \quad (66.4)</math>
+<math display="block">\hat{c}_1 \equiv \hat{c}_{\mathbf{k}_1 \mathbf{k}_1}, \quad \omega_1 \equiv \omega_{\mathbf{k}_1}(\mathbf{k}_1), \quad e_1 \equiv e_{\mathbf{k}_1}^{(p)}(\mathbf{k}_1), \dots</math>
+</div>
+<div data-bbox="34 427 913 483" data-label="Text">
+<p>The exponential factor is separated in (66.3) which depends on the absolute position <math>\mathbf{n}_3</math> of the cell in the lattice. Summation of this factor over all <math>\mathbf{n}_3</math> gives <math>\mathcal{N}</math> if <math>\mathbf{k}_1 - \mathbf{k}_2 - \mathbf{k}_3</math> is equal to any reciprocal lattice period <math>\mathbf{b}</math>; otherwise, it is zero. Hence</p>
+</div>
+<div data-bbox="344 500 914 535" data-label="Equation-Block">
+<math display="block">\hat{H}_{\text{dec}}^{(3)} = \Omega \frac{\hat{c}_1 \hat{c}_2^\dagger \hat{c}_3^\dagger}{\mathcal{N}^{1/2}(\omega_1 \omega_2 \omega_3)^{1/2}}, \quad (66.5)</math>
+</div>
+<div data-bbox="34 555 670 573" data-label="Text">
+<p>and the phonon quasi-momenta satisfy the conservation law</p>
+</div>
+<div data-bbox="391 590 915 608" data-label="Equation-Block">
+<math display="block">\mathbf{k}_1 = \mathbf{k}_2 + \mathbf{k}_3 + \mathbf{b}. \quad (66.6)</math>
+</div>
+<div data-bbox="34 625 918 843" data-label="Text">
+<p>The condition (66.6) is to be regarded as an equation giving the value of, say, the quasi-momentum <math>\mathbf{k}_3</math> from specified values of <math>\mathbf{k}_1</math> and <math>\mathbf{k}_2</math>. The latter have to be taken within some one chosen unit cell of the reciprocal lattice (including all the physically different values of the quasi-momentum), and we have to verify that <math>\mathbf{k}_3</math> is also in that cell. This last condition determines the necessary value of <math>\mathbf{b}</math> in (66.6), and does so unambiguously. For, if with specified <math>\mathbf{k}_1</math>, <math>\mathbf{k}_2</math> and <math>\mathbf{b}</math> the vector <math>\mathbf{k}_3</math> lies in the chosen cell, then any change in <math>\mathbf{b}</math> will certainly bring <math>\mathbf{k}_3</math> outside that cell. Processes (in this case, phonon decay) for which the law of conservation of quasi-momentum involves a non-zero vector <math>\mathbf{b}</math> are called <i>Umklapp processes</i>, in contrast to <i>normal processes</i>, for which <math>\mathbf{b} = 0</math>. Note that the difference between these two classes of processes is to some extent conventional: any particular process may be of either class, depending on the choice of the base cell. It is important, however,</p>
+</div>
+<div data-bbox="39 865 916 896" data-label="Footnote">
+<p>†In this chapter, we use units such that <math>\hbar = 1</math>. The dimensions of the momentum and the wave vector are then the same, and those of the energy and the frequency are the same.</p>
+</div>

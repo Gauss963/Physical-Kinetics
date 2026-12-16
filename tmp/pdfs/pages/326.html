@@ -1,0 +1,36 @@
+<div data-bbox="25 8 937 65" data-label="Text">
+<p>and the momentum flux is given by a similar expression. In the energy flux, the approximation (74.18) is certainly inadequate: it would reduce <math>q</math> simply to the convective energy transfer <math>\epsilon_F i</math>, the first term in the expression</p>
+</div>
+<div data-bbox="296 82 937 120" data-label="Equation-Block">
+<math display="block">q = \epsilon_F i - \int \mathbf{v}(\epsilon - \epsilon_F) \frac{\partial n_0}{\partial \epsilon} \varphi \frac{2d^3 p}{(2\pi\hbar)^3}. \quad (74.23)</math>
+</div>
+<div data-bbox="25 140 938 236" data-label="Text">
+<p>To linearize the collision integral, it must be noted that the equilibrium distribution <math>n_0(\epsilon)</math> as a function of the actual energy <math>\epsilon</math> makes the collision integral zero.† The linearization is thus carried out by substituting <math>n</math> in the form (74.13) and (74.16). The calculations are similar to those in going from (67.6) to (67.17). The expression in the square brackets in (74.5) is written in the form</p>
+</div>
+<div data-bbox="175 256 786 294" data-label="Equation-Block">
+<math display="block">(1 - n)(1 - n_1)(1 - n')(1 - n'_1) \left[ \frac{n'}{1 - n'} \frac{n'_1}{1 - n'_1} - \frac{n}{1 - n} \frac{n_1}{1 - n_1} \right],</math>
+</div>
+<div data-bbox="25 301 296 319" data-label="Text">
+<p>and we use the fact that</p>
+</div>
+<div data-bbox="375 330 578 363" data-label="Equation-Block">
+<math display="block">\delta \frac{n}{1 - n} = \frac{n_0}{1 - n_0} \frac{\varphi}{T}.</math>
+</div>
+<div data-bbox="25 375 171 393" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="175 412 943 509" data-label="Equation-Block">
+<math display="block">\begin{aligned} C(n) &amp;\equiv I(\varphi) \\ &amp;= \frac{1}{T} \int w n_0 \int_{n_0 i} (1 - n'_0) (1 - n'_1) (\varphi' + \varphi'_1 - \varphi - \varphi_1) \times \\ &amp;\quad \times \delta(\epsilon' + \epsilon'_1 - \epsilon - \epsilon_1) d^3 p_1 d^3 p' / (2\pi\hbar)^6. \end{aligned} \quad (74.24)</math>
+</div>
+<div data-bbox="31 528 944 700" data-label="Text">
+<p>Note that the required perturbation of the distribution function (to be found by solving the transport equation) occurs in the collision integral as the same <math>\delta\bar{n}</math> that appears in the fluxes (74.14). If the terms in <math>\delta n</math> can be omitted on the left of the transport equation (as in calculating the thermal conductivity and the viscosity; see §75), then the quasi-particle distribution function <math>f(\mathbf{p}, \mathbf{p}')</math> does not occur explicitly in the resulting equations: the equations with <math>f</math> for the unknown <math>\delta\bar{n}</math> are the same as those with <math>f \equiv 0</math> for the unknown <math>\delta n</math>. In such problems, therefore, the Fermi-liquid effects do not appear, and the situation is formally identical with that for a Fermi gas.</p>
+</div>
+<div data-bbox="31 700 946 759" data-label="Text">
+<p>We shall show that a similar case occurs in a particular class of problems where the first-order terms in <math>\delta n</math> have to be retained on the left-hand side of the transport equation. If the function <math>n_0</math> is independent of the coordinates, these terms are</p>
+</div>
+<div data-bbox="210 776 766 861" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp;\frac{\partial \delta n}{\partial t} + \frac{\partial \delta n}{\partial \mathbf{r}} \cdot \frac{\partial \epsilon_0}{\partial \mathbf{p}} - \frac{\partial n_0}{\partial \mathbf{p}} \cdot \frac{\partial \delta \epsilon}{\partial \mathbf{r}} \\ &amp;= \frac{\partial \delta n}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta n}{\partial \mathbf{r}} - \mathbf{v} \frac{\partial n_0}{\partial \epsilon} \cdot \frac{\partial}{\partial \mathbf{r}} \int f(\mathbf{p}, \mathbf{p}') \delta n(\mathbf{r}, \mathbf{p}') \frac{d^3 p'}{(2\pi\hbar)^3}. \end{aligned}</math>
+</div>
+<div data-bbox="36 874 949 907" data-label="Footnote">
+<p>†This is a general remark, which applies to any collision integral involving Fermi quasi-particles, not only to (74.5).</p>
+</div>

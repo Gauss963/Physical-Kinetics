@@ -1,0 +1,45 @@
+<div data-bbox="38 26 82 43" data-label="Page-Header">§80</div>
+<div data-bbox="201 26 777 45" data-label="Page-Header"><i>Trapport Coefficients in Metals. High Temperatures</i></div>
+<div data-bbox="900 28 946 44" data-label="Page-Header">339</div>
+<div data-bbox="38 58 640 75" data-label="Section-Header">
+<h3>§80. Transport coefficients in metals. High temperatures</h3>
+</div>
+<div data-bbox="38 93 946 182" data-label="Text">
+<p>At high temperatures <math>T \gg \Theta</math>, phonons with all possible quasi-momenta are excited in the crystal, up to the maximum value, which has the same order of magnitude as the electron Fermi momentum: <math>k_{\max} \sim p_F \sim 1/d</math>. By the definition of the Debye temperature, the maximum phonon energy <math>\omega_{\max} \sim \Theta</math>, and so <math>\omega \ll T</math> for all phonons.</p>
+</div>
+<div data-bbox="38 182 948 271" data-label="Text">
+<p>Under these conditions, therefore, the phonon energies are small compared with the width of the blurred region in the Fermi distribution of electrons. This enables us to treat phonon emission or absorption approximately as elastic scattering of an electron. The scattering angles are not small, since the electron and phonon quasi-momenta under these conditions are of the same order of magnitude.</p>
+</div>
+<div data-bbox="38 271 948 397" data-label="Text">
+<p>At high temperatures, when the phonon state occupation numbers are large, the establishment of equilibrium in each volume element of the phonon gas (phonon-phonon relaxation) takes place very quickly. We can therefore regard the phonon distribution function as being the equilibrium one when considering the electrical and thermal conductivities, i.e. take <math>\chi = 0</math> in the collision integrals (a quantitative estimate of <math>\chi</math> will be made at the end of this section). That is, it is sufficient to deal with the transport equation for electrons only.</p>
+</div>
+<div data-bbox="38 397 948 487" data-label="Text">
+<p>It may be noted at once that, in an approximation which assumes the electron scattering elastic, the results of §78 remain valid that were based only on this approximation, including the Wiedemann–Franz law (78.13) which gives the ratio <math>\sigma/\kappa</math>. To determine the temperature dependence of <math>\sigma</math> and <math>\kappa</math> separately, however, it is necessary to examine in more detail the electron-phonon collision integral (79.9).</p>
+</div>
+<div data-bbox="38 487 948 541" data-label="Text">
+<p>Under the conditions in question, this integral is greatly simplified. Because the phonon energy <math>\omega = \pm(\epsilon' - \epsilon)</math> is small, we can expand the difference <math>n_0' - n_0</math> in powers of <math>\omega</math>:†</p>
+</div>
+<div data-bbox="385 547 595 564" data-label="Equation-Block">
+<math display="block">n_0' - n_0 \approx \pm \omega \partial n_0 / \partial \epsilon.</math>
+</div>
+<div data-bbox="41 583 839 601" data-label="Text">
+<p>We can then put <math>\omega = 0</math> in the arguments of the delta functions, obtaining</p>
+</div>
+<div data-bbox="243 617 739 653" data-label="Equation-Block">
+<math display="block">I_{e,ph}(\varphi) = 2 \int w \frac{\partial N_0}{\partial \omega} \frac{\partial n_0}{\partial \epsilon} \delta(\epsilon' - \epsilon) (\varphi' - \varphi) \omega \frac{d^3k}{(2\pi)^3}.</math>
+</div>
+<div data-bbox="41 672 948 746" data-label="Text">
+<p>When <math>\omega \ll T</math> the phonon distribution function <math>N_0 \approx T/\omega</math>, so that <math>\partial N_0 / \partial \omega \approx -T/\omega^2</math>. The derivative <math>\partial n_0 / \partial \epsilon \sim -1/T</math>. The integral is governed by the range <math>k \sim k_{\max}</math> in which <math>\omega \sim \Theta</math>. When the delta functions are taken into account, the integration over <math>d^3k</math> adds a factor <math>k_{\max}^2/v_F</math> to the estimate of the integral:</p>
+</div>
+<div data-bbox="322 762 663 781" data-label="Equation-Block">
+<math display="block">I_{e,ph}(\varphi) \sim -w(T/\Theta)(k_{\max}^2/v_F)\varphi/T.</math>
+</div>
+<div data-bbox="44 795 289 813" data-label="Text">
+<p>With (79.17) this gives</p>
+</div>
+<div data-bbox="371 818 946 837" data-label="Equation-Block">
+<math display="block">I_{e,ph}(\varphi) \sim -\varphi \sim -T \delta \tilde{n}. \quad (80.1)</math>
+</div>
+<div data-bbox="41 859 949 902" data-label="Footnote">
+<p>†The presence of <math>\omega</math> in this difference is consistent with the approximation that the electron scattering is elastic. It is necessary because, in bringing the collision integral to the form (79.9), we used equation (79.8), the right-hand side of which becomes indeterminate when <math>\epsilon = \epsilon'</math>.</p>
+</div>

@@ -1,0 +1,57 @@
+<div data-bbox="42 32 85 49" data-label="Page-Header">
+<p>§60</p>
+</div>
+<div data-bbox="351 32 616 51" data-label="Page-Header">
+<p><i>The Drift Approximation</i></p>
+</div>
+<div data-bbox="877 34 921 51" data-label="Page-Header">
+<p>263</p>
+</div>
+<div data-bbox="39 62 921 134" data-label="Text">
+<p>where <math>v_{ai}</math> is the mean electron-ion collision frequency. The particular feature of (60.34) is that it becomes infinite as <math>v_{\parallel} \rightarrow 0</math>, whatever the value of <math>v_{\perp}</math>. The physical significance of this divergence is that when the speed <math>v_{\parallel}</math> is small the orbit spends a long time in the field of the ion, during which the drift carries it to a great distance.</p>
+</div>
+<div data-bbox="39 133 921 239" data-label="Text">
+<p>In reality, of course, formula (60.34) becomes invalid when <math>v_{\parallel}</math> is small, for a variety of reasons: (1) if <math>r_{Bi} \gg a</math>, then for <math>|v_{\parallel}| \ll v_{Ti}</math> the ion can leave the electron during the collision time, and this mechanism cuts off the divergence at <math>|v_{\parallel}| \sim v_{Ti}</math>; (2) in deriving the formula, it is always assumed that <math>|\Delta R_{\perp}| \ll \rho</math>; (3) the orbit can leave the ion in question because of drift in the field of other particles (a three-body collision).</p>
+</div>
+<div data-bbox="39 239 921 309" data-label="Text">
+<p>The above formulae solve the problem of constructing the transport equation in the drift approximation. In particular, it enables us to find the transport coefficients for the plasma in the first non-vanishing approximation with respect to <math>1/B</math>; see Problem 1.</p>
+</div>
+<div data-bbox="39 309 921 436" data-label="Text">
+<p>Lastly, it has to be explained how the integration over <math>d^2\rho</math> formally restores the symmetry under time reversal, as already utilized in writing (60.13). The loss of this symmetry is shown by the change in sign of the deflection <math>\Delta R_{\perp}</math> in (60.33) when the direction of <math>\mathbf{B}</math> is reversed. The previous sign can be restored, however, by changing the sign of the integration variable, <math>\mathbf{p} \rightarrow -\mathbf{p}</math>, so that the change in the sign of <math>\mathbf{B}</math> can have no effect in this approximation. (In range I, the magnetic field never affects the scattering process.)</p>
+</div>
+<div data-bbox="410 480 554 497" data-label="Section-Header">
+<p>PROBLEMS</p>
+</div>
+<div data-bbox="39 509 921 538" data-label="Text">
+<p>PROBLEM I. In the drift approximation, determine the Hall coefficient <math>\mathcal{R}</math> and the transverse conductivity <math>\sigma_{\perp}</math> of the plasma (S. T. Belyaev, 1955).</p>
+</div>
+<div data-bbox="39 536 921 578" data-label="Text">
+<p>SOLUTION. Considering a plasma with an electron density gradient (but with no electric field or temperature gradient), we assume the distribution function <math>f_e</math> Maxwellian in (60.16) and (60.21), obtaining</p>
+</div>
+<div data-bbox="353 589 609 604" data-label="Equation-Block">
+<math display="block">\mathbf{j} = (cT/B)\mathbf{b} \times \nabla N_e + eD_{\perp}\nabla_{\perp}N_e,</math>
+</div>
+<div data-bbox="39 616 394 632" data-label="Text">
+<p>the transverse diffusion coefficient being</p>
+</div>
+<div data-bbox="412 640 561 657" data-label="Equation-Block">
+<math display="block">D = \frac{1}{4}N_e(\overline{(\Delta R_{\perp})^2}),</math>
+</div>
+<div data-bbox="39 669 921 711" data-label="Text">
+<p>where the bar denotes averaging over the Maxwellian distribution of the electrons. On comparing with the general expression (58.13), we find in the first approximation with respect to <math>1/B</math> the previous expression (59.8) for <math>\mathcal{R}</math>. In the next approximation,</p>
+</div>
+<div data-bbox="398 722 923 738" data-label="Equation-Block">
+<math display="block">\sigma_{\perp} = T/e^2N_e\mathcal{R}B^2D_{\perp}. \quad (1)</math>
+</div>
+<div data-bbox="39 748 746 766" data-label="Text">
+<p>In range II (see (60.17)), we take <math>((\Delta R_{\perp})^2)</math> from (60.34). With logarithmic accuracy,</p>
+</div>
+<div data-bbox="300 778 663 833" data-label="Equation-Block">
+<math display="block">\begin{aligned} \overline{|v|^{-1}} &amp;= (m/2\pi T)^{1/2} \int_{-\infty}^{\infty} \exp(-mv_{\perp}^2/2T) dv_{\parallel} |v| \\ &amp;\approx 2(m/2\pi T)^{1/2} \log(v_{Td}/v_{min}), \end{aligned}</math>
+</div>
+<div data-bbox="39 845 926 874" data-label="Text">
+<p>where <math>v_{min}</math> is determined by one of the mechanisms mentioned at the end of the section. For example, putting <math>v_{min} \sim v_{Ti}</math>, we find</p>
+</div>
+<div data-bbox="273 883 926 901" data-label="Equation-Block">
+<math display="block">D_{\perp}^{1/2} = [(2\pi m)^{1/2} z^2 e^2 c^2 N_e/T^{1/2} B^2] \log(M/m) \log(a/r_{Be}). \quad (2)</math>
+</div>

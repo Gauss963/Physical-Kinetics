@@ -1,0 +1,33 @@
+<div data-bbox="45 31 85 48" data-label="Page-Header">
+<p>§81</p>
+</div>
+<div data-bbox="321 31 639 49" data-label="Page-Header">
+<p>Umklapp Processes in Metals</p>
+</div>
+<div data-bbox="875 31 919 48" data-label="Page-Header">
+<p>345</p>
+</div>
+<div data-bbox="43 62 921 167" data-label="Text">
+<p>mal conductivity <math>\kappa</math> defines the heat flux in the absence of an electric current, and the condition <math>\mathbf{j} = 0</math> necessarily excludes the spurious solution (81.1). The inclusion of Umklapp processes can alter the value of <math>\kappa</math> only if it is small. The same applies to the thermoelectric coefficient <math>\alpha</math>, which, by the definition (78.1), relates the temperature gradient and the electric field, again with the condition <math>\mathbf{j} = 0</math>; see § 82, Problem.</p>
+</div>
+<div data-bbox="43 168 921 257" data-label="Text">
+<p>The above remarks, however, do not apply to compensated metals having closed electron and hole Fermi surfaces, i.e. to metals with equal numbers of electrons and holes, <math>N_e = N_h</math> (see SP 2, § 61). The reason is that in this case the solution (81.1) is not dependent on the presence of an electric current. The current density corresponding to this solution is</p>
+</div>
+<div data-bbox="241 278 721 395" data-label="Equation-Block">
+<math display="block">\begin{aligned}\mathbf{j} &amp;= e \int \mathbf{v} \frac{\partial n_0}{\partial \epsilon} \mathbf{p} \cdot \delta \mathbf{V} \frac{2d^3 p}{(2\pi)^3} \\ &amp;= e \int \frac{\partial n_0}{\partial \mathbf{p}} \mathbf{p} \cdot \delta \mathbf{V} \frac{2d^3 p}{(2\pi)^3} \\ &amp;= e \int \frac{\partial n_0^{(e)}}{\partial \mathbf{p}} \mathbf{p} \cdot \delta \mathbf{V} \frac{2d^3 p}{(2\pi)^3} - e \int \frac{\partial n_0^{(h)}}{\partial \mathbf{p}} \mathbf{p} \cdot \delta \mathbf{V} \frac{2d^3 p}{(2\pi)^3}.\end{aligned}</math>
+</div>
+<div data-bbox="45 417 923 506" data-label="Text">
+<p>The two integrals are taken over the electron and hole cavities respectively of the Fermi surface; in the second, the hole distribution used is <math>n^{(h)} = 1 - n</math>. We can now integrate by parts; the resulting integrals over the surfaces of the cell faces are zero because of the rapid decrease of <math>n_0^{(e)}</math> and <math>n_0^{(h)}</math> away from the respective Fermi surfaces. The result is</p>
+</div>
+<div data-bbox="387 524 923 543" data-label="Equation-Block">
+<math display="block">\mathbf{j} = e \delta \mathbf{V} (N_h - N_e). \tag{81.4}</math>
+</div>
+<div data-bbox="49 560 384 578" data-label="Text">
+<p>For a compensated metal, <math>\mathbf{j} = 0</math>.</p>
+</div>
+<div data-bbox="48 577 924 666" data-label="Text">
+<p>This means that the electrical conductivity of a compensated metal is finite even when Umklapp processes are not taken into account. The thermal conductivity and the thermoelectric coefficient, on the other hand, are governed by the Umklapp processes and would be infinite if these were ignored, since the condition <math>\mathbf{j} = 0</math> then does not exclude the spurious solution (81.1).</p>
+</div>
+<div data-bbox="49 666 926 879" data-label="Text">
+<p>In the arguments and estimates in §§ 81 and 82, we are essentially implying the simplest assumptions as to the form of the Fermi surface, namely that it is either closed or open, with all its characteristic dimensions of the order of <math>1/d</math>. The Fermi surfaces of actual metals, however, in general have a complex form, and may consist of several different sheets; we shall not pause to analyse the resulting complications in the behaviour of the transport coefficients. For example, the sheets of open Fermi surfaces in different cells of the reciprocal lattice may be connected by narrow bridges (of width <math>\Delta p \ll p_F</math>). The presence of the small parameter <math>\Delta p/p_F</math> in the problem may create new intermediate temperature ranges with a different temperature dependence of the transport coefficients. The sheets of closed Fermi surfaces may come “anomalously” near together, and this may move the exponential law (81.3) into the range of “anomalously” low temperatures.</p>
+</div>

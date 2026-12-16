@@ -1,0 +1,56 @@
+<div data-bbox="77 21 120 38" data-label="Page-Header">370</div>
+<div data-bbox="477 21 556 37" data-label="Page-Header">Metals</div>
+<div data-bbox="77 51 964 140" data-label="Text">
+<p>As the field frequency increases, or the mean free path increases (with decreasing temperature of the metal), the penetration depth decreases. In metals, the condition <math>l \ll \delta</math> is usually the first to be violated, and the current-field relation becomes non-local; the skin effect is then said to be <i>anomalous</i>. In this section, we shall consider the limiting case where</p>
+</div>
+<div data-bbox="431 157 963 176" data-label="Equation-Block">
+<math display="block">\delta \ll l, \quad \delta \ll v_F/\omega. \quad (86.10)</math>
+</div>
+<div data-bbox="77 193 592 211" data-label="Text">
+<p>There may be any relation between <math>l</math> and <math>v_F/\omega</math>.†</p>
+</div>
+<div data-bbox="77 211 963 247" data-label="Text">
+<p>The solution of the boundary problem of the skin effect begins from the auxiliary problem of the relation in an infinite metal between the current and the electric field</p>
+</div>
+<div data-bbox="441 263 594 281" data-label="Equation-Block">
+<math display="block">\mathbf{E} = \mathbf{E}_0 e^{i(k \cdot \mathbf{r} - \omega t)}</math>
+</div>
+<div data-bbox="77 300 963 336" data-label="Text">
+<p>variable in time and space. The wave vector of the field is assumed to satisfy the inequalities</p>
+</div>
+<div data-bbox="413 353 963 372" data-label="Equation-Block">
+<math display="block">1/k \ll l, \quad 1/k \ll v_F/\omega, \quad (86.11)</math>
+</div>
+<div data-bbox="77 390 963 424" data-label="Text">
+<p>corresponding to (86.10). The change <math>\delta n</math> in the electron distribution varies in the same manner as the field.</p>
+</div>
+<div data-bbox="77 425 963 479" data-label="Text">
+<p>Since <math>v_F/k \gg v_F/l \sim 1/\tau</math>, the collision integral <math>C(n) \sim \delta n/\tau</math> in the transport equation may be neglected in comparison with the spatial derivative term <math>\mathbf{v} \cdot \partial n/\partial \mathbf{r} \sim v_F k \delta n</math>. Since <math>k v_F \gg \omega</math>, we can also neglect the time derivative <math>\partial n/\partial t \sim \omega \delta n</math>.</p>
+</div>
+<div data-bbox="77 479 964 551" data-label="Text">
+<p>With the latter approximation, the transport equation for the quasi-particles in an electron Fermi liquid again reduces to the equation for a gas when the distribution function is redefined, <math>\delta n</math> being replaced by <math>\delta \tilde{n}</math> from (74.13). In the present case, these approximations bring the transport equation to the simple form</p>
+</div>
+<div data-bbox="375 568 663 586" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \partial \delta \tilde{n}/\partial \mathbf{r} - e \mathbf{E} \cdot \partial n_0/\partial \mathbf{p} = 0.</math>
+</div>
+<div data-bbox="77 603 162 622" data-label="Text">
+<p>Putting</p>
+</div>
+<div data-bbox="342 640 699 658" data-label="Equation-Block">
+<math display="block">\partial \delta \tilde{n}/\partial \mathbf{r} = i k \delta \tilde{n}, \quad \partial n_0/\partial \mathbf{p} = \mathbf{v} \partial n_0/\partial \epsilon,</math>
+</div>
+<div data-bbox="77 676 217 692" data-label="Text">
+<p>we then find</p>
+</div>
+<div data-bbox="380 712 963 730" data-label="Equation-Block">
+<math display="block">\delta \tilde{n} = -i(e \mathbf{E} \cdot \mathbf{v}/k \cdot \mathbf{v}) \partial n_0/\partial \epsilon. \quad (86.12)</math>
+</div>
+<div data-bbox="102 747 775 766" data-label="Text">
+<p>This expression has a pole at <math>k \cdot \mathbf{v} = 0</math>. To calculate the current</p>
+</div>
+<div data-bbox="382 784 658 816" data-label="Equation-Block">
+<math display="block">\mathbf{j} = -e \int \mathbf{v} \delta \tilde{n} \cdot 2 d^3 p / (2 \pi \hbar)^3,</math>
+</div>
+<div data-bbox="77 833 966 891" data-label="Footnote">
+<p>†The equality <math>\delta \sim l</math> is reached when <math>\omega \sim c^2/\sigma l^2</math>, i.e. (with the estimate <math>\sigma \sim l e^2 N/p_F</math>) when <math>\omega \sim c^2 p_F/e^2 l^3 N</math>. This is compatible with the inequality <math>\delta \sim l \ll v_F/\omega</math> if <math>l \ll c/\Omega</math>, where <math>\Omega \sim (N e^2/m^*)^{1/2}</math> is the plasma frequency of the metal (<math>m^* \sim p_F/v_F</math> being the effective mass of the conduction electrons). For ordinary metals, <math>\Omega \sim 10^{15}</math>–<math>10^{16} \text{ s}^{-1}</math>.</p>
+</div>

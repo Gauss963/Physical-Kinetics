@@ -1,0 +1,60 @@
+<div data-bbox="81 30 123 46" data-label="Page-Header">
+<p>346</p>
+</div>
+<div data-bbox="467 30 541 45" data-label="Page-Header">
+<p>Metals</p>
+</div>
+<div data-bbox="83 61 646 78" data-label="Section-Header">
+<p>§82. Transport coefficients in metals. Low temperatures</p>
+</div>
+<div data-bbox="83 96 943 148" data-label="Text">
+<p>In the quantitative study of transport phenomena at low temperatures, we shall have in mind the case of open Fermi surfaces, and therefore pay no special attention to Umklapp processes.</p>
+</div>
+<div data-bbox="83 148 943 185" data-label="Text">
+<p>First of all, we shall show that relaxation in the phonon system takes place (when <math>T \ll \Theta</math>) mainly by phonon-electron (not phonon-phonon) collisions.</p>
+</div>
+<div data-bbox="83 185 943 273" data-label="Text">
+<p>To estimate the phonon-electron collision integral (79.10), we note that at low temperatures <math>\omega \sim T</math>, <math>\epsilon - \mu \sim T</math>, and therefore <math>N_0 \sim n_0 \sim 1</math>, <math>\partial N_0 / \partial \omega \sim 1/T</math>. The integration over <math>d^3p</math> is taken over the volume of a layer with thickness <math>\sim T/v_F</math> along the Fermi surface. Since <math>k/p</math> is small, the argument of the delta function can be expressed as</p>
+</div>
+<div data-bbox="265 291 943 309" data-label="Equation-Block">
+<math display="block">\epsilon(\mathbf{p}) - \epsilon(\mathbf{p} - \mathbf{k}) - \omega(\mathbf{k}) \approx \mathbf{k} \cdot \partial \epsilon / \partial \mathbf{p} - \omega \approx \mathbf{v}_F \cdot \mathbf{k} - \omega. \quad (82.1)</math>
+</div>
+<div data-bbox="83 326 943 381" data-label="Text">
+<p>The delta function is removed by integration over the directions of <math>\mathbf{p}</math> (or, equivalently, over those of <math>\mathbf{v}_F</math>) for a given <math>\mathbf{k}</math>, adding a factor <math>1/v_F k</math> to the integrand. Lastly, <math>w</math> is estimated by means of (79.18). The result is</p>
+</div>
+<div data-bbox="297 397 723 416" data-label="Equation-Block">
+<math display="block">I_{\text{ph},\epsilon}(\chi) \sim -\chi(m^*/M)^{1/2} \sim -T(m^*/M)^{1/2} \delta n,</math>
+</div>
+<div data-bbox="83 435 517 452" data-label="Text">
+<p>so that the effective collision frequency is</p>
+</div>
+<div data-bbox="408 469 943 488" data-label="Equation-Block">
+<math display="block">\nu_{\text{ph},\epsilon} \sim T \sqrt{(m^*/M)}. \quad (82.2)</math>
+</div>
+<div data-bbox="83 506 943 542" data-label="Text">
+<p>The effective frequency of phonon-phonon collisions at low temperatures is, according to the estimate (69.15),</p>
+</div>
+<div data-bbox="343 559 943 578" data-label="Equation-Block">
+<math display="block">\nu_{\text{ph},\text{ph}} \sim T \sqrt{(m^*/M)(T/\Theta)^4} \ll \nu_{\text{ph},\epsilon}, \quad (82.3)</math>
+</div>
+<div data-bbox="83 596 464 613" data-label="Text">
+<p>and this proves the above statement.</p>
+</div>
+<div data-bbox="83 613 943 649" data-label="Text">
+<p>We shall henceforward neglect phonon-phonon collisions. The phonon transport equation is then</p>
+</div>
+<div data-bbox="323 664 943 696" data-label="Equation-Block">
+<math display="block">\mathbf{u} \cdot \frac{\partial N_0}{\partial \mathbf{r}} = -\frac{\omega}{T} \frac{\partial N_0}{\partial \omega} \mathbf{u} \cdot \nabla T = I_{\text{ph},\epsilon}(\chi, \varphi). \quad (82.4)</math>
+</div>
+<div data-bbox="83 717 943 754" data-label="Text">
+<p>This equation can be solved explicitly for the phonon function <math>\chi</math>. Since <math>\mathbf{k}</math> in this equation is given, <math>\chi_{\mathbf{k}}</math> can be taken outside the integral, and we find</p>
+</div>
+<div data-bbox="142 770 943 825" data-label="Equation-Block">
+<math display="block">\chi_{\mathbf{k}} = -\frac{\omega}{T \nu_{\text{ph},\epsilon}} \mathbf{u} \cdot \nabla T + \frac{1}{\nu_{\text{ph},\epsilon}} \int w(n'_0 - n_0) \delta(\epsilon - \epsilon' - \omega) (\varphi - \varphi') \frac{2d^3p}{(2\pi)^3} \equiv \chi_1 + \chi_2, \quad (82.5)</math>
+</div>
+<div data-bbox="83 840 151 856" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="276 866 943 898" data-label="Equation-Block">
+<math display="block">\nu_{\text{ph},\epsilon} = \int w(n'_0 - n_0) \delta(\epsilon - \epsilon' - \omega) \cdot 2d^3p / (2\pi)^3. \quad (82.6)</math>
+</div>

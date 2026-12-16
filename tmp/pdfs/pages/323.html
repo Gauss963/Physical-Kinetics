@@ -1,0 +1,50 @@
+<div data-bbox="57 16 100 32" data-label="Page-Header">314</div>
+<div data-bbox="409 16 600 33" data-label="Page-Header">Quantum Liquids</div>
+<div data-bbox="57 47 952 118" data-label="Text">
+<p>Let us use the transport equation to express the mass, energy and momentum conservation laws in a Fermi liquid in terms of the distribution function. The dependence of the energy of the quasi-particles on their distribution makes this a fairly specific problem.</p>
+</div>
+<div data-bbox="57 117 952 190" data-label="Text">
+<p>We integrate both sides of (74.4) over <math>2d^3p/(2\pi\hbar)^3</math>; the factor 2 takes account of the two possible directions of the spin. Because of the conservation of number of quasi-particles in collisions, the integral of <math>C(n)</math> is zero. On the left-hand side, the term <math>-(\partial n/\partial \mathbf{p}) \cdot (\partial \epsilon/\partial \mathbf{r})</math> is integrated by parts, and the equation then becomes</p>
+</div>
+<div data-bbox="413 208 596 225" data-label="Equation-Block">
+<math display="block">\partial N/\partial t + \operatorname{div} \mathbf{i} = 0,</math>
+</div>
+<div data-bbox="57 244 599 262" data-label="Text">
+<p>where <math>N</math> is the number density of quasi-particles,</p>
+</div>
+<div data-bbox="467 280 952 297" data-label="Equation-Block">
+<math display="block">\mathbf{i} = \langle \mathbf{v} \rangle, \quad (74.8)</math>
+</div>
+<div data-bbox="57 315 952 389" data-label="Text">
+<p>and <math>\mathbf{v} = \partial \epsilon/\partial \mathbf{p}</math> is the quasi-particle velocity.† This is the continuity equation for quasi-particles, and <math>\mathbf{i}</math> is therefore the quasi-particle flux. Since the number of quasi-particles in a Fermi liquid is the same as the number of actual particles, <math>\mathbf{i}</math> is also the flux of actual particles, so that <math>\mathbf{i} = \langle \mathbf{p}/m \rangle</math>.</p>
+</div>
+<div data-bbox="57 389 955 459" data-label="Text">
+<p>Let us now apply the same operations to (74.4) after first multiplying both sides by <math>\mathbf{p}</math>. The integral of <math>\mathbf{p}C(n)</math> is zero, because of the conservation of the total momentum of quasi-particles in collisions. The left-hand side in vector components is</p>
+</div>
+<div data-bbox="300 478 713 515" data-label="Equation-Block">
+<math display="block">\frac{\partial \langle p_\alpha \rangle}{\partial t} + \int p_\alpha \left( \frac{\partial n}{\partial x_\beta} \frac{\partial \epsilon}{\partial p_\beta} - \frac{\partial n}{\partial p_\beta} \frac{\partial \epsilon}{\partial x_\beta} \right) \frac{2d^3p}{(2\pi\hbar)^3}.</math>
+</div>
+<div data-bbox="60 534 636 552" data-label="Text">
+<p>The integrand in the second term can be rewritten as</p>
+</div>
+<div data-bbox="294 570 721 606" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x_\beta} \left( p_\alpha \frac{\partial \epsilon}{\partial p_\beta} n \right) + n \frac{\partial \epsilon}{\partial x_\alpha} - \frac{\partial}{\partial p_\beta} \left( p_\alpha \frac{\partial \epsilon}{\partial x_\beta} n \right).</math>
+</div>
+<div data-bbox="60 624 956 679" data-label="Text">
+<p>On integration, the third term gives zero, and the second term gives the derivative <math>\partial E/\partial x_\alpha</math> of the energy density <math>E</math> of the liquid, the quasi-particle energy in a Fermi liquid being determined by the variation of the internal energy,</p>
+</div>
+<div data-bbox="375 698 957 731" data-label="Equation-Block">
+<math display="block">\delta E = \int \epsilon \delta n \cdot 2d^3p/(2\pi\hbar)^3. \quad (74.9)</math>
+</div>
+<div data-bbox="60 752 819 770" data-label="Text">
+<p>Thus we have the equation of conservation of momentum in the form</p>
+</div>
+<div data-bbox="409 788 608 823" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \langle p_\alpha \rangle + \frac{\partial \Pi_{\alpha\beta}}{\partial x_\beta} = 0,</math>
+</div>
+<div data-bbox="80 840 756 857" data-label="Footnote">
+<p>†Here and in the rest of §74, (...) denotes integration over the distribution <math>n</math>:</p>
+</div>
+<div data-bbox="389 869 622 897" data-label="Equation-Block">
+<math display="block">(\dots) = \int \dots n \cdot 2d^3p/(2\pi\hbar)^3</math>
+</div>

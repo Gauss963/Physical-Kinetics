@@ -1,0 +1,53 @@
+<div data-bbox="57 12 100 28" data-label="Page-Header">252</div>
+<div data-bbox="348 12 644 30" data-label="Page-Header">Plasmas in Magnetic Fields</div>
+<div data-bbox="57 45 393 60" data-label="Section-Header">
+<h3>IONIC THERMAL CONDUCTIVITY</h3>
+</div>
+<div data-bbox="55 73 942 163" data-label="Text">
+<p>First of all, note that the condition <math>\omega_{Bi} \gg \nu_i</math> for the approximation under consideration to be applicable to <i>ii</i> collisions is stronger than for electrons. Since <math>\nu_i \sim \nu_{ee}(m/M)^{1/2}</math>, and <math>\omega_{Bi} \sim \omega_{Be}m/M</math>, it follows from <math>\omega_{Bi} \gg \nu_i</math> that <math>\omega_{Be} \gg \nu_{ee}(M/m)^{1/2}</math>, which is stronger than <math>\omega_{Be} \gg \nu_{ee}</math>; the condition <math>r_{Bi} \gg a</math> is certainly satisfied, being weaker than (59.10).</p>
+</div>
+<div data-bbox="78 164 653 182" data-label="Text">
+<p>The transport equation for ions is analogous to (59.2):</p>
+</div>
+<div data-bbox="225 200 942 236" data-label="Equation-Block">
+<math display="block">\frac{\partial f_{0i}}{\partial t} + \mathbf{v} \cdot \frac{\partial f_{0i}}{\partial \mathbf{r}} + ze\mathbf{E} \cdot \frac{\partial f_{0i}}{\partial \mathbf{p}} = -\frac{ze}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta f_i}{\partial \mathbf{p}} + I(\delta f_i). \quad (59.29)</math>
+</div>
+<div data-bbox="55 255 942 291" data-label="Text">
+<p>As regards the transformation of the left-hand side, however, there is a difference from the electronic case. Substituting</p>
+</div>
+<div data-bbox="294 310 687 344" data-label="Equation-Block">
+<math display="block">f_{0i} = \frac{N_i}{(2\pi TM)^{3/2}} \exp\{-M(\mathbf{v} - \mathbf{V})^2/2T\},</math>
+</div>
+<div data-bbox="55 364 942 419" data-label="Text">
+<p>we must now differentiate <math>\mathbf{V}</math> with respect to <math>t</math> (and then again assume that the frame of reference is so chosen that <math>\mathbf{V} = 0</math>). With <math>\mathbf{V} = 0</math> we have from the equation of motion in fluid dynamics</p>
+</div>
+<div data-bbox="365 438 623 473" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{V}}{\partial t} = -\frac{1}{\rho} \nabla P + \frac{1}{\rho c} \mathbf{j} \times \mathbf{B},</math>
+</div>
+<div data-bbox="55 492 942 527" data-label="Text">
+<p>where the pressure <math>P = P_e + P_i</math> and the density <math>\rho = N_i M</math>. The transport equation then becomes</p>
+</div>
+<div data-bbox="180 547 942 582" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \nabla_{\perp} f_{0i} - \frac{f_{0i}}{N_i T} \mathbf{v} \cdot \left( \nabla_{\perp} P - \frac{1}{c} \mathbf{j} \times \mathbf{B} \right) = -\frac{ze}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta f_i}{\partial \mathbf{p}} + I(\delta f_i), \quad (59.30)</math>
+</div>
+<div data-bbox="55 601 848 620" data-label="Text">
+<p>where we have again, as in (59.3), put <math>\mathbf{E} = 0</math> and written <math>\nabla_{\perp}</math> in place of <math>\nabla</math>.†</p>
+</div>
+<div data-bbox="55 620 939 657" data-label="Text">
+<p>We can solve equation (59.30) by successive approximation with respect to <math>1/\omega_{Bi}</math>. In the first approximation we have, analogously to (59.5),</p>
+</div>
+<div data-bbox="235 676 752 710" data-label="Equation-Block">
+<math display="block">\delta f_i^{(1)} = \frac{1}{\omega_{Bi}} \mathbf{v} \cdot \mathbf{b} \times \left( \nabla_{\perp} f_{0i} - \frac{f_{0i}}{N_i T} \nabla_{\perp} P + \frac{f_{0i}}{c N_i T} \mathbf{j} \times \mathbf{B} \right).</math>
+</div>
+<div data-bbox="55 729 670 749" data-label="Text">
+<p>In this approximation, from (59.7), <math>\nabla_{\perp} P_e = \mathbf{j} \times \mathbf{B}/c</math>, whence</p>
+</div>
+<div data-bbox="310 767 942 801" data-label="Equation-Block">
+<math display="block">\delta f_i^{(1)} = \frac{1}{\omega_{Bi}} \mathbf{v} \cdot \mathbf{b} \times \left( \nabla_{\perp} f_{0i} - \frac{f_{0i}}{P_i} \nabla_{\perp} P_i \right). \quad (59.31)</math>
+</div>
+<div data-bbox="78 819 942 839" data-label="Text">
+<p>This distribution function gives, of course, no contribution to the</p>
+</div>
+<div data-bbox="55 870 942 899" data-label="Footnote">
+<p>†For electrons, the second term on the left would contain not <math>M/\rho</math> but <math>m/\rho = m/MN</math>, thus being negligible.</p>
+</div>

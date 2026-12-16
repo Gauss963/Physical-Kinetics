@@ -1,0 +1,42 @@
+<div data-bbox="33 20 77 37" data-label="Page-Header">§82</div>
+<div data-bbox="195 20 757 38" data-label="Page-Header">Transport Coefficients in Metals. Low Temperatures</div>
+<div data-bbox="881 20 926 37" data-label="Page-Header">349</div>
+<div data-bbox="33 52 554 70" data-label="Text">
+<p>parts <math>\varphi_g</math> and <math>\varphi_u</math> even and odd with respect to <math>\eta</math>:</p>
+</div>
+<div data-bbox="362 88 589 105" data-label="Equation-Block">
+<math display="block">\varphi_g = a + b_g, \quad \varphi_u = b_u</math>
+</div>
+<div data-bbox="33 123 926 177" data-label="Text">
+<p>(the function <math>a</math> independent of <math>\eta</math> is obviously even). Substitution of <math>\varphi = \varphi_g + \varphi_u</math> in (82.15), followed by separation of the terms odd and even in <math>\eta</math>, gives two equations:</p>
+</div>
+<div data-bbox="346 196 926 227" data-label="Equation-Block">
+<math display="block">-\frac{\eta}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v}_F \cdot \nabla T = L_0(b_u), \quad (82.16)</math>
+</div>
+<div data-bbox="317 250 929 280" data-label="Equation-Block">
+<math display="block">-\frac{\partial n_0}{\partial \epsilon} e \mathbf{E} \cdot \mathbf{v}_F = L_0(b_g) + L_1(a); \quad (82.17)</math>
+</div>
+<div data-bbox="37 301 930 355" data-label="Text">
+<p>on the left-hand sides, the velocity <math>\mathbf{v}</math> has been replaced, with sufficient accuracy, by the velocity <math>\mathbf{v}_F</math> on the Fermi surface, which is independent of <math>\eta</math>. Integration of the second equation with respect to <math>\eta</math> gives</p>
+</div>
+<div data-bbox="367 374 930 405" data-label="Equation-Block">
+<math display="block">e \mathbf{E} \cdot \mathbf{v}_F = \int L_1(a) d\eta, \quad (82.18)</math>
+</div>
+<div data-bbox="39 427 466 445" data-label="Text">
+<p>since by (82.13) the <math>L_0</math> term disappears.</p>
+</div>
+<div data-bbox="39 444 932 500" data-label="Text">
+<p>The heat flux (for <math>\mathbf{E} = 0</math>) is entirely determined by the solution of equation (82.16), which contains only the operator <math>L_0</math>: as we should expect, it depends on the electron energy relaxation processes. It is calculated from that solution as the integral</p>
+</div>
+<div data-bbox="237 516 932 552" data-label="Equation-Block">
+<math display="block">\mathbf{q}' = \int \mathbf{v} \eta \delta \tilde{n} \cdot 2 d^3 p / (2\pi)^3 \approx - \int \mathbf{v}_F \eta \frac{\partial n_0}{\partial \eta} b_u \frac{2 d^3 p}{(2\pi)^3}; \quad (82.19)</math>
+</div>
+<div data-bbox="39 570 933 606" data-label="Text">
+<p>the part of <math>\varphi</math> that is even in <math>\eta</math> makes no contribution, because the resulting integrand is an odd function.</p>
+</div>
+<div data-bbox="39 605 935 856" data-label="Text">
+<p>The operator <math>L_0</math> is the principal part of the electron-phonon collision integral. The corresponding effective collision frequency is therefore <math>\nu_{eph}</math> from (82.7); more precisely, this quantity is the effective collision frequency as regards energy exchange. The corresponding electron mean free path is <math>l \sim v_F / \nu_{eph}</math>. The thermal conductivity can be estimated from the formula (7.10) in the kinetic theory of gases: <math>\kappa \sim c \tilde{v} l N</math>. In the present case, <math>N</math> is the number density of electrons, <math>c</math> the electronic part of the specific heat (per conduction electron) and <math>\tilde{v} \sim v_F</math>. The quantities <math>N</math> and <math>v_F</math> are independent of the temperature; the specific heat of an electron Fermi liquid is proportional to <math>T</math>, and from (82.7) the mean free path <math>l \propto T^{-3}</math>. Since the heat flux thus calculated refers to <math>\mathbf{E} = 0</math>, the coefficient in it is not the thermal conductivity <math>\kappa</math> itself but <math>\kappa' = \kappa + T \sigma \alpha^2</math>; see (78.3). Thus <math>\kappa' \propto T^{-2}</math>. The term <math>T \sigma \alpha^2</math> is small in comparison with <math>\kappa'</math> (see the next-but-one footnote), and so <math>\kappa \propto T^{-2}</math>. Putting, for a rough estimate, <math>c \sim m^* p_F T / N \hbar^3</math> in ordinary units (SP 2. (1.15)), we find</p>
+</div>
+<div data-bbox="382 872 936 891" data-label="Equation-Block">
+<math display="block">\kappa \sim (\epsilon_F p_F / \hbar^2) \Theta^2 / T^2. \quad (82.20)</math>
+</div>

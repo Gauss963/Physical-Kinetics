@@ -1,0 +1,60 @@
+<div data-bbox="23 19 66 36" data-label="Page-Header">§60</div>
+<div data-bbox="321 19 583 36" data-label="Page-Header">The Drift Approximation</div>
+<div data-bbox="845 19 890 34" data-label="Page-Header">257</div>
+<div data-bbox="25 50 890 103" data-label="Text">
+<p>From now on, we shall use this approximation, neglecting terms arising from the non-constancy of the fields <math>E</math> and <math>B</math>, i.e. shall regard these fields as constant. Accordingly, the suffix 0 will be omitted from all quantities.</p>
+</div>
+<div data-bbox="25 103 890 156" data-label="Text">
+<p>The essence of the drift approximation is to change, in the transport equation, to the slowly varying quantities <math>R</math>, <math>v_{\parallel}</math> and <math>v_{\perp} = |\dot{\zeta}|</math>. These together constitute five independent variables in the distribution function.</p>
+</div>
+<div data-bbox="49 157 567 175" data-label="Text">
+<p>The phase volume element in the new variables is</p>
+</div>
+<div data-bbox="284 191 890 232" data-label="Equation-Block">
+<math display="block">\begin{aligned} d^3x d^3p &amp;= d^3R \cdot 2\pi m^3 dv_{\parallel} \cdot v_{\perp} dv_{\perp} \\ &amp;= 2\pi m^3 d^3R dv_{\parallel} dJ, \end{aligned} \quad (60.7)</math>
+</div>
+<div data-bbox="25 236 226 254" data-label="Text">
+<p>where the quantity</p>
+</div>
+<div data-bbox="412 255 890 274" data-label="Equation-Block">
+<math display="block">J = \frac{1}{2} v_{\perp}^2 \quad (60.8)</math>
+</div>
+<div data-bbox="25 293 890 329" data-label="Text">
+<p>will be convenient later. As regards the derivation of (60.7) it must be remembered that in the approximation used the fields may be regarded as constant.</p>
+</div>
+<div data-bbox="25 328 892 400" data-label="Text">
+<p>The electron current density can be expressed in terms of the new variables. For one electron, the current density is <math>-ev\delta(\mathbf{r} - \mathbf{r}_e)</math>, where <math>\mathbf{r}</math> denotes variable coordinates in space, and <math>\mathbf{r}_e</math> the position of the electron. Putting <math>\mathbf{v} = \mathbf{V} + \dot{\zeta}</math> and <math>\mathbf{r}_e = \mathbf{R} + \zeta</math>, we write</p>
+</div>
+<div data-bbox="208 406 703 426" data-label="Equation-Block">
+<math display="block">-ev\delta(\mathbf{r} - \mathbf{r}_e) \approx -e(\mathbf{V} + \dot{\zeta})[\delta(\mathbf{r} - \mathbf{R}) - \zeta \cdot \nabla_{\mathbf{r}}(\mathbf{r} - \mathbf{R})].</math>
+</div>
+<div data-bbox="25 443 890 478" data-label="Text">
+<p>We average this expression over the angle of rotation by means of the obvious relation</p>
+</div>
+<div data-bbox="287 488 621 509" data-label="Equation-Block">
+<math display="block">\omega_{Be}\langle\dot{\zeta}_{\alpha}(\mathbf{b} \times \zeta)_{\beta}\rangle = \langle\dot{\zeta}_{\alpha}\dot{\zeta}_{\beta}\rangle = \frac{1}{2}v_{\perp}^2\delta_{\alpha\beta},</math>
+</div>
+<div data-bbox="25 526 892 562" data-label="Text">
+<p>where <math>\alpha</math> and <math>\beta</math> are two-dimensional vector suffixes in the plane perpendicular to the magnetic field. The result is</p>
+</div>
+<div data-bbox="266 581 650 598" data-label="Equation-Block">
+<math display="block">-e\mathbf{V}\delta(\mathbf{r} - \mathbf{R}) + (mc/B)\mathbf{b} \times \nabla_{\mathbf{r}}\delta(\mathbf{r} - \mathbf{R}).</math>
+</div>
+<div data-bbox="25 615 894 653" data-label="Text">
+<p>Multiplying this by the electron distribution function <math>f_e</math> and integrating over <math>d^3p = 2\pi m^3 dv_{\parallel} dJ</math>, we find the current density in R-space:†</p>
+</div>
+<div data-bbox="227 668 895 701" data-label="Equation-Block">
+<math display="block">\mathbf{j}_e = -e \int \mathbf{V}f_e d^3p - (mc/B) \text{curl}\left(\mathbf{b} \int Jf_e d^3p\right). \quad (60.9)</math>
+</div>
+<div data-bbox="25 722 896 776" data-label="Text">
+<p>The first term here corresponds to charge transfer with the moving Larmor orbits; the second term takes account of the rotation of particles in these orbits,‡ and has a simple physical significance: if it is written as <math>c \text{curl } \mathbf{M}</math>, the vector</p>
+</div>
+<div data-bbox="338 786 895 818" data-label="Equation-Block">
+<math display="block">\mathbf{M} = -(m\mathbf{b}/B) \int f_e J d^3p \quad (60.10)</math>
+</div>
+<div data-bbox="54 835 760 852" data-label="Footnote">
+<p>†With integration by parts in the second term, which transfers the operator <math>\nabla_{\mathbf{r}}</math> to <math>\mathbf{b}f_e</math>.</p>
+</div>
+<div data-bbox="33 847 899 891" data-label="Footnote">
+<p>‡A similar averaging of the charge density <math>-e\delta(\mathbf{r} - \mathbf{r}_e)</math> gives the usual expression <math>-e \int f_e d^3p</math>: correction terms due to the rotation of the particles would appear here only when second-order small quantities (second derivatives with respect to the coordinates) were taken into account.</p>
+</div>

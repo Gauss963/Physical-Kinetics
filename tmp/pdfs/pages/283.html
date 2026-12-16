@@ -1,0 +1,41 @@
+<div data-bbox="57 25 99 42" data-label="Page-Header">274</div>
+<div data-bbox="395 24 588 42" data-label="Page-Header">Instability Theory</div>
+<div data-bbox="57 55 940 109" data-label="Text">
+<p>We shall not specify the physical nature of the perturbation <math>\psi</math>, nor therefore that of the source strength <math>g</math>. The only important point is that the <math>\omega k</math>-components of the perturbation are determined from the source by</p>
+</div>
+<div data-bbox="398 126 940 144" data-label="Equation-Block">
+<math display="block">\psi_{\omega k} = g_{\omega k}/\Delta(\omega, k). \quad (63.2)</math>
+</div>
+<div data-bbox="57 161 940 234" data-label="Text">
+<p>This expression is derived from the inhomogeneous linearized "equation of motion" of the system, in which <math>g(t, x)</math> acts as the "right-hand side", just as (62.4) was the solution of the homogeneous equation with the initial condition specified by the function <math>g(0, x)</math>. The source (63.1) is†</p>
+</div>
+<div data-bbox="361 252 940 270" data-label="Equation-Block">
+<math display="block">g_{\omega k} = \text{constant}/i(\omega - \omega_0). \quad (63.3)</math>
+</div>
+<div data-bbox="61 287 711 306" data-label="Text">
+<p>The function <math>\psi(t, x)</math> is then found from the inversion formula</p>
+</div>
+<div data-bbox="249 321 940 359" data-label="Equation-Block">
+<math display="block">\psi(t, x) = \text{constant} \times \int_{-\infty+i\sigma}^{\infty+i\sigma} \Phi(\omega, x) \frac{e^{-i\omega t}}{i(\omega - \omega_0)} \frac{d\omega}{2\pi}, \quad (63.4)</math>
+</div>
+<div data-bbox="363 367 940 404" data-label="Equation-Block">
+<math display="block">\Phi(\omega, x) = \int_{-\infty}^{\infty} \frac{e^{ikx}}{\Delta(\omega, k)} dk. \quad (63.5)</math>
+</div>
+<div data-bbox="57 422 940 476" data-label="Text">
+<p>This expression necessarily satisfies the equation <math>\psi(t, x) = 0</math> for <math>t &lt; 0</math> in accordance with the conditions of the problem: the perturbation occurs only after the source comes in at <math>t = 0</math>.</p>
+</div>
+<div data-bbox="57 477 943 622" data-label="Text">
+<p>The problem is now to find the asymptotic expression for <math>\psi(t, x)</math> far from the source (<math>|x| \rightarrow \infty</math>) in steady conditions, i.e. at a long time after the source begins to operate (<math>t \rightarrow \infty</math>). If the perturbation then tends to zero as <math>x \rightarrow \pm\infty</math>, we have non-transparency: if it increases in one or other direction from the source, there is amplification. In either case, we can evidently speak of only a convectively unstable (or a stable) system. With absolute instability, the perturbation increases without limit in the course of time at every point in space, so that no steady conditions can possibly be reached.</p>
+</div>
+<div data-bbox="57 621 943 677" data-label="Text">
+<p>To find the required asymptotic form, we note first of all that the asymptotic limit <math>t \rightarrow \infty</math> must be taken before <math>|x| \rightarrow \infty</math>: since the perturbation cannot propagate to infinity in a finite time, <math>\psi \rightarrow 0</math> as <math>|x| \rightarrow \infty</math> for finite <math>t</math>.</p>
+</div>
+<div data-bbox="57 676 943 785" data-label="Text">
+<p>As in §62, we move the contour of integration with respect to <math>\omega</math> in (63.4) downwards in order to get the asymptotic expression as <math>t \rightarrow \infty</math>. The analytical properties of <math>\Phi(\omega, x)</math> are similar to those of <math>\varphi(\omega, x)</math> in §62. Since the system is assumed only convectively unstable, <math>\Phi(\omega, x)</math> has no singularity in the upper half-plane of <math>\omega</math>, and the highest singularity of the integrand in (63.4) is the pole <math>\omega = \omega_0</math> on the real axis. Hence the asymptotic form as <math>t \rightarrow \infty</math> is</p>
+</div>
+<div data-bbox="372 801 943 821" data-label="Equation-Block">
+<math display="block">\psi(t, x) \propto e^{-i\omega_0 t} \Phi(\omega_0, x). \quad (63.6)</math>
+</div>
+<div data-bbox="61 872 943 902" data-label="Footnote">
+<p>†In calculating <math>g_{\omega k}</math>, it must be remembered that the integration in the inverse transformation formula is taken along a contour with <math>\text{im } \omega &gt; 0</math>; hence <math>e^{i\omega t} \rightarrow 0</math> as <math>t \rightarrow \infty</math>.</p>
+</div>

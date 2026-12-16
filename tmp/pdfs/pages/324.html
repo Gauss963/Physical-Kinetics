@@ -1,0 +1,54 @@
+<div data-bbox="31 16 77 33" data-label="Page-Header">§74</div>
+<div data-bbox="168 16 807 36" data-label="Page-Header">Transport Equation for Quasi-particles in a Fermi Liquid</div>
+<div data-bbox="898 19 943 35" data-label="Page-Header">315</div>
+<div data-bbox="31 48 426 65" data-label="Text">
+<p>where the momentum flux tensor is</p>
+</div>
+<div data-bbox="340 83 943 103" data-label="Equation-Block">
+<math display="block">\Pi_{\alpha\beta} = \langle p_\alpha v_\beta \rangle + \delta_{\alpha\beta} (\langle \epsilon \rangle - E). \quad (74.10)</math>
+</div>
+<div data-bbox="31 118 943 154" data-label="Text">
+<p>Finally, multiplying both sides of (74.4) by <math>\epsilon</math> and integrating, we similarly obtain the equation of conservation of energy:</p>
+</div>
+<div data-bbox="392 173 583 190" data-label="Equation-Block">
+<math display="block">\partial E / \partial t + \operatorname{div} q = 0,</math>
+</div>
+<div data-bbox="31 205 301 223" data-label="Text">
+<p>where the energy flux is</p>
+</div>
+<div data-bbox="440 238 943 256" data-label="Equation-Block">
+<math display="block">q = \langle \epsilon v \rangle. \quad (74.11)</math>
+</div>
+<div data-bbox="31 271 943 309" data-label="Text">
+<p>In equilibrium, all the fluxes <math>i</math>, <math>q</math> and <math>\Pi_{\alpha\beta}</math> are zero. We can derive expressions for them that are linear in the small correction <math>\delta n</math> in the perturbed distribution (74.1).</p>
+</div>
+<div data-bbox="31 309 943 363" data-label="Text">
+<p>The equilibrium function <math>n_0</math> depends only on the energy of the quasi-particle, which in turn corresponds to the equilibrium distribution. Denoting this fact by the suffix zero to <math>\epsilon</math>, we write the definition (74.1) in the more precise form</p>
+</div>
+<div data-bbox="352 381 943 399" data-label="Equation-Block">
+<math display="block">n(\mathbf{r}, \mathbf{p}) = n_0(\epsilon_0) + \delta n(\mathbf{r}, \mathbf{p}). \quad (74.12)</math>
+</div>
+<div data-bbox="31 417 931 436" data-label="Text">
+<p>If <math>n_0</math> is expressed as a function of the actual quasi-particle energy <math>\epsilon</math>, we must put</p>
+</div>
+<div data-bbox="358 454 634 471" data-label="Equation-Block">
+<math display="block">n_0(\epsilon_0) = n_0(\epsilon) - \delta \epsilon \cdot \partial n_0 / \partial \epsilon</math>
+</div>
+<div data-bbox="31 490 624 508" data-label="Text">
+<p>and the perturbed distribution function then becomes</p>
+</div>
+<div data-bbox="236 526 943 545" data-label="Equation-Block">
+<math display="block">n(\mathbf{r}, \mathbf{p}) = n_0(\epsilon) + \delta \tilde{n}(\mathbf{r}, \mathbf{p}), \quad (74.13)</math>
+</div>
+<div data-bbox="276 562 744 624" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta \tilde{n} &amp;= \delta n - \delta \epsilon \cdot \partial n_0 / \partial \epsilon \\ &amp;= \delta n - \frac{\partial n_0}{\partial \epsilon} \int f(\mathbf{p}, \mathbf{p}') \delta n(\mathbf{r}, \mathbf{p}') d^3 p' / (2\pi\hbar)^3. \end{aligned}</math>
+</div>
+<div data-bbox="31 644 943 699" data-label="Text">
+<p>Since, in the integrals (74.8)–(74.11), <math>\epsilon</math> and <math>\mathbf{v} = \partial \epsilon / \partial \mathbf{p}</math> are the actual energy and velocity of the quasi-particle, it is sufficient to substitute <math>n</math> in them in the form (74.13), which gives immediately</p>
+</div>
+<div data-bbox="335 716 943 845" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} i &amp;= \int \mathbf{v} \delta \tilde{n} \cdot 2 d^3 p / (2\pi\hbar)^3, \\ q &amp;= \int \epsilon \mathbf{v} \delta \tilde{n} \cdot 2 d^3 p / (2\pi\hbar)^3, \\ \Pi_{\alpha\beta} &amp;= \int p_\alpha v_\beta \delta \tilde{n} \cdot 2 d^3 p / (2\pi\hbar)^3; \end{aligned} \right\} \quad (74.14)</math>
+</div>
+<div data-bbox="31 861 947 898" data-label="Text">
+<p>in the last expression, we have also used (74.9). Now, as the first-order terms in <math>\delta \tilde{n}</math> have been separated, we can of course treat <math>\epsilon</math> as <math>\epsilon_0(\mathbf{p})</math> in the integrals (74.14).</p>
+</div>

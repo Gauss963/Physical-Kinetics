@@ -1,0 +1,53 @@
+<div data-bbox="58 3 102 19" data-label="Page-Header">360</div>
+<div data-bbox="473 3 552 19" data-label="Page-Header">Metals</div>
+<div data-bbox="58 32 980 104" data-label="Text">
+<p>the magnetic field does not appear, since it does no work on the charge. For a field <math>\mathbf{B}</math> in the <math>z</math>-direction we have <math>\dot{p}_z = -eE_z</math>. Lastly, a comparison of (84.2) and (84.6) shows that the derivative <math>d\tau/dt</math> differs from unity only because of the field <math>\mathbf{E}</math>; and this difference need not be taken into account.</p>
+</div>
+<div data-bbox="58 104 980 194" data-label="Text">
+<p>Since the equilibrium distribution function <math>n_0</math> depends only on <math>\epsilon</math>, and <math>\epsilon</math>, <math>p_z</math> and <math>\tau</math> are independent variables, we have <math>\partial n_0 / \partial p_z = 0</math>, <math>\partial n_0 / \partial \tau = 0</math>. The electric field is regarded as being extremely weak, and in linearizing the transport equation the terms which contain both the small quantities <math>\delta \tilde{n}</math> and <math>\mathbf{E}</math> are to be omitted. The expression (84.4) then reduces to</p>
+</div>
+<div data-bbox="387 212 647 245" data-label="Equation-Block">
+<math display="block">\frac{dn}{dt} \approx -\frac{\partial n_0}{\partial \epsilon} e \mathbf{v} \cdot \mathbf{E} + \frac{\partial \delta \tilde{n}}{\partial t}.</math>
+</div>
+<div data-bbox="58 265 167 282" data-label="Text">
+<p>We write</p>
+</div>
+<div data-bbox="326 301 980 320" data-label="Equation-Block">
+<math display="block">\delta \tilde{n} = (\partial n_0 / \partial \epsilon) e \mathbf{E} \cdot \mathbf{g}, \quad \mathbf{g} = \mathbf{g}(\epsilon, p_z, \tau); \quad (84.7)</math>
+</div>
+<div data-bbox="58 337 896 356" data-label="Text">
+<p>cf. (78.6). The left-hand side of the transport equation then becomes finally</p>
+</div>
+<div data-bbox="381 374 980 407" data-label="Equation-Block">
+<math display="block">\frac{dn}{dt} = \frac{\partial n_0}{\partial \epsilon} e \mathbf{E} \cdot \left( -\mathbf{v} + \frac{\partial \mathbf{g}}{\partial \tau} \right). \quad (84.8)</math>
+</div>
+<div data-bbox="58 427 980 462" data-label="Text">
+<p>The collision integral on the right of the transport equation, after linearization, is written in the form</p>
+</div>
+<div data-bbox="385 480 980 500" data-label="Equation-Block">
+<math display="block">C(n) = (\partial n_0 / \partial \epsilon) e \mathbf{E} \cdot I(\mathbf{g}); \quad (84.9)</math>
+</div>
+<div data-bbox="58 517 980 572" data-label="Text">
+<p>in the collision integral for elastic scattering by impurity atoms, any factor in <math>\delta \tilde{n}</math> that depends only on <math>\epsilon</math> can be taken outside the integral. The specific form of the linear integral operator <math>I(\mathbf{g})</math> need not be stated.</p>
+</div>
+<div data-bbox="58 571 980 607" data-label="Text">
+<p>Equating (84.8) and (84.9), we have finally the transport equation determining the function <math>\mathbf{g}</math>:</p>
+</div>
+<div data-bbox="429 625 980 644" data-label="Equation-Block">
+<math display="block">\partial \mathbf{g} / \partial \tau - I(\mathbf{g}) = \mathbf{v}. \quad (84.10)</math>
+</div>
+<div data-bbox="84 661 687 680" data-label="Text">
+<p>The conductivity tensor is given by the integral (78.9):</p>
+</div>
+<div data-bbox="372 697 665 732" data-label="Equation-Block">
+<math display="block">\sigma_{\alpha\beta} = -e^2 \int \frac{\partial n_0}{\partial \epsilon} v_\alpha g_\beta \frac{2d^3 p}{(2\pi\hbar)^3}.</math>
+</div>
+<div data-bbox="58 751 980 788" data-label="Text">
+<p>In this integral, the change to the new variables is made by the substitution <math>d^3 p \rightarrow |J| d\epsilon dp_z d\tau</math>, where</p>
+</div>
+<div data-bbox="381 805 657 823" data-label="Equation-Block">
+<math display="block">J = \partial(p_x, p_y, p_z) / \partial(\tau, \epsilon, p_z)</math>
+</div>
+<div data-bbox="58 840 980 877" data-label="Text">
+<p>is the Jacobian of the transformation, which is easily found directly from the equations (84.2) which define the variable <math>\tau</math>. Writing both sides of the first equation</p>
+</div>

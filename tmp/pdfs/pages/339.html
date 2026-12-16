@@ -1,0 +1,50 @@
+<div data-bbox="51 9 93 26" data-label="Page-Header">330</div>
+<div data-bbox="450 9 527 25" data-label="Page-Header">Metals</div>
+<div data-bbox="51 40 937 76" data-label="Text">
+<p>The transport coefficients for a metal are in principle calculated by means of the linearized transport equation</p>
+</div>
+<div data-bbox="314 94 671 111" data-label="Equation-Block">
+<math display="block">-e\mathbf{E} \cdot \mathbf{v} \partial n_0 / \partial \epsilon + \mathbf{v} \cdot \partial n_0 / \partial \mathbf{r} = I(\delta \tilde{n}),</math>
+</div>
+<div data-bbox="51 130 937 203" data-label="Text">
+<p>where <math>\mathbf{v} = \partial \epsilon / \partial \mathbf{p}</math>, and the collision integral is linearized with respect to the required small function <math>\delta \tilde{n}</math> defined by (74.13). Differentiation of <math>n_0</math> with respect to <math>\mathbf{r}</math> can be arbitrarily carried out with <math>\mu = \text{constant}</math>, since the gradient of <math>\mu</math> would still enter in the combination <math>e\mathbf{E} + \nabla \mu</math>, as it should by (78.1). Then</p>
+</div>
+<div data-bbox="398 222 589 255" data-label="Equation-Block">
+<math display="block">\frac{\partial n_0}{\partial T} = -\frac{\epsilon - \mu}{T} \frac{\partial n_0}{\partial \epsilon},</math>
+</div>
+<div data-bbox="51 274 501 293" data-label="Text">
+<p>and the transport equation takes the form</p>
+</div>
+<div data-bbox="316 312 937 345" data-label="Equation-Block">
+<math display="block">-\left(e\mathbf{E} + \frac{\epsilon - \mu}{T} \nabla T\right) \cdot \mathbf{v} \frac{\partial n_0}{\partial \epsilon} = I(\delta \tilde{n}). \quad (78.4)</math>
+</div>
+<div data-bbox="51 365 876 384" data-label="Text">
+<p>The current density and the dissipative energy flux are given by the integrals</p>
+</div>
+<div data-bbox="185 401 937 436" data-label="Equation-Block">
+<math display="block">\mathbf{j} = -e \int \mathbf{v} \delta \tilde{n} \cdot 2d^3p / (2\pi\hbar)^3, \quad \mathbf{q}' = \int (\epsilon - \mu) \mathbf{v} \delta \tilde{n} \cdot 2d^3p / (2\pi\hbar)^3; \quad (78.5)</math>
+</div>
+<div data-bbox="51 456 937 493" data-label="Text">
+<p>when <math>\mathbf{q}'</math> is calculated as the flux of the kinetic energy <math>\epsilon - \mu</math>, there is no need to subtract the convective transport of potential energy, <math>\varphi</math></p>
+</div>
+<div data-bbox="51 493 937 583" data-label="Text">
+<p>A characteristic of conduction electron scattering by impurity atoms is that it is elastic. Because the atoms have a large mass and are "bound" in the lattice, the electron energy may be regarded as unchanged in a collision. We shall show that the assumption of elastic scattering is by itself sufficient to give a simple relation between the electrical and thermal conductivities of the metal.</p>
+</div>
+<div data-bbox="51 583 937 675" data-label="Text">
+<p>To obtain this, we note that the elastic collision operator does not affect the dependence of the function <math>\delta \tilde{n}</math> on the energy <math>\epsilon</math>; the collisions simply move the particles on the constant-energy surface. This means that any factor in <math>\delta \tilde{n}</math> which depends only on <math>\epsilon</math> can be taken outside the operator <math>I</math>. We can therefore seek the solution of the transport equation in the form</p>
+</div>
+<div data-bbox="329 694 937 728" data-label="Equation-Block">
+<math display="block">\delta \tilde{n} = \frac{\partial n_0}{\partial \epsilon} \left( e\mathbf{E} + \frac{\epsilon - \mu}{T} \nabla T \right) \cdot \mathbf{l}(\mathbf{p}), \quad (78.6)</math>
+</div>
+<div data-bbox="51 748 398 766" data-label="Text">
+<p>where <math>\mathbf{l}(\mathbf{p})</math> satisfies the equation</p>
+</div>
+<div data-bbox="442 784 937 803" data-label="Equation-Block">
+<math display="block">I(\mathbf{l}) = -\mathbf{v}. \quad (78.7)</math>
+</div>
+<div data-bbox="77 820 723 839" data-label="Text">
+<p>The current density calculated from the distribution (78.6) is</p>
+</div>
+<div data-bbox="254 856 937 892" data-label="Equation-Block">
+<math display="block">\mathbf{j} = -e \int \left\{ e(\mathbf{E} \cdot \mathbf{l}) \mathbf{v} + \frac{\epsilon - \mu}{T} (\mathbf{l} \cdot \nabla T) \mathbf{v} \right\} \frac{\partial n_0}{\partial \epsilon} \frac{2d^3p}{(2\pi\hbar)^3}. \quad (78.8)</math>
+</div>

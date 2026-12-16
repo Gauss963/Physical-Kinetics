@@ -1,0 +1,54 @@
+<div data-bbox="46 49 96 66" data-label="Page-Header">§73.</div>
+<div data-bbox="239 49 727 68" data-label="Page-Header"><i>Sound Absorption in Insulators. Short Waves</i></div>
+<div data-bbox="886 50 930 67" data-label="Page-Header">311</div>
+<div data-bbox="46 80 930 117" data-label="Text">
+<p>is determined by the difference of these two probabilities. Since the frequency <math>\omega</math> is small in comparison with <math>\omega_1</math> and <math>\omega_2</math>, we have</p>
+</div>
+<div data-bbox="222 133 750 152" data-label="Equation-Block">
+<math display="block">N_1(N_2 + 1) \sim (N_1 + 1)N_2 = N_1 - N_2 = -(\partial N_1 / \partial \omega_1)\omega.</math>
+</div>
+<div data-bbox="46 169 457 188" data-label="Text">
+<p>The absorption coefficient is therefore</p>
+</div>
+<div data-bbox="254 205 930 239" data-label="Equation-Block">
+<math display="block">\gamma \propto \omega \int Ak_1k_2|\partial N_1 / \partial \omega_1| \delta(\omega_1 + \omega - \omega_2) d^3k_1. \quad (73.5)</math>
+</div>
+<div data-bbox="46 259 932 350" data-label="Text">
+<p>We are concerned with the dependence of this quantity on the sound frequency <math>\omega</math> and the crystal temperature <math>T</math>. It is governed entirely by the fact that all the frequencies in (73.5) are first-order homogeneous functions of the wave vectors. To simplify the discussion, it is sufficient to take <math>\omega = Uf</math>, <math>\omega_1 = uk_1</math>, <math>\omega_2 = uk_2</math>, where <math>U</math> and <math>u</math> are speeds independent of direction.</p>
+</div>
+<div data-bbox="72 350 686 369" data-label="Text">
+<p>Since <math>f</math> is small, we can put <math>k_1 \approx k_2</math>. For the same reason,</p>
+</div>
+<div data-bbox="233 386 742 404" data-label="Equation-Block">
+<math display="block">\omega_2 - \omega_1 \approx (\partial \omega_1 / \partial k_1) \cdot f = uf \cos \theta = \omega(u/U) \cos \theta,</math>
+</div>
+<div data-bbox="48 422 514 441" data-label="Text">
+<p>where <math>\theta</math> is the angle between <math>f</math> and <math>k</math>. Then</p>
+</div>
+<div data-bbox="307 459 675 492" data-label="Equation-Block">
+<math display="block">\delta(\omega_1 + \omega - \omega_2) = \frac{1}{\omega} \delta\left(1 - \frac{u}{U} \cos \theta\right),</math>
+</div>
+<div data-bbox="48 513 383 531" data-label="Text">
+<p>and the integral (73.5) becomes</p>
+</div>
+<div data-bbox="229 549 932 584" data-label="Equation-Block">
+<math display="block">\gamma \propto \omega \int Ak_1^2 \left| \frac{\partial N_1}{\partial \omega} \right| \delta\left(1 - \frac{u}{U} \cos \theta\right) k_1^2 dk_1 d \cos \theta, \quad (73.6)</math>
+</div>
+<div data-bbox="48 603 448 622" data-label="Text">
+<p>or, after removing the delta function,</p>
+</div>
+<div data-bbox="348 640 605 673" data-label="Equation-Block">
+<math display="block">\gamma \propto \omega \int k_1^4 |\partial N_1 / \partial k_1| dk_1.</math>
+</div>
+<div data-bbox="48 693 933 749" data-label="Text">
+<p>Since <math>N_1</math> is a function only of the ratio <math>\omega_1/T = uk_1/T</math> (because of the rapid convergence, the integration with respect to <math>k_1</math> can be extended to infinity), the remaining integral is proportional to <math>T^4</math>. Thus</p>
+</div>
+<div data-bbox="440 766 933 785" data-label="Equation-Block">
+<math display="block">\gamma \propto \omega T^4, \quad (73.7)</math>
+</div>
+<div data-bbox="50 802 829 821" data-label="Text">
+<p>Here, the sound absorption coefficient varies linearly with the frequency.</p>
+</div>
+<div data-bbox="50 820 935 910" data-label="Text">
+<p>With the condition (73.2) assumed above, the sound attenuation mechanism in question is exactly analogous to Landau damping in a plasma. The "resonance electrons" are here represented by phonons moving in phase with the sound wave. There is therefore naturally a resenblance between (73.6) and the Landau damping formula (30.1).</p>
+</div>

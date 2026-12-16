@@ -1,0 +1,53 @@
+<div data-bbox="31 12 74 29" data-label="Page-Header">§83</div>
+<div data-bbox="261 12 706 29" data-label="Page-Header">Electron Diffusion on the Fermi Surface</div>
+<div data-bbox="898 12 943 28" data-label="Page-Header">355</div>
+<div data-bbox="31 44 101 61" data-label="Text">(82.5):</div>
+<div data-bbox="208 68 943 103" data-label="Equation-Block">
+<math display="block">\chi_k = -\frac{1}{\nu_{\text{ph},e}} \int w(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega_k) (\varphi_{p'} - \varphi_p) \frac{2d^3 p}{(2\pi)^3}, \quad (83.6)</math>
+</div>
+<div data-bbox="33 123 267 141" data-label="Text">with <math>\nu_{\text{ph},e}</math> from (82.6).</div>
+<div data-bbox="33 140 943 194" data-label="Text">
+<p>If <math>k_x &lt; 0</math>, the emission of the phonon will result in the passage through the strip (from left to right) of those electrons for which the x-component of the original quasi-momentum is in the range</p>
+</div>
+<div data-bbox="419 212 943 229" data-label="Equation-Block">
+<math display="block">k_x &lt; p_x &lt; 0; \quad (83.7a)</math>
+</div>
+<div data-bbox="33 248 943 302" data-label="Text">
+<p>for such values of <math>p</math>, (83.5) gives a positive contribution to the flux <math>s_x</math>. If <math>k_x &gt; 0</math>, the emission of the phonon results in the passage through the strip (from right to left) of electrons with</p>
+</div>
+<div data-bbox="419 311 943 329" data-label="Equation-Block">
+<math display="block">0 &lt; p_x &lt; k_x; \quad (83.7b)</math>
+</div>
+<div data-bbox="33 348 561 366" data-label="Text">
+<p>the corresponding contribution to <math>s_x</math> is negative.</p>
+</div>
+<div data-bbox="33 365 946 474" data-label="Text">
+<p>It is now clear that to find <math>s_x</math> we must (1) integrate the expression (83.5) over a unit range of <math>p_y</math> and over the whole range of <math>p_z</math> (because of the rapid convergence, the latter integration can be extended from <math>-\infty</math> to <math>+\infty</math>); (2) integrate over the range (83.7) of <math>p_x</math> (in view of the slow variation of all quantities with <math>p_x</math> on the Fermi surface, this reduces simply to multiplication by the length of the range, i.e. by <math>-k_x</math> when we take account of the sign of the result in <math>s_x</math>); (3) integrate over <math>d^3k</math>.</p>
+</div>
+<div data-bbox="33 474 943 510" data-label="Text">
+<p>The flux component <math>s_y</math> differs from <math>s_x</math> only in that <math>k_x</math> is replaced by <math>k_y</math> in the integrand. The flux may therefore be written in the vector form</p>
+</div>
+<div data-bbox="120 528 946 563" data-label="Equation-Block">
+<math display="block">s(\mathbf{p}_F) = -\int \frac{d^3k}{(2\pi)^3} \int_{-\infty}^{\infty} \mathbf{\kappa} \left\{ \frac{\partial N_0}{\partial \omega} w(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega) (\varphi_{p'} - \varphi_p + \chi_k) \right\} dp_z, \quad (83.8)</math>
+</div>
+<div data-bbox="36 583 772 601" data-label="Text">
+<p>where <math>\mathbf{\kappa}</math> is the projection of <math>\mathbf{k}</math> on the tangent plane at the point <math>\mathbf{p}_F</math>.</p>
+</div>
+<div data-bbox="36 600 946 637" data-label="Text">
+<p>First of all, we write <math>d^3k = dk_z d^2\kappa</math> and integrate with respect to <math>k_z</math>. Since <math>\mathbf{k}</math> is small, we can transform the argument of the delta function in (83.8):</p>
+</div>
+<div data-bbox="225 655 753 689" data-label="Equation-Block">
+<math display="block">\delta(\epsilon_p - \epsilon_{p'} - \omega_k) \approx \delta(\mathbf{k} \cdot \mathbf{v}_F - \omega) = \frac{1}{v_F} \delta(k_z - \omega/v_F);</math>
+</div>
+<div data-bbox="36 709 947 764" data-label="Text">
+<p><math>\mathbf{v}_F</math> is along the normal to the Fermi surface. The integration with respect to <math>k_z</math> removes the delta function and replaces <math>k_z</math> everywhere by <math>\omega/v_F</math>. Since <math>\omega/v_F \sim ku/v_F \ll k</math>, we can put simply <math>k_z = 0</math>, i.e. make the change</p>
+</div>
+<div data-bbox="453 782 946 799" data-label="Equation-Block">
+<math display="block">\mathbf{k} \rightarrow \mathbf{\kappa}. \quad (83.9)</math>
+</div>
+<div data-bbox="36 817 947 854" data-label="Text">
+<p>The integration over <math>dp_z = d\epsilon/v_z</math> can also be carried out in a general form, since the only rapidly varying function of <math>\epsilon</math> in the integrand is the difference</p>
+</div>
+<div data-bbox="327 872 653 889" data-label="Equation-Block">
+<math display="block">n_0(\epsilon - \omega) - n_0(\epsilon) \approx -\omega \partial n_0 / \partial \epsilon;</math>
+</div>

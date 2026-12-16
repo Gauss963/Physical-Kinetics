@@ -1,0 +1,45 @@
+<div data-bbox="35 27 80 45" data-label="Page-Header">§72</div>
+<div data-bbox="252 27 729 47" data-label="Page-Header"><i>Jund Absorption in Insulators. Long Waves</i></div>
+<div data-bbox="895 27 940 46" data-label="Page-Header">307</div>
+<div data-bbox="35 59 940 96" data-label="Text">
+<p>derivative <math>\dot{\omega}</math> has been transformed by means of (72.2); the superscript (0) to the unperturbed frequency is omitted, here and henceforward.</p>
+</div>
+<div data-bbox="35 94 940 168" data-label="Text">
+<p>The derivative <math>\dot{T}</math> can in principle be expressed in terms of the same tensor <math>\lambda_{\alpha\beta}</math>. Multiplying both sides of equation (72.4) by <math>\omega</math>, integrating over <math>\mathbf{k}</math>-space, and summing over all branches of the phonon spectrum, reduces the right-hand side to zero by virtue of the conservation of energy in collisions. The left-hand side gives</p>
+</div>
+<div data-bbox="414 182 940 204" data-label="Equation-Block">
+<math display="block">\dot{T}/T = \bar{\lambda}_{\alpha\beta} \dot{U}_{\alpha\beta}, \quad (72.5)</math>
+</div>
+<div data-bbox="35 219 940 330" data-label="Text">
+<p>where <math>\bar{\lambda}_{\alpha\beta}</math> is the tensor <math>\lambda_{\alpha\beta}</math> averaged over <math>\omega^2 \partial N_0 / \partial \omega</math>. In both the limiting cases of high and low temperature, <math>\bar{\lambda}_{\alpha\beta}</math> is independent of temperature: when <math>T \gg \Theta</math>, the important phonons in the averaging are those with the temperature-independent quasi-momentum <math>k \sim k_{\max} \sim 1/d</math>, and when <math>T \ll \Theta</math> the long-wavelength acoustic phonons are the important ones, with <math>\lambda_{\alpha\beta}</math> independent of <math>k</math>, so that the averaging again causes no dependence on the temperature.</p>
+</div>
+<div data-bbox="60 328 668 349" data-label="Text">
+<p>With <math>\lambda_{\alpha\beta} - \bar{\lambda}_{\alpha\beta} = \bar{\lambda}_{\alpha\beta}</math>, we write the transport equation as</p>
+</div>
+<div data-bbox="343 362 940 385" data-label="Equation-Block">
+<math display="block">\omega(\partial N_0 / \partial \omega) \bar{\lambda}_{\alpha\beta} \dot{U}_{\alpha\beta} = I(\chi). \quad (72.6)</math>
+</div>
+<div data-bbox="35 401 940 457" data-label="Text">
+<p>Next, let us derive a formula for the dissipation of energy in a non-equilibrium phonon gas. We start from the expression for the entropy per unit volume of a Bose gas:</p>
+</div>
+<div data-bbox="224 475 940 511" data-label="Equation-Block">
+<math display="block">S = \sum_k \int [(N+1) \log(N+1) - N \log N] d^3k / (2\pi)^3 \quad (72.7)</math>
+</div>
+<div data-bbox="35 528 672 549" data-label="Text">
+<p>(see SP 1, §55). Differentiation with respect to time gives</p>
+</div>
+<div data-bbox="317 567 940 604" data-label="Equation-Block">
+<math display="block">\dot{S} = \sum_k \int \dot{N} \log \frac{N+1}{N} d^3k / (2\pi)^3. \quad (72.8)</math>
+</div>
+<div data-bbox="35 622 940 662" data-label="Text">
+<p>Replacing <math>\dot{N}</math> here by the integral <math>C(N)</math> (cf. §4) and renaming appropriately the variables <math>\mathbf{k}</math>, <math>\mathbf{k}_1</math> and <math>\mathbf{k}_2</math> in the two terms in (67.6), we can put <math>\dot{S}</math> in the form</p>
+</div>
+<div data-bbox="146 679 832 746" data-label="Equation-Block">
+<math display="block">\dot{S} = \frac{1}{2} \sum_{k_1, k_2, k_3} \int w(\mathbf{k}_2, \mathbf{k}_3; \mathbf{k}_1) \delta(\omega_1 - \omega_2 - \omega_3) \log \frac{(N_1+1)N_2N_3}{N_1(N_2+1)(N_3+1)} \times [(N_1+1)N_2N_3 - N_1(N_2+1)(N_3+1)] d^3k_1 d^3k_2 / (2\pi)^6.</math>
+</div>
+<div data-bbox="35 765 943 821" data-label="Text">
+<p>Multiplication by <math>T</math> gives the dissipative function, i.e. the energy dissipated per unit time and volume. Substituting <math>N = N_0 + \delta N</math>, with <math>\delta N</math> in the form (67.15), and keeping the first (quadratic) terms in the expansion in powers of <math>\delta N</math>, we find</p>
+</div>
+<div data-bbox="200 842 940 911" data-label="Equation-Block">
+<math display="block">T \dot{S} = \frac{1}{2T} \sum_{k_1, k_2, k_3} \int w(\mathbf{k}_2, \mathbf{k}_3; \mathbf{k}_1) \delta(\omega_1 - \omega_2 - \omega_3) \times (N_{01} + 1) N_{02} N_{03} (\chi_1 - \chi_2 - \chi_3)^2 d^3k_1 d^3k_2 / (2\pi)^6. \quad (72.9)</math>
+</div>

@@ -1,0 +1,54 @@
+<div data-bbox="42 21 84 38" data-label="Page-Header">§78</div>
+<div data-bbox="367 21 582 37" data-label="Page-Header">Residual Resistance</div>
+<div data-bbox="875 21 914 38" data-label="Page-Header">331</div>
+<div data-bbox="42 52 500 70" data-label="Text">
+<p>The first term gives the conductivity tensor</p>
+</div>
+<div data-bbox="338 87 916 121" data-label="Equation-Block">
+<math display="block">\sigma_{\alpha\beta} = -e^2 \int v_{\alpha} l_{\beta} \frac{\partial n_0}{\partial \epsilon} \frac{2d^3 p}{(2\pi\hbar)^3}. \quad (78.9)</math>
+</div>
+<div data-bbox="42 141 768 160" data-label="Text">
+<p>In a crystal with cubic symmetry, <math>\sigma_{\alpha\beta} = \sigma \delta_{\alpha\beta}</math>, and the conductivity is</p>
+</div>
+<div data-bbox="346 177 613 211" data-label="Equation-Block">
+<math display="block">\sigma = -\frac{1}{3}e^2 \int 1. v \frac{\partial n_0}{\partial \epsilon} \frac{2d^3 p}{(2\pi\hbar)^3},</math>
+</div>
+<div data-bbox="42 230 561 249" data-label="Text">
+<p>or, transforming the integral as in (74.18)–(74.20),</p>
+</div>
+<div data-bbox="308 267 917 300" data-label="Equation-Block">
+<math display="block">\sigma = \frac{2}{3}e^2 J_F, \quad J = \int 1. v dS / v(2\pi\hbar)^3. \quad (78.10)</math>
+</div>
+<div data-bbox="42 320 919 357" data-label="Text">
+<p>The integration in <math>J_F</math> is taken over all sheets of the Fermi surface within one unit cell of the reciprocal lattice.</p>
+</div>
+<div data-bbox="67 357 780 376" data-label="Text">
+<p>Similarly, the second term in (78.8) gives on comparison with (78.1)</p>
+</div>
+<div data-bbox="331 393 626 428" data-label="Equation-Block">
+<math display="block">\alpha\sigma = \frac{2e}{3T} \int \eta(v \cdot l) \frac{\partial n_0}{\partial \epsilon} \frac{d^3 p}{(2\pi\hbar)^3},</math>
+</div>
+<div data-bbox="42 446 919 501" data-label="Text">
+<p>where <math>\eta \equiv \epsilon - \mu</math>. The integration over <math>d^3 p</math> is replaced by integration over the constant-energy surfaces <math>\eta = \text{constant}</math> and over <math>\eta</math>. Again with <math>J</math> as in (78.10), we find</p>
+</div>
+<div data-bbox="368 512 916 547" data-label="Equation-Block">
+<math display="block">\alpha\sigma = \frac{2e}{3T} \int J \eta \frac{\partial n_0}{\partial \eta} d\eta. \quad (78.11)</math>
+</div>
+<div data-bbox="42 561 183 578" data-label="Text">
+<p>The function</p>
+</div>
+<div data-bbox="334 589 634 623" data-label="Equation-Block">
+<math display="block">\frac{\partial n_0}{\partial \epsilon} = -\frac{1}{T(e^{\eta T} + 1)(e^{-\eta T} + 1)}</math>
+</div>
+<div data-bbox="42 643 920 715" data-label="Text">
+<p>decreases exponentially as <math>\eta \rightarrow \pm\infty</math>; the integration with respect to <math>\eta</math> can therefore be extended from <math>-\infty</math> to <math>+\infty</math>. The integral is governed mainly by the range <math>|\eta| \sim T</math>; <math>J(\eta)</math>, on the other hand, varies significantly only in the range <math>\eta \sim \mu \gg T</math>. It is therefore sufficient to write</p>
+</div>
+<div data-bbox="388 734 572 752" data-label="Equation-Block">
+<math display="block">J \approx J_F + \eta dJ/d\epsilon_F.</math>
+</div>
+<div data-bbox="42 770 920 807" data-label="Text">
+<p>On substitution in (78.11), the integral of the first term is zero, because the integrand is an odd function of <math>\eta</math>; the second term gives</p>
+</div>
+<div data-bbox="344 824 619 900" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha\sigma &amp;= \frac{2e}{3T} \frac{dJ}{d\epsilon_F} 2 \int_0^\infty \eta^2 \frac{\partial n_0}{\partial \eta} d\eta \\ &amp;= -\frac{8e}{3T} \frac{dJ}{d\epsilon_F} \int_0^\infty \eta n_0 d\eta. \end{aligned}</math>
+</div>

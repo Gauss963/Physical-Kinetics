@@ -1,0 +1,44 @@
+<div data-bbox="60 38 101 55" data-label="Page-Header">270</div>
+<div data-bbox="395 38 586 55" data-label="Page-Header">Instability Theory</div>
+<div data-bbox="60 67 940 139" data-label="Text">
+<p>where <math>g_{\omega k}</math> is determined by the initial perturbation, and <math>\Delta(\omega, k)</math> is a characteristic of the system itself. For example, in a plasma the "equation of motion" is the transport equation, <math>\Delta(\omega, k)</math> is the longitudinal permittivity of the plasma, and <math>g_{\omega k}</math> is expressed in terms of the Fourier component of the initial perturbation by (34.12).</p>
+</div>
+<div data-bbox="60 139 940 210" data-label="Text">
+<p>We shall assume that <math>g_{\omega k}</math> as a function of the complex variables <math>\omega</math> and <math>k</math> has no singularity for finite values of these variables, i.e. is an entire function of them.† Then all the singularities of <math>\psi_{\omega k}^{(\dagger)}</math> are singularities of the factor <math>1/\Delta(\omega, k)</math>. The equation</p>
+</div>
+<div data-bbox="432 220 940 237" data-label="Equation-Block">
+<math display="block">\Delta(\omega, k) = 0 \quad (62.5)</math>
+</div>
+<div data-bbox="60 254 940 326" data-label="Text">
+<p>is the dispersion relation of the system. Its roots <math>\omega(k)</math> give the frequencies of oscillations with specified (real) values of the wave number <math>k</math>. As we have seen in §34, it is these frequencies which determine the asymptotic (as <math>t \rightarrow \infty</math>) law of time variation of the Fourier component of a perturbation with a specified value of <math>k</math>:</p>
+</div>
+<div data-bbox="347 341 638 361" data-label="Equation-Block">
+<math display="block">\psi_k(t) \propto e^{-i\omega(k)t} = e^{-i\omega'(k)t + \omega''(k)t}.</math>
+</div>
+<div data-bbox="60 379 940 415" data-label="Text">
+<p>On this basis, the determination of the asymptotic law of variation of the perturbation at a given point in space would require the investigation of the integral</p>
+</div>
+<div data-bbox="340 434 940 467" data-label="Equation-Block">
+<math display="block">\psi(t, x) \propto \int e^{-i\omega''(k)t} e^{i\omega''(k)t} e^{ikx} dk. \quad (62.6)</math>
+</div>
+<div data-bbox="60 486 942 558" data-label="Text">
+<p>In the presence of instability, when <math>\omega''(k) &gt; 0</math> for some range of values of <math>k</math>, one factor in the integrand increases without limit as <math>t \rightarrow \infty</math>, and the other oscillates indefinitely rapidly. These opposite tendencies make it difficult to estimate the integral.</p>
+</div>
+<div data-bbox="60 558 942 664" data-label="Text">
+<p>Instead, let us return to the form (62.2) for <math>\psi(t, x)</math>, before the integration with respect to <math>\omega</math> is carried out. We move the <math>\omega</math>-contour downwards until it "catches" on the first (the highest, i.e. with the largest <math>\omega''</math>) singularity of <math>\varphi(\omega, x)</math>; let this point be at <math>\omega = \omega_c</math> (it will become clear that <math>\omega_c</math> is independent of <math>x</math>). Evidently, the asymptotic value of the integral is determined by the neighbourhood of that point, so that</p>
+</div>
+<div data-bbox="308 671 942 690" data-label="Equation-Block">
+<math display="block">\psi(t, x) \propto e^{-i\omega_c t} = \exp(-i\omega_c' t + \omega_c'' t). \quad (62.7)</math>
+</div>
+<div data-bbox="60 707 944 779" data-label="Text">
+<p>If <math>\omega_c'' &gt; 0</math>, the perturbation increases at any fixed point <math>x</math>, i.e. the instability is absolute, but if <math>\omega_c'' &lt; 0</math> the perturbation tends to zero at a fixed point, i.e. the instability is convective. Thus the required criterion involves simply a determination of <math>\omega_c</math>.</p>
+</div>
+<div data-bbox="88 779 852 798" data-label="Text">
+<p>The function <math>\varphi(\omega, x)</math> is given by the integral (62.3) with <math>\psi_{\omega k}^{(\dagger)}</math> from (62.4):</p>
+</div>
+<div data-bbox="349 814 944 850" data-label="Equation-Block">
+<math display="block">\varphi(\omega, x) = \int_{-\infty}^{\infty} \frac{g_{\omega k}}{\Delta(\omega, k)} e^{ikx} \frac{dk}{2\pi}. \quad (62.8)</math>
+</div>
+<div data-bbox="60 875 944 904" data-label="Footnote">
+<p>†For this to be so, it is always necessary that the initial wave packet should diminish in space sufficiently rapidly (faster than <math>\exp(-\alpha|x|)</math>).</p>
+</div>

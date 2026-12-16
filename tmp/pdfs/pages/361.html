@@ -1,0 +1,68 @@
+<div data-bbox="57 17 100 33" data-label="Page-Header">352</div>
+<div data-bbox="464 17 542 33" data-label="Page-Header">Metals</div>
+<div data-bbox="57 48 966 84" data-label="Text">
+<p>is <math>T/\epsilon_F</math>, and not <math>T/\Theta</math> as in <math>\nu_{e,ph}</math>, electron-electron collisions can play a predominant role only at very low temperatures.</p>
+</div>
+<div data-bbox="57 84 966 154" data-label="Text">
+<p>Note also that the laws (82.28) can in principle relate to cases with either open or closed Fermi surfaces. Since the electron quasi-momenta are large, the necessary existence of Umklapp processes does not in general give rise to any additional small factor for closed Fermi surfaces.</p>
+</div>
+<div data-bbox="439 192 571 208" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="57 220 966 250" data-label="Text">
+<p>Calculate the thermoelectric coefficient <math>\alpha</math> for a metal with a closed Fermi surface at low temperatures, neglecting Umklapp processes.</p>
+</div>
+<div data-bbox="77 248 488 263" data-label="Text">
+<p>SOLUTION. The electron transport equation is</p>
+</div>
+<div data-bbox="342 275 966 303" data-label="Equation-Block">
+<math display="block">-e\mathbf{E} \cdot \frac{\partial n_0}{\partial \mathbf{p}} - \frac{\epsilon - \mu}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v} \cdot \nabla T = C_{e,ph}(n). \quad (1)</math>
+</div>
+<div data-bbox="60 315 469 332" data-label="Text">
+<p>The phonon transport equation may be written</p>
+</div>
+<div data-bbox="398 344 966 371" data-label="Equation-Block">
+<math display="block">-\frac{\omega}{T} \frac{\partial N_0}{\partial \mathbf{k}} \cdot \nabla T = C_{ph,e}(N), \quad (2)</math>
+</div>
+<div data-bbox="57 386 108 399" data-label="Text">
+<p>since</p>
+</div>
+<div data-bbox="378 401 631 429" data-label="Equation-Block">
+<math display="block">\mathbf{u} \frac{\partial N_0}{\partial T} = -\frac{\omega}{T} \frac{\partial N_0}{\partial \omega} \mathbf{u} = -\frac{\omega}{T} \frac{\partial N_0}{\partial \mathbf{k}},</math>
+</div>
+<div data-bbox="57 441 966 486" data-label="Text">
+<p>Multiplying equations (1) and (2) by <math>\mathbf{p}</math> and <math>\mathbf{k}</math> respectively, and integrating them over <math>2d^3p/(2\pi)^3</math> and <math>d^3k/(2\pi)^3</math> respectively, we add them term by term: the right-hand side is zero, by the conservation of the total quasi-momentum of electrons and phonons in the absence of Umklapp processes. The result is</p>
+</div>
+<div data-bbox="186 495 966 526" data-label="Equation-Block">
+<math display="block">\int e\mathbf{E} \cdot \frac{\partial n_0}{\partial \mathbf{p}} \mathbf{p} \frac{2d^3p}{(2\pi)^3} + \frac{1}{3} \nabla T \int \frac{\epsilon - \mu}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v} \cdot \mathbf{p} \frac{2d^3p}{(2\pi)^3} + \frac{1}{3} \nabla T \int \frac{\omega}{T} \left( \frac{\partial N_0}{\partial \mathbf{k}} \cdot \mathbf{k} \right) \frac{d^3k}{(2\pi)^3} = 0; \quad (3)</math>
+</div>
+<div data-bbox="57 538 912 555" data-label="Text">
+<p>the second and third integrals are written on the assumption that the crystal has cubic symmetry.</p>
+</div>
+<div data-bbox="57 553 966 582" data-label="Text">
+<p>The first integral in (3) is transformed as in the derivation of (81.4), and gives <math>-e\mathbf{E}(N_e - N_h)</math>. The second integral is calculated as in the derivation of (78.12), and is <math>-AT\nabla T</math>, where</p>
+</div>
+<div data-bbox="374 592 635 622" data-label="Equation-Block">
+<math display="block">A = \frac{\pi^2}{9} \left[ \frac{\partial}{\partial \epsilon} \int \mathbf{v} \cdot \mathbf{p} \frac{dS}{v(2\pi)^3} \right]_{\epsilon=\epsilon_F};</math>
+</div>
+<div data-bbox="57 634 966 662" data-label="Text">
+<p>the integral is taken over a surface of constant energy <math>\epsilon</math>. The third integral, after integration by parts, becomes</p>
+</div>
+<div data-bbox="388 673 626 702" data-label="Equation-Block">
+<math display="block">-\frac{\nabla T}{3T} \int N_0(3\omega + \mathbf{k} \cdot \mathbf{u}) \frac{d^3k}{(2\pi)^3};</math>
+</div>
+<div data-bbox="57 715 966 785" data-label="Text">
+<p>the integral over the faces of the reciprocal lattice cell is zero, because of the rapid decrease of <math>N_0</math> with increasing <math>\omega</math> at low temperatures. For long-wavelength acoustic phonons (the only ones that are important at low temperatures), the velocity <math>\mathbf{u}</math> and the ratio <math>\mathbf{k} = \mathbf{k}/\omega</math> depend only on the directions of <math>\mathbf{k}</math>, not on <math>\omega</math>. Using for the integral with respect to <math>\omega</math> the usual expression, we find that the third integral in (3) is <math>-BT^3 \nabla T</math>, where</p>
+</div>
+<div data-bbox="373 795 645 825" data-label="Equation-Block">
+<math display="block">B = \frac{\pi^4}{15} \sum \int (1 + \frac{1}{3} \mathbf{k} \cdot \mathbf{u}) \kappa^2 \frac{do_{\mathbf{k}}}{(2\pi)^3},</math>
+</div>
+<div data-bbox="57 836 757 853" data-label="Text">
+<p>and the summation is over the three acoustic branches of the phonon spectrum.</p>
+</div>
+<div data-bbox="77 850 314 865" data-label="Text">
+<p>Equation (3) thus becomes</p>
+</div>
+<div data-bbox="367 876 650 892" data-label="Equation-Block">
+<math display="block">-e\mathbf{E}(N_e - N_h) = \nabla T (AT + BT^3).</math>
+</div>

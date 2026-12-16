@@ -1,0 +1,39 @@
+<div data-bbox="39 36 81 54" data-label="Page-Header">
+<p>§60</p>
+</div>
+<div data-bbox="348 35 616 53" data-label="Page-Header">
+<p><i>The Drift Approximation</i></p>
+</div>
+<div data-bbox="882 35 926 52" data-label="Page-Header">
+<p>259</p>
+</div>
+<div data-bbox="37 65 926 138" data-label="Text">
+<p>changes. First of all, in (41.2) we have used the fact that <math>\Delta \mathbf{p} \equiv \mathbf{q} = -\Delta \mathbf{p}'</math>, by the law of conservation of momentum. For the drift variables considered here, there is of course no such relation. Repeating the derivation without this assumption, we find for electron-ion collisions (for example)</p>
+</div>
+<div data-bbox="185 150 928 187" data-label="Equation-Block">
+<math display="block">s_k^{(e)} = \sum_{i=1}^4 \frac{1}{2} \int \{ \langle \Delta g_{ek} \Delta g_{el} \rangle f_i \partial f_e / \partial g_{el} + [\Delta g_{ek} \Delta g_{il}] f_e \partial f_i / \partial g_{il} \} d^3 p_i, \quad (60.13)</math>
+</div>
+<div data-bbox="39 206 926 244" data-label="Text">
+<p>where <math>d^3 p_i = 2\pi M^3 dJ_i dv_{\parallel}</math>, the <math>\Delta g_k</math> are the changes in the quantities <math>g_k</math> in a collision, and the angle brackets denote averaging over collisions.</p>
+</div>
+<div data-bbox="37 243 928 405" data-label="Text">
+<p>An important point in the derivation of (60.13) is the possibility of interchanging the initial and final states in the collision integral, after which the terms linear in <math>\Delta g_k</math> evidently cancel; this also allows the integration to be taken over all <math>g</math>-space. In §41 this transformation was effected by virtue of the symmetry under time reversal, which relates the probabilities of direct and reverse collisions. When a magnetic field is present, this symmetry exists only if the direction of the field <math>\mathbf{B}</math> is reversed, and therefore relates the collision probabilities in essentially different fields. However, we shall see that in this case the symmetry under time reversal is restored by integration over impact parameters.</p>
+</div>
+<div data-bbox="37 404 928 603" data-label="Text">
+<p>Lastly, in (60.13) we have used the fact that mutual scattering of Larmor orbits occurs only when they pass at distances not exceeding the screening length <math>a</math>. Assuming that the distribution function varies only slightly over such distances, we have put approximately <math>f_i(\mathbf{R}_i, v_{\parallel}, J_i) \approx f_i(\mathbf{R}_e, v_{\parallel}, J_i)</math> and integrated over <math>d^3 \mathbf{R}_i</math>. This has left in (60.13) only the integration over <math>d^3 p_i</math>; the averaging over collisions includes integration over the positions <math>\mathbf{R}_i</math>. In specific cases below, this averaging will be expressed by means of the appropriate scattering cross-section. Here we shall simply note that the mean values <math>\langle \Delta \mathbf{R}_1 \Delta J \rangle</math>, <math>\langle \Delta \mathbf{R}_1 \Delta v_{\parallel} \rangle</math> are zero, as is seen from the fact that the products <math>\Delta X \Delta J</math>, <math>\Delta Y \Delta J</math> (and the same with <math>\Delta v_{\parallel}</math> in place of <math>\Delta J</math>) form a vector in the <math>xy</math>-plane. Since there are no preferred directions for the Larmor orbits in that plane, this vector must give zero on averaging.</p>
+</div>
+<div data-bbox="37 602 928 674" data-label="Text">
+<p>An important property of the collision integral in the drift variables is that when it is included in the transport equation there is a change in the expression for the particle flux (in ordinary space) in terms of the distribution function. To see this, we write the transport equation as</p>
+</div>
+<div data-bbox="253 692 928 728" data-label="Equation-Block">
+<math display="block">\frac{\partial f_e}{\partial t} + \frac{\partial (\mathbf{V} f_e)}{\partial \mathbf{R}_1} + \frac{\partial}{\partial v_{\parallel}} (v_{\parallel} f_e) = - \frac{\partial s_{e1}}{\partial \mathbf{R}_1} - \frac{\partial s_{e\parallel}}{\partial v_{\parallel}} - \frac{\partial s_{eJ}}{\partial J}; \quad (60.14)</math>
+</div>
+<div data-bbox="41 745 928 782" data-label="Text">
+<p><math>\mathbf{V}</math> can be taken under the differentiation, since <math>\mathbf{B}</math> and <math>\mathbf{E}</math> are assumed constant. Integration of this equation over <math>d^3 p</math> gives</p>
+</div>
+<div data-bbox="222 800 928 833" data-label="Equation-Block">
+<math display="block">\partial N_e / \partial t + \text{div}_R \int (\mathbf{V} f_e + s_{e1}) d^3 p = 0, \quad N_e = \int f_e d^3 p, \quad (60.15)</math>
+</div>
+<div data-bbox="41 852 928 907" data-label="Text">
+<p>where the suffix <math>e</math> to the electronic variables is omitted for brevity; <math>N_e</math> is the spatial number density of orbits, and the expression acted upon by <math>\text{div}_R</math> is therefore the flux of orbits. We see that the ordinary expression <math>\int \mathbf{V} f_e d^3 p</math> is augmented by the</p>
+</div>
