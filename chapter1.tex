@@ -1535,22 +1535,22 @@ We define the \emph{correlation function} of the fluctuations as
 \[\langle \delta f(t_1, \mathbf{r}_1, \Gamma_1) \delta f(t_2, \mathbf{r}_2, \Gamma_2) \rangle,\tag{19.1}\]
 % Source PDF 89
 \origpage{80}%
-where $\delta f = f - \bar{f}$. In an equilibrium gas, this function depends only on the time difference $t = t_1 - t_2$; the averaging is taken with respect to one of the times $t_1$ and $t_2$, with a fixed value of their difference. Since the gas is homogeneous, the coordinates $r_1$ and $r_2$ also occur in the correlation function as the difference $r = r_1 - r_2$. We can therefore arbitrarily take $t_2$ and $r_2$ as zero, and write the correlation function as
-\[\langle \delta f(t, r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle.\tag{19.2}\]
-Since the gas is isotropic, the dependence of this function on $r$ in fact reduces to a dependence on the magnitude $r$.
+where $\delta f = f - \bar{f}$. In an equilibrium gas, this function depends only on the time difference $t = t_1 - t_2$; the averaging is taken with respect to one of the times $t_1$ and $t_2$, with a fixed value of their difference. Since the gas is homogeneous, the coordinates $\mathbf r_1$ and $\mathbf r_2$ also occur in the correlation function as the difference $\mathbf r = \mathbf r_1 - \mathbf r_2$. We can therefore arbitrarily take $t_2$ and $\mathbf r_2$ as zero, and write the correlation function as
+\[\langle \delta f(t, \mathbf r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle.\tag{19.2}\]
+Since the gas is isotropic, the dependence of this function on $\mathbf r$ in fact reduces to a dependence on the magnitude $r$.
 
 If the function (19.2) is known, integration of it gives the correlation function of the particle number density:
-\[\langle \delta N(t, r) \delta N(0, 0) \rangle = \int \langle \delta f(t, r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle \dd \Gamma_1 \dd \Gamma_2.\tag{19.3}\]
+\[\langle \delta N(t,\mathbf r) \delta N(0, 0) \rangle = \int \langle \delta f(t, \mathbf r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle \dd \Gamma_1 \dd \Gamma_2.\tag{19.3}\]
 For distances $r$ that are large compared with the mean free path $l$, the density correlation function may be calculated by the hydrodynamic theory of fluctuations (see SP 2, \S{}88), but at distances $\leq l$ a kinetic treatment is needed.
 
 It is immediately evident from the definition (19.1) that
-\[\langle \delta f(t, r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = \langle \delta f(-t, -r, \Gamma_2) \delta f(0, 0, \Gamma_1) \rangle.\tag{19.4}\]
+\[\langle \delta f(t, \mathbf r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = \langle \delta f(-t,-\mathbf r, \Gamma_2) \delta f(0, 0, \Gamma_1) \rangle.\tag{19.4}\]
 The correlation function also has a more profound symmetry which corresponds to that of the equilibrium state of the system under time reversal. The latter process replaces a later time $t$ by an earlier one $-t$, and also replaces the values of $\Gamma$ by the time-reversed ones $\Gamma^T$. The symmetry in question is therefore expressed by
-\[\langle \delta f(t, r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = \langle \delta f(-t, r, \Gamma_1^T) \delta f(0, 0, \Gamma_2^T) \rangle.\tag{19.5}\]
+\[\langle \delta f(t, \mathbf r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = \langle \delta f(-t, r, \Gamma_1^T) \delta f(0, 0, \Gamma_2^T) \rangle.\tag{19.5}\]
 When $t = 0$, the function (19.2) relates the fluctuations at different points in phase space at the same instant. But the correlations between simultaneous fluctuations are propagated only to distances of the order of the range of molecular forces, whereas in the theory under consideration such distances are regarded as zero, so that the simultaneous-correlation function vanishes. It should be emphasized that this result is due to the equilibrium nature of the state relative to which the fluctuations are considered. We shall see in \S{}20 that simultaneous fluctuations also are correlated in the non-equilibrium case.
 
 In the absence of correlation at non-zero distances, the simultaneous-correlation function reduces to delta functions, whose coefficient is the mean square fluctuation at one point in phase space; cf.~SP 2, \S{}88. In an ideal equilibrium gas, the mean square fluctuation of the distribution function is equal to the mean value of the function itself (see SP 1, \S{}113); thus
-\[\langle \delta f(0, r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = \bar{f}(\Gamma_1) \delta(r) \delta(\Gamma_1 - \Gamma_2).\tag{19.6}\]
+\[\langle \delta f(0,\mathbf r, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = \bar{f}(\Gamma_1) \delta(\mathbf r) \delta(\Gamma_1 - \Gamma_2).\tag{19.6}\]
 % Source PDF 90
 \origpage{81}%
 The non-simultaneous correlation between fluctuations at different points occurs even in the theory which neglects molecular dimensions. That this correlation necessarily arises is evident from the fact that particles which participate at a certain instant in fluctuations at some point in phase space will already be at other points at any subsequent instant.
@@ -1568,58 +1568,58 @@ which follows from the definition of the correlation functions.
 In the present case, the equations of motion (19.7) are represented by the linearized Boltzmann equation for the small addition $\delta f$ to the equilibrium distribution function $\bar{f}$. Thus the correlation function of the distribution function must satisfy the integro-differential equation
 \[\left( \frac{\partial}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial}{\partial \mathbf{r}} - \hat{I}_1 \right) \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle = 0 \quad \text{for } t > 0,\tag{19.10}\]
 where $\hat{I}_1$ is a linear integral operator acting on the variables $\Gamma_1$ in the function following it:
-\[\hat{I}_{1g}(\Gamma_1) = \int w(\Gamma_1, \Gamma; \Gamma'_1, \Gamma'') [\bar{f}'_1 g'_1 + \bar{f}'' g' - \bar{f}_1 g_1 - \bar{f} g] \dd \Gamma \dd \Gamma_1 \dd \Gamma'.\tag{19.11}\]
+\[\hat{I}_1 g(\Gamma_1) = \int w(\Gamma_1, \Gamma; \Gamma'_1, \Gamma') [\bar{f}'_1 g'_1 + \bar{f}' g' - \bar{f}_1 g_1 - \bar{f} g] \dd \Gamma \dd \Gamma_1 \dd \Gamma'.\tag{19.11}\]
 The variables $\Gamma_2$ in (19.10) are free variables. The initial condition for the equation is the value (19.6) of the correlation function for $t = 0$; that for $t < 0$ is then given by (19.4), the condition (19.5) being automatically satisfied by the result. The formulae (19.10), (19.11) and (19.4) constitute a set of equations sufficient in Principle for a complete determination of the correlation function.
 
 % Source PDF 91
 \origpage{82}%
 What is usually of interest is not the correlation function itself but its Fourier transform with respect to coordinates and time, denoted by $(\delta f_1 \delta f_2)_{\omega k}$, where the suffixes 1 and 2 refer to the arguments $\Gamma_1$ and $\Gamma_2$:
-\[(\delta f_1 \delta f_2)_{\omega k} = \int_{-\infty}^{\infty} \dd t \int \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle \e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)} \dd^3x,\tag{19.12}\]
+\[(\delta f_1 \delta f_2)_{\omega k} = \int_{-\infty}^{\infty} \dd t \int \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle \e^{-\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)} \dd^3x,\tag{19.12}\]
 the \emph{spectral function} or \emph{spectral correlation function} of the fluctuations. If a fluctuating function is expanded as a Fourier integral with respect to time and coordinates, the mean value of the products of its Fourier components is related to the spectral correlation function by
-\[\langle \delta f_{\omega k}(\Gamma_1) \delta f_{\omega' k}(\Gamma_2) \rangle = (2\pi)^4 \delta(\omega + \omega') \delta(\mathbf{k} + \mathbf{k}') (\delta f_1 \delta f_2)_{\omega k};\tag{19.13}\]
+\[\langle \delta f_{\omega k}(\Gamma_1) \delta f_{\omega' k'}(\Gamma_2) \rangle = (2\pi)^4 \delta(\omega + \omega') \delta(\mathbf{k} + \mathbf{k}') (\delta f_1 \delta f_2)_{\omega k};\tag{19.13}\]
 cf.~SP 1, \S{}122.
 
 It is easy to derive an equation which in principle allows a determination of the spectral function of the fluctuations without previous calculation of the space-time correlation function. Dividing the range of integration with respect to $t$ in (19.12) into two parts, from $-\infty$ to 0 and from 0 to $\infty$, and using (19.4), we have
 \[(\delta f_1 \delta f_2)_{\omega k} = (\delta f_1 \delta f_2)_{\omega k}^{(+)} + (\delta f_2 \delta f_1)_{-\omega - k}^{(+)},\tag{19.14}\]
 where
-\[(\delta f_1 \delta f_2)_{\omega k}^{(+)} = \int_0^{\infty} \dd t \int \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle \e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)} \dd^3x.\tag{19.15}\]
+\[(\delta f_1 \delta f_2)_{\omega k}^{(+)} = \int_0^{\infty} \dd t \int \langle \delta f(t, \mathbf{r}, \Gamma_1) \delta f(0, 0, \Gamma_2) \rangle \e^{-\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)} \dd^3x.\tag{19.15}\]
 To the equation (19.10) we apply the one-sided Fourier transformation (19.15). The terms containing derivatives with respect to $t$ and $\mathbf{r}$ are integrated by parts, using the facts that the correlation function must tend to zero as $\mathbf{r} \rightarrow \infty$ and as $t \rightarrow \infty$, and must be given by (19.6) when $t = 0$. The required equation is then found to be
-\[[i(\mathbf{k} \cdot \mathbf{v}_1 - \omega) - \hat{I}][(\delta f_1 \delta f_2)_{\omega k}^{(+)} = \bar{f}(\Gamma_1) \delta(\Gamma_1 - \Gamma_2)].\tag{19.16}\]
+\[[\ii(\mathbf{k} \cdot \mathbf{v}_1 - \omega) - \hat{I}_1](\delta f_1 \delta f_2)_{\omega k}^{(+)} = \bar{f}(\Gamma_1) \delta(\Gamma_1 - \Gamma_2).\tag{19.16}\]
 If we are interested in the fluctuations of the gas density, and not in those of the distribution function itself, it is appropriate to integrate equation (19.16) over $\dd \Gamma_2$:
-\[[i(\mathbf{k} \cdot \mathbf{v} - \omega) - \hat{I}](\delta f(\Gamma) \delta N)_{\omega k}^{(+)} = \bar{f}(\Gamma).\tag{19.17}\]
+\[[\ii(\mathbf{k} \cdot \mathbf{v} - \omega) - \hat{I}](\delta f(\Gamma) \delta N)_{\omega k}^{(+)} = \bar{f}(\Gamma).\tag{19.17}\]
 The spectral function $(\delta N^2)_{\omega k}$ sought is found from the solution of this equation by a single integration, not a double one as in (19.3).
 
 Another method of finding $(\delta N^2)_{\omega k}$ is based on the relation between the density correlation function and the generalized susceptibility with respect to a weak external field of the form
-\[U(t, \mathbf{r}) = U_{\omega k} \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)};\tag{19.18}\]
+\[U(t, \mathbf{r}) = U_{\omega k} \e^{\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)};\tag{19.18}\]
 see SP 2, \S{}86.\fn{This relation exists only in the equilibrium case.} If this field causes a density change
 \[\delta N_{\omega k} = \alpha(\omega, \mathbf{k}) U_{\omega k},\tag{19.19}\]
 % Source PDF 92
 \origpage{83}%
 then from SP 2 (86.20) the spectral correlation function of the density is, in the classical limit,
-\[(\delta N^2)_{\omega k} = (2T/\omega) \operatorname{im} \alpha(\omega, k).\tag{19.20}\]
-Let $\delta f(t, r)$ be the change in the distribution function due to the same field; it satisfies the transport equation
-\[\frac{\partial}{\partial t} \delta f + \mathbf{v} \cdot \frac{\partial}{\partial r} \delta f - \frac{\partial U}{\partial r} \cdot \frac{\partial \bar{f}}{\partial \mathbf{v}} = \hat{I} \delta f.\]
-The Fourier components of $\delta f(t, r, \Gamma)$ are written
+\[(\delta N^2)_{\omega k} = (2T/\omega) \operatorname{im} \alpha(\omega,\mathbf k).\tag{19.20}\]
+Let $\delta f(t,\mathbf r)$ be the change in the distribution function due to the same field; it satisfies the transport equation
+\[\frac{\partial}{\partial t} \delta f + \mathbf{v} \cdot \frac{\partial}{\partial\mathbf r} \delta f - \frac{\partial U}{\partial\mathbf r} \cdot \frac{\partial \bar{f}}{\partial \mathbf{v}} = \hat{I} \delta f.\]
+The Fourier components of $\delta f(t,\mathbf r, \Gamma)$ are written
 \[f_{\omega k}(\Gamma) = \chi_{\omega k}(\Gamma) U_{\omega k},\]
 in which the external field is separated as a factor. Then the equation for $\chi_{\omega k}$ is
-\[[i(k \cdot \mathbf{v} - \omega) - \hat{I}] \chi_{\omega k}(\Gamma) = ik \cdot \partial \bar{f} / \partial \mathbf{v}.\tag{19.21}\]
+\[[\ii(\mathbf k \cdot \mathbf{v} - \omega) - \hat{I}] \chi_{\omega k}(\Gamma) = \ii\mathbf k \cdot \partial \bar{f} / \partial \mathbf{v}.\tag{19.21}\]
 The solution of this equation gives the required spectral correlation function by a single integration:
 \[(\delta N^2)_{\omega k} = (2T/\omega) \operatorname{im} \int \chi_{\omega k}(\Gamma) \dd \Gamma\tag{19.22}\]
 \problems
 
 \problem Determine the density correlation function in a monatomic gas in equilibrium, neglecting collisions.
 
-\solution For a monatomic gas, the quantities $\Gamma$ are the three components of the momentum $p$. The solution of (19.10) for $\hat{I}_1 = 0$ is
-\[\langle \delta f(t, r, \mathbf{p}_1) \delta f(0, 0, \mathbf{p}_2) \rangle = \tilde{f}(\mathbf{p}_1) \delta(r - \mathbf{v}_1 t) \delta(\mathbf{p}_1 - \mathbf{p}_2),\]
+\solution For a monatomic gas, the quantities $\Gamma$ are the three components of the momentum $\mathbf p$. The solution of (19.10) for $\hat{I}_1 = 0$ is
+\[\langle \delta f(t,\mathbf r, \mathbf{p}_1) \delta f(0, 0, \mathbf{p}_2) \rangle = \bar{f}(\mathbf{p}_1) \delta(\mathbf r - \mathbf{v}_1 t) \delta(\mathbf{p}_1 - \mathbf{p}_2),\]
 and its Fourier component is
-\[(\delta f_1 \delta f_2)_{\omega k} = 2\pi \tilde{f}(\mathbf{p}_1) \delta(\mathbf{p}_1 - \mathbf{p}_2) \delta(\omega - k \cdot \mathbf{v}_1).\]
-Integration of these expressions with the Maxwellian function $\tilde{f}$ gives as the density correlation function
-\[(\delta N(t, r) \delta N(0, 0)) = \tilde{N}(m/2\pi T)^{3/2} t^{-3} \exp(-mr^2/2Tt^2),\tag{1}\]
-\[(\delta N^2)_{\omega k} = (\tilde{N}/k)(2\pi m/T)^{1/2} \exp(-m\omega^2/2Tk^2).\tag{2}\]
+\[(\delta f_1 \delta f_2)_{\omega k} = 2\pi \bar{f}(\mathbf{p}_1) \delta(\mathbf{p}_1 - \mathbf{p}_2) \delta(\omega - \mathbf k \cdot \mathbf{v}_1).\]
+Integration of these expressions with the Maxwellian function $\bar{f}$ gives as the density correlation function
+\[\langle\delta N(t,\mathbf r) \delta N(0, 0)\rangle = \bar{N}(m/2\pi T)^{3/2} t^{-3} \exp(-mr^2/2Tt^2),\tag{1}\]
+\[(\delta N^2)_{\omega k} = (\bar{N}/k)(2\pi m/T)^{1/2} \exp(-m\omega^2/2Tk^2).\tag{2}\]
 \problem The same as Problem 1, but for a collision integral in the form $\hat{I}_1 g = -g/\tau$ with a constant time $\tau$.
 
-\solution Equation (19.16) reduces to an algebraic equation, from which we determine $(\delta f_1 \delta f_2)_{\omega k}^{(t)}$, and then find from (19.14)
-\[(\delta f_1 \delta f_2)_{\omega k} = \frac{2\tau \tilde{f}(\mathbf{p}_1)}{[1 + \tau^2(k \cdot \mathbf{v}_1 - \omega)^2]} \delta(\mathbf{p}_1 - \mathbf{p}_2).\tag{3}\]
+\solution Equation (19.16) reduces to an algebraic equation, from which we determine $(\delta f_1 \delta f_2)_{\omega k}^{(+)}$, and then find from (19.14)
+\[(\delta f_1 \delta f_2)_{\omega k} = \frac{2\tau \bar{f}(\mathbf{p}_1)}{[1 + \tau^2(\mathbf k \cdot \mathbf{v}_1 - \omega)^2]} \delta(\mathbf{p}_1 - \mathbf{p}_2).\tag{3}\]
 % Source PDF 93
 \origpage{84}%
 The presence of even a small number of collisions changes the asymptotic behaviour of the spectral correlation function of the density at high frequencies, $\omega \gg k\bar{v}$, i.e.~for fluctuations with a phase velocity much greater than the thermal speed of the molecules: in this limit,
@@ -1664,8 +1664,8 @@ In an ideal gas in equilibrium, the two-particle distribution function reduces t
 The two-particle distribution function satisfies a transport equation analogous to the Boltzmann equation, which could be derived from equation (16.9) for $\bar{f}^{(2)}$ in the same way as the equation for the single-particle function was derived from (16.7).\fn{In \S{}17 equation (16.9) was used only for a specific purpose, namely to eliminate $\bar{f}^{(2)}$ from the equation for $\bar{f}$.} Here, however, we shall give a derivation of the equation for $\bar{f}^{(2)}$ analogous to that of the Boltzmann equation in \S{}3, based on intuitive physical arguments.
 
 We take as the unknown function not $\bar{f}^{(2)}$ itself but the difference
-\[\varphi(\mathbf{r}_1, \Gamma_1; \mathbf{r}_2, \Gamma_2) = \mathcal{N}^2 \bar{f}_{12}^{(2)} - \bar{f}_{1f} \bar{f}_2,\tag{20.7}\]
-which tends to zero as $|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty$; it is the correlation function (20.5) without the last term. This quantity is small in the usual sense of fluctuation theory, namely of the order of $1/\mathcal{N}$ in comparison with $\bar{f}_{1f} \bar{f}_2$.
+\[\varphi(\mathbf{r}_1, \Gamma_1; \mathbf{r}_2, \Gamma_2) = \mathcal{N}^2 \bar{f}_{12}^{(2)} - \bar{f}_1 \bar{f}_2,\tag{20.7}\]
+which tends to zero as $|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty$; it is the correlation function (20.5) without the last term. This quantity is small in the usual sense of fluctuation theory, namely of the order of $1/\mathcal{N}$ in comparison with $\bar{f}_1 \bar{f}_2$.
 
 In the absence of collisions, the function $\varphi$ satisfies an equation which simply expresses Liouville's theorem---the constancy of $\bar{f}^{(2)}$ along the phase trajectory of a pair of particles:
 \[\frac{\dd \bar{f}^{(2)}}{\dd t} = \frac{\dd \varphi}{\dd t} = \mathbf{v}_1 \cdot \frac{\partial \varphi}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial \varphi}{\partial \mathbf{r}_2} = 0.\tag{20.8}\]
@@ -1692,17 +1692,17 @@ This ``spurious'' solution is, however, excluded by the condition that $\varphi 
 The right-hand side of (20.10), i.e.~the pair collisions between particles in given states $\Gamma_1$ and $\Gamma_2$, may thus be regarded as the source of the single-time correlation of fluctuations in a non-equilibrium gas. By causing a simultaneous change in the occupation numbers of the two states, pair collisions generate a correlation between these numbers. In the equilibrium state, owing to the exact compensation of direct and reverse pair collisions, this mechanism has no effect and there are no single-time correlations.
 
 If the distribution $\bar{f}$ is independent of the coordinates $\mathbf{r}$ (as may happen when the deviation from equilibrium is maintained by an external field), we can consider fluctuations of the distribution function averaged over the whole volume of the gas, i.e.~of the function
-\[f(t, \Gamma) = \frac{1}{\bar{\gamma}} \int f(t, \mathbf{r}, \Gamma) \dd^3x,\tag{20.12}\]
+\[f(t, \Gamma) = \frac{1}{\vol} \int f(t, \mathbf{r}, \Gamma) \dd^3x,\tag{20.12}\]
 which we denote by the same letter $f$ but without the argument $\mathbf{r}$. The corresponding correlation function satisfies an equation that differs from (20.3) in not having a term containing the derivative with respect to the coordinates:
-\[\left( \frac{\partial}{\partial t} + \mathbf{F}_1 \cdot \frac{\partial}{\partial \mathbf{p}_1} - \hat{f}_1 \right) \langle \delta f(t, \Gamma_1) \delta f(0, \Gamma_2) \rangle = 0 \quad \text{for } t > 0;\tag{20.13}\]
+\[\left( \frac{\partial}{\partial t} + \mathbf{F}_1 \cdot \frac{\partial}{\partial \mathbf{p}_1} - \hat{I}_1 \right) \langle \delta f(t, \Gamma_1) \delta f(0, \Gamma_2) \rangle = 0 \quad \text{for } t > 0;\tag{20.13}\]
 on the left-hand side, a term has been added which arises from the force $\mathbf{F}$ acting on the particles in the external field. The single-time correlation function
-\[\begin{aligned} \langle \delta f(0, \Gamma_1) \delta f(0, \Gamma_2) \rangle &= \mathcal{N}^2 \bar{f}^{(2)}(\Gamma_1, \Gamma_2) - \bar{f}(\Gamma_1) \bar{f}(\Gamma_2) + \frac{\bar{f}(\Gamma_1)}{\bar{\gamma}} \delta(\Gamma_1 - \Gamma_2) \\ &\equiv \varphi(\Gamma_1, \Gamma_2) + \frac{\bar{f}(\Gamma_1)}{\bar{\gamma}} \delta(\Gamma_1 - \Gamma_2) \end{aligned}\tag{20.14}\]
+\[\begin{aligned} \langle \delta f(0, \Gamma_1) \delta f(0, \Gamma_2) \rangle &= \mathcal{N}^2 \bar{f}^{(2)}(\Gamma_1, \Gamma_2) - \bar{f}(\Gamma_1) \bar{f}(\Gamma_2) + \frac{\bar{f}(\Gamma_1)}{\vol} \delta(\Gamma_1 - \Gamma_2) \\ &\equiv \varphi(\Gamma_1, \Gamma_2) + \frac{\bar{f}(\Gamma_1)}{\vol} \delta(\Gamma_1 - \Gamma_2) \end{aligned}\tag{20.14}\]
 satisfies the equation
-\[\left[ \mathbf{F}_1 \cdot \frac{\partial}{\partial \mathbf{p}_1} + \mathbf{F}_2 \cdot \frac{\partial}{\partial \mathbf{p}_2} - (\hat{f}_1 + \hat{f}_2) \right] \varphi(\Gamma_1, \Gamma_2) = C_{12}(\varphi(\Gamma_1, \Gamma_2)).\tag{20.15}\]
+\[\left[ \mathbf{F}_1 \cdot \frac{\partial}{\partial \mathbf{p}_1} + \mathbf{F}_2 \cdot \frac{\partial}{\partial \mathbf{p}_2} - (\hat{I}_1 + \hat{I}_2) \right] \varphi(\Gamma_1, \Gamma_2) = C_{12}(\varphi(\Gamma_1, \Gamma_2)).\tag{20.15}\]
 % Source PDF 97
 \origpage{88}%
 If the gas is in a closed vessel, this equation is to be solved with the additional condition that expresses a fixed value (without fluctuations) of the total number of particles in the gas:
 \[\int \langle \delta f(0, \Gamma_1) \delta f(0, \Gamma_2) \rangle \dd \Gamma_1 = \int \langle \delta f(0, \Gamma_1) \delta f(0, \Gamma_2) \rangle \dd \Gamma_2 = 0.\tag{20.16}\]
-This condition must be satisfied in the equilibrium case also, but it is not satisfied by the expression $[\bar{f}(\Gamma_1)/\mathcal{V}]\delta(\Gamma_1 - \Gamma_2)$ which corresponds to the correlation function (19.6). The correct expression is obtained by making use of the arbitrary choice (20.11); with the appropriate value of the parameter $\Delta \mathcal{N}$,
-\[\langle \delta f(0, \Gamma_1) \delta f(0, \Gamma_2) \rangle = \frac{1}{\bar{q}^*} \bar{f}(\Gamma_1) \delta(\Gamma_1 - \Gamma_2) - \frac{1}{\mathcal{N}^*} \bar{f}(\Gamma_1) \bar{f}(\Gamma_2).\tag{20.17}\]
+This condition must be satisfied in the equilibrium case also, but it is not satisfied by the expression $[\bar{f}(\Gamma_1)/\vol]\delta(\Gamma_1 - \Gamma_2)$ which corresponds to the correlation function (19.6). The correct expression is obtained by making use of the arbitrary choice (20.11); with the appropriate value of the parameter $\Delta \mathcal{N}$,
+\[\langle \delta f(0, \Gamma_1) \delta f(0, \Gamma_2) \rangle = \frac{1}{\vol} \bar{f}(\Gamma_1) \delta(\Gamma_1 - \Gamma_2) - \frac{1}{\mathcal{N}} \bar{f}(\Gamma_1) \bar{f}(\Gamma_2).\tag{20.17}\]
 This correlation function includes a term which does not contain a delta function.

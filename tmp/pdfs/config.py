@@ -46,3 +46,9 @@ def movenote(t,anchor,key):
   if not level:break
  note=t[off:i+1]
  return (t[:off]+t[i+1:]).replace(anchor,anchor+note,1)
+_base=final
+def final(s):
+ h={'THE BORN CASE':'The Born case','LONDON CASE':'London case','PIPPARD CASE':'Pippard case'}
+ s=re.sub(r'^(?:[A-Z -]{5,})$',lambda m:r'\subsection*{'+h.get(m[0],m[0].capitalize())+'}',s,flags=re.M)
+ s=re.sub(r'\\S\{\}\\S\{\}(\d+)-(?=\d)',r'\\S{}\\S{}\1--',s)
+ return _base(s)

@@ -18,4 +18,5 @@ def line(n,v):
  if raw not in s or s.count(raw)!=1:print('bad line',n,raw[:44]);return
  s=s.replace(raw,v(raw) if callable(v) else v)
 edit(278,(r'\int_{x+\ii \omega t}^{x+\ii \omega t}',r'\int_{-\infty+\ii\sigma}^{\infty+\ii\sigma}'),(r' e^{\ii kx}',r' \e^{\ii kx}'),(r' \quad ((2.3))',r'\tag{62.3}'))
+edit(277,('SOI OTTON. ',r'\solution '))
 Path('chapter6.tex').write_text(final(s))

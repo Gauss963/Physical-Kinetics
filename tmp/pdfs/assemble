@@ -1,0 +1,17 @@
+#!/bin/zsh
+set -e
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+Q=tmp/pdfs
+zsh $Q/build "$1"
+$P $Q/map.py
+$P $Q/audit.py
+$P $Q/strict.py >$Q/strictlog
+$P $Q/render.py
+$P $Q/finalfigs.py
+$P $Q/layout.py
+mkdir -p proof/new proof/old
+cp $Q/render/old/*.png proof/old
+pages=$($P -c 'import fitz;print(len(fitz.open("main.pdf")))')
+for i in {1..$pages};do fn=$(printf "%03d.png" $i);cp $Q/render/new/$fn proof/new/$fn;done
+cp $Q/plate{1,21}.png proof
+node $Q/viewtest.cjs

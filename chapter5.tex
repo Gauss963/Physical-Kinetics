@@ -21,32 +21,32 @@ From this and (52.1), it follows that
 \[\epsilon_{\alpha\beta}(\omega; \mathbf{B}) = \epsilon_{\beta\alpha}(-\omega; \mathbf{B}).\tag{52.4}\]
 % Source PDF 227
 \origpage{218}%
-Separating the Hermitian tensor into real and imaginary parts, $\epsilon_{\alpha\beta} = \epsilon'_{\alpha\beta} + i\epsilon''_{\alpha\beta}$, we have from (52.2) and (52.3)
+Separating the Hermitian tensor into real and imaginary parts, $\epsilon_{\alpha\beta} = \epsilon'_{\alpha\beta} + \ii\epsilon''_{\alpha\beta}$, we have from (52.2) and (52.3)
 \[\left. \begin{aligned} \epsilon'_{\alpha\beta}(\omega; \mathbf{B}) &= \epsilon'_{\beta\alpha}(\omega; \mathbf{B}) = \epsilon'_{\alpha\beta}(\omega; -\mathbf{B}), \\ \epsilon''_{\alpha\beta}(\omega; \mathbf{B}) &= -\epsilon''_{\beta\alpha}(\omega; \mathbf{B}) = -\epsilon''_{\alpha\beta}(\omega; -\mathbf{B}). \end{aligned} \right\}\tag{52.5}\]
 Thus, in a non-dissipative medium, the $\epsilon'_{\alpha\beta}$ are even functions of the field, and the $\epsilon''_{\alpha\beta}$ are odd functions.
 
-We shall suppose that the anisotropy of the plasma is due only to the presence of a constant and uniform magnetic field, whose induction within the plasma is denoted by $B_0$. In such a case, the general linear relation between the induction and strength of a weak monochromatic electric field is
-\[\mathbf{D} = \epsilon_1 \mathbf{E} + (\epsilon_{\parallel} - \epsilon_{\perp})\mathbf{b}(\mathbf{b} \cdot \mathbf{E}) + ig\mathbf{E} \times \mathbf{b},\tag{52.6}\]
-where $\mathbf{b} = B_0/B_0; \epsilon_{\perp}, \epsilon_{\parallel}$ and $g$ are functions of $\omega$ and $B_0$. This relation is written in tensor form as $D_\alpha = \epsilon_{\alpha\beta}E_{\beta}$, where
-\[\epsilon_{\alpha\beta} = \epsilon_{\perp}\delta_{\alpha\beta} + (\epsilon_{\parallel} - \epsilon_{\perp})b_{\alpha}b_{\beta} + ig\epsilon_{\alpha\beta}b_{\gamma}.\tag{52.7}\]
-If the z-axis is taken along $B_0$, the components of this tensor are
-\[\left. \begin{aligned} \epsilon_{xx} &= \epsilon_{yy} = \epsilon_{\perp}, & \epsilon_{zz} &= \epsilon_{\parallel}, \\ \epsilon_{xy} &= -\epsilon_{xx} = ig, & \epsilon_{xz} &= \epsilon_{yz} = 0. \end{aligned} \right\}\tag{52.8}\]
+We shall suppose that the anisotropy of the plasma is due only to the presence of a constant and uniform magnetic field, whose induction within the plasma is denoted by $\mathbf B_0$. In such a case, the general linear relation between the induction and strength of a weak monochromatic electric field is
+\[\mathbf{D} = \epsilon_\perp \mathbf{E} + (\epsilon_{\parallel} - \epsilon_{\perp})\mathbf{b}(\mathbf{b} \cdot \mathbf{E}) + \ii g\mathbf{E} \times \mathbf{b},\tag{52.6}\]
+where $\mathbf{b} = \mathbf B_0/B_0; \epsilon_{\perp}, \epsilon_{\parallel}$ and $g$ are functions of $\omega$ and $B_0$. This relation is written in tensor form as $D_\alpha = \epsilon_{\alpha\beta}E_{\beta}$, where
+\[\epsilon_{\alpha\beta} = \epsilon_{\perp}\delta_{\alpha\beta} + (\epsilon_{\parallel} - \epsilon_{\perp})b_{\alpha}b_{\beta} + \ii g e_{\alpha\beta\gamma}b_{\gamma}.\tag{52.7}\]
+If the $z$-axis is taken along $\mathbf B_0$, the components of this tensor are
+\[\left. \begin{aligned} \epsilon_{xx} &= \epsilon_{yy} = \epsilon_{\perp}, & \epsilon_{zz} &= \epsilon_{\parallel}, \\ \epsilon_{xy} &= -\epsilon_{yx} = \ii g, & \epsilon_{xz} &= \epsilon_{yz} = 0. \end{aligned} \right\}\tag{52.8}\]
 From the condition for the tensor (52.7) to be Hermitian, it follows that $\epsilon_{\perp}, \epsilon_{\parallel}$ and $g$ are real, and from (52.4) it follows that $\epsilon_{\perp}$ and $\epsilon_{\parallel}$ are even functions of the frequency, $g$ an odd function. The expression (52.7) necessarily satisfies Onsager's principle.
 
 In weak fields the tensor $\epsilon_{\alpha\beta}$ must be expandable in integral powers of the vector $B_0$. Hence, as $B_0 \rightarrow 0$, the coefficient $\epsilon_{\perp}$ tends to a finite limit, the permittivity in the absence of the magnetic field. The difference $\epsilon_{\perp} - \epsilon_{\parallel} \propto B_0^2$, and $g \propto B_0$.
 
 The calculation of $\epsilon_{\alpha\beta}$ in this approximation can be made directly from the equations of motion of particles in a variable field $\mathbf{E}$ and a constant field $\mathbf{B}_0$, as in the derivation of (31.9). For example, for electrons
-\[m \dd \mathbf{v}/\dd t = -e\mathbf{E} - e\mathbf{v} \times \mathbf{B}_0/mc.\tag{52.9}\]
-The velocity $\mathbf{v}$ varies with time in the same way ($\propto e^{-\omega t}$) as the field $\mathbf{E}$. Neglecting the spatial variation of $\mathbf{E}$ in the region of motion of the particle, we have from (52.9)
+\[m \dd \mathbf{v}/\dd t = -e\mathbf{E} - e\mathbf{v} \times \mathbf{B}_0/c.\tag{52.9}\]
+The velocity $\mathbf{v}$ varies with time in the same way ($\propto \e^{-\ii\omega t}$) as the field $\mathbf{E}$. Neglecting the spatial variation of $\mathbf{E}$ in the region of motion of the particle, we have from (52.9)
 \[\ii \omega\mathbf{v} = e\mathbf{E}/m + e\mathbf{v} \times \mathbf{B}_0/mc.\]
 The solution of this algebraic vector equation contains terms parallel to $\mathbf{E}$, $\mathbf{b}$ and $\mathbf{E} \times \mathbf{b}$; if the coefficients in these terms are appropriately chosen, we obtain
-\[\mathbf{v} = -\frac{\ii \omega}{m(\omega^2 - \omega_{Be}^2)} \left\{ \mathbf{E} - \frac{\omega_{Be}^2}{\omega^2} \mathbf{b}(\mathbf{E} \cdot \mathbf{b}) - \frac{\ii \omega_{Be}}{\omega} \mathbf{E} \times \mathbf{b} \right\},\tag{52.10}\]
+\[\mathbf{v} = -\frac{\ii e\omega}{m(\omega^2 - \omega_{Be}^2)} \left\{ \mathbf{E} - \frac{\omega_{Be}^2}{\omega^2} \mathbf{b}(\mathbf{E} \cdot \mathbf{b}) - \frac{\ii \omega_{Be}}{\omega} \mathbf{E} \times \mathbf{b} \right\},\tag{52.10}\]
 % Source PDF 228
 \origpage{219}%
 where $\omega_{Be} = eB_0/mc$. The polarization P due to the motion of the electrons, and therefore the induction D, are related to the electron velocity by (29.4):
 \[-\ii \omega \mathbf{P} = -\ii \omega \frac{\mathbf{D} - \mathbf{E}}{4\pi} = \mathbf{j} = -eN_e \mathbf{v}.\]
 The ionic contribution to the polarization is calculated in the same way, and the two contributions are additive. The result is
-\[\left. \begin{aligned} \epsilon_1 &= 1 - \frac{\Omega_e^2}{\omega^2 - \omega_{Be}^2} - \frac{\Omega_i^2}{\omega^2 - \omega_{Bi}^2}, \\ \epsilon_i &= 1 - \frac{\Omega_e^2 + \Omega_i^2}{\omega^2}, \\ g &= \frac{\omega_{Be}\Omega_e^2}{\omega(\omega^2 - \omega_{Be}^2)} - \frac{\omega_{Bi}\Omega_i^2}{\omega(\omega^2 - \omega_{Bi}^2)}. \end{aligned} \right\}\tag{52.11}\]
+\[\left. \begin{aligned} \epsilon_\perp &= 1 - \frac{\Omega_e^2}{\omega^2 - \omega_{Be}^2} - \frac{\Omega_i^2}{\omega^2 - \omega_{Bi}^2}, \\ \epsilon_\parallel &= 1 - \frac{\Omega_e^2 + \Omega_i^2}{\omega^2}, \\ g &= \frac{\omega_{Be}\Omega_e^2}{\omega(\omega^2 - \omega_{Be}^2)} - \frac{\omega_{Bi}\Omega_i^2}{\omega(\omega^2 - \omega_{Bi}^2)}. \end{aligned} \right\}\tag{52.11}\]
 Here
 \[\omega_{Be} = eB_0/mc, \quad \omega_{Bi} = zeB_0/Mc\tag{52.12}\]
 are the electron and ion \emph{Larmor frequencies};\fn{Also called \emph{cyclotron frequencies} or \emph{gyro-frequencies}.} the values of these parameters are an important characteristic of a magnetoactive plasma (they are the frequencies of rotation of charged particles in circular orbits in the magnetic field).
@@ -57,20 +57,20 @@ are small quantities. The ratio of the frequencies $\Omega_e$ and $\omega_{Be}$,
 
 The ion contribution to the permittivity of a magnetoactive plasma may, despite the large mass of the ions, be comparable with or even greater than the electron contribution at sufficiently low frequencies $\omega$. As $\omega \rightarrow 0$, the two terms in $g$ cancel, and $g \rightarrow 0$, as is easily seen by noting that
 \[\Omega_e^2/\omega_{Be} = \Omega_i^2/\omega_{Bi}\tag{52.14}\]
-because of the electrical neutrality of the plasma ($N_e = zN_i$). The two terms in $g$ remain of the same order of magnitude when $\omega \sim \omega_{Bi}$, and the ion part of $g$ is negligible when $\omega \gg \omega_{Bi}$. In the transverse permittivity $\epsilon_1$, the two terms are comparable only in the range
+because of the electrical neutrality of the plasma ($N_e = zN_i$). The two terms in $g$ remain of the same order of magnitude when $\omega \sim \omega_{Bi}$, and the ion part of $g$ is negligible when $\omega \gg \omega_{Bi}$. In the transverse permittivity $\epsilon_\perp$, the two terms are comparable only in the range
 \[\omega \sim \omega_{Bi}(M/m)^{1/2} \sim (\omega_{Bi}\omega_{Be})^{1/2}.\]
 
 % Source PDF 229
 \origpage{220}%
 The ion contribution is negligible here only if
 \[\omega \gg (\omega_{Bi}\omega_{Be})^{1/2}.\tag{52.15}\]
-Lastly, in the longitudinal permittivity $\epsilon_{\parallel}$ (which contains the sum of $\Omega_e^2$ and $\Omega_i^2$) the ion part is always negligible. Incidentally, $\epsilon_{\parallel}$ is independent of $B_0$ because the field $E$ has been assumed uniform: in crossed uniform fields, the magnetic field does not affect the motion of particles parallel to $B_0$.
+Lastly, in the longitudinal permittivity $\epsilon_{\parallel}$ (which contains the sum of $\Omega_e^2$ and $\Omega_i^2$) the ion part is always negligible. Incidentally, $\epsilon_{\parallel}$ is independent of $B_0$ because the field $\mathbf E$ has been assumed uniform: in crossed uniform fields, the magnetic field does not affect the motion of particles parallel to $\mathbf B_0$.
 
-Let us finally consider the conditions for the above formulae to be applicable. In applying equation (52.9) to the motion of particles, we have neglected the spatial variation of $E$ in the region where the particles are. The size of this region in the direction of the constant field $B_0$ is given by the distance $v_T/\omega$ traversed by a particle moving with the mean thermal speed $v_T$ during the period of the variable field. In the directions perpendicular to $B_0$, the size of the region when $\omega < \omega_B$ is determined by
+Let us finally consider the conditions for the above formulae to be applicable. In applying equation (52.9) to the motion of particles, we have neglected the spatial variation of $\mathbf E$ in the region where the particles are. The size of this region in the direction of the constant field $\mathbf B_0$ is given by the distance $v_T/\omega$ traversed by a particle moving with the mean thermal speed $v_T$ during the period of the variable field. In the directions perpendicular to $\mathbf B_0$, the size of the region when $\omega < \omega_B$ is determined by
 \[r_B \sim v_T/\omega_B,\tag{52.16}\]
-the radius of the circular orbits of particles moving with speed $v_T$ in the magnetic field $B_0$, called the \emph{Larmor radius} of the particles. The approximation described above requires that these distances be small in comparison with those over which the field $E$ varies in the relevant directions:
+the radius of the circular orbits of particles moving with speed $v_T$ in the magnetic field $\mathbf B_0$, called the \emph{Larmor radius} of the particles. The approximation described above requires that these distances be small in comparison with those over which the field $\mathbf E$ varies in the relevant directions:
 \[v_T|k_z|/\omega \ll 1, \quad v_Tk_\perp/\omega_B \ll 1,\tag{52.17}\]
-where $k_z \equiv k_y$, and $k_\perp$, are the components of the wave vector along and across the field $B_0$. These inequalities must be satisfied for each type of particle in the plasma.
+where $k_z \equiv k_\parallel$, and $k_\perp$, are the components of the wave vector along and across the field $\mathbf B_0$. These inequalities must be satisfied for each type of particle in the plasma.
 
 We shall see below that the frequency $\omega$ must also not be too close to $\omega_{Be}$, $\omega_{Bi}$ or a multiple of these (the conditions (53.17)). Near such frequencies, the spatial dispersion has to be taken into account even if the conditions (52.17) are satisfied. As we shall see in \S{}55, this eliminates the poles of the expressions (52.11) at $\omega^2 = \omega_{Be}^2, \omega_{Bi}^2$.
 
@@ -80,18 +80,18 @@ The permittivity tensor in a collisionless magnetoactive plasma, with allowance 
 
 All formulae will be written for the particular case of electrons. The transport equations for a collisionless plasma have been given in \S{}27. For electrons, the equation is
 \[\frac{\partial f}{\partial t} + \mathbf{v} \cdot \frac{\partial f}{\partial \mathbf{r}} - e(\mathbf{E} + \mathbf{v} \times \mathbf{B}/c) \cdot \frac{\partial f}{\partial \mathbf{p}} = 0.\tag{53.1}\]
-Let the plasma be in a constant and uniform magnetic field $B_0$ of any strength,
+Let the plasma be in a constant and uniform magnetic field $\mathbf B_0$ of any strength,
 % Source PDF 230
 \origpage{221}%
 and a weak variable electromagnetic field in which
-\[\mathbf{E}, \mathbf{B}' \propto \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}.\tag{53.2}\]
+\[\mathbf{E}, \mathbf{B}' \propto \e^{\ii (\mathbf{k} \cdot \mathbf{r} - \omega t)}.\tag{53.2}\]
 From Maxwell's equations,
 \[\omega \mathbf{B}'/c = \mathbf{k} \times \mathbf{E}.\tag{53.3}\]
 We substitute in (53.1) $\mathbf{B} = \mathbf{B}_0 + \mathbf{B}'$, and express the distribution function as $f = f_0 + \delta f$, where $f_0$ is the stationary uniform distribution in the absence of the variable field; the small correction $\delta f$ depends on $t$ and $\mathbf{r}$ in the same way (53.2) as the fields $\mathbf{E}$ and $\mathbf{B}'$ to which it is proportional. Separating the zero-order and first-order terms (relative to the weak field) in the equation, we obtain\fn{In a cold plasma, there was no need to take account of the Lorentz force exerted by the weak field $\mathbf{B}'$, since it is of the second order of smallness when the intrinsic movement of the particles (in the absence of the field) is neglected.}
 \[\frac{\partial f}{\partial \mathbf{p}} \cdot \mathbf{v} \times \mathbf{B}_0 = 0,\tag{53.4}\]
-\[i(\mathbf{k} \cdot \mathbf{v} - \omega)\delta f - \frac{e}{c} \mathbf{v} \times \mathbf{B}_0 \cdot \frac{\partial \delta f}{\partial \mathbf{p}} = e \frac{\partial f_0}{\partial \mathbf{p}} \cdot \left\{ \mathbf{E} + \frac{1}{\omega} \mathbf{v} \times (\mathbf{k} \times \mathbf{E}) \right\}.\tag{53.5}\]
+\[\ii (\mathbf{k} \cdot \mathbf{v} - \omega)\delta f - \frac{e}{c} \mathbf{v} \times \mathbf{B}_0 \cdot \frac{\partial \delta f}{\partial \mathbf{p}} = e \frac{\partial f_0}{\partial \mathbf{p}} \cdot \left\{ \mathbf{E} + \frac{1}{\omega} \mathbf{v} \times (\mathbf{k} \times \mathbf{E}) \right\}.\tag{53.5}\]
 Let $v_z$ and $k_z$ denote the components of the vectors $\mathbf{v}$ and $\mathbf{k}$ along the field $\mathbf{B}_0$; $\mathbf{v}_\perp$ and $\mathbf{k}_\perp$, the components in the plane perpendicular to $\mathbf{B}_0$; $\varphi$, the angle between $\mathbf{v}_\perp$ and the plane of $\mathbf{k}_\perp$ and $\mathbf{B}_0$, measured in the direction of rotation of a coilscrew driven along $\mathbf{B}_0$. The variables $v_z$, $v_\perp$ and $\varphi$ are cylindrical polar coordinates in $\mathbf{v}$-space. In these variables, (53.5) becomes
-\[i(k_z v_z + k_\perp v_\perp \cos \varphi - \omega)\delta f + \omega_{Be} \partial \delta f / \partial \varphi = e \left\{ \mathbf{E} + \frac{1}{\omega} \mathbf{v} \times (\mathbf{k} \times \mathbf{E}) \right\} \cdot \partial f_0 / \partial \mathbf{p}.\tag{53.6}\]
+\[\ii (k_z v_z + k_\perp v_\perp \cos \varphi - \omega)\delta f + \omega_{Be} \partial \delta f / \partial \varphi = e \left\{ \mathbf{E} + \frac{1}{\omega} \mathbf{v} \times (\mathbf{k} \times \mathbf{E}) \right\} \cdot \partial f_0 / \partial \mathbf{p}.\tag{53.6}\]
 From (53.4) it follows that $\partial f_0 / \partial \varphi = 0$, i.e.~$f_0$ can be any function of $\mathbf{p}$, and $p_\perp$ only:
 \[f_0 = f_0(p_z, p_\perp),\tag{53.7}\]
 a result that is obvious for a collisionless plasma, since $p_z$ and $p_\perp$ are the variables not affected by the magnetic field.
@@ -104,33 +104,33 @@ If $f_0$ depends only on the electron energy $\epsilon = p^2/2m$, the derivative
 % Source PDF 231
 \origpage{222}%
 With this notation, (53.6) becomes
-\[\partial\delta f / \partial \varphi + i(\alpha + \beta \cos \varphi)\delta f = Q(\varphi);\tag{53.11}\]
+\[\partial\delta f / \partial \varphi + \ii (\alpha + \beta \cos \varphi)\delta f = Q(\varphi);\tag{53.11}\]
 the arguments $v_z$ and $v_\perp$ of $Q$ are omitted. The solution is
-\[\delta f = \e^{-i(\alpha\varphi + \beta \sin \varphi)} \int_C^\varphi \e^{i(\alpha\varphi' + \beta \sin \varphi')} Q(\varphi') \dd \varphi',\]
+\[\delta f = \e^{-\ii (\alpha\varphi + \beta \sin \varphi)} \int_C^\varphi \e^{\ii (\alpha\varphi' + \beta \sin \varphi')} Q(\varphi') \dd \varphi',\]
 or, with the change of variable of integration $\varphi' = \varphi - \tau$,
-\[\delta f = \e^{-i\beta \sin \varphi} \int_0^{C-\varphi} \e^{i\beta \sin(\varphi-\tau)-i\alpha\tau} Q(\varphi-\tau) \dd \tau.\]
-The constant $C$ is determined by the condition that the function $\delta f$ be periodic in $\varphi$ with the period $2\pi$. Since the integrand and the coefficient of the integral are periodic in $\varphi$, this condition is satisfied if the limits of integration are independent of $\varphi$, for which we must take $C = \infty$ or $C = -\infty$. The choice between these two possibilities is decided by the Landau contour rule (29.6): the integration is to be taken with $\omega \rightarrow \omega + i0$, i.e.~$\alpha \rightarrow \alpha - i0$. Such an integral is convergent only with $C = \infty$. The final result is
-\[\begin{aligned} \delta f &= \e^{-i\beta \sin \varphi} \int_0^\infty \e^{i\beta \sin(\varphi-\tau)-i\alpha\tau} Q(\varphi-\tau) \dd \tau \\ &= \int_0^\infty \exp\{-i\alpha\tau - 2i\beta \cos(\varphi - \frac{1}{2}\tau) \sin \frac{1}{2}\tau\} Q(\varphi-\tau) \dd \tau. \end{aligned}\tag{53.12}\]
+\[\delta f = \e^{-\ii \beta \sin \varphi} \int_0^{C-\varphi} \e^{\ii \beta \sin(\varphi-\tau)-\ii \alpha\tau} Q(\varphi-\tau) \dd \tau.\]
+The constant $C$ is determined by the condition that the function $\delta f$ be periodic in $\varphi$ with the period $2\pi$. Since the integrand and the coefficient of the integral are periodic in $\varphi$, this condition is satisfied if the limits of integration are independent of $\varphi$, for which we must take $C = \infty$ or $C = -\infty$. The choice between these two possibilities is decided by the Landau contour rule (29.6): the integration is to be taken with $\omega \rightarrow \omega + \ii 0$, i.e.~$\alpha \rightarrow \alpha - \ii 0$. Such an integral is convergent only with $C = \infty$.\fn{This conclusion depends on the sign of $\omega$ in the exponent. For ions, the charge $-e$ is replaced by $ze$, so that $\omega_{Be} \rightarrow -\omega_{Bi}$. Then $\alpha \rightarrow \alpha + \ii 0$ when $\omega \rightarrow \omega + \ii 0$, and $C$ would have to be taken as $-\infty$.} The final result is
+\[\begin{aligned} \delta f &= \e^{-\ii \beta \sin \varphi} \int_0^\infty \e^{\ii \beta \sin(\varphi-\tau)-\ii \alpha\tau} Q(\varphi-\tau) \dd \tau \\ &= \int_0^\infty \exp\{-\ii \alpha\tau - 2\ii \beta \cos(\varphi - \frac{1}{2}\tau) \sin \frac{1}{2}\tau\} Q(\varphi-\tau) \dd \tau. \end{aligned}\tag{53.12}\]
 In the limit $B_0 \rightarrow 0$, this should become (29.2). To take the limit, we note that for $\alpha \gg 1$ the important range in the integral is $\tau \ll 1$. Then $\sin(\varphi - \tau) \approx \sin \varphi - \tau \cos \varphi$, and the integral becomes
-\[\begin{aligned} \delta f &= Q(\varphi) \int_0^\infty \e^{-i(\alpha+\beta)\tau} \dd \tau \\ &= Q(\varphi) \int_0^\infty \exp\left\{-i\tau \frac{\mathbf{k} \cdot \mathbf{v} - \omega}{\omega_{Be}}\right\} \dd \tau. \end{aligned}\]
-Taking the integral with $\omega \rightarrow \omega + i0$, we obtain
-\[\delta f = Q\omega_{Be}/i(\mathbf{k} \cdot \mathbf{v} - \omega),\tag{53.13}\]
+\[\begin{aligned} \delta f &= Q(\varphi) \int_0^\infty \e^{-\ii (\alpha+\beta)\tau} \dd \tau \\ &= Q(\varphi) \int_0^\infty \exp\left\{-\ii \tau \frac{\mathbf{k} \cdot \mathbf{v} - \omega}{\omega_{Be}}\right\} \dd \tau. \end{aligned}\]
+Taking the integral with $\omega \rightarrow \omega + \ii 0$, we obtain
+\[\delta f = Q\omega_{Be}/\ii (\mathbf{k} \cdot \mathbf{v} - \omega),\tag{53.13}\]
 the required result.
 
-If the field frequency is equal to the Larmor frequency $\omega_{Be}$ or a multiple of it, we have \emph{simple} or \emph{multiple cyclotron resonance} (of the electrons). To study the dielectric properties of the plasma near such resonances, a different method of\fn{This conclusion depends on the sign of $\omega$ in the exponent. For ions, the charge $-e$ is replaced by $ze$, so that $\omega_{Be} \rightarrow -\omega_{Be}$. Then $\alpha \rightarrow \alpha + i0$ when $\omega \rightarrow \omega + i0$, and $C$ would have to be taken as $-\infty$.}
+If the field frequency is equal to the Larmor frequency $\omega_{Be}$ or a multiple of it, we have \emph{simple} or \emph{multiple cyclotron resonance} (of the electrons). To study the dielectric properties of the plasma near such resonances, a different method of
 
 % Source PDF 232
 \origpage{223}%
 solving equation (53.11) is convenient, based on expanding the function sought in a Fourier series with respect to the variable $\varphi$.
 
 With the substitution
-\[\delta f = \e^{-i\beta \sin \varphi} g\tag{53.14}\]
+\[\delta f = \e^{-\ii \beta \sin \varphi} g\tag{53.14}\]
 in (53.11), we obtain for $g$ the equation
-\[\partial g / \partial \varphi + i\alpha g = \e^{i\beta \sin \varphi} Q(v_z, v_\perp, \varphi).\]
+\[\partial g / \partial \varphi + \ii \alpha g = \e^{\ii \beta \sin \varphi} Q(v_z, v_\perp, \varphi).\]
 The solution is sought as a Fourier series
-\[g = \sum_{s=-\infty}^{\infty} \e^{is\varphi} g_s(v_z, v_\perp)\tag{53.15}\]
+\[g = \sum_{s=-\infty}^{\infty} \e^{\ii s\varphi} g_s(v_z, v_\perp)\tag{53.15}\]
 and the coefficients $g_s$ are found to be
-\[\left. \begin{aligned} g_s &= Q_s / i(\alpha + s), \\ Q_s(v_z, v_\perp) &= \frac{1}{2\pi} \int_0^{2\pi} \e^{i(\beta \sin \tau - s\tau)} Q(v_z, v_\perp, \tau) \dd \tau. \end{aligned} \right\}\tag{53.16}\]
+\[\left. \begin{aligned} g_s &= Q_s / \ii (\alpha + s), \\ Q_s(v_z, v_\perp) &= \frac{1}{2\pi} \int_0^{2\pi} \e^{\ii (\beta \sin \tau - s\tau)} Q(v_z, v_\perp, \tau) \dd \tau. \end{aligned} \right\}\tag{53.16}\]
 The expansion (53.15) automatically makes $\delta f$ a periodic function of $\varphi$.
 
 First of all, the expression of $\delta f$ as the series (53.14), (53.15) allows an immediate formulation of the conditions for spatial dispersion to be negligible. The wave number appears in the terms of the series through the parameters
@@ -143,11 +143,11 @@ In the neighbourhood of these resonances, the distribution function can be repre
 \[|k_z| v_T \ll \omega_B, \quad |\omega - n\omega_B| \ll \omega_B,\tag{53.18}\]
 where $n$ is any of the numbers $0, \pm 1, \pm 2, \dots$. It is easily seen that the $n$th term in the expansion (53.15) is then large compared with the others:
 \[g_n \sim Q_n \omega_B / (|k_z v_T| + |\omega - n\omega_B|) \gg Q_n,\]
-whereas $g_s \ll Q_s$ for $s \neq n$ (since $|s\omega_B - \omega| \geq \omega_B$). Retaining this one term, we find
+whereas $g_s \lesssim Q_s$ for $s \neq n$ (since $|s\omega_B - \omega| \geq \omega_B$). Retaining this one term, we find
 % Source PDF 233
 \origpage{224}%
 for the electron distribution function
-\[\left. \begin{aligned} \delta f &= Q_n \frac{\omega_{Be} \exp[i\{n\varphi - (k_\perp v_\perp / \omega_{Be}) \sin \varphi\}]}{i[k_z v_z - (\omega - n\omega_{Be})]}, \\ Q_n &= \frac{1}{2\pi} \int_0^{2\pi} \exp[-i\{n\tau - (k_\perp v_\perp / \omega_{Be}) \sin \tau\}] Q(v_z, v_\perp, \tau) \dd \tau. \end{aligned} \right\}\tag{53.19}\]
+\[\left. \begin{aligned} \delta f &= Q_n \frac{\omega_{Be} \exp[\ii \{n\varphi - (k_\perp v_\perp / \omega_{Be}) \sin \varphi\}]}{\ii [k_z v_z - (\omega - n\omega_{Be})]}, \\ Q_n &= \frac{1}{2\pi} \int_0^{2\pi} \exp[-\ii \{n\tau - (k_\perp v_\perp / \omega_{Be}) \sin \tau\}] Q(v_z, v_\perp, \tau) \dd \tau. \end{aligned} \right\}\tag{53.19}\]
 The dependence of the distribution function on the angle $\varphi$ is given explicitly by this formula. In particular, when $n = 0$ and $k_\perp \rightarrow 0$, the distribution is independent of $\varphi$. The source of this property is evident from the condition $\omega \ll \omega_{Be}$, i.e.~(53.18) with $n = 0$: the Larmor rotation frequency is much greater than the field variation frequency, and this ``averages'' the distribution frequency over the angle of rotation.\fn{The relevant arguments are given more fully for an analogous situation in \S{}1.}
 
 \section{Permittivity of a magnetoactive Maxwellian plasma}
@@ -161,7 +161,7 @@ The function $\delta f$ is given by the integral (53.12), and from the definitio
 We can rewrite the integral more compactly by using instead of $\mathbf{k} = (k_z, \mathbf{k}_\perp)$ and $\mathbf{E} = (E_z, \mathbf{E}_\perp)$ the vectors
 \[\mathbf{K} = (k_z \tau, 2\tilde{\mathbf{k}}_\perp \sin \frac{1}{2}\tau), \quad \tilde{\mathbf{E}} = (E_z, \tilde{\mathbf{E}}_\perp),\tag{54.3}\]
 where $\tilde{\mathbf{k}}_\perp$ is $\mathbf{k}_\perp$ turned through $\frac{1}{2}\tau$ in the plane perpendicular to $\mathbf{B}_0$, and $\tilde{\mathbf{E}}_\perp$ is $\mathbf{E}_\perp$ turned through $\tau$. Then $\delta f$ becomes
-\[\delta f = -\frac{e}{T\omega_{Be}} \int_0^\infty \exp\left\{\frac{i}{\omega_{Be}} (\omega\tau - \mathbf{K} \cdot \mathbf{v})\right\} f_0(p) \tilde{\mathbf{E}} \cdot \mathbf{v} \dd \tau,\]
+\[\delta f = -\frac{e}{T\omega_{Be}} \int_0^\infty \exp\left\{\frac{\ii }{\omega_{Be}} (\omega\tau - \mathbf{K} \cdot \mathbf{v})\right\} f_0(p) \tilde{\mathbf{E}} \cdot \mathbf{v} \dd \tau,\]
 where $f_0(p)$ is the Maxwellian distribution function.
 
 % Source PDF 234
@@ -169,11 +169,11 @@ where $f_0(p)$ is the Maxwellian distribution function.
 This expression is substituted in (54.1), and the variable of integration $\mathbf{p} = m\mathbf{v}$ is changed according to
 \[\mathbf{v} = \mathbf{u} - \ii \mathbf{K}T/m\omega_{Be}.\]
 The integration over $\dd^3u$ is elementary, and the result is
-\[\mathbf{P} = \frac{ie^2N_e}{m\omega\omega_{Be}} \int_0^\infty \left( \tilde{\mathbf{E}} - \frac{T}{m\omega_{Be}^2}(\tilde{\mathbf{E}} \cdot \mathbf{K})\mathbf{K} \right) \exp \left[ -\frac{\ii \omega\tau}{\omega_{Be}} - \frac{\mathbf{K}^2T}{2m\omega_{Be}^2} \right] \dd \tau.\tag{54.4}\]
+\[\mathbf{P} = \frac{\ii e^2N_e}{m\omega\omega_{Be}} \int_0^\infty \left( \tilde{\mathbf{E}} - \frac{T}{m\omega_{Be}^2}(\tilde{\mathbf{E}} \cdot \mathbf{K})\mathbf{K} \right) \exp \left[ -\frac{\ii \omega\tau}{\omega_{Be}} - \frac{\mathbf{K}^2T}{2m\omega_{Be}^2} \right] \dd \tau.\tag{54.4}\]
 According to the definition (54.3),
 \[\mathbf{K}^2 = k_z^2\tau^2 + 4k_\perp^2 \sin^2 \frac{1}{2}\tau.\]
-By writing (54.4) in components, we find the components of the tensor $\epsilon_{\alpha\beta}$. The coordinate axes are chosen as follows: $z$ along $\mathbf{B}_0$, $x$ along $\mathbf{k}_1$, and $y$ along $\mathbf{B}_0 \times \mathbf{k}$ (Fig.~15). A simple calculation gives
-\[\epsilon_{\alpha\beta} - \delta_{\alpha\beta} = \frac{i\Omega_e^2}{\omega\omega_{Be}} \int_0^\infty \kappa_{\alpha\beta} \exp \left\{ i\tau \frac{\omega + i0}{\omega_{Be}} - \frac{1}{2}k_z^2 r_{Be}^2 \tau^2 - 2k_\perp^2 r_{Be}^2 \sin^2 \frac{1}{2}\tau \right\} \dd \tau,\tag{54.5}\]
+By writing (54.4) in components, we find the components of the tensor $\epsilon_{\alpha\beta}$. The coordinate axes are chosen as follows: $z$ along $\mathbf{B}_0$, $x$ along $\mathbf{k}_\perp$, and $y$ along $\mathbf{B}_0 \times \mathbf{k}$ (Fig.~15). A simple calculation gives
+\[\epsilon_{\alpha\beta} - \delta_{\alpha\beta} = \frac{\ii \Omega_e^2}{\omega\omega_{Be}} \int_0^\infty \kappa_{\alpha\beta} \exp \left\{ \ii \tau \frac{\omega + \ii 0}{\omega_{Be}} - \frac{1}{2}k_z^2 r_{Be}^2 \tau^2 - 2k_\perp^2 r_{Be}^2 \sin^2 \frac{1}{2}\tau \right\} \dd \tau,\tag{54.5}\]
 where
 \[\left. \begin{aligned} \kappa_{xx} &= \cos \tau - (k_\perp r_{Be})^2 \sin^2 \tau, \\ \kappa_{yy} &= \cos \tau + 4(k_\perp r_{Be})^2 \sin^4 \frac{1}{2}\tau, \\ \kappa_{zz} &= 1 - (k_z r_{Be})^2 \tau^2, \\ \kappa_{xy} &= -\kappa_{yx} = -\sin \tau + 2(k_\perp r_{Be})^2 \sin \tau \sin^2 \frac{1}{2}\tau, \\ \kappa_{xz} &= \kappa_{zx} = -k_z k_\perp r_{Be}^2 \tau \sin \tau, \\ \kappa_{yz} &= -\kappa_{zy} = -2k_z k_\perp r_{Be}^2 \tau \sin^2 \frac{1}{2}\tau; \end{aligned} \right\}\tag{54.6}\]
 $r_{Be} = v_{Te}/\omega_{Be}$ is the electron Larmor radius.
@@ -186,12 +186,12 @@ $r_{Be} = v_{Te}/\omega_{Be}$ is the electron Larmor radius.
 \origpage{226}%
 The equations
 \[\epsilon_{xy} = -\epsilon_{yx}, \quad \epsilon_{xz} = \epsilon_{zx}, \quad \epsilon_{yz} = -\epsilon_{zy},\tag{54.7}\]
-are evident as follows: with fixed coordinates, Onsager's principle gives $\epsilon_{\alpha\beta}(\mathbf{B}_0) = \epsilon_{\beta\alpha}(-\mathbf{B}_0)$, and with the above choice of axes tied to the directions of $\mathbf{B}_0$ and $\mathbf{k}_1$ the $y$- and $z$-axes are reversed when $\mathbf{B}_0 \rightarrow -\mathbf{B}_0$. With these axes, therefore,
+are evident as follows: with fixed coordinates, Onsager's principle gives $\epsilon_{\alpha\beta}(\mathbf{B}_0) = \epsilon_{\beta\alpha}(-\mathbf{B}_0)$, and with the above choice of axes tied to the directions of $\mathbf{B}_0$ and $\mathbf{k}_\perp$ the $y$- and $z$-axes are reversed when $\mathbf{B}_0 \rightarrow -\mathbf{B}_0$. With these axes, therefore,
 \[\left. \begin{aligned} \epsilon_{xy}(\mathbf{B}_0) &= -\epsilon_{yx}(-\mathbf{B}_0), \\ \epsilon_{xz}(\mathbf{B}_0) &= -\epsilon_{zx}(-\mathbf{B}_0), \\ \epsilon_{yz}(\mathbf{B}_0) &= \epsilon_{zy}(-\mathbf{B}_0). \end{aligned} \right\}\tag{54.8}\]
-Now $\mathbf{B}_0$ (the direction of the $z$-axis) is a pseudovector; $\mathbf{k}_1$ and $\mathbf{B}_0 \times \mathbf{k}_1$ (the directions of the $x$- and the $y$-axis) are true vectors. Hence, because of the requirement of invariance under inversion of the coordinates, the components $\epsilon_{xz}$ and $\epsilon_{vz}$, which contain one suffix $z$, must be odd functions of $\mathbf{B}_0$, and all other components must be even functions. Hence equations (54.8) imply (54.7).
+Now $\mathbf{B}_0$ (the direction of the $z$-axis) is a pseudovector; $\mathbf{k}_\perp$ and $\mathbf{B}_0 \times \mathbf{k}_\perp$ (the directions of the $x$- and the $y$-axis) are true vectors. Hence, because of the requirement of invariance under inversion of the coordinates, the components $\epsilon_{xz}$ and $\epsilon_{yz}$, which contain one suffix $z$, must be odd functions of $\mathbf{B}_0$, and all other components must be even functions. Hence equations (54.8) imply (54.7).
 
-Because of the relations (54.7), the Hermitian and anti-Hermitian parts of the various components $\epsilon_{\alpha\beta} = \epsilon'_{\alpha\beta} + i\epsilon''_{\alpha\beta}$ are differently expressed in terms of their real and imaginary parts. The division into Hermitian and anti-Hermitian parts is expressed by the sum
-\[(\epsilon_{\alpha\beta}) = \begin{pmatrix} \epsilon'_{xx} & i\epsilon''_{xy} & \epsilon'_{xz} \\ -i\epsilon''_{xy} & \epsilon'_{yy} & i\epsilon''_{yz} \\ \epsilon'_{xz} & -i\epsilon''_{yz} & \epsilon'_{zz} \end{pmatrix} + \begin{pmatrix} i\epsilon''_x & \epsilon'_{xy} & i\epsilon''_{xz} \\ -\epsilon'_{xy} & i\epsilon''_{yy} & \epsilon'_{yz} \\ i\epsilon''_{xz} & -\epsilon'_{yz} & i\epsilon''_{zz} \end{pmatrix},\tag{54.9}\]
+Because of the relations (54.7), the Hermitian and anti-Hermitian parts of the various components $\epsilon_{\alpha\beta} = \epsilon'_{\alpha\beta} + \ii \epsilon''_{\alpha\beta}$ are differently expressed in terms of their real and imaginary parts. The division into Hermitian and anti-Hermitian parts is expressed by the sum
+\[(\epsilon_{\alpha\beta}) = \begin{pmatrix} \epsilon'_{xx} & \ii \epsilon''_{xy} & \epsilon'_{xz} \\ -\ii \epsilon''_{xy} & \epsilon'_{yy} & \ii \epsilon''_{yz} \\ \epsilon'_{xz} & -\ii \epsilon''_{yz} & \epsilon'_{zz} \end{pmatrix} + \begin{pmatrix} \ii \epsilon''_{xx} & \epsilon'_{xy} & \ii \epsilon''_{xz} \\ -\epsilon'_{xy} & \ii \epsilon''_{yy} & \epsilon'_{yz} \\ \ii \epsilon''_{xz} & -\epsilon'_{yz} & \ii \epsilon''_{zz} \end{pmatrix},\tag{54.9}\]
 Although all the calculations have been made for the electron part of the permittivity, exactly similar formulae are valid for the ion contribution. The change to the latter is made by putting $\Omega_e, v_{Te} \rightarrow \Omega_i, v_{Ti}$ and $\omega_{Be} \rightarrow -\omega_{Bi}$, and simultaneously changing the upper limit of the integral in (54.5) to $-\infty$; see the third footnote to \S{}53. Then, with the change of the variable of integration $\tau \rightarrow -\tau$, we return to the previous expressions (54.5), (54.6) with $\Omega_i, v_{Ti}, \omega_{Bi}$ instead of $\Omega_e, v_{Te}, \omega_{Be}$, and a change in sign of $\kappa_{xy}$ and $\kappa_{yz}$. Thus the rule for going from the electron contribution to the ion contribution to the permittivity is to replace the electron parameters by ion parameters and at the same time to change the sign of the components $\epsilon_{xy}$ and $\epsilon_{yz}$.
 
 \section{Landau damping in magnetoactive plasmas}
@@ -201,43 +201,43 @@ When the thermal movement of plasma particles is taken into account, the tensor 
 We have seen in \S{}30 that the mechanism of Landau damping depends on the transfer of electromagnetic field energy to particles moving in phase with the wave: the damping involves particles for which $\omega = \mathbf{k} \cdot \mathbf{v}$, i.e.~the component of the
 % Source PDF 236
 \origpage{227}%
-velocity $v$ in the direction of $k$ is equal to the phase velocity $\omega/k$ of the wave. In a magnetoactive plasma, this condition is somewhat altered: the components of the particle velocity and the wave phase velocity along the constant field $B_0$ must be equal:
+velocity $\mathbf v$ in the direction of $\mathbf k$ is equal to the phase velocity $\omega/k$ of the wave. In a magnetoactive plasma, this condition is somewhat altered: the components of the particle velocity and the wave phase velocity along the constant field $\mathbf B_0$ must be equal:
 \[v_z k_z = \omega.\tag{55.1}\]
-This is because the motion of the particle transversely to $B_0$ is in circles and cannot involve any systematic transfer of energy from the field to the particle: if the particle moves in phase with the wave and gains energy from it in one part of the circle, a similar amount of energy will be transferred from the particle to the field in the opposite part of the circle.
+This is because the motion of the particle transversely to $\mathbf B_0$ is in circles and cannot involve any systematic transfer of energy from the field to the particle: if the particle moves in phase with the wave and gains energy from it in one part of the circle, a similar amount of energy will be transferred from the particle to the field in the opposite part of the circle.
 
-In a magnetoactive plasma, however, there is a further mechanism of collisionless dissipation, due to the Larmor rotation of the particles. In coordinates moving with the particle at speed $v_z$ along the field $B_0$, the particle moves in a circular orbit with frequency $\omega_B$. Such a particle is electrodynamically an oscillator radiating at frequency $\omega_B$ (synchrotron radiation). When an oscillator is placed in a variable external field, it absorbs at this frequency. The electromagnetic wave frequency in coordinates moving relative to the plasma is modified by the Doppler effect and is $\omega' = \omega - k_z v_z$. The particles concerned in the absorption are therefore those for which
+In a magnetoactive plasma, however, there is a further mechanism of collisionless dissipation, due to the Larmor rotation of the particles. In coordinates moving with the particle at speed $v_z$ along the field $\mathbf B_0$, the particle moves in a circular orbit with frequency $\omega_B$. Such a particle is electrodynamically an oscillator radiating at frequency $\omega_B$ (synchrotron radiation). When an oscillator is placed in a variable external field, it absorbs at this frequency. The electromagnetic wave frequency in coordinates moving relative to the plasma is modified by the Doppler effect and is $\omega' = \omega - k_z v_z$. The particles concerned in the absorption are therefore those for which
 \[\omega - k_z v_z = \omega_B.\]
-If $k_z = 0$, the wave field is uniform in the directions transverse to $B_0$, i.e.~the stimulating force on the oscillator is independent of the latter's coordinates. Under these conditions, the oscillator absorbs only at its frequency $\omega_B$. If, however, $k_z \neq 0$, the stimulating force depends on the coordinates of the oscillator, and so there is absorption at multiple frequencies also, i.e.~when
+If $k_z = 0$, the wave field is uniform in the directions transverse to $\mathbf B_0$, i.e.~the stimulating force on the oscillator is independent of the latter's coordinates. Under these conditions, the oscillator absorbs only at its frequency $\omega_B$. If, however, $k_z \neq 0$, the stimulating force depends on the coordinates of the oscillator, and so there is absorption at multiple frequencies also, i.e.~when
 \[\omega - k_z v_z = n\omega_B,\tag{55.2}\]
 where $n$ is any positive or negative integer. This mechanism of dissipation is called \emph{Landau cyclotron damping}; the cyclotron resonance is simple ($n = \pm 1$) or multiple, according to the value of $n$.
 
 Thus there can be considerable damping in frequency ranges for which
-\[|\omega - n\omega_B| \approx |k_z| v_T, \quad n = 0, \pm 1, \pm 2, \dots,\tag{55.3}\]
+\[|\omega - n\omega_B| \lesssim |k_z| v_T, \quad n = 0, \pm 1, \pm 2, \dots,\tag{55.3}\]
 the value $n = 0$ corresponding to the condition (55.1). These resonance absorption lines exist at the electron and ion frequencies $\omega_{Be}$ and $\omega_{Bi}$.
 
 Mathematically, the conditions (55.1) and (55.2) correspond to the poles, at these points, of the various terms in the Fourier-series expansion (53.14)--(53.16) of the distribution function. The anti-Hermitian parts of the tensor $\epsilon_{\alpha\beta}$ arise from the residues when the poles in the integral (54.1) are avoided by Landau's rule. The passage to the limit $B_0 \rightarrow 0$ is mathematically peculiar. In a magnetic field, the pole values $v_z$ (for a given $k_z$) form a discrete sequence determined by equation (55.2). As the field
 % Source PDF 237
 \origpage{228}%
-decreases, the poles come closer together, and in the limit $B_0 = 0$ the pole values $v_z$ depend not on a discrete number $n$ but on the continuous parameter $k_1 \cdot v_1$, in accordance with the condition
-\[\omega = k \cdot v = k_z v_z + k_1 \cdot v_1,\]
+decreases, the poles come closer together, and in the limit $B_0 = 0$ the pole values $v_z$ depend not on a discrete number $n$ but on the continuous parameter $\mathbf k_\perp \cdot \mathbf v_\perp$, in accordance with the condition
+\[\omega = \mathbf k \cdot \mathbf v = k_z v_z + \mathbf k_\perp \cdot \mathbf v_\perp,\]
 as shown in going from (53.12) to (53.13).
 
 Let us calculate, as an example, the permittivity tensor in the region of a simple ($n = 1$) electron cyclotron resonance. We shall also suppose that
-\[|k_z|v_{Te}/\omega_{Be} \ll 1, \quad k_1 v_{Te}/\omega_{Be} \ll 1.\tag{55.4}\]
-Then it is sufficient to use for the distribution function just one term of the Fourier series---the expression (53.19), corresponding to the given value of $n$. Because of the second condition (55.4), this function can be expanded in powers of $k_1$. When $n = 1$, only the zero-order term need be taken in such an expansion, since cyclotron absorption at the frequency $\omega_{Be}$ does not require the external field to be non-uniform in the xy-plane.
+\[|k_z|v_{Te}/\omega_{Be} \ll 1, \quad k_\perp v_{Te}/\omega_{Be} \ll 1.\tag{55.4}\]
+Then it is sufficient to use for the distribution function just one term of the Fourier series---the expression (53.19), corresponding to the given value of $n$. Because of the second condition (55.4), this function can be expanded in powers of $k_\perp$. When $n = 1$, only the zero-order term need be taken in such an expansion, since cyclotron absorption at the frequency $\omega_{Be}$ does not require the external field to be non-uniform in the xy-plane.
 
 Thus we write the distribution function as
-\[\delta f = Q_1 \frac{\omega_{Be} \e^{ik_z \tau}}{i[k_z v_z - (\omega - \omega_{Be})]},\tag{55.5}\]
+\[\delta f = Q_1 \frac{\omega_{Be} \e^{\ii\varphi}}{\ii [k_z v_z - (\omega - \omega_{Be})]},\tag{55.5}\]
 with
-\[Q_1 = - \frac{e f_0}{2\pi T \omega_{Be}} \int_0^{2\pi} E \cdot v \e^{-i\tau} \dd \tau.\]
+\[Q_1 = - \frac{e f_0}{2\pi T \omega_{Be}} \int_0^{2\pi} \mathbf E \cdot \mathbf v \e^{-\ii \tau} \dd \tau.\]
 Writing
-\[E \cdot v = E_x v_1 \cos \tau + E_y v_1 \sin \tau + E_z v_z,\]
+\[\mathbf E \cdot \mathbf v = E_x v_\perp \cos \tau + E_y v_\perp \sin \tau + E_z v_z,\]
 and carrying out the integration, we obtain
-\[Q_1 = - \frac{e v_1}{2T \omega_{Be}} f_0(E_x - iE_y).\tag{55.6}\]
-With this distribution function, the polarization vector (54.1) has only x- and y-components. After the integration over $v_1 \dd v_1 \dd \phi$, they are
-\[P_x = -iP_y = (E_x - iE_y) \frac{e^2 N_e}{2\omega m k_z} \left( \frac{m}{2\pi T} \right)^{1/2} \int_{-\infty}^{\infty} \exp\left(-\frac{m v_z^2}{2T}\right) \frac{\dd v_z}{v_z - (\omega - \omega_{Be})/k_z - i0 \operatorname{sgn} k_z}.\]
+\[Q_1 = - \frac{e v_\perp}{2T \omega_{Be}} f_0(E_x - \ii E_y).\tag{55.6}\]
+With this distribution function, the polarization vector (54.1) has only x- and y-components. After the integration over $v_\perp \dd v_\perp \dd \varphi$, they are
+\[P_x = -\ii P_y = (E_x - \ii E_y) \frac{e^2 N_e}{2\omega m k_z} \left( \frac{m}{2\pi T} \right)^{1/2} \int_{-\infty}^{\infty} \exp\left(-\frac{m v_z^2}{2T}\right) \frac{\dd v_z}{v_z - (\omega - \omega_{Be})/k_z - \ii 0 \operatorname{sgn} k_z}.\]
 An integral of this form can be expressed in terms of the function $F$ defined by (31.3). We obtain finally as the components of the permittivity tensor\fn{The pole $v_z = (\omega - \omega_{Be})/k_z$ is passed below or above, according to the sign of $k_z$; this is the reason for the presence of the modulus of $k_z$ in the argument of $F$.}
-\[\left. \begin{aligned} \epsilon_{xx} - 1 &= \epsilon_{yy} - 1 = i\epsilon_{xy} = \frac{\Omega_e^2}{2\omega(\omega - \omega_{Be})} F\left(\frac{\omega - \omega_{Be}}{\sqrt{2v_{Te}}|k_z|}\right), \\ \epsilon_{zz} - 1 &= \epsilon_{xz} = \epsilon_{vz} = 0. \end{aligned} \right\}\tag{55.7}\]
+\[\left. \begin{aligned} \epsilon_{xx} - 1 &= \epsilon_{yy} - 1 = \ii \epsilon_{xy} = \frac{\Omega_e^2}{2\omega(\omega - \omega_{Be})} F\left(\frac{\omega - \omega_{Be}}{\sqrt{2}v_{Te}|k_z|}\right), \\ \epsilon_{zz} - 1 &= \epsilon_{xz} = \epsilon_{yz} = 0. \end{aligned} \right\}\tag{55.7}\]
 % Source PDF 238
 \origpage{229}%
 The anti-Hermitian part of this tensor, which describes the damping, is
@@ -651,7 +651,7 @@ whence
 \[\mathcal{N} = -\nu_{ei} / (2\pi)^{1/2} m c \omega_{Be}^2 = -3 c N_e / 2 \sigma_\perp B^2.\tag{59.17}\]
 The coefficient $\alpha_\perp$ appears only in the next approximation with respect to $1/\omega_{Be}$; its value for $z = 1$ is
 \[\alpha_\perp = 0.36(\nu_{ei}/\omega_{Be})^2.\tag{59.18}\]
-ELECTRONIC THERMAL CONDUCTIVITY
+\subsection*{Electronic thermal conductivity}
 
 The heat flux in the plasma consists of electronic and ionic parts; let us first consider the former. It is calculated as
 \[q_e = \frac{1}{2} m \int v^2 v \delta f_e \dd^3 p.\tag{59.19}\]
@@ -699,7 +699,7 @@ Thus the total electronic contribution to the transverse thermal conductivity is
 \[\kappa_{\perp e} = \frac{2N_e T \nu_{ee}}{3\sqrt{\pi} m \omega_{Be}^2} \left( 1 + \frac{13}{4} z \right).\tag{59.28}\]
 % Source PDF 261
 \origpage{252}%
-IONIC THERMAL CONDUCTIVITY
+\subsection*{Ionic thermal conductivity}
 
 First of all, note that the condition $\omega_{Bi} \gg \nu_i$ for the approximation under consideration to be applicable to \emph{ii} collisions is stronger than for electrons. Since $\nu_i \sim \nu_{ee}(m/M)^{1/2}$, and $\omega_{Bi} \sim \omega_{Be}m/M$, it follows from $\omega_{Bi} \gg \nu_i$ that $\omega_{Be} \gg \nu_{ee}(M/m)^{1/2}$, which is stronger than $\omega_{Be} \gg \nu_{ee}$; the condition $r_{Bi} \gg a$ is certainly satisfied, being weaker than (59.10).
 
@@ -728,7 +728,7 @@ To calculate the heat flux in the next approximation, only \emph{ii} collisions 
 \[\kappa_{\perp i} = 2N_iTv_{ii}/3\sqrt{\pi M\omega_{Bi}^2}, \quad \nu_{ii} = 4\pi z^2 e^4 L_i N_i/M^{1/2} T^{3/2}.\tag{59.33}\]
 A comparison of (59.33) and (59.23) shows that (when $z \sim 1$) $\kappa_{\perp i} \rightarrow \kappa_{\perp e}(M/m)^{1/2}$. Thus, in fields so strong that $\omega_{Bi} \gg \nu_{ii}$, the transverse thermal conductivity is almost entirely ionic. The electronic conductivity becomes comparable when $\omega_{Bi} \sim (m/M)^{1/4} \nu_{ii}$; in making the comparison, it is to be taken into account that in such fields the effect of the magnetic field on $\kappa_i$ is negligible. In still weaker fields, the ionic contribution to $\kappa_\perp$ becomes unimportant; in that case, if $\omega_{Be} \gg \nu_{ee}$, $\kappa_\perp$ is given by (59.28).
 
-VISCOSITY
+\subsection*{Viscosity}
 
 The momentum of a moving plasma is concentrated mainly in the ions, and the viscosity is therefore determined by the ion distribution function. Since collisions between an ion and electrons do not greatly change its momentum, only ion-ion collisions need be taken into account in the transport equation.
 
@@ -763,7 +763,7 @@ A plasma inhomogeneous in the x-direction is confined by a magnetic field in the
 
 \solution The gradients of the temperature $T$ and the pressure $P$ are in the x-direction, and so is the electric field $E$ (a potential field in the stationary case) which results from the inhomogeneity of the plasma. The confinement signifies that there is no movement of the plasma or electric current in the x-direction: $V_x = 0$, $j_x = 0$.
 
-Using these results and Maxwell's equation curl $B = 4\pi j/c$, we obtain by taking the y-component of (58.13)
+Using these results and Maxwell's equation $\nabla\times\mathbf B=4\pi\mathbf j/c$, we obtain by taking the $y$-component of (58.13)
 \[(c/4\pi)\dd B/\dd x = -j_y = \mathcal{N}_{\sigma_z} B \dd T/\dd x.\]
 Substitution of (59.17) for $\mathcal{N}_{\sigma_z}$ gives
 \[\frac{\dd }{\dd x} \left( \frac{B^2}{8\pi} \right) = -\frac{3}{2} N_e \frac{\dd T}{\dd x}.\tag{1}\]
@@ -928,7 +928,7 @@ Lastly, it has to be explained how the integration over $\dd^2\rho$ formally res
 
 \problems
 
-PROBLEM I. In the drift approximation, determine the Hall coefficient $\mathcal{R}$ and the transverse conductivity $\sigma_{\perp}$ of the plasma (S. T. Belyaev, 1955).
+\problem In the drift approximation, determine the Hall coefficient $\mathcal{R}$ and the transverse conductivity $\sigma_{\perp}$ of the plasma (S. T. Belyaev, 1955).
 
 \solution Considering a plasma with an electron density gradient (but with no electric field or temperature gradient), we assume the distribution function $f_e$ Maxwellian in (60.16) and (60.21), obtaining
 \[\mathbf{j} = (cT/B)\mathbf{b} \times \nabla N_e + eD_{\perp}\nabla_{\perp}N_e,\]

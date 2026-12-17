@@ -1067,13 +1067,7 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 ) (figures/eq93-5) (figures/eq93-6) (figures/eq93-7)
 (figures/eq93-8) (figures/eq93-10) [10] (figures/eq93-11) (figures/eq93-12)
 (figures/eq93-13) [11] (figures/eq94-1) [12] (figures/eq94-8) (figures/eq94-9)
-[13] [14]
-Underfull \hbox (badness 2343) in paragraph at lines 357--361
-[]\TU/lmr/m/n/10.95 The quantized transport equation must determine the one-par
-ticle density matrix
- []
-
-[15] [16] (figures/eq95-12) [17]) [18] (ch10.aux)
+[13] [14] [15] [16] (figures/eq95-12) [17]) [18] (ch10.aux)
 Package rerunfilecheck Info: File `ch10.out' has not changed.
 (rerunfilecheck)             Checksum: 90C300C38EA4739A481EB5E0A6A1DCA3;1601.
  )

@@ -18,4 +18,5 @@ def line(n,v):
  if raw not in s or s.count(raw)!=1:print('bad line',n,raw[:44]);return
  s=s.replace(raw,v(raw) if callable(v) else v)
 line(434,lambda t:t.replace(r'\[',r'\[\begin{aligned} {}&').replace(r' \times',r'\\&\quad\times').replace(r'\]',r'\end{aligned}\]'))
+line(412,lambda t:t.replace(r'$\lambda$ curl $U$',r'$\lambda\nabla\times\mathbf U$').replace(r'curl $U',r'$\nabla\times\mathbf U'))
 Path('chapter7.tex').write_text(final(s))

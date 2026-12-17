@@ -1,0 +1,169 @@
+P8 35:470 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P8 35:474 \solution The energy $\epsilon$ of a relativistic particle
+P10 43:641 \problem Find the thermal conductivity of a monatomic gas,
+P10 43:643 \solution With one term of the expansion, equations (10.9)
+P10 44:660 \problem The same as Problem 1, but for the viscosity.
+P10 44:662 \solution We find in a similar manner
+P10 44:675 \problem In the same approximation, find the thermal condu
+P10 44:677 \solution The scattering of one sphere by another is equiv
+P12 51:800 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P12 51:804 \solution The collision cross-section $\dd \sigma = \pi(d_
+P14 63:1028 \problem Two vessels containing a gas at different tempera
+P14 63:1030 \solution The boundary condition at the surface of the tub
+P14 64:1047 \problem Two tubes of length $L$ and different radii ($R_1
+P14 64:1049 \solution Dividing (1) in Problem 1 by $R^4$ and integrati
+P14 64:1056 \problem Determine the force $\mathbf F$ acting on a spher
+P14 64:1058 \solution The temperature distribution within the sphere i
+P14 65:1074 \problem Two vessels joined by a long tube contain gas at 
+P14 65:1076 \solution According to (14.14) and (14.16), the heat flux 
+P15 71:1185 \problem At the initial instant $t = 0$, a gas occupies th
+P15 71:1187 \solution If collisions are neglected, the transport equat
+P15 71:1197 \problem Determine the force acting on a sphere of radius 
+P15 71:1199 \solution The total resistance to the motion of the sphere
+P15 71:1201 \problem Determine the speed of movement, in a rarefied ga
+P15 71:1203 \solution The speed $V$ of the disc (in the direction perp
+P15 72:1208 \problem Calculate the value $\alpha_0$ of the coefficient
+P15 72:1210 \solution The amount of energy contributed per unit time b
+P15 72:1218 \problem The same as Problem 4, but for the coefficients $
+P15 72:1220 \solution The normal component of the momentum contributed
+P15 72:1226 \problem The same as Problem 4, but for the coefficients $
+P15 72:1228 \solution We take coordinates in which the body is at rest
+P15 73:1249 \problem Assuming complete accommodation, determine the te
+P15 73:1251 \solution Proceeding as in Problem 4, we have for the ener
+P15 73:1253 \problem Determine the quantity of gas flowing per unit ti
+P15 73:1255 \solution The speed distribution of the molecules reflecte
+P15 74:1285 \problem Assuming complete accommodation, find the frictio
+P15 74:1287 \solution Let plane 1 (at temperature $T_1$) be at rest, a
+P15 75:1300 \problem Assuming complete accommodation, determine the he
+P15 75:1302 \solution With complete accommodation, the molecules incid
+P15 75:1306 \problem Determine the gas density on the axis behind a ci
+P15 75:1308 \solution When $V \gg v_T$, the particles reflected from t
+P19 92:1610 \problem Determine the density correlation function in a m
+P19 92:1612 \solution For a monatomic gas, the quantities $\Gamma$ are
+P19 92:1619 \problem The same as Problem 1, but for a collision integr
+P19 92:1621 \solution Equation (19.16) reduces to an algebraic equatio
+P21 101:65 \problem Determine the diffusion coefficient in momentum s
+P21 101:67 \solution As shown in the text, under the conditions state
+P21 101:73 \problem Use the Fokker-Planck equation to determine the m
+P21 101:75 \solution When an external field is present, a term $F \cd
+P24 114:325 \problem Find the radiative recombination coefficient for 
+P24 114:327 \solution The cross-section for recombination of a slow el
+P24 114:331 \problem Determine the recombination coefficient given by 
+P24 114:333 \solution The ``diffusion coefficient'' $B(\epsilon)$ is c
+P30 136:236 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P30 136:240 \solution In an isotropic plasma, $f$ is a function only o
+P31 140:311 \problem Find the potential of the electric field due to a
+P31 140:312 SOLUTION. When the plasma polarization is taken into accou
+P31 140:320 \problem Calculate the transverse permittivity of a plasma
+P31 140:322 \solution With the electron polarization $P = -j/\ii \omeg
+P31 141:337 \problem Determine the permittivity of an ultra-relativist
+P31 141:339 \solution The transport equation retains its form (27.9) e
+P31 141:347 \problem Find the imaginary part of $\epsilon_i$ for a non
+P31 141:349 \solution From (29.9), which is valid for any electron spe
+P32 144:415 \problem Determine the dispersion relation for transverse 
+P32 144:417 \solution For transverse waves, the dispersion relation is
+P32 144:425 \problem Find the dispersion relation for plasma waves in 
+P32 144:427 \solution When $\omega \gg ck$, the formula in \S{}31, Pro
+P32 145:438 \problem The same as Problem 2, but for transverse waves.
+P32 145:440 \solution With the expression for $\epsilon_\ii (\omega, k
+P38 163:795 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P39 169:927 where we must have $n < s$; see QM, \S{}23, Problem 4. Wit
+P39 170:941 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P39 170:945 \solution The dispersion coefficient $\beta$ is found from
+P40 174:1043 see \S{}31, Problem 1. For the potential $\varphi(r)$ as a
+P40 175:1061 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P40 175:1065 \solution The function $\omega(k)$ is given by $\epsilon_1
+P41 182:98 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P44 189:251 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P44 189:255 \solution If the imaginary part of the permittivity is sma
+P46 199:456 \problem In the Born case with improved logarithmic accura
+P46 200:460 \solution In calculating $\epsilon''$ when $\omega \gg \nu
+P46 200:488 \problem The same as Problem 1, but in the quasi-classical
+P46 201:496 \problem Determine with improved logarithmic accuracy the 
+P46 201:512 where $A_i$ is an integral which differs from $A$ in Probl
+P50 217:825 \problem Find the rate of energy transfer from electrons w
+P50 218:829 \solution The calculations in \S{}42 remain valid as far a
+P50 218:835 \problem Find the electrical conductivity of a relativisti
+P50 218:837 \solution When we neglect \emph{ee} collisions and go to t
+P55 239:276 \problem Find the permittivity tensor for a magnetoactive 
+P55 239:278 \solution In the zero-order approximation with respect to 
+P55 240:293 \problem Find the anti-Hermitian part of the permittivity 
+P55 240:295 \solution In the relativistic case, the transport equation
+P59 264:760 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P59 264:764 \solution The gradients of the temperature $T$ and the pre
+P60 272:933 \solution Considering a plasma with an electron density gr
+P60 273:949 \problem Determine the transverse diffusion coefficient $D
+P60 273:951 \solution Because the electron-atom interaction is short-r
+P61 276:56 \problem Determine the boundary of the beam instability re
+P61 276:58 \solution For small values of $(\mathbf{k} \cdot \mathbf{V
+P61 277:68 \problem Investigate the stability of ion-sound waves in a
+P64 288:282 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P64 289:288 \solution To establish the dispersion relation, we first w
+P77 336:288 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P77 336:292 \solution Under the conditions stated, we can neglect the 
+P82 361:430 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P82 361:434 \solution The electron transport equation is
+P90 399:1176 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P90 399:1180 \solution The problem amounts to the calculation of $b(p_z
+P92 409:174 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P92 409:178 \solution Similarly to the definitions (92.4), we have for
+P99 437:18 where $\alpha$ is the surface tension coefficient and the 
+P99 440:68 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
+P99 440:72 \solution The thermodynamic formulae are as follows. The c
+P99 440:74 see SP 1, \S{}162, Problem 2. In the present case, $\mu_0$
+B 1 41:593 \{  \begin{aligned} \{F, G\} &= \int f_0(v) f_0(v_1) |\mathbf{v} - \mathbf{v}_1| \Delta(F) \Delta(G) \dd^3p \dd^3p_1 \dd \sigma, \\ \Delta(F) &= F(\mathbf{v}') + F(\mathbf{v}'_1) - F(\mathbf{v}) - F(\mathbf{v}_1). \end{aligned} \right\}\tag{10.11}
+B 1 55:877 \{  \begin{array}{l} (1) \quad \delta_{\alpha\gamma}\delta_{\beta\delta} + \delta_{\alpha\delta}\delta_{\beta\gamma}, \\ (2) \quad \delta_{\alpha\beta}\delta_{\gamma\delta}, \\ (3) \quad \delta_{\alpha\gamma}b_{\beta}b_{\delta} + \delta_{\beta\gamma}b_{\alpha}b_{\delta} + \delta_{\alpha\delta}b_{\beta}b_{\gamma} + \delta_{\beta\delta}b_{\alpha}b_{\gamma}, \\ (4) \quad \delta_{\alpha\beta}b_{\gamma}b_{\delta} + \delta_{\gamma\delta}b_{\alpha}b_{\beta}, \\ (5) \quad b_{\alpha}b_{\beta}b_{\gamma}b_{\delta}, \\ (6) \quad b_{\alpha\gamma}\delta_{\beta\delta} + b_{\beta\gamma}\delta_{\alpha\delta} + b_{\alpha\delta}\delta_{\beta\gamma} + b_{\beta\delta}\delta_{\alpha\gamma}, \\ (7) \quad b_{\alpha\gamma}b_{\beta}b_{\delta} + b_{\beta\gamma}b_{\alpha}b_{\delta} + b_{\alpha\delta}b_{\beta}b_{\gamma} + b_{\beta\delta}b_{\alpha}b_{\gamma}, \end{array} \right\}\tag{13.17}
+B 1 69:1159 \{  \begin{aligned} \alpha_0 > \alpha, \quad \delta_0 > \delta, \quad \theta_0 > 0, \\ T(\alpha_0 - \alpha)(\delta_0 - \delta) > (\beta_0 - \beta)^2. \end{aligned} \right\}\tag{15.10}
+B 1 82:1419 \{  \begin{aligned} \mathbf{r}_a \rightarrow \bar{\mathbf{r}}_a &= \mathbf{r}_{a0} + (\mathbf{p}_{a0}/m)(t - t_0), \\ \mathbf{p}_a \rightarrow \bar{\mathbf{p}}_a &= \mathbf{p}_{a0}. \end{aligned} \right\}\tag{17.3}
+B 1 96:1687 \{  \begin{aligned} \varphi &= f_{01}\Delta f_{02} + f_{02}\Delta f_{01}, \\ \Delta f_0 &= \frac{\partial f_0}{\partial \mathcal{N}} \Delta \mathcal{N} + \frac{\partial f_0}{\partial T} \Delta T + \frac{\partial f_0}{\partial \mathbf{v}} \cdot \Delta \mathbf{V}, \end{aligned} \right\}\tag{20.11}
+B 2 99:27 \{  \begin{aligned} s_\alpha &= -\tilde{A}_\alpha f - \frac{\partial}{\partial p_\beta} (B_{\alpha\beta} f) \\ &= -A_\alpha f - B_{\alpha\beta} \partial f / \partial p_\beta, \\ A_\alpha &= \tilde{A}_\alpha + \partial B_{\alpha\beta} / \partial p_\beta. \end{aligned} \right\}\tag{21.5}
+B 2 106:161 \{  \begin{aligned} f_0(p) &= A \exp(-3\epsilon^2/\gamma^2 T^2), \\ A &= 3^{3/4} N_e / 2^{3/2} \pi \Gamma(\frac{3}{4}) (m \gamma T)^{3/2}, \end{aligned} \right\}\tag{22.18}
+B 2 115:350 \{  \begin{aligned} \partial N_e / \partial t + \nabla\cdot i_e &= 0, \\ \partial N_i / \partial t + \nabla\cdot i_i &= 0, \end{aligned} \right\}\tag{25.1}
+B 2 115:352 \{  \begin{aligned} i_e &= -N_e b_e e \mathbf{E} - D_e \nabla N_e, \\ i_i &= N_i b_i e \mathbf{E} - D_i \nabla N_i, \end{aligned} \right\}\tag{25.2}
+B 3 126:45 \{  \begin{aligned} \frac{\partial f_e}{\partial t} + \mathbf{v} \cdot \frac{\partial f_e}{\partial \mathbf{r}} - e \left( \mathbf{E} + \frac{\mathbf{v} \times \mathbf{B}}{c} \right) \cdot \frac{\partial f_e}{\partial \mathbf{p}} &= 0, \\ \frac{\partial f_i}{\partial t} + \mathbf{v} \cdot \frac{\partial f_i}{\partial \mathbf{r}} + ze \left( \mathbf{E} + \frac{\mathbf{v} \times \mathbf{B}}{c} \right) \cdot \frac{\partial f_i}{\partial \mathbf{p}} &= 0. \end{aligned} \right\}\tag{27.9}
+B 3 127:51 \{  \begin{aligned} \rho &= e \int (zf_i - f_e) \dd^3p, \\ \mathbf{j} &= e \int (zf_i - f_e) \mathbf{v} \dd^3p. \end{aligned} \right\}\tag{27.11}
+B 3 127:65 \{  \begin{aligned} \nabla\times  \mathbf{E} &= -(1/c)\partial \mathbf{B} / \partial t, \quad \nabla\cdot \mathbf{B} = 0, \\ \nabla\times  \mathbf{B} &= (1/c)\partial \mathbf{D} / \partial t, \quad \nabla\cdot \mathbf{D} = 0. \end{aligned} \right\}\tag{28.2}
+B 3 135:213 \{  \begin{aligned} \delta w &= -\frac{e}{m} \text{re} \frac{E(t, x_0)}{ik(w_0 - \omega/k) + \delta}, \\ \delta x &= -\frac{e}{m} \text{re} \frac{E(t, x_0)}{[ik(w_0 - \omega/k) + \delta]^2}. \end{aligned} \right\}\tag{30.8}
+B 3 139:296 \{  \begin{aligned} v_{Ti} &= (T_i/M)^{1/2}, & a_i &= v_{Ti}/\Omega_i = [T_i/4\pi N_i(ze)^2]^{1/2}, \\ \Omega_i^2 &= 4\pi N_i(ze)^2/M, \end{aligned} \right\}\tag{31.12}
+B 3 141:344 \{  \begin{aligned} \epsilon'(\omega, k) - 1 &= \frac{4\pi N_e e^2}{k^2 T_e} \left[ 1 + \frac{\omega}{2kc} \log \left| \frac{\omega - ck}{\omega + ck} \right| \right], \\ \epsilon''(\omega, k) &= \pi\omega/2kc \quad \text{when } \omega/k < c, \\ &= 0 \quad \text{when } \omega/k > c. \end{aligned} \right\}\tag{7}
+B 3 141:346 \{  \begin{aligned} \epsilon'(\omega, k) - 1 &= \frac{\pi e^2 N_e c}{\omega k T_e} \left[ \left( 1 - \frac{\omega^2}{c^2 k^2} \right) \log \left| \frac{\omega - ck}{\omega + ck} \right| - \frac{2\omega}{ck} \right], \\ \epsilon''(\omega, k) &= \pi(1 - \omega^2/c^2 k^2) \quad \text{when } \omega/k < c, \\ &= 0 \quad \text{when } \omega/k > c. \end{aligned} \right\}\tag{8}
+B 3 154:631 \{  \begin{aligned} A(t) &\propto \exp[-\gamma(k_3)(t - \tau')] & \text{as } t - \tau' \rightarrow \infty, \\ A(t) &\propto \exp[-(k_3/k_1)\gamma(k_1)(\tau' - t)] & \text{as } t - \tau' \rightarrow -\infty. \end{aligned} \right\}\tag{35.21}
+B 4 204:563 \{  \begin{aligned} \epsilon' &= 1 - \Omega_i^2 / \omega^2 + 1/k^2 a_e^2, \\ \epsilon'' &= \sqrt{\frac{\pi}{2}} \frac{\omega}{k^3} \left\{ \frac{\Omega_e^2}{v_{Te}^3} + \frac{\Omega_i^2}{v_{Ti}^3} \exp(-\omega^2 / 2k^2 v_{Ti}^2) \right\}. \end{aligned} \right\}\tag{47.8}
+B 4 210:687 \{  \begin{aligned} \langle E_{k\alpha} E^*_{k'\beta} \rangle &= (2\pi)^3 (E^2)_k \frac{k_\alpha k_\beta}{k^2} \delta(k-k'), \\ \langle E_{k\alpha} E_{k'\beta} \rangle &= 0. \end{aligned} \right\}\tag{49.11}
+B 5 227:25 \{  \begin{aligned} \epsilon'_{\alpha\beta}(\omega; \mathbf{B}) &= \epsilon'_{\beta\alpha}(\omega; \mathbf{B}) = \epsilon'_{\alpha\beta}(\omega; -\mathbf{B}), \\ \epsilon''_{\alpha\beta}(\omega; \mathbf{B}) &= -\epsilon''_{\beta\alpha}(\omega; \mathbf{B}) = -\epsilon''_{\alpha\beta}(\omega; -\mathbf{B}). \end{aligned} \right\}\tag{52.5}
+B 5 227:33 \{  \begin{aligned} \epsilon_{xx} &= \epsilon_{yy} = \epsilon_{\perp}, & \epsilon_{zz} &= \epsilon_{\parallel}, \\ \epsilon_{xy} &= -\epsilon_{xx} = ig, & \epsilon_{xz} &= \epsilon_{yz} = 0. \end{aligned} \right\}\tag{52.8}
+B 5 228:49 \{  \begin{aligned} \epsilon_1 &= 1 - \frac{\Omega_e^2}{\omega^2 - \omega_{Be}^2} - \frac{\Omega_i^2}{\omega^2 - \omega_{Bi}^2}, \\ \epsilon_i &= 1 - \frac{\Omega_e^2 + \Omega_i^2}{\omega^2}, \\ g &= \frac{\omega_{Be}\Omega_e^2}{\omega(\omega^2 - \omega_{Be}^2)} - \frac{\omega_{Bi}\Omega_i^2}{\omega(\omega^2 - \omega_{Bi}^2)}. \end{aligned} \right\}\tag{52.11}
+B 5 232:133 \{  \begin{aligned} g_s &= Q_s / i(\alpha + s), \\ Q_s(v_z, v_\perp) &= \frac{1}{2\pi} \int_0^{2\pi} \e^{i(\beta \sin \tau - s\tau)} Q(v_z, v_\perp, \tau) \dd \tau. \end{aligned} \right\}\tag{53.16}
+B 5 233:150 \{  \begin{aligned} \delta f &= Q_n \frac{\omega_{Be} \exp[i\{n\varphi - (k_\perp v_\perp / \omega_{Be}) \sin \varphi\}]}{i[k_z v_z - (\omega - n\omega_{Be})]}, \\ Q_n &= \frac{1}{2\pi} \int_0^{2\pi} \exp[-i\{n\tau - (k_\perp v_\perp / \omega_{Be}) \sin \tau\}] Q(v_z, v_\perp, \tau) \dd \tau. \end{aligned} \right\}\tag{53.19}
+B 5 234:178 \{  \begin{aligned} \kappa_{xx} &= \cos \tau - (k_\perp r_{Be})^2 \sin^2 \tau, \\ \kappa_{yy} &= \cos \tau + 4(k_\perp r_{Be})^2 \sin^4 \frac{1}{2}\tau, \\ \kappa_{zz} &= 1 - (k_z r_{Be})^2 \tau^2, \\ \kappa_{xy} &= -\kappa_{yx} = -\sin \tau + 2(k_\perp r_{Be})^2 \sin \tau \sin^2 \frac{1}{2}\tau, \\ \kappa_{xz} &= \kappa_{zx} = -k_z k_\perp r_{Be}^2 \tau \sin \tau, \\ \kappa_{yz} &= -\kappa_{zy} = -2k_z k_\perp r_{Be}^2 \tau \sin^2 \frac{1}{2}\tau; \end{aligned} \right\}\tag{54.6}
+B 5 235:190 \{  \begin{aligned} \epsilon_{xy}(\mathbf{B}_0) &= -\epsilon_{yx}(-\mathbf{B}_0), \\ \epsilon_{xz}(\mathbf{B}_0) &= -\epsilon_{zx}(-\mathbf{B}_0), \\ \epsilon_{yz}(\mathbf{B}_0) &= \epsilon_{zy}(-\mathbf{B}_0). \end{aligned} \right\}\tag{54.8}
+B 5 237:240 \{  \begin{aligned} \epsilon_{xx} - 1 &= \epsilon_{yy} - 1 = i\epsilon_{xy} = \frac{\Omega_e^2}{2\omega(\omega - \omega_{Be})} F\left(\frac{\omega - \omega_{Be}}{\sqrt{2v_{Te}}|k_z|}\right), \\ \epsilon_{zz} - 1 &= \epsilon_{xz} = \epsilon_{vz} = 0. \end{aligned} \right\}\tag{55.7}
+B 5 243:368 \{  \begin{aligned} \omega_2^2 &\equiv \omega_{2h}^2 = \omega_{Be}^2(\Omega_i^2 + \omega_{Bi}^2)/(\Omega_e^2 + \omega_{Be}^2), \\ \omega_3^2 &= \Omega_e^2 \omega_{Bi}^2 \cos^2 \theta / (\Omega_e^2 + \omega_{Be}^2). \end{aligned} \right\}\tag{56.15}
+B 5 245:393 \{  \begin{aligned} (\omega/k)_{\text{I}} &= u_A |\cos \theta| / (1 + u_A^2/c^2)^{1/2}, \\ (\omega/k)_{\text{II}} &= u_A / (1 + u_A^2/c^2)^{1/2}, \end{aligned} \right\}\tag{56.17}
+B 5 245:399 \{  \begin{aligned} (\omega/k)_A^2 &= u_A^2 \cos^2 \theta, \\ (\omega/k)_f^2 &= \frac{1}{2} \{u_s^2 + u_A^2 + [(u_s^2 + u_A^2)^2 - 4u_s^2 u_A^2 \cos^2 \theta]^{1/2}\}, \\ (\omega/k)_s^2 &= \frac{1}{2} \{u_s^2 + u_A^2 - [(u_s^2 + u_A^2)^2 - 4u_s^2 u_A^2 \cos^2 \theta]^{1/2}\}, \end{aligned} \right\}\tag{56.19}
+B 5 254:572 \{  \begin{aligned} \sigma'_{xx} &= -\eta_0(V_{zz} - \frac{1}{3} \nabla\cdot \mathbf{V}) + \eta_1(V_{xx} - V_{yy}) + 2\eta_3 V_{xy}, \\ \sigma'_{yy} &= -\eta_0(V_{zz} - \frac{1}{3} \nabla\cdot \mathbf{V}) + \eta_1(V_{xx} - V_{yy}) - 2\eta_3 V_{xy}, \\ \sigma'_{zz} &= 2\eta_0(V_{zz} - \frac{1}{3} \nabla\cdot \mathbf{V}), \\ \sigma'_{xy} &= 2\eta_1 V_{xy} - \eta_3(V_{xx} - V_{yy}), \\ \sigma'_{xz} &= 2\eta_2 V_{xz} + 2\eta_4 V_{yz}, \\ \sigma'_{yz} &= 2\eta_2 V_{yz} - 2\eta_4 V_{xz}. \end{aligned} \right\}\tag{58.16}
+B 5 263:752 \{  \begin{aligned} \eta_1 &= \frac{1}{4} \eta_2 = 2\pi^{1/2} (ze)^4 L_i N_i^2 / (5(MT)^{1/2} \omega_{Bi}^2), \\ \eta_3 &= \frac{1}{2} \eta_4 = N_i T / 2 \omega_{Bi}. \end{aligned} \right\}\tag{59.38}
+B 5 270:882 \{  \begin{aligned} s_{\parallel}^{(\alpha)} &= -\frac{1}{2}N_i \langle (\Delta v_\perp)^2 \rangle^{(\alpha)} \partial f_e / \partial v_{\parallel} + (\Delta v_{\parallel} \langle \Delta J \rangle^{(\alpha)} \partial f_e / \partial J), \\ s_{\perp}^{(\alpha)} &= -\frac{1}{2}N_i \langle (\Delta r \Delta J)^{(\alpha)} \partial f_e / \partial v_{\perp} + \langle (\Delta J)^2 \rangle^{(\alpha)} \partial f_e / \partial J \end{aligned} \right\}\tag{60.22}
+B 6 282:177 \{  \begin{aligned} g(t, x) &= 0 \\ &= \text{constant} \times \delta(x) \e^{-\ii \omega_0 t} \end{aligned} \right\} \quad \text{for } t < 0, \quad \text{for } t > 0.\tag{63.1}
+B 6 284:200 \{  \begin{aligned} \psi(t, x) &\propto \exp\{ik_+(\omega_0)x - \ii \omega_0 t\} & \text{for } x > 0, \\ &\exp\{ik_-(\omega_0)x - \ii \omega_0 t\} & \text{for } x < 0. \end{aligned} \right\}\tag{63.7}
+B 6 286:238 \{  \begin{aligned} \omega_1(k) &= \omega_0 + v_1(k - k_0), \\ \omega_2(k) &= \omega_0 + v_2(k - k_0). \end{aligned} \right\}\tag{64.2}
+B 6 287:255 \{  \begin{array}{l} (A) \epsilon > 0, \quad v_1 v_2 > 0, \\ (B) \epsilon > 0, \quad v_1 v_2 < 0, \\ (C) \epsilon < 0, \quad v_1 v_2 > 0, \\ (D) \epsilon < 0, \quad v_1 v_2 < 0, \end{array} \right\}\tag{64.6}
+B 7 308:277 \{  \begin{aligned} \beta_1 &= \frac{1}{3} \frac{\partial}{\partial T} \sum_g \int \mathbf{k} \cdot u N_0 \frac{\dd^3k}{(2\pi)^3}, \\ \beta_2 &= \frac{1}{3} \frac{\partial}{\partial T} \sum_g \int \frac{k^2}{\omega} N_0 \frac{\dd^3k}{(2\pi)^3}, \\ T \nu_U \beta_2 &= -\frac{1}{3} \sum_g \int \mathbf{k} \cdot I_U(\mathbf{k}) \frac{\dd^3k}{(2\pi)^3}; \end{aligned} \right\}\tag{69.8}
+B 8 324:76 \{  \begin{aligned} i &= \int \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3, \\ q &= \int \epsilon \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3, \\ \Pi_{\alpha\beta} &= \int p_\alpha v_\beta \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3; \end{aligned} \right\}\tag{74.14}
+B 8 334:247 \{  \begin{aligned} \frac{\partial \tilde{\epsilon}}{\partial \mathbf{p}} &= \frac{\partial \epsilon}{\partial \mathbf{p}} + \mathbf{v}_s, \\ \frac{\partial \tilde{\epsilon}}{\partial \mathbf{r}} &= \frac{\partial \epsilon}{\partial \mathbf{r}} + \frac{\partial}{\partial \mathbf{r}} (\mathbf{p} \cdot \mathbf{v}_s) = \frac{\partial \epsilon}{\partial \rho} \nabla \rho + (\mathbf{p} \cdot \nabla) \mathbf{v}_s. \end{aligned} \right\}\tag{77.4}
+B 9 345:136 \{  \begin{aligned} n &= n_0(\epsilon) + \delta\tilde{n}, & N &= N_0(\omega) + \delta N, \\ \delta\tilde{n} &= -\frac{\partial n_0}{\partial \epsilon} \varphi = \frac{n_0(1 - n_0)}{T} \varphi, \\ \delta N &= -\frac{\partial N_0}{\partial \omega} \chi = \frac{N_0(1 + N_0)}{T} \chi. \end{aligned} \right\}\tag{79.7}
+B 9 370:624 \{  \begin{aligned} \partial g^{(0)} / \partial \tau &= 0, \\ \partial g^{(1)} / \partial \tau &= I(g^{(0)}) + v, \\ \partial g^{(2)} / \partial \tau &= I(g^{(1)}), \dots \end{aligned} \right\}\tag{84.13}
+B 9 370:626 \{  \begin{aligned} g^{(0)} &= C^{(0)}, \\ g^{(1)} &= \int_0^\tau [I(C^{(0)}) + v(\tau)] \dd \tau + C^{(1)}, \\ g^{(2)} &= \int_0^\tau I(g^{(1)}) \dd \tau + C^{(2)}, \dots, \end{aligned} \right\}\tag{84.14}
+B 9 371:648 \{  \begin{aligned} \sigma_{\alpha\beta}^{(s)}(\mathbf{B}) = \sigma_{\beta\alpha}^{(s)}(\mathbf{B}) = \sigma_{\alpha\beta}^{(s)}(-\mathbf{B}), \\ \sigma_{\alpha\beta}^{(a)}(\mathbf{B}) = -\sigma_{\beta\alpha}^{(a)}(\mathbf{B}) = -\sigma_{\alpha\beta}^{(a)}(-\mathbf{B}). \end{aligned} \right\}\tag{84.18}
+B 9 372:668 \{  \begin{aligned} g_x &= (c/eB)p_y + C_x^{(0)} + g_x^{(2)} + \dots, \\ g_y &= -(c/eB)p_x + C_y^{(0)} + g_y^{(2)} + \dots, \\ g_z &= C_z^{(0)} + g_z^{(1)} + \dots ; \end{aligned} \right\}\tag{85.1}
+B 9 375:724 \{  \begin{aligned} \rho_{xz}^{(s)} &= \text{constant}, & \rho_{vz}^{(s)}, \rho_{xz}^{(s)} &= \text{constant}, \\ \rho_{xy}^{(s)}, \rho_{xx}^{(s)}, \rho_{yy}^{(s)} &\propto B^2, \mathbf{b} \propto B. \end{aligned} \right\}\tag{85.7}
+B 9 386:926 \{  \begin{aligned} \sigma_{\alpha\beta} &= -(e^2/\ii \omega m) N_{\alpha\beta}^{(eff)}, \\ N_{\alpha\beta}^{(eff)} &= \int \nu_\alpha \left[ v_F \nu_\beta + \int f(\mathbf{p}_F, \mathbf{p}_F') \nu_\beta' \frac{\dd S_F'}{(2\pi\hbar)^3} \right] \frac{2\dd S_F'}{(2\pi\hbar)^3} \end{aligned}\right\}\tag{87.3}
+B 9 392:1049 \{  \begin{aligned} \omega^{(1)} &= ku_A \sqrt{a_1}, \\ \omega^{(2)} &= ku_A |\cos \theta| \sqrt{a_1}, \end{aligned} \right\}\tag{89.6}
+B 9 398:1158 \{  \begin{aligned} \tilde{\sigma}_{yy} &= \sum_{ex} \sum_{l=1}^{\infty} (-1)^l \sigma_{yy}^{(l)} \cos\left\{l \frac{c S_{ex}}{e\hbar B} \pm \frac{1}{4} \pi\right\}, \\ \sigma_{yy}^{(l)} &= \frac{2^{5/2} \pi^{1/2} (e\hbar)^{1/2} b_{ex}}{c^{1/2} B^{3/2} l^{1/2}} \left| \frac{\partial^2 S}{\partial p_z^2} \right|_{ex}^{-1/2} \frac{\lambda_l}{\sinh \lambda_l} \cos(\pi l \xi_{ex} m_{ex}^* l m), \\ \lambda_l &= 2\pi^2 l T / \hbar \omega_B, \quad \omega_B = eB / m_{ex}^* c, \end{aligned} \right\}\tag{90.22}
+B 10 406:117 \{  \begin{aligned} \ii G_{12}^R &= \left\{ \begin{array}{cc} \langle \hat{\Psi}_1 \hat{\Psi}_2^+ \pm \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle, & t_1 > t_2, \\ 0, & t_1 < t_2; \end{array}  \\ \ii G_{12}^A &= \left\{ \begin{array}{cc} 0, & t_1 > t_2, \\ -\langle \hat{\Psi}_1 \hat{\Psi}_2^+ \pm \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle, & t_1 < t_2. \end{array}  \end{aligned}\right\}\tag{92.10}
+B 10 406:121 \{  \begin{aligned} G^R &= G^{+-} - G^{-+} = G^{+-} - G^{++}, \\ G^A &= G^{--} - G^{++} = G^{-+} - G^{++}. \end{aligned} \right\}\tag{92.12}
+B 11 423:31 \{  \begin{aligned} & \left[ -\frac{\partial}{\partial \tau} + \frac{\Delta}{2m} + \mu \right] \mathcal{G}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') + \Delta \bar{\mathcal{F}}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') \\ & = -\frac{ie}{mc} \mathbf{A}(\tau, \mathbf{r}) \cdot \nabla \mathcal{G}^{(0)}(\tau - \tau', \mathbf{r} - \mathbf{r}'), \\ & \left[ \frac{\partial}{\partial \tau} + \frac{\Delta}{2m} + \mu \right] \bar{\mathcal{F}}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') - \Delta \mathcal{G}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') \\ & = \frac{ie}{mc} \mathbf{A}(\tau, \mathbf{r}) \cdot \nabla \bar{\mathcal{F}}^{(0)}(\tau - \tau', \mathbf{r} - \mathbf{r}'). \end{aligned} \right\}\tag{96.10}
+B 11 424:41 \{  \begin{aligned} & \left[ i(\zeta'_s + \frac{1}{2}\zeta_s) - \frac{1}{2m}(\mathbf{p} + \frac{1}{2}\mathbf{k})^2 + \mu \right] g(\zeta'_s, \mathbf{p}) + \Delta f(\zeta'_s, \mathbf{p}) \\ &= \frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{k}) \mathcal{G}^{(0)}(\zeta'_s - \frac{1}{2}\zeta_s, \mathbf{p} - \frac{1}{2}\mathbf{k}), \\ & \left[ -i(\zeta'_s + \frac{1}{2}\zeta_s) - \frac{1}{2m}(\mathbf{p} + \frac{1}{2}\mathbf{k})^2 + \mu \right] f(\zeta'_s, \mathbf{p}) - \Delta f(\zeta'_s, \mathbf{p}) \\ &= -\frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{k}) \bar{\mathcal{F}}^{(0)}(\zeta'_s - \frac{1}{2}\zeta_s, \mathbf{p} - \frac{1}{2}\mathbf{k}). \end{aligned} \right\}\tag{96.13}
+B 11 424:45 \{  \begin{aligned} \mathcal{G}^{(0)}(\zeta_s, \mathbf{p}) &= -(i\zeta_s + \eta)/(\zeta_s^2 + \epsilon^2), \\ \bar{\mathcal{F}}^{(0)}(\zeta_s, \mathbf{p}) &= \Delta/(\zeta_s^2 + \epsilon^2), \end{aligned} \right\}\tag{96.14}
+B 11 427:87 \{  \begin{aligned} G^R(\omega, \mathbf{p}) &= \frac{u_p^2}{\omega - \epsilon + i0} + \frac{v_p^2}{\omega + \epsilon + i0'} \\ F^{+R}(\omega, \mathbf{p}) &= \frac{\Delta}{2\epsilon} \left[ \frac{1}{\omega + \epsilon + i0} - \frac{1}{\omega - \epsilon + i0} \right], \end{aligned} \right\}\tag{96.23}
+B 11 427:89 \{  \begin{aligned} u_p^2 \\ v_p^2 \end{aligned} \right\} = \frac{1}{2}(1 \pm \eta/\epsilon).
