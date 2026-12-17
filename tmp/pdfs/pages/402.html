@@ -1,0 +1,45 @@
+<div data-bbox="34 20 77 38" data-label="Page-Header">§91</div>
+<div data-bbox="313 20 627 40" data-label="Page-Header">The Matsubara Susceptibility</div>
+<div data-bbox="864 20 909 38" data-label="Page-Header">393</div>
+<div data-bbox="58 52 581 71" data-label="Text">
+<p>The value averaged over the Gibbs distribution is</p>
+</div>
+<div data-bbox="356 85 907 106" data-label="Equation-Block">
+<math display="block">\bar{x}(\tau) = \text{tr}\{e^{\dot{H}T} \hat{x}^M(\tau)\}. \quad (91.12)</math>
+</div>
+<div data-bbox="34 123 402 142" data-label="Text">
+<p>According to SP 2 (38.6), we have</p>
+</div>
+<div data-bbox="294 155 664 216" data-label="Equation-Block">
+<math display="block">\begin{aligned} e^{-\dot{H}T} &amp;= e^{-\dot{H}_0 T} \hat{\sigma}(1/T, 0) \\ &amp;\approx e^{-\dot{H}_0 T} \left( 1 - \int_0^{WT} \hat{V}_0^M(\tau') d\tau' \right), \end{aligned}</math>
+</div>
+<div data-bbox="34 234 299 253" data-label="Text">
+<p>and by (91.8) and (91.11)</p>
+</div>
+<div data-bbox="186 268 766 302" data-label="Equation-Block">
+<math display="block">\hat{x}^M(\tau) \approx \hat{x}_0^M(\tau) - \int_0^T \{\hat{x}_0^M(\tau) \hat{V}_0^M(\tau') - \hat{V}_0^M(\tau') \hat{x}_0^M(\tau)\} d\tau'.</math>
+</div>
+<div data-bbox="34 318 802 338" data-label="Text">
+<p>Substitution of these expressions in (91.12) gives with the same accuracy</p>
+</div>
+<div data-bbox="185 354 754 430" data-label="Equation-Block">
+<math display="block">\begin{aligned} \bar{x}(\tau) &amp;= \text{tr} \left\{ e^{-\dot{H}_0 T} \left[ \int_0^T [\hat{V}_0^M(\tau') \hat{x}_0^M(\tau) - \hat{x}_0^M(\tau) \hat{V}_0^M(\tau')] d\tau' \right. \right. \\ &amp;\quad \left. \left. - \int_0^{WT} \hat{V}_0^M(\tau') \hat{x}_0(\tau) d\tau' \right] \right\}. \end{aligned}</math>
+</div>
+<div data-bbox="34 448 909 504" data-label="Text">
+<p>In the first integral, the variable <math>\tau' &lt; \tau</math>; in the second, we divide the range of integration into those from 0 to <math>\tau</math> and from <math>\tau</math> to <math>1/T</math>. After cancelling, and substituting for <math>\hat{V}_0(\tau)</math> from (91.5), we see that the result may be written</p>
+</div>
+<div data-bbox="280 514 910 551" data-label="Equation-Block">
+<math display="block">\bar{x}(\tau) = \int_0^{WT} f(\tau') \langle T, \hat{x}_0^M(\tau) \hat{x}_0^M(\tau') \rangle d\tau'; \quad (91.13)</math>
+</div>
+<div data-bbox="34 569 912 678" data-label="Text">
+<p>the operator <math>T</math>, of chronological ordering with respect to <math>\tau</math> places the factors in order of increasing <math>\tau</math> from right to left, without changing the sign of the product. The averaging in (91.13) is over the Gibbs distribution with the Hamiltonian <math>\hat{H}_0</math>. The result of the averaging depends only on the difference <math>\tau - \tau'</math>. Finally, putting <math>f(\tau')</math> in the form of the Fourier expansion (91.6), we obtain the required formula for the Matsubara susceptibility:</p>
+</div>
+<div data-bbox="278 692 912 729" data-label="Equation-Block">
+<math display="block">\alpha_M(\xi_s) = \int_0^{WT} e^{i\xi_s \tau} \langle T, \hat{x}_0^M(\tau) \hat{x}_0^M(0) \rangle d\tau. \quad (91.14)</math>
+</div>
+<div data-bbox="34 748 914 821" data-label="Text">
+<p>We see that <math>\alpha_M(\xi_s)</math> is expressed in terms of the Fourier component of the Matsubara Green's function constructed from the operators <math>\hat{x}</math>; cf. the definition in SP 2 (37.2). Note the difference from formula (91.3) for <math>\alpha(\omega)</math>, which contains the retarded (with respect to the time <math>t</math>) commutator, not the chronological product.</p>
+</div>
+<div data-bbox="34 819 916 892" data-label="Text">
+<p>To deal with the second part of the problem, that is, to find the relation between the functions <math>\alpha(\omega)</math> and <math>\alpha_M(\xi_s)</math>, we must start from (91.3) and (91.1), and express these functions in terms of the matrix elements of the operator <math>\hat{x}</math>. We shall not give the relevant calculations here, since they are practically identical with earlier similar</p>
+</div>

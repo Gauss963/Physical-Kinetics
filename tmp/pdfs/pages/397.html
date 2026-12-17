@@ -1,0 +1,47 @@
+<div data-bbox="55 8 96 24" data-label="Page-Header">388</div>
+<div data-bbox="459 8 536 23" data-label="Page-Header">Metals</div>
+<div data-bbox="53 37 964 74" data-label="Text">
+<p>because of the integration over both variables <math>p_z</math> and <math>p'_z</math>, the function <math>a</math> may be regarded as symmetrical with respect to them.</p>
+</div>
+<div data-bbox="53 73 964 109" data-label="Text">
+<p>The oscillatory part <math>\tilde{\sigma}_{yy}</math> of this expression is separated by means of the Poisson summation formula (cf. SP 2, § 63):</p>
+</div>
+<div data-bbox="218 126 964 162" data-label="Equation-Block">
+<math display="block">\frac{1}{2}F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) dx + 2 \operatorname{re} \sum_{l=1}^{\infty} \int_0^x F(x) e^{2\pi ilx} dx, \quad (90.17)</math>
+</div>
+<div data-bbox="53 181 964 217" data-label="Text">
+<p>and arises from the sum over <math>l</math> in this formula, whereas the averaged <math>\tilde{\sigma}_{yy}</math> comes from the first (integral) term.</p>
+</div>
+<div data-bbox="53 217 964 307" data-label="Text">
+<p>We shall suppose that the oscillation amplitude is small in comparison with the averaged <math>\tilde{\sigma}_{yy}</math>; this imposes a certain condition on the magnetic field strength (see (90.26)). It is then sufficient to take account of the oscillatory part in only one of the sums over <math>n</math> and <math>n'</math> in (90.16). Using the symmetry of <math>a</math> with respect to <math>p_z</math> and <math>p'_z</math>, and defining <math>b</math> by analogy with (90.15), we have</p>
+</div>
+<div data-bbox="389 324 964 360" data-label="Equation-Block">
+<math display="block">\tilde{\sigma}_{yy} = \frac{4}{B^2} \operatorname{re} \sum_{l=1}^{\infty} \sum_{\sigma=\pm l} \tilde{J}_{n\sigma}, \quad (90.18)</math>
+</div>
+<div data-bbox="53 377 558 397" data-label="Text">
+<p>where <math>\tilde{J}_{n\sigma}</math> is the oscillatory part of the integral</p>
+</div>
+<div data-bbox="262 414 746 449" data-label="Equation-Block">
+<math display="block">J_{n\sigma} = - \int_0^{\infty} dn \int b(\epsilon_{n\sigma}, p_z) \frac{\partial n_0(\epsilon_{n\sigma}) \partial \epsilon_{n\sigma}}{\partial \epsilon} \frac{\partial \epsilon_{n\sigma}}{\partial n} e^{2\pi in} dp_z.</math>
+</div>
+<div data-bbox="53 468 964 542" data-label="Text">
+<p>With <math>\epsilon(n, p_z)</math> from (90.8) as a variable of integration in place of <math>n</math>, we integrate by parts with respect to <math>\epsilon</math> (and can regard the slowly varying factor <math>b</math> as a constant). The integrated term does not give an oscillatory dependence on the field (and is only a small correction to <math>\tilde{\sigma}_{yy}</math>); omitting it, we have</p>
+</div>
+<div data-bbox="271 562 964 599" data-label="Equation-Block">
+<math display="block">\tilde{J}_{l\sigma} = 2\pi il \int_0^x \int \frac{b(\epsilon, p_z)}{\exp[(\epsilon - \mu_{\sigma})/T] + 1} \frac{\partial n}{\partial \epsilon} dp_z d\epsilon. \quad (90.19)</math>
+</div>
+<div data-bbox="53 621 333 640" data-label="Text">
+<p>Here <math>\mu_{\sigma} = \mu - \sigma\beta\xi B</math>, and</p>
+</div>
+<div data-bbox="383 657 964 691" data-label="Equation-Block">
+<math display="block">n(\epsilon, p_z) = \frac{cS(\epsilon, p_z)}{2\pi e\hbar B} - \frac{1}{2} \quad (90.20)</math>
+</div>
+<div data-bbox="53 715 964 752" data-label="Text">
+<p>(cf. (90.9)); in the argument of the function <math>b(\epsilon_{n\sigma}, p_z)</math>, the term <math>\beta\xi B</math> has been neglected in comparison with the large quantity <math>\epsilon</math>.</p>
+</div>
+<div data-bbox="53 751 964 823" data-label="Text">
+<p>The integration over <math>p_z</math> in (90.19) is carried out in exactly the same way as that which occurred in SP 2 (63.8) in the study of the de Haas-van Alphen effect. The integral is governed by the ranges near the points <math>p_z = p_{zex}(\epsilon)</math> at which <math>n(\epsilon, p_z)</math> (i.e. the cross-sectional area <math>S</math>) has an extremum as a function of <math>p_z</math>. The result is</p>
+</div>
+<div data-bbox="221 844 964 882" data-label="Equation-Block">
+<math display="block">\tilde{J}_{l\sigma} = \sum_{ex} \int_0^{\infty} \frac{2\pi i \sqrt{l} \exp\{2\pi il n_{ex} \pm (1/4)i\pi\} b_{ex}(\epsilon)}{\{\exp[(\epsilon - \mu_{\sigma})/T] + 1\} \cdot |\partial^2 n/\partial p_z^2|_{ex}^{1/2}} \frac{dn_{ex}}{d\epsilon} d\epsilon, \quad (90.21)</math>
+</div>

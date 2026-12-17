@@ -1,0 +1,71 @@
+<div data-bbox="81 20 123 37" data-label="Page-Header">390</div>
+<div data-bbox="477 20 550 36" data-label="Page-Header">Metals</div>
+<div data-bbox="81 53 128 68" data-label="Text">
+<p>that</p>
+</div>
+<div data-bbox="377 76 950 96" data-label="Equation-Block">
+<math display="block">\tilde{\sigma}/\bar{\sigma} \sim (\hbar\omega_B/\epsilon_F)^{1/2}(\hbar\omega_B/T)^{1/2}. \quad (90.25)</math>
+</div>
+<div data-bbox="81 114 734 132" data-label="Text">
+<p>The requirement that this ratio be small leads to the condition</p>
+</div>
+<div data-bbox="440 148 950 167" data-label="Equation-Block">
+<math display="block">\hbar\omega_B \ll (\epsilon_F T)^{1/2}. \quad (90.26)</math>
+</div>
+<div data-bbox="450 203 577 219" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="81 231 950 274" data-label="Text">
+<p>Determine the transverse conductivity of an electron gas with a quadratic dispersion relation (<math>\epsilon = p^2/2m</math>). The electrons are scattered isotropically by impurity atoms, with a cross-section that is independent of the energy.</p>
+</div>
+<div data-bbox="81 272 950 355" data-label="Text">
+<p>SOLUTION. The problem amounts to the calculation of <math>b(p_z)</math> in (90.15) and (90.23). With a quadratic dispersion relation, <math>p = mv</math>, and <math>\bar{p} = 0</math> since the mean velocity along a closed trajectory is <math>\bar{v} = 0</math>; hence, by (90.12), <math>\kappa = cP_x/e</math>. According to the discussion in the text, when calculating the mean value of <math>(\kappa - \kappa')^2</math> we can regard the scattering process as independent of the magnetic field. The difference between <math>P</math> and <math>p</math> is then unimportant; if the position of the scattering atom is taken as <math>r = 0</math>, we have <math>P = p</math>.</p>
+</div>
+<div data-bbox="81 353 952 396" data-label="Text">
+<p>In the case under consideration, the scattering probability has the form <math>v_{\sigma_0}do'/4\pi</math>, where <math>do'</math> is the solid-angle element for directions of the momentum <math>p'</math> after scattering, and <math>\sigma_0</math> is the constant total scattering cross-section. This expression may be put in the equivalent form</p>
+</div>
+<div data-bbox="391 406 640 422" data-label="Equation-Block">
+<math display="block">(\sigma_0/4\pi m) dp' d\varphi' \delta(\epsilon - \epsilon') d\epsilon',</math>
+</div>
+<div data-bbox="81 433 950 464" data-label="Text">
+<p>where <math>\varphi'</math> is the azimuthal angle for the direction of <math>p'</math> in the <math>xy</math>-plane, and it here replaces (90.11). Similarly, we write the volume element in <math>p</math>-space as <math>d^3p \rightarrow m dp_z d\varphi d\epsilon</math>, and</p>
+</div>
+<div data-bbox="415 473 616 490" data-label="Equation-Block">
+<math display="block">p_x = (2m\epsilon - p_z^2)^{1/2} \cos \varphi.</math>
+</div>
+<div data-bbox="81 505 196 519" data-label="Text">
+<p>We then find</p>
+</div>
+<div data-bbox="269 531 756 561" data-label="Equation-Block">
+<math display="block">a(\epsilon, p_z, p_z^2) = \frac{c^2 \sigma_0}{8\pi e^2} \int (p_x - p_z^2)^2 \frac{d\varphi d\varphi'}{2\pi\hbar} = \frac{\sigma_0 c^2}{8e^2\hbar} (4m\epsilon - p_z^2 - p_z^2)</math>
+</div>
+<div data-bbox="83 566 120 580" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="364 590 669 663" data-label="Equation-Block">
+<math display="block">\begin{aligned} b(\epsilon, p_z) &amp;= e^2 N_{\text{imp}} \int_{-\sqrt{2m\epsilon}}^{\sqrt{2m\epsilon}} a dp_z' (2\pi\hbar)^2 \\ &amp;= \frac{c^2 \sqrt{2m\epsilon}}{16\pi^2\hbar^3} \left( \frac{10}{3} m\epsilon - p_z^2 \right), \end{aligned}</math>
+</div>
+<div data-bbox="83 676 433 691" data-label="Text">
+<p>where <math>1 = 1/\sigma_0 N_{\text{imp}}</math> is the mean free path.</p>
+</div>
+<div data-bbox="103 689 551 705" data-label="Text">
+<p>The averaged conductivity is calculated from (90.15):</p>
+</div>
+<div data-bbox="448 716 588 732" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{yy} = c^2 p_T N/B^2 l,</math>
+</div>
+<div data-bbox="83 741 952 773" data-label="Text">
+<p>where <math>N = p_T^3/3\pi^2\hbar^3</math> is the number density of electrons. The cross-sectional area of the Fermi sphere is greatest at <math>p_z = 0</math>, and <math>S_{ex} = \pi p_F^2</math>. Hence</p>
+</div>
+<div data-bbox="457 783 583 798" data-label="Equation-Block">
+<math display="block">b_{ex} = 5c^2 N/16l.</math>
+</div>
+<div data-bbox="83 810 556 826" data-label="Text">
+<p>The oscillatory part of the conductivity is, form (90.23),</p>
+</div>
+<div data-bbox="425 836 611 865" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{yy} = B^2 \bar{\sigma}_{yy} \frac{5}{6N\epsilon_F} \frac{\partial \tilde{M}_z}{\partial B}.</math>
+</div>
+<div data-bbox="83 877 762 895" data-label="Text">
+<p>That of the magnetization, <math>\tilde{M}_z</math>, for the model in question is given by SP 1 (60.6).</p>
+</div>

@@ -1,0 +1,44 @@
+<div data-bbox="65 9 108 26" data-label="Page-Header">422</div>
+<div data-bbox="412 9 593 27" data-label="Page-Header">Superconductors</div>
+<div data-bbox="65 41 709 60" data-label="Text">
+<p>see SP 2 (51.21). We can therefore write <math>Q(\omega, \mathbf{k})</math> in the form</p>
+</div>
+<div data-bbox="366 80 933 111" data-label="Equation-Block">
+<math display="block">Q(\omega, \mathbf{k}) = \frac{c}{4\pi k} [\beta + \gamma(\omega)], \quad (97.10)</math>
+</div>
+<div data-bbox="65 132 933 206" data-label="Text">
+<p>where <math>\gamma(\omega)</math> is a function that may be calculated and is zero when <math>\omega = 0</math>. Because of this dependence on <math>k</math>, the formula SP 2 (52.6) for the penetration depth <math>\delta</math> remains valid, if we replace <math>\beta</math> by <math>\beta + \gamma(\omega)</math>. However, since <math>\gamma(\omega)</math> is complex (see below), it is natural to use here not <math>\delta</math> itself but the related surface impedance <math>\xi(\omega) = -i\omega\delta/c</math>.</p>
+</div>
+<div data-bbox="65 205 933 280" data-label="Text">
+<p>In the integral which gives the difference <math>Q(\omega, \mathbf{k}) - Q(0, \mathbf{k})</math>, the important range is that of small values of <math>\cos \theta</math>, as in the calculation of <math>Q(0, \mathbf{k})</math> in SP 2, §51, and the integral converges rapidly as <math>\cos \theta</math> increases; we can therefore put <math>\sin \theta = 1</math>, and extend the integration with respect to <math>\cos \theta</math> from <math>-\infty</math> to <math>\infty</math>.</p>
+</div>
+<div data-bbox="89 280 518 299" data-label="Text">
+<p>The integral is transformed by means of</p>
+</div>
+<div data-bbox="281 314 727 336" data-label="Equation-Block">
+<math display="block">d^3p = 2\pi p^2 dp d \cos \theta \approx 2\pi p F^2 m d\eta d \cos \theta</math>
+</div>
+<div data-bbox="65 352 693 374" data-label="Text">
+<p>(<math>\eta = p^2/2m - \mu</math>), and new variables of integration are used:</p>
+</div>
+<div data-bbox="394 392 621 409" data-label="Equation-Block">
+<math display="block">x_1 = \epsilon_+/\Delta, \quad x_2 = \epsilon_-/\Delta.</math>
+</div>
+<div data-bbox="65 415 166 432" data-label="Text">
+<p>We have</p>
+</div>
+<div data-bbox="312 441 691 461" data-label="Equation-Block">
+<math display="block">\eta_+ + \eta_- \approx 2\eta, \quad \eta_+ - \eta_- \approx \hbar k v_F \cos \theta.</math>
+</div>
+<div data-bbox="65 478 933 572" data-label="Text">
+<p>The integration over <math>d\eta d \cos \theta</math> can therefore be replaced by one over <math>d\eta, d\eta/k v_F</math> from <math>-\infty</math> to <math>\infty</math> for each of the variables <math>\eta_+</math> and <math>\eta_-</math>. All terms in the integrand which contain the product <math>\eta_+ \eta_-</math> and are therefore odd functions of these variables then give zero on integration. We can then change to integration from 1 to <math>\infty</math> with respect to each of the variables <math>x_1</math> and <math>x_2</math>, putting</p>
+</div>
+<div data-bbox="335 593 668 673" data-label="Equation-Block">
+<math display="block">\begin{aligned} d\eta d \cos \theta &amp;\rightarrow 4 \frac{\epsilon_+ \epsilon_-}{\hbar k v_F \eta_+ \eta_-} d\epsilon_+ d\epsilon_- \\ &amp;= \frac{4\Delta^2 x_1 x_2 dx_1 dx_2}{\hbar k v_F [(x_1^2 - 1)(x_2^2 - 1)]^{1/2}}. \end{aligned}</math>
+</div>
+<div data-bbox="65 691 493 710" data-label="Text">
+<p>These transformations lead to the result</p>
+</div>
+<div data-bbox="166 736 933 926" data-label="Equation-Block">
+<math display="block">\begin{aligned} \gamma(\omega) &amp;= -3\pi \frac{Ne^2}{mc^2} \frac{\Delta}{\hbar v_F} J, \\ J &amp;= \int_1^\infty \int_1^\infty \frac{dx_1 dx_2}{[(x_1^2 - 1)(x_2^2 - 1)]^{1/2}} \tanh \frac{x_1 \Delta}{2T} \times \\ &amp;\times \left\{ (x_1 x_2 + 1) \left[ \frac{1}{x_1 - x_2 - \bar{\omega} - i0} + \frac{1}{x_1 - x_2 + \bar{\omega} + i0} - P \frac{2}{x_1 - x_2} \right] \right. \\ &amp;\left. + (x_1 x_2 - 1) \left[ \frac{1}{x_1 + x_2 - \bar{\omega} - i0} + \frac{1}{x_1 + x_2 + \bar{\omega} + i0} - \frac{2}{x_1 + x_2} \right] \right\}, \end{aligned} \quad (97.11)</math>
+</div>

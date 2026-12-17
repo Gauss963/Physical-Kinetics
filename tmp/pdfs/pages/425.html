@@ -1,0 +1,38 @@
+<div data-bbox="60 15 102 31" data-label="Page-Header">416</div>
+<div data-bbox="404 14 587 31" data-label="Page-Header">Superconductors</div>
+<div data-bbox="60 47 130 62" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="388 70 950 90" data-label="Equation-Block">
+<math display="block">P_{\pm} = (\zeta'_s \pm \frac{1}{2}\zeta_s, \mathbf{p} \pm \frac{1}{2}\mathbf{k}). \quad (96.17)</math>
+</div>
+<div data-bbox="87 109 779 127" data-label="Text">
+<p>With (96.7), (96.11) and (96.12), we obtain for the current density</p>
+</div>
+<div data-bbox="228 147 773 182" data-label="Equation-Block">
+<math display="block">j(\zeta_s, \mathbf{k}) = -\frac{2eT}{m} \sum_{s'=-\infty}^{\infty} \int p g(\zeta'_s, \mathbf{p}) \frac{d^3p}{(2\pi)^3} - \frac{Ne^2}{mc} A(\zeta_s, \mathbf{k}),</math>
+</div>
+<div data-bbox="62 202 953 315" data-label="Text">
+<p><math>g</math> being given by (96.16). As the vectors <math>\mathbf{j}</math> and <math>\mathbf{A}</math> are transverse to <math>\mathbf{k}</math>, we average in the integrand over the directions of the vector <math>\mathbf{p}_{\perp}</math> in the plane perpendicular to <math>\mathbf{k}</math>. The functions <math>\mathcal{G}^{(0)}</math> and <math>\bar{\mathcal{G}}^{(0)}</math> in (96.16) do not depend on the direction of <math>\mathbf{p}_{\perp}</math>; averaging of the factor <math>\mathbf{p}_{\perp}(\mathbf{p}_{\perp} \cdot \mathbf{A})</math> converts it to <math>Ap^2 \sin^2 \frac{1}{2}\theta</math>, where <math>\theta</math> is the angle between <math>\mathbf{p}</math> and <math>\mathbf{k}</math>. We thus have the following final expression for the Matsubara susceptibility:</p>
+</div>
+<div data-bbox="259 319 953 384" data-label="Equation-Block">
+<math display="block">Q_M(\zeta_s, \mathbf{k}) = \frac{Ne^2}{mc} + \frac{e^2 T}{m^2 c} \int_s \sum_{s'=-\infty}^{\infty} p^2 \sin^2 \theta \times [\mathcal{G}^{(0)}(P_+) \mathcal{G}^{(0)}(P_-) + \bar{\mathcal{G}}^{(0)}(P_+) \bar{\mathcal{G}}^{(0)}(P_-)] d^3p/(2\pi)^3. \quad (96.18)</math>
+</div>
+<div data-bbox="65 403 955 498" data-label="Text">
+<p>Let us now make the analytical continuation of this function from the discrete series of points <math>\zeta_s = 2s\pi T</math> to the whole of the right-hand half of the complex <math>\zeta</math>-plane, i.e. to the upper half of the <math>\omega</math>-plane (<math>\omega = i\zeta</math>). This amounts to the analytical continuation of the integrand in (96.18); let us consider its first term, for example:</p>
+</div>
+<div data-bbox="240 500 953 575" data-label="Equation-Block">
+<math display="block">J_M(\zeta_s) \equiv T \sum_{s'=-\infty}^{\infty} \mathcal{G}_+(\zeta'_s + \frac{1}{2}\zeta_s) \mathcal{G}_-(\zeta'_s - \frac{1}{2}\zeta_s) = T \sum_{s'=-\infty}^{\infty} \mathcal{G}_+((2s' + 1)\pi T) \mathcal{G}_-((2s' + 1)\pi T - \zeta_s). \quad (96.19)</math>
+</div>
+<div data-bbox="67 591 953 629" data-label="Text">
+<p>For brevity, we omit the index (0), and replace the arguments <math>\mathbf{p}_{\pm} = \mathbf{p} \pm \frac{1}{2}\mathbf{k}</math> by suffixes <math>\pm</math>. This expression may be written as the integral</p>
+</div>
+<div data-bbox="275 649 955 682" data-label="Equation-Block">
+<math display="block">J_M(\zeta_s) = \frac{1}{4\pi i} \oint \mathcal{G}_+(z) \mathcal{G}_-(z - \zeta_s) \tan(z/2T) dz, \quad (96.20)</math>
+</div>
+<div data-bbox="66 704 957 816" data-label="Text">
+<p>taken along the three closed contours <math>C_1</math>, <math>C_2</math> and <math>C_3</math> in Fig. 32, which together enclose the infinite set of poles of the factor <math>\tan(z/2T)</math> at the points <math>z = (2s' + 1)\pi T</math> (marked by strokes in the diagram). The residues of the integrand at each pole give corresponding terms in the sum (96.19); at infinity, <math>\mathcal{G}(z) \propto 1/z</math>, and the integral therefore converges. In choosing the contours, we have used the fact that <math>\mathcal{G}(z)</math> is analytic in each of the two half-planes:</p>
+</div>
+<div data-bbox="365 832 647 867" data-label="Equation-Block">
+<math display="block">\mathcal{G}(z) = \begin{cases} G^R(iz), &amp; \text{re } z &gt; 0; \\ G^A(iz), &amp; \text{re } z &lt; 0, \end{cases}</math>
+</div>

@@ -1,0 +1,51 @@
+<div data-bbox="35 18 77 35" data-label="Page-Header">
+<p>§86</p>
+</div>
+<div data-bbox="354 18 607 36" data-label="Page-Header">
+<p>Anomalous Skin Effect</p>
+</div>
+<div data-bbox="900 20 947 36" data-label="Page-Header">
+<p>371</p>
+</div>
+<div data-bbox="35 49 619 68" data-label="Text">
+<p>this pole must be a.oided by writing <math>k \cdot v \rightarrow k \cdot v - i0</math>:†</p>
+</div>
+<div data-bbox="334 84 947 119" data-label="Equation-Block">
+<math display="block">j = ie^2 \int \frac{v(E \cdot v)}{k \cdot v - i0} \frac{\partial n_0}{\partial \epsilon} \frac{2d^3p}{(2\pi\hbar)^3}. \quad (86.13)</math>
+</div>
+<div data-bbox="35 138 949 281" data-label="Text">
+<p>Neglecting as usual the thermal blurring of the equilibrium distribution function, we write <math>\partial n_0 / \partial \epsilon = -\delta(\epsilon - \epsilon_F)</math> and transform the integral over <math>d^3p</math> into one over the Fermi surface by (74.20). According to the usual formula of differential geometry, the area element is <math>dS = do_v/K</math>, where <math>do_v</math> is a solid-angle element for the direction of the normal <math>v</math> to the surface and <math>K</math> is the Gaussian curvature of the surface, i.e. <math>K = 1/R_1R_2</math>, the reciprocal of the product of its principal radii of curvature at the point concerned. Noting also that the direction of the normal at any point on the Fermi surface is the same as that of the velocity <math>v = \underline{\partial\epsilon}/\partial p</math>, we find</p>
+</div>
+<div data-bbox="315 297 947 333" data-label="Equation-Block">
+<math display="block">j = -\frac{2ie^2}{(2\pi\hbar)^3} \int \frac{v(E \cdot v)}{K(v)} \frac{do_v}{k \cdot v - i0}. \quad (86.14)</math>
+</div>
+<div data-bbox="35 352 949 389" data-label="Text">
+<p>If the direction of <math>v</math> is specified by the azimuthal and polar angles <math>\varphi</math> and <math>\theta</math> relative to the direction of <math>k</math> as polar axis, <math>k \cdot v = k \cos \theta</math> and <math>do_v = \sin \theta d\varphi d\theta</math>.</p>
+</div>
+<div data-bbox="35 388 949 531" data-label="Text">
+<p>The integration in (86.14) with respect to the variable <math>\mu = \cos \theta</math> is taken over the segment <math>-1 \leq \mu \leq 1</math> of the real axis, passing along a semicircle below the pole <math>\mu = 0</math>. It is easy to see that the integral along the straight segments (i.e. the principal value) is then zero, leaving only the contribution from the semicircle. To prove this, we note that the function <math>\epsilon(p)</math> is even, and therefore the Fermi surface <math>\epsilon(p) = \epsilon_F</math> is unchanged when <math>p \rightarrow -p</math>; since a change in the sign of <math>p</math> changes the sign of the normal vector <math>v</math>, it follows that <math>K(-v) = K(v)</math>. The integral in (86.14) can therefore be written as</p>
+</div>
+<div data-bbox="265 549 707 585" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \left\{ \int \frac{v(E \cdot v) do_v}{K(v)(k \cdot v - i0)} - \int \frac{v(E \cdot v) do_v}{K(v)(k \cdot v + i0)} \right\},</math>
+</div>
+<div data-bbox="35 603 949 657" data-label="Text">
+<p>where the braces contain the sum of the integrals obtained from each other by the change of variable of integration <math>v \rightarrow -v</math>; the statement made above is then obvious.</p>
+</div>
+<div data-bbox="35 657 949 712" data-label="Text">
+<p>At the pole of the integrand, <math>k \cdot v = k \cos \theta = 0</math>, i.e. the normal <math>v</math> is perpendicular to the given direction of the wave vector <math>k</math>. The residue with respect to the variable <math>\cos \theta</math> is therefore the integral</p>
+</div>
+<div data-bbox="416 729 557 764" data-label="Equation-Block">
+<math display="block">\int \frac{v(E \cdot v)}{kK(v)} d\varphi</math>
+</div>
+<div data-bbox="35 783 909 803" data-label="Text">
+<p>taken along the geometric locus of points on the Fermi surface for which <math>v \perp k</math>.</p>
+</div>
+<div data-bbox="62 801 929 819" data-label="Text">
+<p>Thus we have finally the relation between the current and the field in the form</p>
+</div>
+<div data-bbox="411 836 950 855" data-label="Equation-Block">
+<math display="block">j_n = \sigma_{\alpha\beta}(k) E_\beta, \quad (86.15)</math>
+</div>
+<div data-bbox="61 875 529 891" data-label="Footnote">
+<p>†This corresponds to the usual <math>\omega \rightarrow \omega + i0</math> in <math>\omega - k \cdot v</math>.</p>
+</div>

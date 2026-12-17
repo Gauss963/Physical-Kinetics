@@ -1,0 +1,53 @@
+<div data-bbox="68 18 110 34" data-label="Page-Header">410</div>
+<div data-bbox="221 18 780 35" data-label="Page-Header">The Diagram Technique for Non-equilibri Systems</div>
+<div data-bbox="68 48 933 83" data-label="Text">
+<p>which (since <math>f</math> is arbitrary) corresponds exactly to the definition of the classical distribution function.</p>
+</div>
+<div data-bbox="68 82 933 135" data-label="Text">
+<p>We will now obtain the equations for the Green's function <math>G^{-+}(X_1, X_2)</math> which is, by (92.5), most closely related to the density matrix. We use for this function the "four-dimensional" mixed representation</p>
+</div>
+<div data-bbox="271 145 933 179" data-label="Equation-Block">
+<math display="block">G^{-+}(X, P) = \int e^{ip\Xi} G^{-+}(X + \frac{1}{2}\Xi, X - \frac{1}{2}\Xi) d^4\Xi, \quad (95.7)</math>
+</div>
+<div data-bbox="68 187 782 218" data-label="Text">
+<p>where <math>P = (\omega, \mathbf{p})</math>, <math>X = (t, \mathbf{r})</math>, <math>\Xi = (\xi_0, \xi)</math>, <math>t = \frac{1}{2}(t_1 + t_2)</math>, <math>\xi_0 = t_1 - t_2</math>. Then</p>
+</div>
+<div data-bbox="323 233 933 273" data-label="Equation-Block">
+<math display="block">n(t, \mathbf{r}, \mathbf{p}) = -i \int G^{-+}(X, P) d\omega/2\pi; \quad -/I</math>
+</div>
+<div data-bbox="68 285 668 304" data-label="Text">
+<p>the integration over <math>d\omega/2\pi</math> is equivalent to putting <math>t_1 = t_2</math>.</p>
+</div>
+<div data-bbox="68 303 933 339" data-label="Text">
+<p>After these preliminary definitions, let us derive the transport equation. We take the <math>-</math> + component of equations (94.6) and (94.7), and subtract term by term:</p>
+</div>
+<div data-bbox="150 356 933 389" data-label="Equation-Block">
+<math display="block">(\hat{G}_{02}^{-1} - \hat{G}_{01}^{-1})G_{12}^{-1} = - \int (\Sigma_{13}^{-1} G_{32}^{-1} + \Sigma_{13}^{-1} G_{32}^{-1} + G_{13}^{-1} \Sigma_{32}^{-1} + G_{13}^{-1} \Sigma_{32}^{-1}) d^4 X_3. \quad (95.9)</math>
+</div>
+<div data-bbox="68 407 632 427" data-label="Text">
+<p>The operator acting on the function <math>G_{12}^{-1}</math> on the left is</p>
+</div>
+<div data-bbox="289 444 720 527" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{G}_{02}^{-1} - \hat{G}_{01}^{-1} &amp;= -i \left( \frac{\partial}{\partial t_1} + \frac{\partial}{\partial t_2} \right) - \frac{1}{2m} (\Delta_1 - \Delta_2) \\ &amp;= -i \left( \frac{\partial}{\partial t} - \frac{i}{m} \nabla_r \cdot \nabla_\xi \right). \end{aligned}</math>
+</div>
+<div data-bbox="68 536 933 589" data-label="Text">
+<p>We now take Fourier components (95.7) on each side of (95.9) and put <math>t_1 = t_2</math> (or, equivalently, integrate over <math>d\omega/2\pi</math>). Using (95.8), we find that the left-hand side of (95.9) becomes</p>
+</div>
+<div data-bbox="437 598 568 630" data-label="Equation-Block">
+<math display="block">\frac{\partial n}{\partial t} + \frac{\mathbf{p}}{m} \cdot \frac{\partial n}{\partial \mathbf{r}},</math>
+</div>
+<div data-bbox="68 649 933 703" data-label="Text">
+<p>which is the required form of the left-hand side of the transport equation for the distribution function <math>n(t, \mathbf{r}, \mathbf{p})</math>. The right-hand side of (95.9), after Fourier transformation, must therefore give the collision integral <math>C(n)</math>.</p>
+</div>
+<div data-bbox="68 702 933 739" data-label="Text">
+<p>The change to Fourier components on the right-hand side must take account of the quasi-classicality conditions. The integral in (95.9) is a sum of terms of the form</p>
+</div>
+<div data-bbox="364 752 642 784" data-label="Equation-Block">
+<math display="block">\int \Sigma(X_1, X_3) G(X_3, X_2) d^4 X_3.</math>
+</div>
+<div data-bbox="68 798 933 833" data-label="Text">
+<p>We express the factors <math>\Sigma</math> and <math>G</math> as functions of the differences and averages of the "4-coordinates":</p>
+</div>
+<div data-bbox="241 846 767 878" data-label="Equation-Block">
+<math display="block">\int \Sigma(X_1 - X_3, \frac{1}{2}(X_1 + X_3)) G(X_3 - X_2, \frac{1}{2}(X_3 + X_2)) d^4 X_3.</math>
+</div>

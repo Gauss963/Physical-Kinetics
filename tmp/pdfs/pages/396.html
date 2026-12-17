@@ -1,0 +1,49 @@
+<div data-bbox="41 14 930 63" data-label="Text">
+<p>§90 <i>Quantum Oscillations of the Conductivity of Metals in a Magnetic Field</i> 387<br/>
+    only be changed to variables which remain meaningful for motion in the field:</p>
+</div>
+<div data-bbox="226 79 930 99" data-label="Equation-Block">
+<math display="block">w(P'_x, p'_z, \epsilon'; P_x, p_z, \epsilon) \delta(\epsilon - \epsilon') dP_x dp_z d\epsilon / (2\pi\hbar)^3 v_y; \quad (90.11)</math>
+</div>
+<div data-bbox="41 115 931 187" data-label="Text">
+<p>the derivative <math>v_y = \partial\epsilon/\partial p_y</math> also is understood to be expressed in terms of the new variables. The y-coordinate in motion in a quasi-classical trajectory is related to the generalized quasi-momentum by <math>P_x = p_x + eBy/c</math>; hence the mean value over the trajectory is</p>
+</div>
+<div data-bbox="316 196 930 214" data-label="Equation-Block">
+<math display="block">\bar{y} = (c/eB)[P_x - \bar{p}_x(\epsilon, p_z)] \equiv \kappa/B. \quad (90.12)</math>
+</div>
+<div data-bbox="41 231 930 285" data-label="Text">
+<p>The conductivity <math>\bar{\sigma}_{yy}</math> averaged over the oscillations is found from (90.6) by replacing the summation over the discrete variable <math>s</math> by integration over the continuous variable <math>\epsilon</math>. Using for brevity the notation</p>
+</div>
+<div data-bbox="242 303 930 336" data-label="Equation-Block">
+<math display="block">a(\epsilon, p'_z, p_z) = \frac{1}{2} \int (\kappa - \kappa')^2 w dP_x dP'_z / v_y v'_y (2\pi\hbar)^4, \quad (90.13)</math>
+</div>
+<div data-bbox="41 349 126 365" data-label="Text">
+<p>we find</p>
+</div>
+<div data-bbox="246 365 930 400" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{yy} = -\frac{e^2 N_{\text{imp}}}{B^2} \int a \frac{\partial n_0}{\partial \epsilon} \delta(\epsilon - \epsilon') d\epsilon d\epsilon' \frac{2 dp_z dp'_z}{(2\pi\hbar)^2}, \quad (90.14)</math>
+</div>
+<div data-bbox="41 420 931 511" data-label="Text">
+<p>the factor 2 comes from the two directions of the electron spin, and the scattering probability is assumed independent of the spin, so that the spin component is unchanged. The delta function is removed by the integration over <math>\epsilon'</math>; in that over <math>\epsilon</math>, we can regard the slowly varying factor <math>a</math> as constant, and equal to its value for <math>\epsilon = \mu</math>, and integrate only the derivative <math>\partial n_0 / \partial \epsilon</math>. The result is</p>
+</div>
+<div data-bbox="238 527 930 562" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{yy} = \frac{e^2 N_{\text{imp}}}{B} \int a \frac{2 dp_z dp'_z}{(2\pi\hbar)^2} \equiv \frac{1}{B^2} \int b(p_z) \cdot 2 dp_z. \quad (90.15)</math>
+</div>
+<div data-bbox="41 581 931 636" data-label="Text">
+<p>Let us now take into account the discreteness of the levels. The integration in (90.14) over the continuous variable <math>\epsilon</math> (with fixed <math>P_x</math> and <math>p_z</math>) must then be replaced by a summation over <math>n</math>, with</p>
+</div>
+<div data-bbox="377 654 596 688" data-label="Equation-Block">
+<math display="block">\int \dots d\epsilon \rightarrow \hbar\omega_B \sum_n \dots,</math>
+</div>
+<div data-bbox="41 698 114 714" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="386 722 587 740" data-label="Equation-Block">
+<math display="block">\hbar\omega_B = \partial\epsilon(n, p_z)/\partial n,</math>
+</div>
+<div data-bbox="41 758 931 795" data-label="Text">
+<p>as is clear from (90.9) and the definition of the cyclotron mass <math>m^*</math>. With the notation given above, we have</p>
+</div>
+<div data-bbox="265 811 930 887" data-label="Equation-Block">
+<math display="block">\sigma_{yy} = -\frac{e^2 N_{\text{imp}}}{B^2} \int \sum_{n, n', \sigma} a(\epsilon_{n\sigma}, p'_z, p_z) \frac{\partial n_0(\epsilon_{n\sigma})}{\partial \epsilon} \times \\ \times \delta(\epsilon_{n\sigma} - \epsilon_{n'\sigma}) \hbar\omega_B \hbar\omega_B' \frac{dp_z dp'_z}{(2\pi\hbar)^2}; \quad (90.16)</math>
+</div>

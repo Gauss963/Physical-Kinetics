@@ -1,0 +1,244 @@
+% Source PDF 422
+\chapter{Superconductors}
+\origpage{413}%
+\section{High-frequency properties of superconductors. General formula}
+
+FORMULAF have been derived in SP 2, \S{}51, which relate the current in a superconductor to the vector potential of the electromagnetic field there. Here, these formulae will be generalized to case of a field varying in time. As in SP 2, the investigation will be based on the BCS model, the electrons in a metal being regarded as an isotropic gas with a weak attraction between the particles.\fn{The results in \S{}\S{}96 and 97 are due to J. Bardeen and D. C. Mattis (1958) and to A. A. Abrikosov, L. P. Gor'kov and I. M. Khalatnikov (1958).}
+
+As always in metals (and the more so in superconductors), the displacement current may be neglected in Maxwell's equations:
+\[\nabla\times  \mathbf{H} = 4\pi \mathbf{j}/c.\tag{96.1}\]
+Hence, in this approximation,
+\[\nabla\cdot \mathbf{j} = 0.\tag{96.2}\]
+To describe the field, we choose the gauge in which the scalar potential $\varphi = 0$. The linear relation between the Fourier components (with respect to time and coordinates) of the current density and the vector potential of the field is written
+\[\mathbf{j}_\alpha(\omega, \mathbf{k}) = -Q(\omega, \mathbf{k})(\delta_{\alpha\beta} - k_\alpha k_\beta/k^2) \mathbf{A}_\beta(\omega, \mathbf{k}),\tag{96.3}\]
+which satisfies identically the equation (96.2), i.e.~the condition $\mathbf{k} \cdot \mathbf{j}(\omega, \mathbf{k}) = 0$. The longitudinal part (parallel to $\mathbf{k}$) of the vector $\mathbf{A}$ does not appear in (96.3), nor therefore in the equations at all, so that it can be taken as zero, with the assumption that $\mathbf{k} \cdot \mathbf{A}(\omega, \mathbf{k}) = 0$. With this choice of $\mathbf{A}$, the relation between the current and the field reduces to
+\[\mathbf{j}(\omega, \mathbf{k}) = -Q(\omega, \mathbf{k})\mathbf{A}(\omega, \mathbf{k}).\tag{96.4}\]
+Our object is to calculate the function $Q(\omega, \mathbf{k})$. This is a generalized susceptibility, and to solve the problem we use the method described in \S{}91. We formally include in the Hamiltonian of the superconductor a ``vector potential'' that depends on the Matsubara variable $\tau$ (and on the coordinates):\fn{In this section we put $\hbar = 1$.}
+\[\mathbf{A}(\tau, \mathbf{r}) = \mathbf{A}(\xi_s, \mathbf{k})\e^{i(\mathbf{k} \cdot \mathbf{r} - \xi_s \tau)}, \quad \xi_s = 2\pi sT.\tag{96.5}\]
+% Source PDF 423
+\origpage{414}%
+Using Gor'kov's equations, we calculate the correction linear in A to the Matsubara Green's function:
+\[\mathcal{G}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2) = \mathcal{G}^{(0)}(\tau_1 - \tau_2, \mathbf{r}_1 - \mathbf{r}_2) + \mathcal{G}^{(1)}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2);\tag{96.6}\]
+because of the "homogeneity in $\tau$" and the spatial homogeneity of the unperturbed superconductor, $\mathcal{G}^{(0)}$ depends only on the differences of its arguments. The current density $\mathbf{j}(\tau, \mathbf{r})$ is expressed in terms of the Green's function by
+\[\mathbf{j}(\tau, \mathbf{r}) = -\frac{ie}{m} [(\nabla' - \nabla) \mathcal{G}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}')]_{r'=r, \tau'=\tau+0} - \frac{e^2 N}{mc} \mathbf{A}(\tau, \mathbf{r}),\tag{96.7}\]
+where $N$ is the number density of particles.\fn{Cf. SP 2 (51.17). In making comparisons with the formulae in SP 2, \S{}51, it must be remembered that $e$ is now a positive quantity, the unit charge.} With the field (96.5), this relation has in practice the form
+\[\mathbf{j}(\tau, \mathbf{r}) = -Q_M(\zeta_s, \mathbf{k}) \mathbf{A}(\tau, \mathbf{r}).\tag{96.8}\]
+The coefficient $Q_M$ is the Matsubara susceptibility, and by (91.18)
+\[Q(i|\zeta_s|, \mathbf{k}) = Q_M(\zeta_s, \mathbf{k}).\tag{96.9}\]
+To determine the required function $Q(\omega, \mathbf{k})$, it is necessary to make an analytical continuation from the points $\omega = i|\zeta_s|$ to the whole of the upper half-plane.
+
+The calculation of $Q_M$ is similar to the calculations in SP 2, \S{}51. In the potential gauge with $\nabla\cdot \mathbf{A} = 0$, there is no correction to the gap $\Delta$ in the energy spectrum, and the linearized Gor'kov equations for the Green's functions $\mathcal{G}$ and $\bar{\mathcal{F}}$ are
+\[\left. \begin{aligned} & \left[ -\frac{\partial}{\partial \tau} + \frac{\Delta}{2m} + \mu \right] \mathcal{G}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') + \Delta \bar{\mathcal{F}}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') \\ & = -\frac{ie}{mc} \mathbf{A}(\tau, \mathbf{r}) \cdot \nabla \mathcal{G}^{(0)}(\tau - \tau', \mathbf{r} - \mathbf{r}'), \\ & \left[ \frac{\partial}{\partial \tau} + \frac{\Delta}{2m} + \mu \right] \bar{\mathcal{F}}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') - \Delta \mathcal{G}^{(1)}(\tau, \mathbf{r}; \tau', \mathbf{r}') \\ & = \frac{ie}{mc} \mathbf{A}(\tau, \mathbf{r}) \cdot \nabla \bar{\mathcal{F}}^{(0)}(\tau - \tau', \mathbf{r} - \mathbf{r}'). \end{aligned} \right\}\tag{96.10}\]
+With a field of the form (96.5), we can at once separate the dependence of $\mathcal{G}^{(1)}$ and $\bar{\mathcal{F}}^{(1)}$ on the sums $\tau + \tau'$ and $\mathbf{r} + \mathbf{r}'$, putting
+\[\mathcal{G}^{(1)} = g(\tau - \tau', \mathbf{r} - \mathbf{r}') \exp[\frac{1}{2}\ii \mathbf{k}, (\mathbf{r} + \mathbf{r}') - \frac{1}{2}i\zeta_s(\tau + \tau')]\tag{96.11}\]
+% Source PDF 424
+\origpage{415}%
+and similarly for $\bar{\mathcal{F}}^{(0)}$ with $f$ in place of $g$. After this change, the first equation (96.10), for example, becomes
+\[\begin{aligned} & \left[ -\left(\frac{\partial}{\partial \tau} - \frac{1}{2}i\zeta_s\right) + \frac{I}{2m}(\nabla + \frac{1}{2}\mathbf{k})^2 + \mu\right]g + \Delta f \\ &= -\frac{ie}{mc} \mathbf{A}(\zeta_s, \mathbf{k}) \exp[\frac{1}{2}\ii \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}') - \frac{1}{2}i\zeta_s(\tau - \tau')] \cdot \nabla \mathcal{G}^{(0)}. \end{aligned}\]
+We now expand all quantities in Fourier series with respect to $\tau - \tau'$ and Fourier integrals with respect to $\mathbf{r} - \mathbf{r}'$:
+\[g(\tau, \mathbf{r}) = T \sum_{s'=-\infty}^{\infty} \int g(\zeta'_s, \mathbf{p}) \exp[\ii \mathbf{p} \cdot \mathbf{r} - i\zeta'_s \tau] \dd^3p/(2\pi)^3\tag{96.12}\]
+and so on. We then obtain for the Fourier components a pair of algebraic equations:
+\[\left. \begin{aligned} & \left[ i(\zeta'_s + \frac{1}{2}\zeta_s) - \frac{1}{2m}(\mathbf{p} + \frac{1}{2}\mathbf{k})^2 + \mu \right] g(\zeta'_s, \mathbf{p}) + \Delta f(\zeta'_s, \mathbf{p}) \\ &= \frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{k}) \mathcal{G}^{(0)}(\zeta'_s - \frac{1}{2}\zeta_s, \mathbf{p} - \frac{1}{2}\mathbf{k}), \\ & \left[ -i(\zeta'_s + \frac{1}{2}\zeta_s) - \frac{1}{2m}(\mathbf{p} + \frac{1}{2}\mathbf{k})^2 + \mu \right] f(\zeta'_s, \mathbf{p}) - \Delta f(\zeta'_s, \mathbf{p}) \\ &= -\frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{k}) \bar{\mathcal{F}}^{(0)}(\zeta'_s - \frac{1}{2}\zeta_s, \mathbf{p} - \frac{1}{2}\mathbf{k}). \end{aligned} \right\}\tag{96.13}\]
+The ``unperturbed'' Green's functions $\mathcal{G}^{(0)}$ and $\bar{\mathcal{F}}^{(0)}$ are expanded in Fourier series with ``odd frequencies'' $(2s' + 1)\pi T$. It therefore follows from (96.13) that the ``frequencies'' $\zeta'_s$ take the values
+\[\zeta'_s = (2s' + 1 - s)\pi T.\]
+The functions $\mathcal{G}^{(0)}$ and $\bar{\mathcal{F}}^{(0)}$ are (see SP 2 (42.7), (42.8))
+\[\left. \begin{aligned} \mathcal{G}^{(0)}(\zeta_s, \mathbf{p}) &= -(i\zeta_s + \eta)/(\zeta_s^2 + \epsilon^2), \\ \bar{\mathcal{F}}^{(0)}(\zeta_s, \mathbf{p}) &= \Delta/(\zeta_s^2 + \epsilon^2), \end{aligned} \right\}\tag{96.14}\]
+where
+\[\eta = \frac{p^2}{2m} - \mu \approx v_F(p - p_F), \quad \epsilon^2 = \Delta^2 + \eta^2;\tag{96.15}\]
+the constant $\Delta$ is assumed real. By using these formulae, we can easily put the solution of equations (96.13) in the form
+\[g(\zeta'_s, \mathbf{p}) = \frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{p}) \{ \mathcal{G}^{(0)}(P_+) \mathcal{G}^{(0)}(P_-) + \bar{\mathcal{F}}^{(0)}(P_+) \bar{\mathcal{F}}^{(0)}(P_-) \},\tag{96.16}\]
+% Source PDF 425
+\origpage{416}%
+where
+\[P_{\pm} = (\zeta'_s \pm \frac{1}{2}\zeta_s, \mathbf{p} \pm \frac{1}{2}\mathbf{k}).\tag{96.17}\]
+With (96.7), (96.11) and (96.12), we obtain for the current density
+\[j(\zeta_s, \mathbf{k}) = -\frac{2eT}{m} \sum_{s'=-\infty}^{\infty} \int p g(\zeta'_s, \mathbf{p}) \frac{\dd^3p}{(2\pi)^3} - \frac{Ne^2}{mc} A(\zeta_s, \mathbf{k}),\]
+$g$ being given by (96.16). As the vectors $\mathbf{j}$ and $\mathbf{A}$ are transverse to $\mathbf{k}$, we average in the integrand over the directions of the vector $\mathbf{p}_{\perp}$ in the plane perpendicular to $\mathbf{k}$. The functions $\mathcal{G}^{(0)}$ and $\bar{\mathcal{G}}^{(0)}$ in (96.16) do not depend on the direction of $\mathbf{p}_{\perp}$; averaging of the factor $\mathbf{p}_{\perp}(\mathbf{p}_{\perp} \cdot \mathbf{A})$ converts it to $Ap^2 \sin^2 \frac{1}{2}\theta$, where $\theta$ is the angle between $\mathbf{p}$ and $\mathbf{k}$. We thus have the following final expression for the Matsubara susceptibility:
+\[Q_M(\zeta_s, \mathbf{k}) = \frac{Ne^2}{mc} + \frac{e^2 T}{m^2 c} \int_s \sum_{s'=-\infty}^{\infty} p^2 \sin^2 \theta \times [\mathcal{G}^{(0)}(P_+) \mathcal{G}^{(0)}(P_-) + \bar{\mathcal{G}}^{(0)}(P_+) \bar{\mathcal{G}}^{(0)}(P_-)] \dd^3p/(2\pi)^3.\tag{96.18}\]
+Let us now make the analytical continuation of this function from the discrete series of points $\zeta_s = 2s\pi T$ to the whole of the right-hand half of the complex $\zeta$-plane, i.e.~to the upper half of the $\omega$-plane ($\omega = i\zeta$). This amounts to the analytical continuation of the integrand in (96.18); let us consider its first term, for example:
+\[J_M(\zeta_s) \equiv T \sum_{s'=-\infty}^{\infty} \mathcal{G}_+(\zeta'_s + \frac{1}{2}\zeta_s) \mathcal{G}_-(\zeta'_s - \frac{1}{2}\zeta_s) = T \sum_{s'=-\infty}^{\infty} \mathcal{G}_+((2s' + 1)\pi T) \mathcal{G}_-((2s' + 1)\pi T - \zeta_s).\tag{96.19}\]
+For brevity, we omit the index (0), and replace the arguments $\mathbf{p}_{\pm} = \mathbf{p} \pm \frac{1}{2}\mathbf{k}$ by suffixes $\pm$. This expression may be written as the integral
+\[J_M(\zeta_s) = \frac{1}{4\pi i} \oint \mathcal{G}_+(z) \mathcal{G}_-(z - \zeta_s) \tan(z/2T) \dd z,\tag{96.20}\]
+taken along the three closed contours $C_1$, $C_2$ and $C_3$ in Fig.~32, which together enclose the infinite set of poles of the factor $\tan(z/2T)$ at the points $z = (2s' + 1)\pi T$ (marked by strokes in the diagram). The residues of the integrand at each pole give corresponding terms in the sum (96.19); at infinity, $\mathcal{G}(z) \propto 1/z$, and the integral therefore converges. In choosing the contours, we have used the fact that $\mathcal{G}(z)$ is analytic in each of the two half-planes:
+\[\mathcal{G}(z) = \begin{cases} G^R(iz), & \text{re } z > 0; \\ G^A(iz), & \text{re } z < 0, \end{cases}\]
+% Source PDF 426
+\origpage{417}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig032}
+  \caption{}\label{fig:32}
+\end{figure}
+where $G^R$ and $G^A$ are analytic functions, the retarded and advanced Green's functions (see SP 2. \S{}37); the imaginary z-axis is in general a cut for the function $\mathcal{G}(z)$.
+
+We now rotate the contours so as to pass vertically on either side of the cuts re $z = 0$ and re $z = \xi_s$ (Fig.~33; the infinitely distant parts which close the contours
+\begin{figure}[htbp]
+  \centering\input{figures/fig033}
+  \caption{}\label{fig:33}
+\end{figure}
+are not shown). On the pair of lines $C_1, C_2$ we change the variable of integration by putting $z = \ii \omega'$, and on $C_2, C_3$ we put $z - \xi_s = \ii \omega'$. Then, when $\xi_s > 0$,
+\[\begin{gathered} J_M(\xi_s) = -\frac{1}{4\pi} \int_{-\infty}^{\infty} \left\{ \tan \frac{\ii \omega'}{2T} [G_+^R(\omega') - G_+^A(\omega')] G^A(\omega' - i\xi_s) \right. \\ \left. + \tan \frac{\ii \omega' + \xi_s}{2T} [G_-^R(\omega') - G_-^A(\omega')] G_+^R(\omega' + i\xi_s) \right\} \dd \omega'. \end{gathered}\tag{96.21}\]
+In the derivation of this equation, $\xi_s$ has been fixed as $2\pi sT$. For such values,
+\[\tan \frac{\ii \omega' + \xi_s}{2T} = \tan \frac{\ii \omega'}{2T} = i \tanh \frac{\omega'}{2T}.\]
+The fact that the expression (96.21) is analytic for all $\xi_s > 0$ is then evident from the
+% Source PDF 427
+\origpage{418}%
+fact that $G^A$ and $G^R$ are analytic in the corresponding half-planes. Now putting $i\xi_s = \omega$, we have for the analytically continued function\fn{This method of analytical continuation is due to G.M. Éliashberg (1962).}
+\[\begin{aligned} J(\omega) &\equiv J_M(-\ii \omega) \\ &= -\frac{i}{4\pi} \int \tanh \frac{\omega'}{2T} \{[G_+^R(\omega') - G_+^A(\omega')]G^A(\omega' - \omega) \\ &\quad + [G_-^R(\omega') - G^A(\omega')]G_+^R(\omega' + \omega)\} \dd \omega'. \end{aligned}\tag{96.22}\]
+The second term in the integrand in (96.18) is analytically continued in a similar way, and the result differs from (96.22) only in that $G^R$ and $G^A$ are replaced by $F^{+R}$ and $F^{+A}$.\fn{The definition of the Green's function $F^+$ (corresponding to the temperature function $\bar{S}$) is given in SP 2, \S{}41. The definitions of $F^{+R}$ and $F^{+A}$ differ from that of $F^+$ in that the T product is replaced by the commutator, the relationship being similar to that between $G^R$, $G^A$ and $G$.} These functions are (see SP 2, \S{}41)
+\[\left. \begin{aligned} G^R(\omega, \mathbf{p}) &= \frac{u_p^2}{\omega - \epsilon + i0} + \frac{v_p^2}{\omega + \epsilon + i0'} \\ F^{+R}(\omega, \mathbf{p}) &= \frac{\Delta}{2\epsilon} \left[ \frac{1}{\omega + \epsilon + i0} - \frac{1}{\omega - \epsilon + i0} \right], \end{aligned} \right\}\tag{96.23}\]
+where
+\[\left. \begin{aligned} u_p^2 \\ v_p^2 \end{aligned} \right\} = \frac{1}{2}(1 \pm \eta/\epsilon).\]
+The functions $G^A$ and $F^{+A}$ are the same with the sign of $i0$ changed. Hence
+\[\begin{aligned} G^R - G^A &= 2 \operatorname{im} G^R = -\pi [u_p^2 \delta(\omega - \epsilon) + v_p^2 \delta(\omega + \epsilon)], \\ F^{+R} - F^{+A} &= (\pi \Delta/2\epsilon)[\delta(\omega - \epsilon) - \delta(\omega + \epsilon)], \end{aligned}\]
+and the integration in (96.22) amounts to the removal of the delta functions.
+
+After some simple but laborious algebra we arrive at the final expression\fn{Mention has been made (SP 2, \S{}51) of the need for caution in calculating sums and integrals of the form (96.18), because of the slowness of decrease of the integrand. With the order of operations used here, this difficulty is avoided, as is confirmed by the fact that the final expression (96.24) satisfies the necessary condition: $Q = 0$ when $\Delta = 0$ and $\omega = 0$ (a normal metal in a static field); see the second footnote to \S{}97.}
+\[\begin{aligned} Q(\omega, \mathbf{k}) &= \frac{Ne^2}{mc} - \frac{e^2}{4m^2c} \int p^2 \sin^2 \theta \tanh \frac{\epsilon_+}{2T} \times \\ &\times \left\{ \left[ 1 + \frac{\eta_+ \eta_- + \Delta^2}{\epsilon_+ \epsilon_-} \right] \left[ \frac{1}{\epsilon_+ - \epsilon_- - \omega - i0} + \frac{1}{\epsilon_+ - \epsilon_- + \omega + i0} \right] \right. \\ &\left. + \left[ 1 - \frac{\eta_+ \eta_- + \Delta^2}{\epsilon_+ \epsilon_-} \right] \left[ \frac{1}{\epsilon_+ + \epsilon_- - \omega - i0} + \frac{1}{\epsilon_+ + \epsilon_- + \omega + i0} \right] \right\} \frac{\dd^3 p}{(2\pi)^3}, \end{aligned}\tag{96.24}\]
+% Source PDF 428
+\origpage{419}%
+where
+\[\eta_{\pm} = \frac{1}{2m} (\mathbf{p} \pm \frac{1}{2}\mathbf{k})^2 - \mu, \quad \epsilon_{\pm}^2 = \Delta^2 + \eta_{\pm}^2,\tag{96.25}\]
+The two terms in the braces in (96.24) are quite different in origin and significance. The first is an odd function of $\mathbf{p}$, and the integral of it is therefore zero for $T = 0$, when $\tanh(\epsilon_+/2T) = 1$. This part of $Q$ is related to the collisionless dynamics of elementary excitations. Its imaginary part, which exists for all $\omega$ and $\mathbf{k}$, is related to the collisionless Landau damping.
+
+The integral of the second term is not zero even when $T = 0$. This part of $Q$ is related to the formation or break-up of Cooper pairs. The poles of the integrand in this part are at $\epsilon_+ + \epsilon_- = \pm \omega$. For them to exist (and so for there to be dissipation because $Q$ has an imaginary part), the frequency must exceed $2\Delta$, the Cooper pair binding energy.
+
+\section{High-frequency properties of superconductors. Limiting cases}
+
+Let us now examine the general formula (96.24). The number of limiting cases here is very large on account of the presence of four independent parameters $\hbar\omega$, $\hbar kv_F$, $\Delta$ and $T$, which can be in various relationships to one another. Several of these limiting cases will be considered.
+
+When $\hbar\omega \gg \Delta$, the gap in the superconductor spectrum is unimportant. Putting $\Delta = 0$ in the first approximation, we should obtain the formula for the transverse permittivity of a normal electron Fermi gas; we shall not pause to give the relevant calculations.\fn{The relation between $Q(\omega, \mathbf{k})$ and the transverse permittivity $\epsilon_\ii (\omega, \mathbf{k})$ is ascertained as follows. Expressing the current density in terms of the polarization vector by $-\ii \omega\mathbf{P} = \mathbf{j}$, and the vector potential $\mathbf{A}$ in terms of the electric field by $\mathbf{E} = \ii \omega\mathbf{A}/c$, we can rewrite (96.4) as $\mathbf{P} = -c\omega^{-2}\mathbf{Q}\mathbf{E}$. This shows that
+\[-cQ/\omega^2 = (\epsilon_i - 1)/4\pi.\]}
+
+LONDON CASE
+
+Let us take the London limiting case, in which
+\[\hbar kv_F \ll \Delta_0,\tag{97.1}\]
+where $\Delta_0$ is the value of $\Delta(T)$ when $T = 0$. We shall assume that $\Delta \leq T$, thus excluding the range of very low temperatures. The frequency will be regarded as small, in the sense that $\omega \leq kv_F$.
+
+As $k \rightarrow 0$,
+\[1 - \frac{\eta_+ \eta_- + \Delta^2}{\epsilon_+ \epsilon_-} \propto k^2.\]
+The second term in the braces in (96.24) is therefore small, and may be neglected. In the first term, the first square bracket is equal to 2; since the second square
+% Source PDF 429
+\origpage{420}%
+bracket is an odd function of $p$, we can then write
+\[Q(\omega, k) = \frac{Ne^2}{mc} - \frac{e^2}{2m^2c} \int \left[ \tanh \frac{\epsilon_+}{2T} - \tanh \frac{\epsilon_-}{2T} \right] \frac{p^2 \sin^2 \theta}{\epsilon_+ - \epsilon_- - \hbar\omega - i0(2\pi\hbar)^3} \frac{\dd^3p}{(2\pi\hbar)^3}.\]
+We have $\tanh(\epsilon/2T) = 1 - 2n_0(\epsilon)$, where
+\[n_0 = [e^{\dd T} + 1]^{-1}\tag{97.2}\]
+is the distribution function of elementary excitations in a superconducting Fermi gas (a Fermi distribution with zero chemical potential), and thus put
+\[\begin{aligned} \tanh \frac{\epsilon_+}{2T} - \tanh \frac{\epsilon_-}{2T} &= 2[n_0(\epsilon_+) - n_0(\epsilon_-)] \\ &\approx -2\hbar k \cdot v \partial n_0 / \partial \epsilon, \end{aligned}\]
+where
+\[v = \partial \epsilon / \partial p = \eta p / m\epsilon.\]
+Then
+\[Q(\omega, k) = \frac{Ne^2}{mc} + \frac{e^2}{m^2c} \int \frac{\partial n_0}{\partial \epsilon} \frac{k \cdot v p^2 \sin \theta}{k \cdot v - \omega - i0(2\pi\hbar)^3} \frac{\dd^3p}{(2\pi\hbar)^3}.\tag{97.3}\]
+When $\omega = 0$, this expression agrees, as it should, with the London value $N_s e^2 / mc$, where $N_s(T)$ is the density of superconducting electrons.\fn{This is easily shown by means of the formulae given in SP 2, \S{}40, for the calculation of $\rho_s = mN_s$. The function $Q(0, k)$ tends to zero (as does $N_s$) when $T \rightarrow T_c$, as already mentioned in the last footnote to \S{}96.} We can therefore rewrite (97.3) in the equivalent form
+\[Q(\omega, k) = \frac{N_s e^2}{mc} + \frac{\omega e^2}{m^2c} \int \frac{\partial n_0}{\partial \epsilon} \frac{p^2 \sin^2 \theta}{k \cdot v - \omega - i0(2\pi\hbar)^3} \frac{\dd^3p}{(2\pi\hbar)^3}.\tag{97.4}\]
+The second term in this expression represents the contribution to the permittivity from the elementary excitations in the Fermi gas.\fn{This may be seen by comparing (97.4) with formula (2) in \S{}31, Problem 2, for the transverse permittivity of a collisionless electron plasma. In making the comparison, it must be noted that the London case corresponds to the quasi-classical limit, so that the formula for a degenerate gas differs from that for a Maxwellian plasma only in the form of the distribution function and the dispersion relation $\epsilon(p)$.}
+
+When $\omega \ll kv$, we may neglect $\omega$ in the denominator of the integrand in (97.4):
+\[Q(\omega, k) = \frac{N_s e^2}{mc} + \frac{\omega e^2}{4\pi^2 c^2 k^3} \int_{-1}^1 \frac{\sin^2 \theta \dd \cos \theta}{\cos \theta - i0} \int \frac{\partial n_0}{\partial \epsilon} \frac{p^4}{m^2 v} \dd p.\tag{97.5}\]
+% Source PDF 430
+\origpage{421}%
+The integral with respect to $\cos \theta$ is calculated from the residue at the pole $\cos \theta = i0$, and is equal to $\ii \pi$. The integral with respect to $p$, written as
+\[\int \frac{\partial n_0}{\partial \epsilon} \frac{p^2 \epsilon}{\eta} \dd \eta,\]
+diverges logarithmically when $|\eta| \ll \Delta$. With a cut-off at $|\eta| \sim \omega \Delta / kv_F$ (where $kv \sim \omega$), we find with logarithmic accuracy
+\[\left[ \frac{\partial n_0}{\partial \epsilon} \right]_{\epsilon=\Delta} p_F^2 \Delta \cdot 2 \int_{\omega \Delta / kv_F}^{\Delta} \frac{\dd \eta}{\eta}.\]
+Thus
+\[Q(\omega, \mathbf{k}) = \frac{N, e^2}{mc} - i \frac{e^2 p_F^2 \Delta \omega \log(kv_F/\omega)}{2\pi c \hbar^3 T k (e^{\Delta/T} + 1) (e^{-\Delta/T} + 1)}.\tag{97.6}\]
+The imaginary part of $Q$ determines the dissipation; a negative sign of this part corresponds to a positive imaginary part of the permittivity.
+
+The expression (97.6) becomes invalid when $T \rightarrow T_c$ and $N_s$ and $\Delta$ tend to zero. The principal contribution to the integral with respect to $p$ in (97.5) here comes from the range $\eta \sim T \gg \Delta$, and in it we may put $\Delta = 0$. The result is
+\[Q(\omega, \mathbf{k}) = -i \cdot \frac{3}{4\pi} \frac{Ne^2}{mc} \frac{\omega}{kv_F},\]
+where $N = p_F^3/3\pi^2\hbar^3$ is the electron density. This expression simply represents the anomalous skin effect in a normal metal, with the dispersion relation $\epsilon = p^2/2m$.\fn{See (86.16). In making the comparison, it is important that $K$ in this case is independent of $\varphi$, and that $Q$ relates $\mathbf{j}$ to $\mathbf{A}$, not to $\mathbf{E}$ as $\sigma$ does in (86.16).}
+
+PIPPARD CASE
+
+In a static magnetic field, the Pippard limiting case corresponds to the inequality
+\[\hbar kv_F \gg \Delta_0 \sim T_c.\tag{97.7}\]
+To consider an alternating electromagnetic field, we add the further condition
+\[kv_F \gg \omega.\tag{97.8}\]
+The calculations in this case are considerably simplified by first subtracting from $Q(\omega, \mathbf{k})$ (96.24) its static value $Q(0, \mathbf{k})$; this is equivalent to omitting the constant term $Ne^2/mc$ and subtracting from each term $(\epsilon_+ \pm \epsilon_- \pm \hbar\omega)^{-1}$ in the integrand a similar term with $\omega = 0$. The difference $Q(\omega, \mathbf{k}) - Q(0, \mathbf{k})$ is found to be proportional to $1/k$. The Pippard-case $Q(0, \mathbf{k})$ has a similar dependence on $k$:
+\[Q(0, \mathbf{k}) = \frac{c\beta}{4\pi k}, \quad \beta = \frac{4\pi Ne^2}{mc^2} \frac{3\pi^2}{4\hbar v_F} \Delta \tanh \frac{\Delta}{2T};\tag{97.9}\]
+% Source PDF 431
+\origpage{422}%
+see SP 2 (51.21). We can therefore write $Q(\omega, \mathbf{k})$ in the form
+\[Q(\omega, \mathbf{k}) = \frac{c}{4\pi k} [\beta + \gamma(\omega)],\tag{97.10}\]
+where $\gamma(\omega)$ is a function that may be calculated and is zero when $\omega = 0$. Because of this dependence on $k$, the formula SP 2 (52.6) for the penetration depth $\delta$ remains valid, if we replace $\beta$ by $\beta + \gamma(\omega)$. However, since $\gamma(\omega)$ is complex (see below), it is natural to use here not $\delta$ itself but the related surface impedance $\xi(\omega) = -\ii \omega\delta/c$.
+
+In the integral which gives the difference $Q(\omega, \mathbf{k}) - Q(0, \mathbf{k})$, the important range is that of small values of $\cos \theta$, as in the calculation of $Q(0, \mathbf{k})$ in SP 2, \S{}51, and the integral converges rapidly as $\cos \theta$ increases; we can therefore put $\sin \theta = 1$, and extend the integration with respect to $\cos \theta$ from $-\infty$ to $\infty$.
+
+The integral is transformed by means of
+\[\dd^3p = 2\pi p^2 \dd p \dd \cos \theta \approx 2\pi p F^2 m \dd \eta \dd \cos \theta\]
+($\eta = p^2/2m - \mu$), and new variables of integration are used:
+\[x_1 = \epsilon_+/\Delta, \quad x_2 = \epsilon_-/\Delta.\]
+We have
+\[\eta_+ + \eta_- \approx 2\eta, \quad \eta_+ - \eta_- \approx \hbar k v_F \cos \theta.\]
+The integration over $\dd \eta \dd \cos \theta$ can therefore be replaced by one over $\dd \eta, \dd \eta/k v_F$ from $-\infty$ to $\infty$ for each of the variables $\eta_+$ and $\eta_-$. All terms in the integrand which contain the product $\eta_+ \eta_-$ and are therefore odd functions of these variables then give zero on integration. We can then change to integration from 1 to $\infty$ with respect to each of the variables $x_1$ and $x_2$, putting
+\[\begin{aligned} \dd \eta \dd \cos \theta &\rightarrow 4 \frac{\epsilon_+ \epsilon_-}{\hbar k v_F \eta_+ \eta_-} \dd \epsilon_+ \dd \epsilon_- \\ &= \frac{4\Delta^2 x_1 x_2 \dd x_1 \dd x_2}{\hbar k v_F [(x_1^2 - 1)(x_2^2 - 1)]^{1/2}}. \end{aligned}\]
+These transformations lead to the result
+\[\begin{aligned} \gamma(\omega) &= -3\pi \frac{Ne^2}{mc^2} \frac{\Delta}{\hbar v_F} J, \\ J &= \int_1^\infty \int_1^\infty \frac{\dd x_1 \dd x_2}{[(x_1^2 - 1)(x_2^2 - 1)]^{1/2}} \tanh \frac{x_1 \Delta}{2T} \times \\ &\times \left\{ (x_1 x_2 + 1) \left[ \frac{1}{x_1 - x_2 - \bar{\omega} - i0} + \frac{1}{x_1 - x_2 + \bar{\omega} + i0} - P \frac{2}{x_1 - x_2} \right] \right. \\ &\left. + (x_1 x_2 - 1) \left[ \frac{1}{x_1 + x_2 - \bar{\omega} - i0} + \frac{1}{x_1 + x_2 + \bar{\omega} + i0} - \frac{2}{x_1 + x_2} \right] \right\}, \end{aligned}\tag{97.11}\]
+% Source PDF 432
+\origpage{423}%
+where $\bar{\omega} = \hbar\omega/\Delta$. We shall consider only the imaginary part of this expression, which determines the absorption of energy from the field.
+
+The imaginary part of the integrands in (97.11) is separated by means of the rule (29.8), and the delta functions are then eliminated by integrating with respect to one variable $x_1$ or $x_2$; it is necessary here to verify that the point at which the argument of the delta function is zero does in fact lie in the range of integration. A simple calculation gives, when $\omega > 0$,
+\[\begin{gathered} J'' \equiv \text{im } J = \pi \int_1^\infty \frac{x(x + \bar{\omega}) + 1}{(x^2 - 1)^{1/2}[(x + \bar{\omega})^2 - 1]^{1/2}} \left[ \tanh \frac{(x + \bar{\omega})\Delta}{2T} - \tanh \frac{x\Delta}{2T} \right] \dd x \\ + \pi \int_1^{\bar{\omega}-1} \frac{x(\bar{\omega} - x) - 1}{(x^2 - 1)^{1/2}[(x - \bar{\omega})^2 - 1]^{1/2}} \tanh \frac{x\Delta}{2T} \dd x; \end{gathered}\tag{97.12}\]
+the second term occurs only when $\bar{\omega} > 2$. Similarly, we can easily show that $J''(-\bar{\omega}) = J''(\bar{\omega})$. The integral (97.12) depends on two parameters $\Delta/T$ and $\hbar\omega/\Delta$, which may bear various relations to each other and to unity. Let us consider some of the possible limiting cases.
+
+Let $T = 0$. Then the first integral in (97.12) is zero; the second is non-zero when $\omega > 2\Delta_0$; that is, there is an absorption threshold at the binding energy of the Cooper pairs. The presence of this threshold, which is a direct result of the gap in the spectrum, is a specific property of a superconductor.
+
+Near the threshold, when $\bar{\omega} - 2 \ll 1$, $x$ is close to unity throughout the range of integration. Putting $\bar{\omega} - 2 = \delta$, $x - 1 = z\delta$, we find
+\[J'' \approx \frac{1}{2}\pi\delta \int_0^1 \frac{\dd z}{\sqrt{z(1-z)}} = \frac{1}{2}\pi^2\delta = \pi^2(\frac{1}{2}\bar{\omega} - 1).\]
+Collecting the above formulae, we have the following expression for the imaginary part of $Q$ at $T = 0$ near the absorption threshold:
+\[Q'' = -\frac{3\pi^2 Ne^2}{4mc} \frac{\Delta_0}{\hbar v_F k} \left( \frac{\hbar\omega}{2\Delta_0} - 1 \right).\tag{97.13}\]
+If the temperature is not zero, let us consider the case of low frequencies $\hbar\omega \ll \Delta$, and assume that $\Delta(T) \sim T$ (thus excluding both temperatures near zero and those near $T_c$). The second integral in (97.12) is then absent. In the first integral, the important range is $x - 1 \sim \bar{\omega} \ll 1$. Expanding the difference of two $\tanh$ in the integrand in powers of $\bar{\omega}$ and using the variable $x - 1 = u$, we find with logarithmic accuracy
+\[J'' \approx \frac{\pi\hbar\omega}{2T} \cosh^{-2} \frac{\Delta}{2T} \int_0^{-1} \frac{\dd u}{\sqrt{u(u + \bar{\omega})}} = \frac{\pi\hbar\omega}{2T} \cosh^{-2} \frac{\Delta}{2T} \log \frac{\Delta}{\hbar\omega}.\]
+The result is then
+\[Q'' = -\frac{3\pi}{8} \frac{Ne^2}{mc} \frac{\omega}{v_F k} \frac{\Delta}{T} \cosh^{-2} \frac{\Delta}{2T} \log \frac{\Delta}{\hbar\omega}.\tag{97.14}\]
+% Source PDF 433
+\origpage{424}%
+\section{Thermal conductivity of superconductors}
+
+The physical nature of electronic thermal conduction in superconductors is similar to that of thermal conduction or viscosity in Bose superfluids. In both cases we are concerned with the transport coefficients of the normal component of a quantum liquid, which forms a set of elementary excitations therein. Here we shall consider this topic also in the BCS model (B. T. Geïlikman 1958).
+
+We start from the transport equation for the distribution function of quasi-particles in a superconductor where there is a temperature gradient:
+\[\mathbf{v} \cdot \frac{\partial n}{\partial \mathbf{r}} - \frac{\partial \epsilon}{\partial \mathbf{r}} \cdot \frac{\partial n}{\partial \mathbf{p}} = C(n),\tag{98.1}\]
+where $\mathbf{v} = \partial \epsilon / \partial \mathbf{p}$ is the quasi-particle velocity. The energy of a quasi-particle is
+\[\epsilon = [v_F^2(p - p_F)^2 + \Delta^2(T)]^{1/2},\tag{98.2}\]
+and itself depends on the temperature through the energy gap $\Delta(T)$. Hence, when a temperature gradient is present, the energy $\epsilon$ also becomes a function of the coordinates, and $-\partial \epsilon / \partial \mathbf{r}$ represents the force acting on a quasi-particle. This is the source of the second term on the left of (98.1).
+
+As usual, we put $n = n_0(\epsilon) + \delta n(\mathbf{r}, \mathbf{p})$, where
+\[n_0(\epsilon) = (e^{\epsilon T} + 1)^{-1}\tag{98.3}\]
+is the equilibrium distribution function. Retaining only the terms in $n_0$ on the left, we have as the equation for $n_0$
+\[\mathbf{v} \cdot \frac{\partial n_0}{\partial \mathbf{r}} - \frac{\partial \epsilon}{\partial \mathbf{r}} \cdot \frac{\partial n_0}{\partial \mathbf{p}} = \left[ \frac{\partial n_0}{\partial T} - \frac{\partial n_0}{\partial \epsilon} \frac{\partial \epsilon}{\partial T} \right] \mathbf{v} \cdot \nabla T.\]
+The difference of terms containing the derivative of $\Delta$ is zero in the square brackets, leaving
+\[-\frac{\epsilon}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v} \cdot \nabla T = \frac{\mathbf{v} \cdot \nabla T}{T^2} \frac{\epsilon}{(e^{\epsilon T} + 1)(e^{-\epsilon T} + 1)}.\]
+The collision integral depends on the quasi-particle scattering mechanism. We shall consider the case where the principal mechanism is elastic scattering by impurity atoms at rest, and assume this scattering to be isotropic. Then the collision integral reduces (cf.~(11.3)) to
+\[C(n) = -\nu \delta n,\]
+where $\nu = v N_{\text{imp}} \sigma_t$ is the effective collision frequency, $N_{\text{imp}}$ the number density of impurity atoms, and $\sigma_t$ the transport cross-section for the scattering of a quasi-particle by an impurity atom. The latter quantity is a constant, of the order of atomic dimensions.
+
+% Source PDF 434
+\origpage{425}%
+The transport equation thus becomes
+\[\frac{v \cdot \nabla T}{v} \frac{\epsilon}{T} \frac{\partial n_0}{\partial \epsilon} = \frac{\delta n}{l},\tag{98.4}\]
+where $l = 1/N_{\text{imp}}\sigma_l$ is the constant mean free path.
+
+The heat flux is calculated as the integral
+\[q = \int \epsilon v \delta n \cdot 2\dd^3p / (2\pi\hbar)^3,\tag{98.5}\]
+the factor 2 coming from the two directions of the quasi-particle spin. The distribution function $n = n_0 + \delta n$ is also related to the normal electric current in the superconductor, with density
+\[j_n = j - j_s = -\frac{e}{m} \int p \delta n \frac{2\dd^3p}{(2\pi\hbar)^3} - e(N - N_s)v_s;\]
+in the model under consideration, $j = -el/m$, with $i$ given by (77.7).
+
+The thermal conductivity is defined in terms of the heat flux with $j = 0$. In the present case, however, this condition does not call for any change in equation (98.4). The reason is that the total current density in the superconductor is $j = j_n + j_s$, the sum of the normal and superconducting currents. The current $j_n$ that occurs in the presence of a temperature gradient is automatically balanced (in an open circuit) by the superconducting current $j_s = -j_n$. An important point here is that the movement of superconducting electrons does not involve any transfer of heat. The equilibrium distribution function of quasi-particles against the ``back-ground'' of the superfluid flow with velocity $v_s = -j_s/eN_s$ differs from (98.3) in that $\epsilon$ is replaced by $\epsilon + p \cdot v_s$ (cf.~\S{}77); this change would also have to be made in the transport equation (98.1). The velocity $v_s$ is proportional to $j_n$, and therefore to the small gradient $\nabla T$; hence the above change would give rise only to second-order small terms on the left of the transport equation, and these would in any case have to be omitted in arriving at (98.4).
+
+Substituting $\delta n$ from (98.4) in (98.5), we find, after averaging over the directions of $p$, the thermal conductivity
+\[\kappa = -\frac{l}{3T} \int v \epsilon^2 \frac{\partial n_0}{\partial \epsilon} \frac{2.4\pi p^2 \dd p}{(2\pi\hbar)^3},\]
+or, with $v \dd p = \dd \epsilon, p^2 \approx p_F^2$,
+\[\kappa = -\frac{lp_F^2}{3\pi^2\hbar^3T} \cdot 2 \int_{\Delta}^{\infty} \epsilon^2 \frac{\partial n_0}{\partial \epsilon} \dd \epsilon.\tag{98.6}\]
+Finally, after some obvious substitutions,
+\[\kappa = \frac{2lp_F^2\Delta^3}{3\pi^2\hbar^3T^2} \int_1^{\infty} \frac{u^2 \dd u}{(e^{u\Delta/T} + 1)(e^{-u\Delta/T} + 1)}.\tag{98.7}\]
+% Source PDF 435
+\origpage{426}%
+When $T \rightarrow 0$, $\Delta \rightarrow \Delta_0$, the conductivity tends to zero:
+\[\kappa = \frac{2lp_F^2\Delta^2}{3\pi^2\hbar^3T} e^{-\Delta/T}.\tag{98.8}\]
+When $T \rightarrow T_c$, $\Delta \rightarrow 0$, it is seen from (98.6) to tend to the limit
+\[\kappa = \frac{4lp_F^2T}{3\pi^2\hbar^3} \int_0^\infty \epsilon n_0(\epsilon) \dd \epsilon = \frac{lp_F^2T}{9\hbar^3},\]
+corresponding to the case of a normal metal.

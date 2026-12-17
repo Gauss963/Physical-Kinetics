@@ -1,0 +1,9 @@
+note: Running TeX ...
+note: Rerunning TeX because "ch7.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/chapters/ch7.pdf` (191.857421875 KiB)
+note: Writing `tmp/pdfs/chapters/ch7.log` (36.2978515625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+warning: chapter7:434: Overfull \hbox (110.68608pt too wide) detected at line 434
+warning: chapter7:434: Overfull \hbox (110.68608pt too wide) detected at line 434
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

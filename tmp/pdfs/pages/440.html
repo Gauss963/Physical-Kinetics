@@ -1,0 +1,72 @@
+<div data-bbox="55 24 97 41" data-label="Page-Header">
+<p>$99$</p>
+</div>
+<div data-bbox="205 24 760 42" data-label="Page-Header">
+<p>Kin      ? of First-order Phase Transitions. Nucleation</p>
+</div>
+<div data-bbox="868 26 910 42" data-label="Page-Header">
+<p>431</p>
+</div>
+<div data-bbox="55 56 912 142" data-label="Text">
+<p>For example, in the case of boiling we have to apply the hydrodynamic equations to consider the growth of a vapour bubble in the liquid; for precipitation of a solute from a supersaturated solution, we have to deal with the growth of a precipitated grain as a result of the diffusion of the substance to it from the surrounding solution.</p>
+</div>
+<div data-bbox="420 186 544 201" data-label="Section-Header">
+<p>PROBLEM</p>
+</div>
+<div data-bbox="55 213 909 242" data-label="Text">
+<p>Determine the "size diffusion coefficient" for the precipitation of a substance from a supersaturated (but nevertheless weak) solution; the nuclei are assumed to be spherical.</p>
+</div>
+<div data-bbox="55 240 910 269" data-label="Text">
+<p>SOLUTION. The thermodynamic formulae are as follows. The critical radius at which a nucleus is precipitated from a supersaturated solution is</p>
+</div>
+<div data-bbox="400 280 563 295" data-label="Equation-Block">
+<math display="block">a_{cr} = 2\alpha v'/(\mu' - \mu_0);</math>
+</div>
+<div data-bbox="55 306 910 363" data-label="Text">
+<p>see SP 1, § 162, Problem 2. In the present case, <math>\mu_0</math> and <math>v'</math> are the chemical potential and molecular volume of the substance of the nucleus, and <math>\mu'</math> the chemical potential of the solute in solution: <math>\mu' = T \log c + \psi(P, T)</math>, where <math>c</math> is the concentration. With the concentration <math>c_{0\infty}</math> of the saturated solution above a plane surface of solute; <math>T \log c_{0\infty} + \psi = \mu_0</math>, we have</p>
+</div>
+<div data-bbox="324 373 640 389" data-label="Equation-Block">
+<math display="block">\mu' - \mu_0 = T \log(c/c_{0\infty}) \approx T(c - c_{0\infty})/c_{0\infty};</math>
+</div>
+<div data-bbox="55 400 694 416" data-label="Text">
+<p>the latter equation is valid for weak solutions. The critical radius is therefore</p>
+</div>
+<div data-bbox="384 427 910 442" data-label="Equation-Block">
+<math display="block">a_{cr} = 2\alpha v' c_{0\infty}/T(c - c_{0\infty}). \quad (1)</math>
+</div>
+<div data-bbox="55 454 163 469" data-label="Text">
+<p>The formula</p>
+</div>
+<div data-bbox="381 481 910 519" data-label="Equation-Block">
+<math display="block">\begin{aligned} c_{0a} &amp;= c_{0\infty}(1 + 2\alpha v'/Ta) \\ &amp;= c_{0\infty} + (a_{cr}/a)(c - c_{0\infty}) \end{aligned} \quad (2)</math>
+</div>
+<div data-bbox="55 530 759 547" data-label="Text">
+<p>gives the saturation concentration <math>c_{0a}</math> above a spherical solute surface with radius <math>a</math>.</p>
+</div>
+<div data-bbox="55 545 910 587" data-label="Text">
+<p>The substance reaches the nucleus as it grows, beyond the critical range, by diffusion from the surrounding solution. In a steady state, the spherically symmetric concentration distribution <math>c(r)</math> round a nucleus of radius <math>a</math> is given by the solution of the diffusion equation</p>
+</div>
+<div data-bbox="336 597 627 626" data-label="Equation-Block">
+<math display="block">D\Delta c(r) = D \frac{1}{r} \frac{\partial^2}{\partial r^2} rc(r) = \frac{\partial c(r)}{\partial r} \equiv 0,</math>
+</div>
+<div data-bbox="55 640 910 669" data-label="Text">
+<p>with the boundary conditions <math>c(\infty) = c</math> (the given value of the concentration of the supersaturated solution) and <math>c(a) = c_{0a}</math>. Hence</p>
+</div>
+<div data-bbox="393 681 576 696" data-label="Equation-Block">
+<math display="block">c(r) = c - (c - c_{0a})a/r,</math>
+</div>
+<div data-bbox="55 707 443 722" data-label="Text">
+<p>and the diffusional flux towards the nucleus is</p>
+</div>
+<div data-bbox="417 732 628 794" data-label="Equation-Block">
+<math display="block">\begin{aligned} I &amp;= 4\pi r^2 D dc/dr \\ &amp;= 4\pi Da(c - c_{0a}) \\ &amp;= 4\pi D(c - c_{0\infty})(a - a_{cr}); \end{aligned}</math>
+</div>
+<div data-bbox="55 806 393 822" data-label="Text">
+<p>in the last equation, formula (2) is used.</p>
+</div>
+<div data-bbox="55 819 912 849" data-label="Text">
+<p>If the concentration is defined as the number of dissolved molecules per unit volume, then <math>I</math> is the number of molecules deposited on the surface of the nucleus per unit time. We have</p>
+</div>
+<div data-bbox="395 858 705 897" data-label="Equation-Block">
+<math display="block">\begin{aligned} (da/dt)_{macro} &amp;= Iv'/4\pi a^2 \\ &amp;= (Dv'/a^2)(a - a_{cr})(c - c_{0\infty}) \end{aligned}</math>
+</div>

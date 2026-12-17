@@ -1,0 +1,50 @@
+<div data-bbox="38 3 80 20" data-label="Page-Header">424</div>
+<div data-bbox="394 3 582 20" data-label="Page-Header">Superconductors</div>
+<div data-bbox="38 36 530 55" data-label="Section-Header">
+<h3>§98. Thermal conductivity of superconductors</h3>
+</div>
+<div data-bbox="38 74 942 170" data-label="Text">
+<p>The physical nature of electronic thermal conduction in superconductors is similar to that of thermal conduction or viscosity in Bose superfluids. In both cases we are concerned with the transport coefficients of the normal component of a quantum liquid, which forms a set of elementary excitations therein. Here we shall consider this topic also in the BCS model (B. T. Geïlikman 1958).</p>
+</div>
+<div data-bbox="38 170 942 209" data-label="Text">
+<p>We start from the transport equation for the distribution function of quasi-particles in a superconductor where there is a temperature gradient:</p>
+</div>
+<div data-bbox="358 229 942 266" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \frac{\partial n}{\partial \mathbf{r}} - \frac{\partial \epsilon}{\partial \mathbf{r}} \cdot \frac{\partial n}{\partial \mathbf{p}} = C(n), \quad (98.1)</math>
+</div>
+<div data-bbox="38 286 894 306" data-label="Text">
+<p>where <math>\mathbf{v} = \partial \epsilon / \partial \mathbf{p}</math> is the quasi-particle velocity. The energy of a quasi-particle is</p>
+</div>
+<div data-bbox="340 323 942 344" data-label="Equation-Block">
+<math display="block">\epsilon = [v_F^2(p - p_F)^2 + \Delta^2(T)]^{1/2}, \quad (98.2)</math>
+</div>
+<div data-bbox="38 363 942 441" data-label="Text">
+<p>and itself depends on the temperature through the energy gap <math>\Delta(T)</math>. Hence, when a temperature gradient is present, the energy <math>\epsilon</math> also becomes a function of the coordinates, and <math>-\partial \epsilon / \partial \mathbf{r}</math> represents the force acting on a quasi-particle. This is the source of the second term on the left of (98.1).</p>
+</div>
+<div data-bbox="63 441 537 461" data-label="Text">
+<p>As usual, we put <math>n = n_0(\epsilon) + \delta n(\mathbf{r}, \mathbf{p})</math>, where</p>
+</div>
+<div data-bbox="387 478 942 500" data-label="Equation-Block">
+<math display="block">n_0(\epsilon) = (e^{\epsilon T} + 1)^{-1} \quad (98.3)</math>
+</div>
+<div data-bbox="38 518 942 557" data-label="Text">
+<p>is the equilibrium distribution function. Retaining only the terms in <math>n_0</math> on the left, we have as the equation for <math>n_0</math></p>
+</div>
+<div data-bbox="271 575 701 611" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \frac{\partial n_0}{\partial \mathbf{r}} - \frac{\partial \epsilon}{\partial \mathbf{r}} \cdot \frac{\partial n_0}{\partial \mathbf{p}} = \left[ \frac{\partial n_0}{\partial T} - \frac{\partial n_0}{\partial \epsilon} \frac{\partial \epsilon}{\partial T} \right] \mathbf{v} \cdot \nabla T.</math>
+</div>
+<div data-bbox="38 631 944 669" data-label="Text">
+<p>The difference of terms containing the derivative of <math>\Delta</math> is zero in the square brackets, leaving</p>
+</div>
+<div data-bbox="261 679 720 716" data-label="Equation-Block">
+<math display="block">-\frac{\epsilon}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v} \cdot \nabla T = \frac{\mathbf{v} \cdot \nabla T}{T^2} \frac{\epsilon}{(e^{\epsilon T} + 1)(e^{-\epsilon T} + 1)}.</math>
+</div>
+<div data-bbox="38 735 947 812" data-label="Text">
+<p>The collision integral depends on the quasi-particle scattering mechanism. We shall consider the case where the principal mechanism is elastic scattering by impurity atoms at rest, and assume this scattering to be isotropic. Then the collision integral reduces (cf. (11.3)) to</p>
+</div>
+<div data-bbox="407 828 568 846" data-label="Equation-Block">
+<math display="block">C(n) = -\nu \delta n,</math>
+</div>
+<div data-bbox="38 865 946 942" data-label="Text">
+<p>where <math>\nu = v N_{\text{imp}} \sigma_t</math> is the effective collision frequency, <math>N_{\text{imp}}</math> the number density of impurity atoms, and <math>\sigma_t</math> the transport cross-section for the scattering of a quasi-particle by an impurity atom. The latter quantity is a constant, of the order of atomic dimensions.</p>
+</div>

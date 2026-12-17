@@ -1073,9 +1073,26 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10> on input line 2.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 2.
-) [40] [41] (figures/fig002) [42] [43])
-[44] (ch1.aux)
+) [40] [41] (figures/fig002) [42] [43]
+[44] [45] [46] [47] [48] [49] [50] (figures/fig003) [51] [52] (figures/fig004)
+[53] [54] [55] [56]
+Overfull \hbox (13.77751pt too wide) detected at line 1383
+[]\OML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t[]; \OT1/lmr/bx
+/n/10.95 p[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OML/l
+mm/m/it/10.95 t[]; \OT1/lmr/bx/n/10.95 p[]\OT1/lmr/m/n/10.95 ) = [] \OML/lmm/m/
+it/10.95 f\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t[]; \OT1/lmr/bx/n/10.95 p[]\
+OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95
+ t[]; \OT1/lmr/bx/n/10.95 p[]\OT1/lmr/m/n/10.95 ) = 0\OML/lmm/m/it/10.95 :
+ []
+
+[57] [58] [59]
+Overfull \hbox (21.5299pt too wide) detected at line 1468
+[][]
+ []
+
+[60] (figures/fig005) [61] [62] (figures/fig006) [63] [64] [65] [66] [67]
+[68] [69]) [70] (ch1.aux)
 Package rerunfilecheck Info: File `ch1.out' has not changed.
-(rerunfilecheck)             Checksum: 3718CDB8418A751B9D566BFE52A311C0;3815.
+(rerunfilecheck)             Checksum: 4FD7829047187262A72E2C4A7C44A93C;5596.
  )
-Output written on ch1.xdv (44 pages, 1230804 bytes).
+Output written on ch1.xdv (70 pages, 2005076 bytes).

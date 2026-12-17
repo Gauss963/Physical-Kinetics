@@ -1,0 +1,66 @@
+<div data-bbox="28 13 71 29" data-label="Page-Header">
+<p>§86</p>
+</div>
+<div data-bbox="349 13 601 30" data-label="Page-Header">
+<p>Anomalous Skin Effect</p>
+</div>
+<div data-bbox="877 13 919 30" data-label="Page-Header">
+<p>373</p>
+</div>
+<div data-bbox="28 44 920 80" data-label="Text">
+<p>Without the assumption that <math>\mathbf{j} = \sigma \mathbf{E}</math>, we have for the two-dimensional vector <math>\mathbf{E}</math>, in place of (86.4),</p>
+</div>
+<div data-bbox="381 88 919 107" data-label="Equation-Block">
+<math display="block">\mathbf{E}'' = -4\pi i\omega \mathbf{j}/c^2. \quad (86.18)</math>
+</div>
+<div data-bbox="28 124 919 160" data-label="Text">
+<p>We shall leave the time factor <math>e^{-i\omega t}</math> implicit in the subsequent formulae, so that <math>\mathbf{E}</math>, <math>\mathbf{j}</math>, etc., will be functions of <math>\mathbf{x}</math> only.</p>
+</div>
+<div data-bbox="28 160 920 231" data-label="Text">
+<p>The function <math>\mathbf{E}(\mathbf{x})</math>, continued symmetrically into the range <math>\mathbf{x} &lt; 0</math>, is continuous at <math>\mathbf{x} = 0</math>, but the derivative <math>\mathbf{E}'(\mathbf{x})</math>, being an odd function of <math>\mathbf{x}</math>, has a discontinuity there, changing sign as <math>\mathbf{x}</math> passes through zero. According to (86.1), these derivatives are related to the magnetic field by</p>
+</div>
+<div data-bbox="395 250 555 267" data-label="Equation-Block">
+<math display="block">\mathbf{E}' = i\omega \mathbf{B} \times \mathbf{u}/c,</math>
+</div>
+<div data-bbox="28 285 920 339" data-label="Text">
+<p>where <math>\mathbf{u}</math> is again a unit vector in the <math>\mathbf{x}</math>-direction. In the half-space problem, the condition at <math>\mathbf{x} = 0</math> would therefore be <math>\mathbf{E}' = i\omega \mathbf{B}_0 \times \mathbf{u}/c</math>, where <math>\mathbf{B}_0</math> is the field at the boundary of the metal. In the infinite-medium problem, this corresponds to</p>
+</div>
+<div data-bbox="317 356 636 374" data-label="Equation-Block">
+<math display="block">\mathbf{E}'(+0) - \mathbf{E}'(-0) = 2i\omega \mathbf{B}_0 \times \mathbf{u}/c.</math>
+</div>
+<div data-bbox="28 391 920 428" data-label="Text">
+<p>We multiply both sides of (86.18) by <math>e^{-ikx}</math> and integrate with respect to <math>\mathbf{x}</math> from <math>-\infty</math> to <math>\infty</math>. On the left-hand side, we write</p>
+</div>
+<div data-bbox="137 444 814 481" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \mathbf{E}'' e^{-ikx} dx = \int_{-\infty}^0 (\mathbf{E}' e^{-ikx})' dx + \int_0^{\infty} (\mathbf{E}' e^{-ikx})' dx + ik \int_{-\infty}^{\infty} \mathbf{E}' e^{-ikx} dx.</math>
+</div>
+<div data-bbox="28 500 920 553" data-label="Text">
+<p>Since the field <math>\mathbf{E}(\mathbf{x})</math> is zero at infinity, the first two integrals give just the difference <math>\mathbf{E}'(-0) - \mathbf{E}'(+0)</math>. In the last term we can simply integrate by parts, since <math>\mathbf{E}(\mathbf{x})</math> itself is continuous. The result is</p>
+</div>
+<div data-bbox="290 570 666 589" data-label="Equation-Block">
+<math display="block">2i\omega \mathbf{B}_0 \times \mathbf{u}/c + k^2 \mathbf{E}(k) = 4\pi i\omega \mathbf{j}(k)/c^2,</math>
+</div>
+<div data-bbox="28 607 727 626" data-label="Text">
+<p>where <math>\mathbf{E}(k)</math> and <math>\mathbf{j}(k)</math> are the Fourier transforms of <math>\mathbf{E}(\mathbf{x})</math> and <math>\mathbf{j}(\mathbf{x})</math>.</p>
+</div>
+<div data-bbox="28 626 920 661" data-label="Text">
+<p>According to (86.15), these transforms are related by <math>j_\alpha(k) = \sigma_{\alpha\beta}(k) E_\beta(k)</math>. We then find the expression</p>
+</div>
+<div data-bbox="358 670 923 688" data-label="Equation-Block">
+<math display="block">E_\alpha(k) = \zeta_{\alpha\beta}(k) (\mathbf{B}_0 \times \mathbf{u})_\beta, \quad (86.19)</math>
+</div>
+<div data-bbox="28 705 840 724" data-label="Text">
+<p>where <math>\zeta_{\alpha\beta}(k)</math> is a two-dimensional tensor specified by means of its inverse:</p>
+</div>
+<div data-bbox="272 742 923 775" data-label="Equation-Block">
+<math display="block">\zeta^{-1}_{\alpha\beta}(k) = -\frac{c}{2i\omega} \left[ k^2 \delta_{\alpha\beta} - \frac{4\pi i\omega}{c^2} \sigma_{\alpha\beta}(|k|) \right], \quad (86.20)</math>
+</div>
+<div data-bbox="28 795 926 829" data-label="Text">
+<p>The argument of <math>\sigma_{\alpha\beta}</math> is written as <math>|k|</math>, as a reminder that it is the magnitude of the vector <math>\mathbf{k}</math>.</p>
+</div>
+<div data-bbox="28 854 926 884" data-label="Footnote">
+<p>†The subsequent calculations are formally identical with those in the problem of magnetic field penetration into a superconductor (SP 2, §52).</p>
+</div>
+<div data-bbox="38 906 100 917" data-label="Page-Footer">
+<p>PK 1 - V</p>
+</div>

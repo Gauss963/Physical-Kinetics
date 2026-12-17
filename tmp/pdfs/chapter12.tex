@@ -1,0 +1,404 @@
+% Source PDF 436
+\chapter{Kinetics of Phase Transitions}
+\origpage{427}%
+\section{Kinetics of first-order phase transitions. Nucleation}
+
+THE basic ideas of the thermodynamic theory of nucleus formation in a phase transition are as follows (SP 1, \S{}162).
+
+The change from a metastable to a stable phase occurs as the result of fluctuations in a homogeneous medium, which form small quantities of a new phase, or nuclei. The energetically unfavourable process of creation of an interface, however, has the result that when the nucleus is below a certain size it is unstable and disappears again. Only nuclei whose size $a$ is above a definite value $a_{cr}$ (for a given state of the metastable phase) are stable; this is called the \emph{critical size}, and nuclei of this size will be called \emph{critical nuclei}.\fn{In SP 1, \S{}162, only nuclei of the new phase which have just this critical size were considered.} They are assumed to be macroscopic objects containing large numbers of molecules. The entire theory is therefore valid only for metastable states that are not too close to the limit of absolute instability of the phase; as this limit is approached, the critical size decreases to a value of the order of molecular dimensions.
+
+With a purely thermodynamic approach, one can put only the problem of calculating the probability of occurrence in a medium of fluctuational nuclei of various sizes, the medium being regarded as in equilibrium. This is a point of fundamental importance. Since the state of the metastable phase does not actually correspond to complete statistical equilibrium, this treatment applies only to times much less than the critical nucleus formation time (reciprocal probability per unit time), after which the change to the new phase occurs in practice, and the metastable state ceases to exist. For the same reason, the thermodynamic calculation of the formation probability is feasible only for nuclei with size $a < a_{cr}$; larger nuclei develop into the new phase. That is, such large fluctuations are not among the group of microscopic states which correspond to the (metastable) macroscopic state under consideration.
+
+Instead of the thermodynamic probability of nucleation, we shall refer to a quantity proportional to this, the ``equilibrium'' (in the sense mentioned) distribution function for nuclei of various sizes existing in the medium, denoted by $f_0(a)$; $f_0 \dd a$ is the number of nuclei per unit volume of the medium with sizes in the range $\dd a$. According to the thermodynamic theory of fluctuations,
+\[f_0(a) \propto \exp\{-R_{min}(a)/T\},\tag{99.1}\]
+% Source PDF 437
+\origpage{428}%
+where $R_{mn}$ is the minimum work needed to form a nucleus of a given size. This is made up of volume and surface parts, and for a spherical nucleus with radius $a$ it is
+\[R_{mn} = -\frac{8\pi a^3\alpha}{3a_{cr}} + 4\pi a^2\alpha,\]
+where $\alpha$ is the surface tension coefficient and the critical radius $a_{cr}$ is expressed in terms of the thermodynamic quantities for the two phases; see SP 1, \S{}162, Problem 2. The value $a = a_{cr}$ corresponds to the maximum of $R_{mn}(a)$, and near it
+\[R_{mn} = \frac{4}{3}\pi\alpha a_{cr}^2 - 4\pi\alpha(a - a_{cr})^2.\tag{99.2}\]
+The maximum of $R_{mn}$ corresponds to an exponentially sharp minimum of the distribution function. Neglecting the much slower variation with $a$ of the coefficient of the exponential, we have
+\[f_0(a) = f_0(a_{cr}) \exp\{4\pi\alpha(a - a_{cr})^2/T\},\tag{99.3}\]
+where\fn{The coefficient of the exponential in $f_0(a_{cr})$ cannot be expressed in terms of just the macroscopic properties of the phases. For a qualitative estimate, we may suppose that this factor is proportional to the particle number density $N_1$ in the main phase (1) and to the derivative $\dd N/\dd a$, where $N$ is the number of particles in a nucleus of the new phase (2). Putting $N_1 \sim 1/v_1$, $N \sim a_{cr}^3/v_2$, where $v_1$ and $v_2$ are the volumes per molecule in the two phases, we obtain as an estimate of the constant $a_{cr}^2/v_1v_2$.}
+\[f_0(a_{cr}) = \text{constant} \times \exp\{-4\pi\alpha a_{cr}^2/3T\}.\]
+From the above discussion, the value $a = a_{cr}$ corresponds to the limit beyond which large quantities of the new phase begin to be formed. More precisely, we should refer not to a limit point $a = a_{cr}$ but to a critical range of values of $a$ near that point, with width $\delta a \sim (T/4\pi\alpha)^{1/2}$. The fluctuational development of nuclei in this size range can still, with appreciable probability, throw them back into the subcritical range, but nuclei beyond the critical range will inevitably develop into a new phase.
+
+Since the thermodynamic theory is limited to the stage before the actual phase transition, it cannot provide information about the course of this process, for instance the rate of the process. That would require a kinetic analysis of the development of the nuclei, which ultimately merge into the new phase.\fn{The theory given below is due to Ya. B. Zel'dovich (1942).}
+
+Let $f(t, a)$ be the required ``kinetic'' size distribution function of the nuclei. The ``elementary process'' which changes the size of a nucleus is the attachment to it, or the loss by it, of one molecule, and this is to be regarded as a small change, since in the present theory the nuclei are macroscopic objects. We may therefore describe the growth of the nuclei by a Fokker--Planck equation:
+\[\partial f / \partial t = -\partial s / \partial a,\tag{99.4}\]
+% Source PDF 438
+\origpage{429}%
+where $s$ is the flux in ``size space'':
+\[s = -B \partial f / \partial a + Af.\tag{99.5}\]
+The quantity $B$ is a ``nuclear size diffusion coefficient''; $A$ is connected with $B$ by a relationship which follows from the fact that $s$ is zero for the equilibrium distribution. With the latter in the form (99.1), and neglecting the slow variation of the coefficient of the exponential, we find
+\[A = -BR'_{\min}(a)/T.\tag{99.6}\]
+Let us now find the stationary solution corresponding to a continuous phase-transition process. Then $s = \text{constant}$, and this constant flux (in the direction of increasing size) is just the number of nuclei passing through the critical range per unit time and unit volume of the medium, i.e.~it defines the rate of the process.
+
+We can rewrite the expression (99.5) for the flux by expressing it, using (99.6), in terms of the ratio $f/f_0$ instead of $f$ itself. Then the condition of constant flux becomes
+\[-Bf_0 \frac{\partial}{\partial a} (f/f_0) = s.\tag{99.7}\]
+Hence
+\[f/f_0 = -s \int \frac{\dd a}{Bf_0} + \text{constant}.\]
+The constant here, and $s$, are found from the boundary conditions for small and large $a$. The fluctuation probability increases rapidly with decreasing size, and small nuclei therefore have a high probability of occurrence. The stock of such nuclei may be regarded as made up so quickly that their number continues to have its equilibrium value, despite the constant depletion by the flux $s$. This is expressed by the boundary condition $f/f_0 \rightarrow 1$ as $a \rightarrow 0$. The boundary condition for large $a$ can be established by noting that above the critical range the function $f_0$ defined by (90.1) (which is actually not valid there) increases without limit, whereas the true distribution function $f(a)$ of course remains finite. This situation is expressed by the condition $f/f_0 = 0$, imposed somewhere above the critical range; precisely where, is of no importance (see below), and we shall arbitrarily apply it as $a \rightarrow \infty$.\fn{Similar arguments have been used in solving a different problem (\S{}24).}
+
+The solution which satisfies both the above conditions is
+\[f/f_0 = s \int_a^\infty \dd a/Bf_0,\tag{99.8}\]
+and $s$ is determined by
+\[1/s = \int_0^\infty \dd a/Bf_0.\tag{99.9}\]
+% Source PDF 439
+\origpage{430}%
+The integrand has a sharp maximum at $a = a_{cr}$. Using the expression (99.3) near that point, we can extend the integration with respect to $a - a_{cr}$ in (99.9) from $-\infty$ to $\infty$, regardless of precisely where (outside the critical range) the upper limit in (99.8) and (99.9) is taken, i.e.~precisely where the boundary condition is imposed. The result is
+\[s = 2\sqrt{(\alpha/T)B(a_{cr})f_0(a_{cr})}.\tag{99.10}\]
+This is the number of ``viable'' nuclei (i.e.~those that have passed through the critical range) formed in stationary conditions per unit time and per unit volume of the metastable phase, expressed in terms of the equilibrium number of critical nuclei given by the thermodynamic theory.
+
+For the distribution function $f(a)$ itself, formula (99.8) in the subcritical range gives simply $f(a) \approx f_0(a)$. Above the critical range, (99.8) tells us only that $f \ll f_0$, in accordance with the boundary condition stated. It is evident from the physical picture of the process that in this range the distribution function is constant: having reached that point, the nucleus becomes steadily larger, with practically no change in the reverse direction. Accordingly, we can here neglect the term containing the derivative $\partial f / \partial a$ in the flux (99.5), writing $s = Af$. From the significance of the flux $s$, the coefficient $A$ acts as a velocity in size space, $\dd a/\dd t$. The growth of a nucleus beyond the critical range, however, takes place in accordance with the macroscopic equations, by means of which the derivative $\dd a/\dd t$ can be independently determined:
+\[A = (\dd a/\dd t)_{\text{macro}},\tag{99.11}\]
+the subscript indicating the result of such a calculation.\fn{The question may arise of the correspondence between (99.11) and the ``microscopic'' definition (21.4), according to which the rate $\Sigma \delta a/\delta t$ (summed over elementary growth events) is not $A$ itself but the sum $\bar{A} = A + B'(a)$. But the derivative $B'(a)$ is small (outside the critical range) in comparison with the value (99.6), which includes the large factor $R'_{\text{min}}/T$, and must be omitted. Quantities of this order have already been neglected in deriving (99.6), when the coefficient of the exponential in (99.1) was regarded as constant.}
+
+From (99.6), we then find
+\[\begin{aligned} B(a) &= -\frac{T}{R'_{\text{min}}(a)} \left(\frac{\dd a}{\dd t}\right)_{\text{macro}} \\ &= \frac{T}{8\pi\alpha(a - a_{cr})} \left(\frac{\dd a}{\dd t}\right)_{\text{macro}}. \end{aligned}\tag{99.12}\]
+Strictly speaking, the function $B(a)$ thus calculated pertains to the range $a > a_{cr}$, whereas we are interested in the value of $B(a_{cr})$ for substitution in (99.10). However, since $B(a)$ has no singularity at $a = a_{cr}$, the function just found can be used at that point also. As $a \rightarrow a_{cr}$, the derivative $(\dd a/\dd t)_{\text{macro}}$ tends to zero (the nucleus is in---unstable---equilibrium); division by $a - a_{cr}$ gives a finite result.
+
+Formula (99.12) makes it possible in principle to calculate the coefficient $B(a_{cr})$ and hence the rate of formation of nuclei, without using a microscopic treatment.
+
+% Source PDF 440
+\origpage{431}%
+For example, in the case of boiling we have to apply the hydrodynamic equations to consider the growth of a vapour bubble in the liquid; for precipitation of a solute from a supersaturated solution, we have to deal with the growth of a precipitated grain as a result of the diffusion of the substance to it from the surrounding solution.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the ``size diffusion coefficient'' for the precipitation of a substance from a supersaturated (but nevertheless weak) solution; the nuclei are assumed to be spherical.
+
+\solution The thermodynamic formulae are as follows. The critical radius at which a nucleus is precipitated from a supersaturated solution is
+\[a_{cr} = 2\alpha v'/(\mu' - \mu_0);\]
+see SP 1, \S{}162, Problem 2. In the present case, $\mu_0$ and $v'$ are the chemical potential and molecular volume of the substance of the nucleus, and $\mu'$ the chemical potential of the solute in solution: $\mu' = T \log c + \psi(P, T)$, where $c$ is the concentration. With the concentration $c_{0\infty}$ of the saturated solution above a plane surface of solute; $T \log c_{0\infty} + \psi = \mu_0$, we have
+\[\mu' - \mu_0 = T \log(c/c_{0\infty}) \approx T(c - c_{0\infty})/c_{0\infty};\]
+the latter equation is valid for weak solutions. The critical radius is therefore
+\[a_{cr} = 2\alpha v' c_{0\infty}/T(c - c_{0\infty}).\tag{1}\]
+The formula
+\[\begin{aligned} c_{0a} &= c_{0\infty}(1 + 2\alpha v'/Ta) \\ &= c_{0\infty} + (a_{cr}/a)(c - c_{0\infty}) \end{aligned}\tag{2}\]
+gives the saturation concentration $c_{0a}$ above a spherical solute surface with radius $a$.
+
+The substance reaches the nucleus as it grows, beyond the critical range, by diffusion from the surrounding solution. In a steady state, the spherically symmetric concentration distribution $c(r)$ round a nucleus of radius $a$ is given by the solution of the diffusion equation
+\[D\Delta c(r) = D \frac{1}{r} \frac{\partial^2}{\partial r^2} rc(r) = \frac{\partial c(r)}{\partial r} \equiv 0,\]
+with the boundary conditions $c(\infty) = c$ (the given value of the concentration of the supersaturated solution) and $c(a) = c_{0a}$. Hence
+\[c(r) = c - (c - c_{0a})a/r,\]
+and the diffusional flux towards the nucleus is
+\[\begin{aligned} I &= 4\pi r^2 D \dd c/\dd r \\ &= 4\pi Da(c - c_{0a}) \\ &= 4\pi D(c - c_{0\infty})(a - a_{cr}); \end{aligned}\]
+in the last equation, formula (2) is used.
+
+If the concentration is defined as the number of dissolved molecules per unit volume, then $I$ is the number of molecules deposited on the surface of the nucleus per unit time. We have
+\[\begin{aligned} (\dd a/\dd t)_{macro} &= Iv'/4\pi a^2 \\ &= (Dv'/a^2)(a - a_{cr})(c - c_{0\infty}) \end{aligned}\]
+% Source PDF 441
+\origpage{432}%
+and, from (99.12),
+\[\begin{aligned} B(a_{cr}) &= TDv'(c - c_{0\infty})/8\pi\alpha a_{cr}^2 \\ &= Dv^2 c_{0\infty}/4\pi a_{cr}^3. \end{aligned}\]
+\section{Kinetics of first-order phase transitions. Coalescence}
+
+The treatment in \S{}99 of phase-transition kinetics relates only to the initial stage of the transition: the total volume of all nuclei of the new phase has to be so small that their formation and growth have no appreciable effect on the ``degree of metastability'' of the main phase, and the critical size of the nuclei, determined by the degree of metastability, may be regarded as a constant. In this stage there is a fluctuational formation of nuclei of the new phase, and the growth of each nucleus is independent of the behaviour of the others. We shall refer to the particular case of solute precipitation from a supersaturated solution; the degree of metastability is then the degree of supersaturation of the solution.
+
+In the later stage when the supersaturation of the solution becomes very slight, the nature of the process is quite different. The fluctuational formation of new nuclei has now practically ceased, as the critical size is great. The increase in the critical size accompanying the steady decrease in the degree of supersaturation has the result that the smaller among the grains of the new phase already formed fall below the critical range and redissolve. Thus a decisive role at this stage is played by the ``swallowing up'' of small grains by large ones, which grow as the result of the dissolution of the small ones (\emph{coalescence}). This stage will be discussed in the present section. It is assumed that the initial concentration of the solution is so small that the precipitated grains are far apart and their direct ``interaction'' may be neglected.\fn{The theory given here is due to I. M. Lifshitz and V. V. Slezov (1958).}
+
+We shall consider a solid solution in which the precipitated grains are at rest and grow only by diffusion from the surrounding solution. In order to illustrate the method and the basic qualitative features of the process, we shall also make a number of other simplifying assumptions, neglecting the elastic stresses round the precipitated grains, and assuming that these are spherical.
+
+The equilibrium concentration of the solution at the surface of a grain with radius $a$ is given by the thermodynamic formula
+\[c_{0a} = c_{0\infty}(1 + 2\alpha v'/Ta),\tag{100.1}\]
+where $c_{0\infty}$ is the concentration of a saturated solution above a plane surface of the solute, $\alpha$ the surface tension coefficient at the phase interface, $v'$ the molecular volume of the solute; see \S{}99, Problem. The concentration is defined in terms of the volume of the substance dissolved in unit volume of the solution. With this definition, the diffusive flux $i = D\partial c/\partial r$ at a grain surface is equal to the rate of
+% Source PDF 442
+\origpage{433}%
+change of the grain radius:
+\[\dd a/\dd t = D[\partial c/\partial r]_{r=a},\]
+where $D$ is the solute diffusion coefficient. Because the concentration is assumed small, this rate is so small that the concentration distribution round the grain can be regarded as equal, at each instant, to the steady distribution $c(r)$ corresponding to the relevant value of $a$:
+\[c(r) = c - (c - c_{0a})a/r,\]
+where $c$ is the mean concentration of the solution. Hence the diffusive flux $i(r) = Da(c - c_{0a})/r^2$ and, with (100.1),
+\[\begin{aligned} i(a) &= \dd a/\dd t \\ &= D(c - c_{0a})/a \\ &= \frac{D}{a} \left( \Delta - \frac{\sigma}{a} \right), \end{aligned}\]
+where the parameter $\sigma = 2\alpha v' c_{0x}/T$ and the quantity $\Delta = c - c_{0\infty}$ is the supersaturation of the solution. The quantity
+\[a_{cr}(t) = \sigma/\Delta(t)\tag{100.2}\]
+is the critical radius: when $a > a_{cr}$, the grain becomes larger ($\dd a/\dd t > 0$), and when $a < a_{cr}$ it dissolves ($\dd a/\dd t < 0$). In the following analysis, up to the final result, we shall measure time in units of $a_{cr}^3(0)/D\sigma$, where $a_{cr}(0)$ is the critical radius at the point where coalescence begins. Thus we have the equation
+\[\frac{\dd a}{\dd t} = \frac{a_{cr}^3(0)}{a} \left( \frac{1}{a_{cr}} - \frac{1}{a} \right).\tag{100.3}\]
+Next, let $f(t, a)$ be the grain size distribution function normalized so that the integral
+\[N(t) = \int_0^\infty f(t, a) \dd a\]
+is the number of grains per unit volume. Regarding $v_a = \dd a/\dd t$ as the rate of movement of the grain in size space, we can write the continuity equation in that space as
+\[\frac{\partial f}{\partial t} + \frac{\partial}{\partial a} (f v_a) = 0.\tag{100.4}\]
+% Source PDF 443
+\origpage{434}%
+Lastly, the conservation of the total quantity of solute is expressed by
+\[\Delta + q = \text{constant} \equiv Q, \quad q(t) = \frac{4}{3}\pi \int a^3 f(t, a) \dd a,\tag{100.5}\]
+where $Q$ is the total initial concentration and $q$ the volume of precipitated grains per unit volume of the solution.
+
+Equations (100.3)--(100.5) form a complete set of equations for the problem concerned. They can be transformed so as to involve variables that are more convenient for the analysis.
+
+We use the dimensionless quantity
+\[x(t) = a_{cr}(t)/a_{cr}(0).\tag{100.6}\]
+As $t \rightarrow \infty$, the supersaturation $\Delta(t)$ tends to zero, and the critical radius correspondingly tends to infinity. Hence, as $t$ varies from 0 to $\infty$, the quantity
+\[\tau = 3 \log x(t)\tag{100.7}\]
+also varies monotonically from 0 to $\infty$, and we shall take this as a new time variable. As the unknown function in (100.3) we take the ratio
+\[u = a/a_{cr}(t).\tag{100.8}\]
+The equation then becomes
+\[\dd u^3/\dd \tau = \gamma(u-1) - u^3,\tag{100.9}\]
+where
+\[\gamma = \gamma(\tau) = \dd t/x^2 \dd x > 0.\tag{100.10}\]
+Going on now to analyse the equations, we shall first show that as $\tau \rightarrow \infty$ the function $\gamma(\tau)$ must tend to a particular finite limit.
+
+The right-hand side of (100.9) has a maximum at $u^2 = \frac{1}{3}\gamma$, where its value is $\gamma[\frac{2}{3}(\frac{1}{3}\gamma)^{1/2} - 1]$. Thus, depending on the value of $\gamma$, the rate $\dd u^3/\dd \tau$ as a function of $u$ may have any of the three forms shown in Fig.~34. When $\gamma = \gamma_0 = 27/4$, the curve touches the abscissa axis at $u = u_0 = 3/2$.
+
+Each point on the abscissa axis representing the state of a grain moves to the right or to the left, according to the sign of the derivative $\dd u^3/\dd \tau$. When $\gamma > \gamma_0$, all points to the left of $u_1$ move to the left and disappear on reaching the origin. The points with $u > u_1$ move to the point $u_2$, approaching it asymptotically from the right or from the left. This means that all grains with $u > u_1$, i.e.~with radius $a > u_1 a_{cr}$, would reach asymptotically the size $a = a_{cr}u_2$, which tends to infinity with $a_{cr}$; the total volume $q$ of precipitated grains would thus also tend to infinity, so that the equation of conservation of matter (100.5) could not be satisfied. When $\gamma < \gamma_0$, all points move to the left and disappear on reaching the origin after a finite time; in this case, $q(\tau) \rightarrow 0$, and equation (100.5) again cannot be satisfied.
+
+% Source PDF 444
+\origpage{435}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig034}
+  \caption{}\label{fig:34}
+\end{figure}
+Thus the function $\gamma(t)$ must tend to the limit $\gamma_0$ and must do so from below: if it did so from above, or if $\gamma = \gamma_0$ exactly, all points with $u > u_0$, moving to the left, would still become ``stuck'' at $u = u_0$ (where $\dd u^3/\dd \tau = 0$), and equation (100.5) could not be satisfied, as in the case $\gamma(\infty) > \gamma_0$. We must therefore have
+\[\gamma(\tau) = \frac{2\gamma}{4}[1 - \epsilon^2(\tau)],\tag{100.11}\]
+with $\epsilon \rightarrow 0$ as $\tau \rightarrow \infty$. The points approaching from the right pass more and more slowly through the ``hold-up'' point $u = u_0$. Their rate of passage is governed by the function $\epsilon(\tau)$, which must again be determined from the equation of motion (100.9) and the equation of conservation of matter (100.5).
+
+Near the point $u = u_0$, equation (100.9), with $\gamma$ from (100.11), is
+\[\frac{\dd u}{\dd \tau} = -\frac{2}{3}(u - \frac{1}{2})^2 - \frac{1}{2}\epsilon^2.\]
+With a new unknown function, the ratio $z = (u - \frac{1}{2})/\epsilon$ of two small quantities, we can write this equation as
+\[\frac{3}{2\epsilon} \frac{\dd z}{\dd \tau} = -z^2 - \frac{3}{4} + \frac{3}{2}z\eta \quad \left(\eta = \frac{\dd (1/\epsilon)}{\dd \tau}\right).\tag{100.12}\]
+Analysis of this, similar to that of (100.9), leads to the conclusion that as $\tau \rightarrow \infty$ the function $\eta(\tau)$ must tend asymptotically to a finite limit $\eta_0 = 2/\sqrt{3}$, the value for which the right-hand side of (100.12) as a function of $z$ touches the abscissa axis at the hold-up point $z_0 = \sqrt{3}/2$. The asymptotic equation $\eta = \eta_0$ gives the limiting form
+\[\epsilon(\tau) = \sqrt{3}/2\tau.\tag{100.13}\]
+When $\tau^2 \gg 1$, the correlation term in (100.11) may be neglected. The equation $1/\gamma = x^2 \dd x/\dd t = 4/27$ then gives the limiting form of the time dependence of the critical radius:
+\[x(t) = a_{cr}(t)/a_{cr}(0) = (4t/9)^{1/3}.\tag{100.14}\]
+% Source PDF 445
+\origpage{436}%
+Since $\tau = \log x^3$, the condition for (100.14) to be applicable, expressed in terms of the actual time $t$, is $\log^2 t \gg 1$. It is noteworthy that, although the relative magnitude of the corrections to $\gamma_0$ decreases rapidly with increasing $\tau$ and the first approximation (100.14) becomes more and more nearly exact, the behaviour of the solution near the hold-up point is governed by just these corrections.
+
+Let us now calculate the grain size distribution function. The distribution function in the variables $u$ and $\tau$ is related to that in $t$ and $a$ by
+\[\varphi(\tau, u) \dd u = f(t, a) \dd a, \quad f = \varphi/a_{cr}.\tag{100.15}\]
+The continuity equation for this function is
+\[\frac{\partial \varphi}{\partial \tau} + \frac{\partial}{\partial u}(v_u \varphi) = 0, \quad v_u = \dd u/\dd \tau.\tag{100.16}\]
+The rate $v_u$ is given by (100.9), with $\gamma = 27/4$, everywhere except in a neighbourhood ($\sim \epsilon$) of $u_0$:
+\[v_u = \frac{\dd u}{\dd \tau} = -\frac{1}{3u^2}(u - \frac{3}{2})^2(u + 3).\tag{100.17}\]
+The solution of equation (100.16) has the form
+\[\varphi(\tau, u) = \chi[\tau - \tau(u)]/-v_u, \quad \tau(u) = \int_0^u \dd u/v_u,\tag{100.18}\]
+where $\chi$ is a function to be determined.
+
+We have seen that all points representing grains move from right to left on the $u$-axis, pass through the neighbourhood of the hold-up point, and spend a longer time there if they arrive later. This neighbourhood thus acts as a sink for points with $u > u_0$ and as a source for the range $u < u_0$.
+
+The distribution function to the right of $u_0$, as $\tau \rightarrow \infty$, is determined by the points arriving from infinity, which correspond to grains in the ``tail'' of their initial ($\tau = 0$) distribution. Since the number of grains in that distribution of course decreases rapidly (in practice exponentially) with increasing size, the distribution function in the range $u > u_0$ (outside the immediate neighbourhood of $u_0$) tends to zero as $\tau \rightarrow \infty$.
+
+In the equation of conservation of matter (100.5), the term $\Delta(\tau) \rightarrow 0$ as $\tau \rightarrow \infty$. Expressing the integral $q$ in terms of the variables $\tau$ and $u$, with $a^3 = u^3 x^3 a_{cr}^3(0) = u^3 e^\tau a_{cr}^3(0)$, we find
+\[\kappa e^\tau \int_0^u u^3 \varphi(\tau, u) \dd u = 1, \quad \kappa = 4\pi a_{cr}^3(0)/3Q;\tag{100.19}\]
+here $\varphi$ is to be substituted from (100.18), with $v_u$ from (100.17).\fn{We shall not pause to prove that the relative contribution to the integral from the neighbourhood of $u_0$, where (100.17) is not valid, tends to zero as $\tau \rightarrow \infty$.} It is immediately
+% Source PDF 446
+\origpage{437}%
+evident that the expression on the left of (100.19) can be independent of $\tau$ only if $\chi$ has the form
+\[\chi[\tau - \tau(u)] = Ae^{-\tau+\tau(u)}.\]
+The function $\tau(u)$ is calculated by elementary integration, and the result is
+\[\varphi(\tau, u) = Ae^{-\tau}P(u),\tag{100.20}\]
+where
+\[P(u) = \frac{3^4 e}{2^{5/3}} \frac{u^3 \exp[-1/(1-\frac{2}{3}u)]}{(u+3)^{7/3}(\frac{1}{2}-u)^{1/3}}, \quad u < \frac{3}{2},\tag{100.21}\]
+\[P(u) = 0, \quad u > \frac{3}{2}.\]
+The constant $A$ is determined by substituting (100.20) back into (100.19); numerical evaluation of the resulting integral gives $A = 0.9/\kappa$. The function $P(u)$ is necessarily normalized to unity:
+\[\int_0^{u_0} P(u) \dd u = \int_0^{3.2} \frac{e^{\tau(u)}}{-v_u} \dd u = -\int_0^{-\infty} e^{\tau} \dd \tau = 1.\]
+The number of grains per unit volume is therefore
+\[N = \int_0^{u_0} \varphi(\tau, u) \dd u = Ae^{-\tau} = 9A/4t.\tag{100.22}\]
+It is easy to find also the value $\bar{u}$ averaged over the distribution (100.21). To do so, we consider the integral
+\[\int_0^{u_0} P(u)(u-1)\dd u = \int_0^{u_0} e^{\tau(u)}(u-1) \frac{\dd u}{-v_u} = \int_{-\infty}^0 e^{\tau}[u(\tau)-1]\dd \tau.\]
+Substitution of $u(\tau)-1$ from (100.9) gives
+\[\frac{4}{27} \int_{-\infty}^0 e^{\tau} \left[ u^3(\tau) + \frac{\dd u^3(\tau)}{\dd \tau} \right] \dd \tau = \frac{4}{27} [u^3(\tau)e^{\tau}]_{-\infty}^0 = 0.\]
+Thus
+\[\bar{u} = \int_0^{u_0} P(u)u \dd u = \int_0^{u_0} P(u) \dd u = 1,\]
+i.e.~$\bar{u} = a_{cr}(t)$, the mean size being equal to the critical size.
+
+We can assemble the above formulae and rewrite the results in terms of the original variables---the grain radius $a$ and the dimensional time $t$. The mean grain
+% Source PDF 447
+\origpage{438}%
+radius increases asymptotically with time according to
+\[\bar{a} = (4\sigma Dt/9)^{1/3}.\tag{100.23}\]
+The grain size distribution is given at any time by (100.21): the number of grains whose radius is in the range $\dd a$ is $P(a/\bar{a}) \dd a/\bar{a}$. The function $P(u)$ is non-zero only when $u < \frac{1}{2}$, and is shown graphically in Fig.~35. The asymptotic distribution is independent of the initial distribution at the start of coalescence. The total number of grains per unit volume decreases with time according to
+\[N(t) = 0.5Q/D_{ot}.\tag{100.24}\]
+The supersaturation of the solution tends to zero:
+\[\Delta(t) = (9\sigma^2/Dt)^{1/3}.\tag{100.25}\]
+To see the significance of these relations, note that in the above treatment the total volume of the solution is regarded as infinite, and the total amount of solute is therefore infinite also. In a finite volume the process is of course complete after a finite time, when the whole of the solute has been precipitated into one mass.
+
+\section{Relaxation of the order parameter near a second-order phase transition}
+
+It is well known that the change in state of a body in a second-order phase transition (phase transition of the second kind) is described by the order parameter $\eta$, which is non-zero on one side of the transition point (in the ``unsymmetrical'' phase) and zero on the other side (in the ``symmetrical'' phase). The discussion in SP 1, Chapter XIV, related to the properties of bodies in thermodynamic equili-
+\begin{figure}[htbp]
+  \centering\input{figures/fig035}
+  \caption{}\label{fig:35}
+\end{figure}
+
+% Source PDF 448
+\origpage{439}%
+brium near transition points. Let us consider the relaxation of the order parameter in a system not in equilibrium.
+
+The equilibrium value of the order parameter, denoted here by $\bar{\eta}$, is determined by minimizing the corresponding thermodynamic potential. In order to deal with cases of spatial homogeneity and inhomogeneity, we shall use the potential $\Omega$, a function of the temperature $T$ and the chemical potential $\mu$ (for a given total volume of the body); cf.~SP 1, \S{}146.
+
+In a spatially homogeneous body, the value of $\eta$ is determined by the minimum of $\Omega(T, \mu, \eta)$ (the thermodynamic potential per unit volume) as a function of $\eta$ with given $T$ and $\mu$:
+\[\partial \Omega / \partial \eta = 0.\tag{101.1}\]
+If this condition is not satisfied, a relaxation process occurs, in which $\eta$ varies with time and tends to $\bar{\eta}$. In a state not far from equilibrium, i.e.~when $\partial \Omega / \partial \eta$ is small but not zero, the relaxation rate (the derivative $\dd \eta/\dd t$) is also small. In the Landau theory, where fluctuations of the order parameter are neglected, we must suppose that the relation between these two derivatives amounts to a simple proportionality:
+\[\dd \eta/\dd t = -\gamma \partial \Omega / \partial \eta,\tag{101.2}\]
+with a constant coefficient $\gamma$ (L. D. Landau and I. M. Khalatnikov, 1954).
+
+In the Landau theory, the thermodynamic potential near the transition point has the form
+\[\Omega = \Omega_0(T, \mu) + (T - T_c)\alpha\eta^2 + b\eta^4,\tag{101.3}\]
+with a positive coefficient $b$. If the unsymmetrical phase corresponds to $T < T_c$, then $\alpha > 0$ also; see SP 1 (146.3). The equilibrium value of the order parameter in the unsymmetrical phase, i.e.~the solution of equation (101.1), is
+\[\bar{\eta} = [\alpha(T_c - T)/2b]^{1/2}.\tag{101.4}\]
+The relaxation equation (101.2) becomes
+\[\dd \eta/\dd t = -2\gamma[(T - T_c)\alpha\eta + 2b\eta^3],\]
+or linearizing with respect to the small difference $\delta\eta = \eta - \bar{\eta}$,
+\[\dd \delta\eta/\dd t = -\delta\eta/\tau_0,\tag{101.5}\]
+where
+\[\tau_0 = 1/4\gamma\alpha(T_c - T), \quad T < T_c.\tag{101.6}\]
+As $t \rightarrow \infty$, the difference $\delta\eta$ must tend to zero; hence we must have $\tau_0 > 0$, and therefore $\gamma > 0$.
+
+% Source PDF 449
+\origpage{440}%
+The relaxation in the range $T > T_c$ is treated similarly. Here $\bar{\eta} = 0$, and the linearized expression for the derivative is
+\[\partial \Omega / \partial \eta = -2\alpha(T - T_c)\delta\eta.\]
+Accordingly, (101.6) is replaced by
+\[\tau_0 = 1/2\gamma\alpha(T - T_c), \quad T > T_c.\tag{101.7}\]
+The quantity $\tau_0$ is the relaxation time for the order parameter. We see that it tends to infinity as $T \rightarrow T_c$. This is of fundamental importance for the whole theory of phase transitions. As already noted in SP 1, \S{}143, it ensures the existence of macroscopic states corresponding to incomplete equilibrium for given non-equilibrium values of $\eta$. The theory given in \S{}\S{}101 and 102, which treats the relaxation of the order parameter independently of that of other macroscopic characteristics of the body, depends on this property for its significance.
+
+In a spatially inhomogeneous system, we have to consider the total thermodynamic potential, given by the integral
+\[\Omega_t = \int \{\Omega_0 + \alpha(T - T_c)\eta^2 + b\eta^4 + g(\nabla\eta)^2\} \dd V;\tag{101.8}\]
+see SP 1 (146.5). The corresponding equilibrium condition is found by varying the integral with respect to $\eta$ and equating the variation to zero. Integrating by parts in the gradient term, we get as the condition of equilibrium
+\[\dot{2}\alpha(T - T_c)\eta + 4b\eta^3 - 2g\Delta\eta \approx \delta\eta/\gamma\tau_0 - 2g\Delta\delta\eta = 0;\]
+we have taken the particular case of the unsymmetrical phase with $T < T_c$. Correspondingly, there is an additional term in the relaxation equation:
+\[\frac{\partial \delta\eta}{\partial t} = - \left\{ \frac{\delta\eta}{\tau_0} - 2\gamma g \Delta \delta\eta \right\}.\tag{101.9}\]
+For each of the spatial Fourier components of the function $\delta\eta(t, \mathbf{r})$, this gives
+\[\frac{\dd \delta\eta_k}{\dd t} = - \frac{\delta\eta_k}{\tau_k}, \quad \frac{1}{\tau_k} = \frac{1}{\tau_0} + 2\gamma g k^2.\tag{101.10}\]
+We see that the relaxation time for components with $k \neq 0$ remains finite as $T \rightarrow T_c$, but increases with decreasing $k$.
+
+Lastly, if we include in $\Omega$ the term $-\eta h$ which describes the effect of an external field on the transition (see SP 1 (146.5)), the relaxation equation becomes
+\[\frac{\partial \delta\eta}{\partial t} = - \frac{\delta\eta}{\tau_0} + 2\gamma g \Delta \delta\eta + \gamma h.\tag{101.11}\]
+% Source PDF 450
+\origpage{441}%
+If the field is assumed periodic,
+\[h \propto \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)},\]
+we then obtain
+\[\delta\eta_{\mathbf{k}} = \chi(\omega, \mathbf{k})/h,\]
+with the generalized susceptibility
+\[\chi(\omega, \mathbf{k}) = \gamma/(\tau_{\mathbf{k}}^{-1} - \ii \omega).\tag{101.12}\]
+This expression has a pole at $\omega = -i\tau_{\mathbf{k}}^{-1}$, in accordance with the general statement made at the end of \S{}91. When $\omega = 0$ and $\mathbf{k} = 0$, it reduces to $\chi(0, 0) = 1/4\alpha(T_c - T)$, in agreement with SP 1 (144.8).
+
+According to the fluctuation--dissipation theorem, the generalized susceptibility (101.12) determines the spectral correlation function of the fluctuations of the order parameter by the formula (in the classical limit $\hbar\omega \ll T$)
+\[(\delta\eta^2)_{\omega\mathbf{k}} = (2T/\omega) \operatorname{im} \chi(\omega, \mathbf{k}) = 2\gamma T/(\omega^2 + \tau_{\mathbf{k}}^{-2}).\tag{101.13}\]
+This is the space--time Fourier component of the correlation function $\langle \delta\eta(0, 0) \delta\eta(t, \mathbf{r}) \rangle$; the mean values of the products of Fourier components of the fluctuations are related to $(\delta\eta^2)_{\omega\mathbf{k}}$ by
+\[\langle \delta\eta_{\omega\mathbf{k}} \delta\eta_{\omega'\mathbf{k}'} \rangle = (2\pi)^4 \delta(\omega + \omega') \delta(\mathbf{k} + \mathbf{k}') (\delta\eta^2)_{\omega\mathbf{k}}.\]
+Integration of (101.13) over $\dd \omega/2\pi$ gives the spatial Fourier component of the single-time correlation function $\langle \delta\eta(0, 0) \delta\eta(0, \mathbf{r}) \rangle$:\fn{In comparing (101.14) with SP 1 (146.8), it must be remembered that the latter formula relates to components in the expansion as a Fourier series in a finite volume $V$, not as a Fourier integral.}
+\[\begin{aligned} (\delta\eta^2)_{\mathbf{k}} &= \int (\delta\eta^2)_{\omega\mathbf{k}} \dd \omega/2\pi \\ &= T[2gk^2 + 4\alpha(T_c - T)]. \end{aligned}\tag{101.14}\]
+\section{Dynamical scale invariance}
+
+The theory in \S{}101 does not take account of fluctuations of the order parameter. Its applicability is therefore restricted by the same conditions as for the Landau thermodynamic theory of phase transitions. These conditions are not satisfied in a neighbourhood of the transition point, the ``fluctuation'' region.
+
+In this region, the kinetic properties of the body, like the purely thermodynamic properties (see SP 1, \S{}148), can be described by a set of \emph{critical indices} (or \emph{critical}
+
+% Source PDF 451
+\origpage{442}%
+\emph{exponents}) which specify the manner of variation of quantities as the transition point is approached. It proves possible to derive certain relations between these indices by extending to include kinetic effects the hypothesis of scale invariance formulated for the thermodynamic properties in SP 1, \S{}149; this generalization is termed \emph{dynamical scale invariance}.
+
+The nature of the singularity of the thermodynamic quantities at the transition point depends on the number of components of the order parameter describing the transition, and on the structure of the effective Hamiltonian formed from them (see SP 1, \S{}147). For the kinetic quantities, the range of possible cases become more various because of the different possible forms of the ``equations of motion'' describing the relaxation. Let us first consider the simplest case, that of an order parameter having only one component (B. I. Halperin and P. C. Hohenberg 1969).\fn{This is the case, for instance, in the relaxation of the magnitude of the magnetization vector in a ferromagnet near its Curie point, where strong relativistic interactions fix the crystallographic direction of the vector.}
+
+A way to determine the relaxation behaviour that is possible in principle, but not in practice, is to calculate the exact (including fluctuations) generalized susceptibility $\chi(\omega, k; T)$ for the order parameter $\eta$ under the action of the external field. The time variation of $\eta$ during the relaxation is governed (as was explained in \S{}91) by the singularities of $\chi$ as a function of the complex variable $\omega$. If the singularity nearest the real axis is the simple pole at $\omega = -i\tau^{-1}(k; T)$ on the imaginary axis, each Fourier component of the order parameter decays exponentially, with relaxation time $\tau(k; T)$. As well as the critical indices which determine the behaviour of the thermodynamic quantities, we use two indices $y$ and $z$ which describe the function $\chi(\omega, k; T)$:
+\[\tau \propto |T - T_c|^{-y} \quad \text{when} \quad k = 0,\tag{102.1}\]
+\[\tau \propto k^{-z} \quad \text{when} \quad T = T_c,\tag{102.2}\]
+with $y > 0$, $z > 0$, since the relaxation time becomes infinite for $k = 0$, $T = T_c$.
+
+It is plausible to assume that, near a second-order phase transition (in the fluctuation range), the relaxation time is independent of the temperature if it is measured in units of $\tau_0 \equiv \tau(0; T)$ and the lengths $1/k$ are measured in units of $r_c(T)$, the correlation radius for fluctuations of the order parameter. Thus $\tau(k; T)$ must take the form
+\[\tau(k; T) = |T - T_c|^{-y} f(kr_c),\tag{102.3}\]
+where $f$ depends on the temperature only through $r_c(T)$ in the product $kr_c$, and $f(0) = \text{constant}$.
+
+Since $r_c \rightarrow \infty$ when $T \rightarrow T_c$, in accordance with the definition of the critical index $z$ we must have $f(\xi) \propto \xi^{-z}$ as $\xi \rightarrow \infty$. The temperature dependence of $\tau$ can then be separated as the product
+\[|T - T_c|^{-y} |T - T_c|^{z_y},\]
+% Source PDF 452
+\origpage{443}%
+where $\nu$ is the critical index for the correlation radius:\fn{The notation for the critical indices of the thermodynamic quantities here and below is the same as in SP 1, \S{}148.}
+\[r_c \propto |T - T_c|^{-\nu}.\tag{102.4}\]
+But $\tau$ must remain finite as $T \rightarrow T_c$ (with $k \neq 0$). Hence it follows that we must have
+\[y = z\nu.\tag{102.5}\]
+Thus the assumption of scale invariance enables us to relate the two indices in (102.1) and (102.2).
+
+As in the static case, there is good reason to suppose that the critical indices are the same on both sides of the transition point. This is because the spatial inhomogeneity ($k \neq 0$) blurs the phase transition, in the sense that it eliminates the singularities of all quantities at $T = T_c$, in this respect, the inhomogeneity influences the phase transition in the same way as an external field. In other words, the point $T = T_c$ is no longer distinctive, so that there is no reason to expect a difference between the values of $z$ as $T$ tends to $T_c$ from above and from below. By virtue of the relation (102.5), the same is then true of the index $y$.
+
+We can similarly relate $z$ to the other critical indices. Let us consider, for instance, the dependence of the susceptibility $\chi$ on $\omega$ when $k = 0$, at the point $T = T_c$. According to scale invariance, the function $\chi(\omega, k; T_c)$ may be put in the form
+\[\chi = |T - T_c|^\gamma f(\omega\tau_0, kr_c), \quad f(0, 0) = \text{constant},\]
+where $\gamma$ is the critical index for the susceptibility when $k = 0$ and $\omega = 0$. For $k = 0$ and $T \rightarrow T_c$, the susceptibility must tend to a finite limit (if $\omega \neq 0$). Since $\tau_0 \propto |T - T_c|^{-2\nu}$, we find that this implies
+\[f(\xi, 0) \propto \xi^{-\gamma |\nu|} \quad \text{as} \quad \xi \rightarrow \infty.\]
+The required dependence of $\chi$ on $\omega$ is therefore
+\[\chi \propto \omega^{-\gamma |\nu|} \quad \text{for} \quad k = 0, T = T_c.\tag{102.6}\]
+In the case considered, then, the demands of scale invariance enable us to establish a relation between the kinetic and thermodynamic critical indices, but not to determine the former entirely from the latter.
+
+\section{Relaxation in liquid helium near the \texorpdfstring{$\lambda$}{λ}-point}
+
+Let us now consider ``degenerate'' systems in which the order parameter has $n$ components $\eta_i$ but the effective Hamiltonian depends (in a homogeneous system)
+% Source PDF 453
+\origpage{444}%
+only on the sum of the squares of these components. That is, if the set of the $\eta_i$ is regarded as an $n$-dimensional vector, the effective Hamiltonian is independent of the direction of the vector.
+
+A typical example is a purely exchange ferromagnet, whose energy is independent of the direction of the magnetization vector. Another example is a superfluid (liquid helium), in which the order parameter is represented by the condensate wave function
+\[\Xi = \sqrt{n_0 \e^{i\Phi}};\tag{103.1}\]
+see SP 2, \S{}\S{}26 and 27. This complex quantity is a set of two independent quantities, but the energy of a homogeneous liquid depends only on the squared modulus $|\Xi|^2 = n_0$, the density of the condensate.
+
+The specific properties of degenerate systems are due to the presence in their vibrational spectra of a \emph{soft mode}, a branch which results from variations in the direction of the ``order parameter vector''; the frequency of these is zero at the phase transition point. Their dispersion relation can be found from the macroscopic equations of motion, and must satisfy the requirements of scale invariance. As we shall see, this allows the kinetic critical indices to be expressed entirely in terms of the thermodynamic ones. We shall do this for the case of liquid helium (R. A. Ferrell, N. Menyhárd, H. Schmidt, F. Schwabl and P. Szépfalusy 1967).
+
+In this case, the soft mode is second sound. Near the transition point, it consists of combined oscillations of the superfluid velocity $v_s$ and the entropy; the normal velocity oscillation amplitude in second sound is $v_n \sim v_s \rho_s / \rho_n$, and near the phase transition point (the $\lambda$-point) it is small, like $\rho_s$. The superfluid velocity is related to the phase of the condensate wave function, $v_s = \hbar \nabla \Phi / m$, so that oscillations of $v_s$ imply oscillations of the phase, i.e.~of the direction of the order parameter vector. The dispersion relation for these oscillations is
+\[\omega = u_2 k,\tag{103.2}\]
+where
+\[u_2 = \sqrt{(TS^2 \rho_s / C_p \rho_n) \approx \sqrt{(T_\lambda S_\lambda^2 \rho_s / C_p \rho_p)}}\tag{103.3}\]
+is the speed of second sound ($S$ being the entropy and $C_p$ the specific heat per unit mass of the liquid); near the $\lambda$-point, $T$ and $S$ may be replaced by their values $T_\lambda$ and $S_\lambda$ at that point, and $\rho_n$ (the density of the normal component of the liquid) by the total density $\rho$.\fn{The speeds of first and second sound in liquid helium are calculated (see FM, \S{}130) as the roots of the dispersion relation
+\[u^4 - u^2 \left[ \left( \frac{\partial P}{\partial \rho} \right)_s + \frac{\rho_s T S^2}{\rho_n C_v} \right] + \frac{\rho_s T S^2}{\rho_n C_p} \left( \frac{\partial P}{\partial \rho} \right)_s = 0.\]
+Outside the immediate neighbourhood of the $\lambda$-point, the thermal expansion coefficient is small, and therefore so is the difference $C_p - C_v$, so that we can put $C_p \approx C_v$. As $T \rightarrow T_\lambda$, $C_p$ becomes noticeably different from $C_v$, but $\rho_s \rightarrow 0$, and we then arrive at (103.3).}
+
+% Source PDF 454
+\origpage{445}%
+As $T \rightarrow T_\lambda$, the density $\rho_s$ tends to zero according to
+\[\rho_s \propto (T_\lambda - T)^{(2-\alpha)/3},\tag{103.4}\]
+where $\alpha$ is the critical index for the specific heat:
+\[C_p \propto |T_\lambda - T|^{-\alpha};\tag{103.5}\]
+see SP 2 (28.4). The way in which $u_2$ tends to zero depends on the sign of $\alpha$. If $\alpha > 0$, so that $C_p \rightarrow \infty$, we have
+\[u_2 \propto (T_\lambda - T)^{(1+\alpha)/3}, \quad \alpha > 0.\]
+If $\alpha < 0$, $C_p$ tends to a finite limit (the critical index defines the behaviour of only the singular part of the specific heat near the transition point); then
+\[u_2 \propto (T_\lambda - T)^{(2-\alpha)/6}, \quad \alpha < 0.\tag{103.6}\]
+We shall suppose here that $\alpha < 0$, as in fact seems to be true for liquid helium ($\alpha \approx -0.02$).
+
+The damping of second sound is governed by the imaginary part of the frequency. Far below the $\lambda$-point, this imaginary part is small, but it increases as the $\lambda$-point is approached, and in its immediate neighbourhood ($kr_c \sim 1$) becomes of the order of unity ($\text{im } \omega \sim |\omega|$). At a sufficient distance above the $\lambda$-point, we have an ordinary damped thermal wave (the solution of the thermal conduction equation), with the dispersion relation
+\[\omega = i\kappa k^2 / \rho C_p,\tag{103.7}\]
+where $\kappa$ is the thermal conductivity.
+
+We now apply the hypothesis of scale invariance, according to which the dispersion relation near the $\lambda$-point must have the form
+\[\omega = k^2 f(kr_c).\]
+This may also be written as\fn{These relations must be valid in the fluctuation region, which means that the inequality $|T - T_\lambda| \ll T_\lambda$ must always be satisfied. There is evidence, however, that in liquid helium this inequality must actually be satisfied with plenty to spare, implying that the theory should involve some small numerical parameter.}
+\[\omega = k^2 f \left( \frac{T - T_\lambda}{k^{1/\nu}} \right),\tag{103.8}\]
+with a different function $f$, $\nu$ being the critical index for the correlation radius.
+
+The validity of the dispersion relations (103.2) and (103.7) is not restricted by any condition of distance from the $\lambda$-point, but at a given temperature it is limited by
+% Source PDF 455
+\origpage{446}%
+the condition $kr_c \ll 1$: the wavelength must be much greater than the correlation radius, since otherwise the macroscopic equations on which these relations are based cease to be valid.
+
+Let us first consider temperatures below the transition point. The requirement that for $kr_c \ll 1$ the dispersion relation be linear in $k$ determines the limiting form of $f(\xi)$ in (103.8):
+\[f(\xi) \propto (-\xi)^{\nu(z-1)} \quad \text{as} \quad \xi \rightarrow -\infty.\]
+The temperature dependence of the dispersion relation is found similarly:
+\[\omega \propto k(T_\lambda - T)^{\nu(z-1)}.\tag{103.9}\]
+Comparison of this with (103.6) gives
+\[\nu(z-1) = (2-\alpha)/6.\]
+The critical indices $\nu$ and $\alpha$ are related by $3\nu = 2-\alpha$ (see SP 1 (149.2)); hence\fn{If $\alpha < 0$, $z = 3/(2-\alpha)$.}
+\[z = 3/2.\tag{103.10}\]
+As $T \rightarrow T_\lambda$, the frequency must tend to a finite limit, and therefore $f(0) = \text{constant}$. Thus the dispersion relation for second sound at the $\lambda$-point itself is
+\[\omega \propto k^z.\tag{103.11}\]
+The imaginary part of $\omega$ is of the same order of magnitude as the real part. When $T \neq T_\lambda$, the dispersion relation (103.11) is valid for short waves such that $kr_c \gg 1$.
+
+Lastly, let us consider the temperature range $T > T_\lambda$. Here, when $kr_c \ll 1$, $\omega$ must be a quadratic function of $k$. This implies that
+\[f(\xi) \propto \xi^{\nu(z-2)} \quad \text{as} \quad \xi \rightarrow +\infty.\]
+Then
+\[\omega \propto k^2(T - T_\lambda)^{\nu(z-2)}.\]
+Comparison with (103.7), expressing $\nu$ in terms of $\alpha$, gives the temperature dependence of the thermal conductivity:
+\[\kappa \propto (T - T_\lambda)^{-(2-\alpha)/6}.\tag{103.12}\]
+This tends to infinity as $T \rightarrow T_\lambda$, approximately as $(T - T_\lambda)^{-1/3}$.
+
+Second sound involves oscillations of the phase $\Phi$ of the condensate wave function. Hence $1/\text{im} \omega$ also represents a phase relaxation time. When $k \rightarrow 0$ it of
+% Source PDF 456
+\origpage{447}%
+course tends to infinity: in a homogeneous liquid, the change in phase does not lead to a change in energy, and phase relaxation is therefore not possible.
+
+The relaxation time for $|\Xi| = \sqrt{n_0}$, the condensate density, is not in general the same as the phase relaxation time. However, from the sense of scale invariance we can say that the two times agree in order of magnitude when $kr_c \sim 1$. According to (103.9), this time is
+\[\tau \sim \frac{1}{\omega(1/r_c)} \propto r_c(T_\lambda - T)^{-\nu(z-1)} \propto (T_\lambda - T)^{-\nu_z}.\]
+With $z$ from (103.10),
+\[\tau \propto (T_\lambda - T)^{-1+\alpha/2}.\tag{103.13}\]
+The relaxation time for the condensate density remains finite as $k \rightarrow 0$, and does not tend to infinity like the phase relaxation time. The temperature dependence (103.13) of the condensate density relaxation therefore remains valid when $k = 0$ (V. L. Pokrovskii and I. M. Khalatnikov 1969).\fn{If $\alpha > 0$, we should obtain $\tau \propto (T_\lambda - T)^{-1}$, in exact agreement with the result (101.6) of the Landau theory. This agreement, however, is to some extent accidental.}

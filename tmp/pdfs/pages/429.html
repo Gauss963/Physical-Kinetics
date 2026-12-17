@@ -1,0 +1,53 @@
+<div data-bbox="74 6 115 22" data-label="Page-Header">420</div>
+<div data-bbox="419 6 602 22" data-label="Page-Header">Superconductors</div>
+<div data-bbox="74 36 610 54" data-label="Text">
+<p>bracket is an odd function of <math>p</math>, we can then write</p>
+</div>
+<div data-bbox="153 69 877 106" data-label="Equation-Block">
+<math display="block">Q(\omega, k) = \frac{Ne^2}{mc} - \frac{e^2}{2m^2c} \int \left[ \tanh \frac{\epsilon_+}{2T} - \tanh \frac{\epsilon_-}{2T} \right] \frac{p^2 \sin^2 \theta}{\epsilon_+ - \epsilon_- - \hbar\omega - i0(2\pi\hbar)^3} \frac{d^3p}{(2\pi\hbar)^3}.</math>
+</div>
+<div data-bbox="74 125 497 143" data-label="Text">
+<p>We have <math>\tanh(\epsilon/2T) = 1 - 2n_0(\epsilon)</math>, where</p>
+</div>
+<div data-bbox="431 158 959 178" data-label="Equation-Block">
+<math display="block">n_0 = [e^{dT} + 1]^{-1} \quad (97.2)</math>
+</div>
+<div data-bbox="74 196 959 233" data-label="Text">
+<p>is the distribution function of elementary excitations in a superconducting Fermi gas (a Fermi distribution with zero chemical potential), and thus put</p>
+</div>
+<div data-bbox="300 255 726 313" data-label="Equation-Block">
+<math display="block">\begin{aligned} \tanh \frac{\epsilon_+}{2T} - \tanh \frac{\epsilon_-}{2T} &amp;= 2[n_0(\epsilon_+) - n_0(\epsilon_-)] \\ &amp;\approx -2\hbar k \cdot v \partial n_0 / \partial \epsilon, \end{aligned}</math>
+</div>
+<div data-bbox="74 327 144 344" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="409 359 614 378" data-label="Equation-Block">
+<math display="block">v = \partial \epsilon / \partial p = \eta p / m\epsilon.</math>
+</div>
+<div data-bbox="74 391 136 407" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="270 425 959 462" data-label="Equation-Block">
+<math display="block">Q(\omega, k) = \frac{Ne^2}{mc} + \frac{e^2}{m^2c} \int \frac{\partial n_0}{\partial \epsilon} \frac{k \cdot v p^2 \sin \theta}{k \cdot v - \omega - i0(2\pi\hbar)^3} \frac{d^3p}{(2\pi\hbar)^3}. \quad (97.3)</math>
+</div>
+<div data-bbox="74 485 960 541" data-label="Text">
+<p>When <math>\omega = 0</math>, this expression agrees, as it should, with the London value <math>N_s e^2 / mc</math>, where <math>N_s(T)</math> is the density of superconducting electrons.† We can therefore rewrite (97.3) in the equivalent form</p>
+</div>
+<div data-bbox="267 561 959 598" data-label="Equation-Block">
+<math display="block">Q(\omega, k) = \frac{N_s e^2}{mc} + \frac{\omega e^2}{m^2c} \int \frac{\partial n_0}{\partial \epsilon} \frac{p^2 \sin^2 \theta}{k \cdot v - \omega - i0(2\pi\hbar)^3} \frac{d^3p}{(2\pi\hbar)^3}. \quad (97.4)</math>
+</div>
+<div data-bbox="74 619 959 655" data-label="Text">
+<p>The second term in this expression represents the contribution to the permittivity from the elementary excitations in the Fermi gas.‡</p>
+</div>
+<div data-bbox="102 657 939 676" data-label="Text">
+<p>When <math>\omega \ll kv</math>, we may neglect <math>\omega</math> in the denominator of the integrand in (97.4):</p>
+</div>
+<div data-bbox="225 693 959 730" data-label="Equation-Block">
+<math display="block">Q(\omega, k) = \frac{N_s e^2}{mc} + \frac{\omega e^2}{4\pi^2 c^2 k^3} \int_{-1}^1 \frac{\sin^2 \theta d \cos \theta}{\cos \theta - i0} \int \frac{\partial n_0}{\partial \epsilon} \frac{p^4}{m^2 v} dp. \quad (97.5)</math>
+</div>
+<div data-bbox="74 769 962 811" data-label="Footnote">
+<p>†This is easily shown by means of the formulae given in SP 2, §40, for the calculation of <math>\rho_s = mN_s</math>. The function <math>Q(0, k)</math> tends to zero (as does <math>N_s</math>) when <math>T \rightarrow T_c</math>, as already mentioned in the last footnote to §96.</p>
+</div>
+<div data-bbox="74 809 962 880" data-label="Footnote">
+<p>‡This may be seen by comparing (97.4) with formula (2) in §31, Problem 2, for the transverse permittivity of a collisionless electron plasma. In making the comparison, it must be noted that the London case corresponds to the quasi-classical limit, so that the formula for a degenerate gas differs from that for a Maxwellian plasma only in the form of the distribution function and the dispersion relation <math>\epsilon(p)</math>.</p>
+</div>

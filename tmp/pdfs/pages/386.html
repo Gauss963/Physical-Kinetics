@@ -1,0 +1,36 @@
+<div data-bbox="42 7 964 219" data-label="Text">
+<p>The absence of the term containing the coordinate derivatives means that there is no spatial dispersion. In this sense the skin effect is normal again. The presence of the time-derivative term, however, causes frequency dispersion of the conductivity. The situation here is similar to that in calculating the permittivity of a collisionless plasma. The only difference lies in the anisotropy of the metal and in the Fermi-liquid effects. The latter have the result that the current density is given by an integral that depends not only on the distribution function <math>\delta n</math> but also on the interaction function <math>f(\mathbf{p}, \mathbf{p}')</math> of the quasi-particles (the conduction electrons). It should be noted that, because of the presence of the term <math>\partial \delta n / \partial t</math> in the transport equation, it is not possible here to eliminate the interaction of the quasi-particles by using the effective distribution function <math>\delta \bar{n}</math>.</p>
+</div>
+<div data-bbox="42 219 964 258" data-label="Text">
+<p>According to (74.21) and (74.22), the current density is expressed in terms of the correction to the electron distribution function by</p>
+</div>
+<div data-bbox="224 276 790 314" data-label="Equation-Block">
+<math display="block">\mathbf{j} = -e \int \nu \left[ \psi(\mathbf{p}_F) + \int f(\mathbf{p}_F, \mathbf{p}_F') \psi(\mathbf{p}_F') \frac{dS_F'}{v_F'(2\pi\hbar)^3} \right] \frac{2dS_F'}{(2\pi\hbar)^3}.</math>
+</div>
+<div data-bbox="42 335 966 413" data-label="Text">
+<p>where <math>\nu</math> is a unit vector in the direction of the velocity <math>\mathbf{v}_F</math>, which is the same as the normal vector to the Fermi surface. Substituting <math>\psi</math> from (87.2), we find the relation between the current and the field in the form <math>\mathbf{j}_\alpha = \sigma_{\alpha\beta}(\omega) E_\beta</math>, with the conductivity tensor</p>
+</div>
+<div data-bbox="253 426 966 507" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \sigma_{\alpha\beta} &amp;= -(e^2/i\omega m) N_{\alpha\beta}^{(eff)}, \\ N_{\alpha\beta}^{(eff)} &amp;= \int \nu_\alpha \left[ v_F \nu_\beta + \int f(\mathbf{p}_F, \mathbf{p}_F') \nu_\beta' \frac{dS_F'}{(2\pi\hbar)^3} \right] \frac{2dS_F'}{(2\pi\hbar)^3} \right\} \end{aligned} \quad (87.3)</math>
+</div>
+<div data-bbox="42 520 968 601" data-label="Text">
+<p>The symmetry of the tensor <math>N_{\alpha\beta}^{(eff)}</math> is determined by that of the crystal, and does not depend on the direction of the field as in (86.15). In a crystal with cubic symmetry, which we shall assume for the sake of simplicity, this tensor, and therefore <math>\sigma_{\alpha\beta}</math>, reduce to a scalar: <math>N_{\alpha\beta}^{(eff)} = N^{(eff)} \delta_{\alpha\beta}</math>, and</p>
+</div>
+<div data-bbox="382 616 968 639" data-label="Equation-Block">
+<math display="block">\sigma(\omega) = -(e^2/im\omega) N^{(eff)}. \quad (87.4)</math>
+</div>
+<div data-bbox="42 658 968 698" data-label="Text">
+<p>The description of the properties of the metal by means of this conductivity can be replaced, in the usual manner, by a description in terms of the permittivity</p>
+</div>
+<div data-bbox="267 719 968 740" data-label="Equation-Block">
+<math display="block">\epsilon(\omega) = 1 + i \cdot 4\pi\sigma(\omega)/\omega = 1 - 4\pi e^2 N^{(eff)}/m\omega^2. \quad (87.5)</math>
+</div>
+<div data-bbox="42 761 970 859" data-label="Text">
+<p>The notation <math>N^{(eff)}</math> is used by analogy with the limiting expression (ECM, §59) for the permittivity at very high frequencies: <math>\epsilon = 1 - 4\pi e^2 N/m\omega^2</math>, where <math>N</math> is the total number of electrons per unit volume of the substance. Thus <math>N^{(eff)}</math> in the infra-red optics of metals represents the effective number of electrons; it depends on the interaction function of the conduction electrons.</p>
+</div>
+<div data-bbox="75 858 931 880" data-label="Text">
+<p>Together with <math>N^{(eff)}</math>, it is useful to define also the effective plasma frequency</p>
+</div>
+<div data-bbox="397 899 968 921" data-label="Equation-Block">
+<math display="block">\Omega = (4\pi e^2 N^{(eff)}/m)^{1/2}. \quad (87.6)</math>
+</div>

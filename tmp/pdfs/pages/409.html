@@ -1,0 +1,78 @@
+<div data-bbox="42 2 87 19" data-label="Page-Header">400</div>
+<div data-bbox="203 2 791 20" data-label="Page-Header">The Diagram Technique for Non-equilibrium Systems</div>
+<div data-bbox="425 33 558 49" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="63 61 827 93" data-label="Text">
+<p>Find Green's functions for a homogeneous stationary state of a phonon gas in a liquid.<br/>SOLUTION. Similarly to the definitions (92.4), we have for the phonon field</p>
+</div>
+<div data-bbox="369 103 950 119" data-label="Equation-Block">
+<math display="block">iD_1^{(1)} = \langle \hat{\rho} \hat{l} \hat{\rho} \hat{z} \rangle, \quad iD_{12}^{(1)} = \langle \hat{\rho} \hat{l} \hat{\rho} \hat{z} \rangle, \quad (1)</math>
+</div>
+<div data-bbox="42 130 950 160" data-label="Text">
+<p>where <math>\hat{\rho}' = \hat{\rho}''</math> is the operator of the variable part of the density of the medium. Since this operator is self-conjugate, the functions (1) are related by</p>
+</div>
+<div data-bbox="440 172 950 187" data-label="Equation-Block">
+<math display="block">D_{12}^{(1)} = D_{21}^{(1)}. \quad (2)</math>
+</div>
+<div data-bbox="42 198 480 214" data-label="Text">
+<p>and they of course again have the property (92.9).</p>
+</div>
+<div data-bbox="63 212 553 227" data-label="Text">
+<p>For a gas of non-interacting phonons (see SP 2 (24.10)),</p>
+</div>
+<div data-bbox="274 237 950 268" data-label="Equation-Block">
+<math display="block">\hat{\rho}' = \hat{\rho}'' = \sum_k i \left( \frac{\rho_0 k}{2u} \right)^{1/2} (\dot{\epsilon}_k e^{i(k \cdot r - uk)} - \dot{\epsilon}_k' e^{-i(k \cdot r - uk)}), \quad (3)</math>
+</div>
+<div data-bbox="42 280 950 310" data-label="Text">
+<p>where <math>\rho_0</math> is the unperturbed density and <math>u</math> the speed of sound. Substituting (3) in (1) and changing from summation to integration, we have</p>
+</div>
+<div data-bbox="343 313 644 378" data-label="Equation-Block">
+<math display="block">iD^{(0)} \cdot (t, r) = \frac{\rho_0}{2u} \int \{ \langle \dot{\epsilon}_k \cdot \dot{\epsilon}_k \rangle e^{i(k \cdot r - uk)} \\ + \langle \dot{\epsilon}_k \dot{\epsilon}_k \rangle e^{-i(k \cdot r - uk)} \} \frac{kd^3 k}{(2\pi)^3},</math>
+</div>
+<div data-bbox="42 391 950 421" data-label="Text">
+<p>or, replacing the variable of integration <math>k</math> by <math>-k</math> in the second term and expressing the mean values in terms of the occupation numbers <math>N_k</math> of the phonon states,</p>
+</div>
+<div data-bbox="261 431 727 462" data-label="Equation-Block">
+<math display="block">iD^{(0)} \cdot (t, r) = \int \frac{\rho_0 k}{2u} \{ N_k e^{-uk} + (1 + N_k) e^{uk} \} e^{i(k \cdot r - uk)} \frac{d^3 k}{(2\pi)^3}.</math>
+</div>
+<div data-bbox="42 474 950 505" data-label="Text">
+<p>The integrand (without the factor <math>e^{i(k \cdot r)}</math>) is the Fourier component with respect to the coordinates. Expansion with respect to time, also, gives</p>
+</div>
+<div data-bbox="251 517 950 545" data-label="Equation-Block">
+<math display="block">iD^{(0)+} \cdot (\omega, k) = \frac{1}{u} \pi \rho_0 k \{ N_k \delta(\omega - uk) + (1 + N_k) \delta(\omega + uk) \}. \quad (4)</math>
+</div>
+<div data-bbox="42 557 479 575" data-label="Text">
+<p>For the function <math>D^{(0)+}</math> we have, according to (2),</p>
+</div>
+<div data-bbox="371 585 950 602" data-label="Equation-Block">
+<math display="block">D^{(0)+} \cdot (\omega, k) = D^{(0)-} \cdot (-\omega, -k). \quad (5)</math>
+</div>
+<div data-bbox="63 613 463 629" data-label="Text">
+<p>Two further Green's functions are defined by</p>
+</div>
+<div data-bbox="351 640 950 657" data-label="Equation-Block">
+<math display="block">iD_{12} = \langle T \hat{\rho} \hat{l} \hat{\rho}_2 \rangle, \quad iD_{12}^* = \langle T \hat{\rho} \hat{l} \hat{\rho}_2^* \rangle, \quad (6)</math>
+</div>
+<div data-bbox="46 660 93 674" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="389 675 950 691" data-label="Equation-Block">
+<math display="block">D_{\bar{1}\bar{2}} = D_{2\bar{1}}, \quad D_{\bar{1}\bar{2}}^* = D_{2\bar{1}}^*. \quad (7)</math>
+</div>
+<div data-bbox="50 702 758 719" data-label="Text">
+<p>For non-interacting phonons, a similar calculation gives (cf. SP 2, §31, Problem)</p>
+</div>
+<div data-bbox="151 728 957 780" data-label="Equation-Block">
+<math display="block">D^{(0)-} \cdot (\omega, k) = -[D^{(0)+} \cdot (\omega, k)]^* \\ = \frac{\rho_0 k}{2u} \left\{ \left[ \frac{1}{\omega - uk + i0} - \frac{1}{\omega + uk - i0} \right] - 2\pi i [N_k \delta(\omega - uk) + N_{-k} \delta(\omega + uk)] \right\}. \quad (8)</math>
+</div>
+<div data-bbox="50 790 507 809" data-label="Text">
+<p>In accordance with (7), <math>D^{(0)-} \cdot (\omega, k) = D^{(0)+} \cdot (-\omega, -k)</math>.</p>
+</div>
+<div data-bbox="70 805 954 823" data-label="Text">
+<p>It follows from (8) that in the coordinate representation the function <math>D^{(0)-} \cdot (t, r)</math> satisfies the equation</p>
+</div>
+<div data-bbox="339 831 957 861" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial^2}{\partial t^2} - u^2 \Delta \right) D^{(0)-} \cdot (t, r) = \rho_0 \delta(t) \Delta \delta(r), \quad (9)</math>
+</div>
+<div data-bbox="50 875 660 891" data-label="Text">
+<p>which replaces (92.14) for the Green's functions of ordinary particles.</p>
+</div>

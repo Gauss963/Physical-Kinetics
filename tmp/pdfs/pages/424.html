@@ -1,0 +1,45 @@
+<div data-bbox="38 17 926 35" data-label="Page-Header">
+<p>§96 High-freq rcy Properties of Superconductors. General Formula 415</p>
+</div>
+<div data-bbox="38 46 923 83" data-label="Text">
+<p>and similarly for <math>\bar{\mathcal{F}}^{(0)}</math> with <math>f</math> in place of <math>g</math>. After this change, the first equation (96.10), for example, becomes</p>
+</div>
+<div data-bbox="210 100 754 176" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \left[ -\left(\frac{\partial}{\partial \tau} - \frac{1}{2}i\zeta_s\right) + \frac{I}{2m}(\nabla + \frac{1}{2}\mathbf{k})^2 + \mu\right]g + \Delta f \\ &amp;= -\frac{ie}{mc} \mathbf{A}(\zeta_s, \mathbf{k}) \exp[\frac{1}{2}i\mathbf{k} \cdot (\mathbf{r} - \mathbf{r}') - \frac{1}{2}i\zeta_s(\tau - \tau')] \cdot \nabla \mathcal{G}^{(0)}. \end{aligned}</math>
+</div>
+<div data-bbox="38 195 923 230" data-label="Text">
+<p>We now expand all quantities in Fourier series with respect to <math>\tau - \tau'</math> and Fourier integrals with respect to <math>\mathbf{r} - \mathbf{r}'</math>:</p>
+</div>
+<div data-bbox="205 247 923 281" data-label="Equation-Block">
+<math display="block">g(\tau, \mathbf{r}) = T \sum_{s'=-\infty}^{\infty} \int g(\zeta'_s, \mathbf{p}) \exp[i\mathbf{p} \cdot \mathbf{r} - i\zeta'_s \tau] d^3p/(2\pi)^3 \quad (96.12)</math>
+</div>
+<div data-bbox="38 300 923 335" data-label="Text">
+<p>and so on. We then obtain for the Fourier components a pair of algebraic equations:</p>
+</div>
+<div data-bbox="205 341 923 504" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} &amp; \left[ i(\zeta'_s + \frac{1}{2}\zeta_s) - \frac{1}{2m}(\mathbf{p} + \frac{1}{2}\mathbf{k})^2 + \mu \right] g(\zeta'_s, \mathbf{p}) + \Delta f(\zeta'_s, \mathbf{p}) \\ &amp;= \frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{k}) \mathcal{G}^{(0)}(\zeta'_s - \frac{1}{2}\zeta_s, \mathbf{p} - \frac{1}{2}\mathbf{k}), \\ &amp; \left[ -i(\zeta'_s + \frac{1}{2}\zeta_s) - \frac{1}{2m}(\mathbf{p} + \frac{1}{2}\mathbf{k})^2 + \mu \right] f(\zeta'_s, \mathbf{p}) - \Delta f(\zeta'_s, \mathbf{p}) \\ &amp;= -\frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{k}) \bar{\mathcal{F}}^{(0)}(\zeta'_s - \frac{1}{2}\zeta_s, \mathbf{p} - \frac{1}{2}\mathbf{k}). \end{aligned} \right\} \quad (96.13)</math>
+</div>
+<div data-bbox="38 521 923 575" data-label="Text">
+<p>The “unperturbed” Green’s functions <math>\mathcal{G}^{(0)}</math> and <math>\bar{\mathcal{F}}^{(0)}</math> are expanded in Fourier series with “odd frequencies” <math>(2s' + 1)\pi T</math>. It therefore follows from (96.13) that the “frequencies” <math>\zeta'_s</math> take the values</p>
+</div>
+<div data-bbox="375 593 588 610" data-label="Equation-Block">
+<math display="block">\zeta'_s = (2s' + 1 - s)\pi T.</math>
+</div>
+<div data-bbox="68 625 650 645" data-label="Text">
+<p>The functions <math>\mathcal{G}^{(0)}</math> and <math>\bar{\mathcal{F}}^{(0)}</math> are (see SP 2 (42.7), (42.8))</p>
+</div>
+<div data-bbox="320 660 923 715" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \mathcal{G}^{(0)}(\zeta_s, \mathbf{p}) &amp;= -(i\zeta_s + \eta)/(\zeta_s^2 + \epsilon^2), \\ \bar{\mathcal{F}}^{(0)}(\zeta_s, \mathbf{p}) &amp;= \Delta/(\zeta_s^2 + \epsilon^2), \end{aligned} \right\} \quad (96.14)</math>
+</div>
+<div data-bbox="48 715 115 730" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="275 735 923 765" data-label="Equation-Block">
+<math display="block">\eta = \frac{p^2}{2m} - \mu \approx v_F(p - p_F), \quad \epsilon^2 = \Delta^2 + \eta^2; \quad (96.15)</math>
+</div>
+<div data-bbox="48 790 923 825" data-label="Text">
+<p>the constant <math>\Delta</math> is assumed real. By using these formulae, we can easily put the solution of equations (96.13) in the form</p>
+</div>
+<div data-bbox="180 840 923 870" data-label="Equation-Block">
+<math display="block">g(\zeta'_s, \mathbf{p}) = \frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\zeta_s, \mathbf{p}) \{ \mathcal{G}^{(0)}(P_+) \mathcal{G}^{(0)}(P_-) + \bar{\mathcal{F}}^{(0)}(P_+) \bar{\mathcal{F}}^{(0)}(P_-) \}, \quad (96.16)</math>
+</div>

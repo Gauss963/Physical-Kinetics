@@ -1,0 +1,42 @@
+<div data-bbox="57 0 103 17" data-label="Page-Header">§97</div>
+<div data-bbox="168 0 873 19" data-label="Page-Header">High-frequency Properties of Superconductors. Limiting Cases</div>
+<div data-bbox="938 0 983 17" data-label="Page-Header">425</div>
+<div data-bbox="57 30 984 68" data-label="Text">
+<p>where <math>\bar{\omega} = \hbar\omega/\Delta</math>. We shall consider only the imaginary part of this expression, which determines the absorption of energy from the field.</p>
+</div>
+<div data-bbox="57 66 984 159" data-label="Text">
+<p>The imaginary part of the integrands in (97.11) is separated by means of the rule (29.8), and the delta functions are then eliminated by integrating with respect to one variable <math>x_1</math> or <math>x_2</math>; it is necessary here to verify that the point at which the argument of the delta function is zero does in fact lie in the range of integration. A simple calculation gives, when <math>\omega &gt; 0</math>,</p>
+</div>
+<div data-bbox="132 176 983 259" data-label="Equation-Block">
+<math display="block">J'' \equiv \text{im } J = \pi \int_1^\infty \frac{x(x + \bar{\omega}) + 1}{(x^2 - 1)^{1/2}[(x + \bar{\omega})^2 - 1]^{1/2}} \left[ \tanh \frac{(x + \bar{\omega})\Delta}{2T} - \tanh \frac{x\Delta}{2T} \right] dx \\ + \pi \int_1^{\bar{\omega}-1} \frac{x(\bar{\omega} - x) - 1}{(x^2 - 1)^{1/2}[(x - \bar{\omega})^2 - 1]^{1/2}} \tanh \frac{x\Delta}{2T} dx; \quad (97.12)</math>
+</div>
+<div data-bbox="57 276 983 352" data-label="Text">
+<p>the second term occurs only when <math>\bar{\omega} &gt; 2</math>. Similarly, we can easily show that <math>J''(-\bar{\omega}) = J''(\bar{\omega})</math>. The integral (97.12) depends on two parameters <math>\Delta/T</math> and <math>\hbar\omega/\Delta</math>, which may bear various relations to each other and to unity. Let us consider some of the possible limiting cases.</p>
+</div>
+<div data-bbox="57 351 984 426" data-label="Text">
+<p>Let <math>T = 0</math>. Then the first integral in (97.12) is zero; the second is non-zero when <math>\omega &gt; 2\Delta_0</math>; that is, there is an absorption threshold at the binding energy of the Cooper pairs. The presence of this threshold, which is a direct result of the gap in the spectrum, is a specific property of a superconductor.</p>
+</div>
+<div data-bbox="57 425 984 463" data-label="Text">
+<p>Near the threshold, when <math>\bar{\omega} - 2 \ll 1</math>, <math>x</math> is close to unity throughout the range of integration. Putting <math>\bar{\omega} - 2 = \delta</math>, <math>x - 1 = z\delta</math>, we find</p>
+</div>
+<div data-bbox="281 479 760 517" data-label="Equation-Block">
+<math display="block">J'' \approx \frac{1}{2}\pi\delta \int_0^1 \frac{dz}{\sqrt{z(1-z)}} = \frac{1}{2}\pi^2\delta = \pi^2(\frac{1}{2}\bar{\omega} - 1).</math>
+</div>
+<div data-bbox="57 536 984 574" data-label="Text">
+<p>Collecting the above formulae, we have the following expression for the imaginary part of <math>Q</math> at <math>T = 0</math> near the absorption threshold:</p>
+</div>
+<div data-bbox="352 590 987 627" data-label="Equation-Block">
+<math display="block">Q'' = -\frac{3\pi^2 Ne^2}{4mc} \frac{\Delta_0}{\hbar v_F k} \left( \frac{\hbar\omega}{2\Delta_0} - 1 \right). \quad (97.13)</math>
+</div>
+<div data-bbox="57 647 987 759" data-label="Text">
+<p>If the temperature is not zero, let us consider the case of low frequencies <math>\hbar\omega \ll \Delta</math>, and assume that <math>\Delta(T) \sim T</math> (thus excluding both temperatures near zero and those near <math>T_c</math>). The second integral in (97.12) is then absent. In the first integral, the important range is <math>x - 1 \sim \bar{\omega} \ll 1</math>. Expanding the difference of two <math>\tanh</math> in the integrand in powers of <math>\bar{\omega}</math> and using the variable <math>x - 1 = u</math>, we find with logarithmic accuracy</p>
+</div>
+<div data-bbox="192 776 867 813" data-label="Equation-Block">
+<math display="block">J'' \approx \frac{\pi\hbar\omega}{2T} \cosh^{-2} \frac{\Delta}{2T} \int_0^{-1} \frac{du}{\sqrt{u(u + \bar{\omega})}} = \frac{\pi\hbar\omega}{2T} \cosh^{-2} \frac{\Delta}{2T} \log \frac{\Delta}{\hbar\omega}.</math>
+</div>
+<div data-bbox="60 829 264 847" data-label="Text">
+<p>The result is then</p>
+</div>
+<div data-bbox="311 858 987 895" data-label="Equation-Block">
+<math display="block">Q'' = -\frac{3\pi}{8} \frac{Ne^2}{mc} \frac{\omega}{v_F k} \frac{\Delta}{T} \cosh^{-2} \frac{\Delta}{2T} \log \frac{\Delta}{\hbar\omega}. \quad (97.14)</math>
+</div>

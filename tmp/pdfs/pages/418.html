@@ -1,0 +1,42 @@
+<div data-bbox="49 9 954 66" data-label="Text">
+<p>coordinate-momentum representation, taking a Fourier expansion with respect to <math>\xi = \mathbf{r}_1 - \mathbf{r}_2</math> but retaining the coordinate dependence on <math>\mathbf{r} = \frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2)</math>. Here <math>\mathbf{r}_1 = \mathbf{r} + \frac{1}{2}\xi</math>, <math>\mathbf{r}_2 = \mathbf{r} - \frac{1}{2}\xi</math>, so that the Fourier transform is</p>
+</div>
+<div data-bbox="275 84 954 120" data-label="Equation-Block">
+<math display="block">\frac{1}{N} n(t, \mathbf{r}, \mathbf{p}) = \int e^{-i\mathbf{p} \cdot \xi} \rho(t, \mathbf{r} + \frac{1}{2}\xi, \mathbf{r} - \frac{1}{2}\xi) d^3\xi. \quad (95.2)</math>
+</div>
+<div data-bbox="49 132 325 149" data-label="Text">
+<p>The inverse transform is</p>
+</div>
+<div data-bbox="257 159 954 197" data-label="Equation-Block">
+<math display="block">\rho(t, \mathbf{r}_1, \mathbf{r}_2) = \frac{1}{N} \int e^{i\mathbf{p} \cdot (\mathbf{r}_1 - \mathbf{r}_2)} n(t, \frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2), \mathbf{p}) \frac{d^3p}{(2\pi)^3}. \quad (95.3)</math>
+</div>
+<div data-bbox="49 216 954 273" data-label="Text">
+<p>The integration of <math>n(t, \mathbf{r}, \mathbf{p})</math> with respect to the coordinates gives the particle momentum distribution function, as is seen from the expression for this integral in terms of the original density matrix:</p>
+</div>
+<div data-bbox="208 292 954 327" data-label="Equation-Block">
+<math display="block">N_{\mathbf{p}} = \int n(t, \mathbf{r}, \mathbf{p}) d^3x = N \int e^{-i\mathbf{p} \cdot (\mathbf{r}_1 - \mathbf{r}_2)} \rho(t, \mathbf{r}_1, \mathbf{r}_2) d^3x_1 d^3x_2. \quad (95.4)</math>
+</div>
+<div data-bbox="49 348 954 405" data-label="Text">
+<p>The integration with respect to momenta gives the coordinate distribution, i.e. the spatial number density of particles, as we again see from the expression in terms of the density matrix:</p>
+</div>
+<div data-bbox="305 425 954 459" data-label="Equation-Block">
+<math display="block">N(t, \mathbf{r}) = \int n(t, \mathbf{r}, \mathbf{p}) d^3p = N \rho(t, \mathbf{r}, \mathbf{r}). \quad (95.5)</math>
+</div>
+<div data-bbox="49 481 954 558" data-label="Text">
+<p>The function <math>n(t, \mathbf{r}, \mathbf{p})</math> itself, in the general quantum case, cannot be regarded as the coordinate and momentum distribution function simultaneously; this would contradict the fundamental principles of quantum mechanics, and in any case the function <math>n(t, \mathbf{r}, \mathbf{p})</math> defined by (95.2) is in general not even positive.</p>
+</div>
+<div data-bbox="49 558 957 652" data-label="Text">
+<p>The function <math>n(t, \mathbf{r}, \mathbf{p})</math> does, however, have the literal sense of a distribution function in the quasi-classical approximation. To see this, let us consider the operator of some physical quantity pertaining to an individual particle and depending on <math>\mathbf{r}</math> and <math>\mathbf{p}</math>: <math>\hat{f} = f(\mathbf{r}, \hat{\mathbf{p}}) = f(\mathbf{r}, -i\nabla)</math>.<sup>†</sup> By definition of the density matrix, the mean value of <math>f</math> is</p>
+</div>
+<div data-bbox="352 663 657 697" data-label="Equation-Block">
+<math display="block">\bar{f} = \int [\hat{f}_1 \rho(t, \mathbf{r}_1, \mathbf{r}_2)]_{\mathbf{r}_1 - \mathbf{r}_2 = \mathbf{r}} d^3x,</math>
+</div>
+<div data-bbox="49 717 959 795" data-label="Text">
+<p>where <math>\hat{f}_1</math> acts on the variable <math>\mathbf{r}_1</math>. We substitute <math>\rho</math> in the form (95.3), and use the fact that with the conditions (95.1) <math>n</math> is a more slowly varying function of <math>\mathbf{r}_1</math> than the factor <math>\exp(i\mathbf{p} \cdot \mathbf{r}_1)</math>. It is therefore sufficient to differentiate only the latter, which amounts to the change <math>-i\nabla_1 \rightarrow \mathbf{p}</math>. The expression for <math>\bar{f}</math> then becomes</p>
+</div>
+<div data-bbox="225 811 959 849" data-label="Equation-Block">
+<math display="block">\bar{f} = \frac{1}{N} \int f(\mathbf{r}, \mathbf{p}) n(t, \mathbf{r}, \mathbf{p}) d^3x \frac{d^3p}{(2\pi)^3}. \quad (95.6)</math>
+</div>
+<div data-bbox="49 864 959 897" data-label="Footnote">
+<p><sup>†</sup>We shall take the particular case where all the operators <math>\nabla</math> are to the right of <math>\mathbf{r}</math>. In the quasi-classical approximation, this is not an important point.</p>
+</div>

@@ -1,0 +1,33 @@
+12 note count 0 1
+16 note count 0 1
+43 header? PROBLEMS ||
+85 note count 2 3
+118 header? RELAXATION CORRECTION
+122 header? ELECTROPHORETIC CORRECTION
+130 note count 0 1
+134 note count 2 0
+149 note count 0 1
+150 note count 1 2
+174 note count 1 2
+181 note count 0 1
+193 header? THE BORN CASE
+195 header? THE QUASI-CLASSICAL CASE
+198 note count 0 1
+231 note count 0 1
+255 header? ELECTRICAL CONDUCTIVITY
+258 header? ELECTRONIC THERMAL CONDUCTIVITY
+261 header? IONIC THERMAL CONDUCTIVITY
+262 header? VISCOSITY
+294 note count 0 1
+298 note count 0 1
+305 note count 1 0
+344 note count 0 1
+370 note count 2 0
+372 header? CLOSED TRAJECTORIES
+374 note count 0 1
+375 header? OPEN TRAJECTORIES
+382 note count 0 1
+395 note count 2 1
+408 truncated: iately solve it by the Fourier method, and use t
+428 header? LONDON CASE
+430 header? PIPPARD CASE

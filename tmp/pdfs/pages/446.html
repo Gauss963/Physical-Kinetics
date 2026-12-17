@@ -1,0 +1,61 @@
+<div data-bbox="45 16 100 33" data-label="Page-Header">§ 100</div>
+<div data-bbox="190 16 767 34" data-label="Page-Header"><i>Kinetics of First-order Phase Transitions. Coalescence</i></div>
+<div data-bbox="874 16 919 32" data-label="Page-Header">437</div>
+<div data-bbox="45 47 919 82" data-label="Text">
+<p>evident that the expression on the left of (100.19) can be independent of <math>\tau</math> only if <math>\chi</math> has the form</p>
+</div>
+<div data-bbox="357 99 593 118" data-label="Equation-Block">
+<math display="block">\chi[\tau - \tau(u)] = Ae^{-\tau+\tau(u)}.</math>
+</div>
+<div data-bbox="68 136 852 154" data-label="Text">
+<p>The function <math>\tau(u)</math> is calculated by elementary integration, and the result is</p>
+</div>
+<div data-bbox="374 172 919 189" data-label="Equation-Block">
+<math display="block">\varphi(\tau, u) = Ae^{-\tau}P(u), \quad (100.20)</math>
+</div>
+<div data-bbox="47 209 116 225" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="276 242 920 278" data-label="Equation-Block">
+<math display="block">P(u) = \frac{3^4 e}{2^{5/3}} \frac{u^3 \exp[-1/(1-\frac{2}{3}u)]}{(u+3)^{7/3}(\frac{1}{2}-u)^{1/3}}, \quad u &lt; \frac{3}{2}, \quad (100.21)</math>
+</div>
+<div data-bbox="279 295 680 314" data-label="Equation-Block">
+<math display="block">P(u) = 0, \quad u &gt; \frac{3}{2}.</math>
+</div>
+<div data-bbox="47 332 921 387" data-label="Text">
+<p>The constant <math>A</math> is determined by substituting (100.20) back into (100.19); numerical evaluation of the resulting integral gives <math>A = 0.9/\kappa</math>. The function <math>P(u)</math> is necessarily normalized to unity:</p>
+</div>
+<div data-bbox="249 402 711 439" data-label="Equation-Block">
+<math display="block">\int_0^{u_0} P(u) du = \int_0^{3.2} \frac{e^{\tau(u)}}{-v_u} du = -\int_0^{-\infty} e^{\tau} d\tau = 1.</math>
+</div>
+<div data-bbox="49 459 575 477" data-label="Text">
+<p>The number of grains per unit volume is therefore</p>
+</div>
+<div data-bbox="300 494 923 529" data-label="Equation-Block">
+<math display="block">N = \int_0^{u_0} \varphi(\tau, u) du = Ae^{-\tau} = 9A/4t. \quad (100.22)</math>
+</div>
+<div data-bbox="51 548 923 584" data-label="Text">
+<p>It is easy to find also the value <math>\bar{u}</math> averaged over the distribution (100.21). To do so, we consider the integral</p>
+</div>
+<div data-bbox="175 601 793 637" data-label="Equation-Block">
+<math display="block">\int_0^{u_0} P(u)(u-1)du = \int_0^{u_0} e^{\tau(u)}(u-1) \frac{du}{-v_u} = \int_{-\infty}^0 e^{\tau}[u(\tau)-1]d\tau.</math>
+</div>
+<div data-bbox="52 655 489 674" data-label="Text">
+<p>Substitution of <math>u(\tau)-1</math> from (100.9) gives</p>
+</div>
+<div data-bbox="235 690 731 726" data-label="Equation-Block">
+<math display="block">\frac{4}{27} \int_{-\infty}^0 e^{\tau} \left[ u^3(\tau) + \frac{du^3(\tau)}{d\tau} \right] d\tau = \frac{4}{27} [u^3(\tau)e^{\tau}]_{-\infty}^0 = 0.</math>
+</div>
+<div data-bbox="53 746 111 762" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="297 780 672 815" data-label="Equation-Block">
+<math display="block">\bar{u} = \int_0^{u_0} P(u)u du = \int_0^{u_0} P(u) du = 1,</math>
+</div>
+<div data-bbox="53 834 674 853" data-label="Text">
+<p>i.e. <math>\bar{u} = a_{cr}(t)</math>, the mean size being equal to the critical size.</p>
+</div>
+<div data-bbox="53 852 929 888" data-label="Text">
+<p>We can assemble the above formulae and rewrite the results in terms of the original variables—the grain radius <math>a</math> and the dimensional time <math>t</math>. The mean grain</p>
+</div>
+<div data-bbox="56 913 103 923" data-label="Page-Footer">PK 10 -</div>
