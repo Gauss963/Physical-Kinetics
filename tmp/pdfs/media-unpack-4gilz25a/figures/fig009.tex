@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,thin] (-1.65,0)--(6.18,0) (0,-4.95)--(0,1.52);
+\node[draw,circle] at (5.67,1.29) {$\omega$};
+\draw[track,motion=.68] (-1.65,-3.86)--(2.85,-3.86);
+\draw[track,motion=.46] (2.85,-3.86)--(2.85,-2.58);
+\draw[track] (2.85,-2.58) arc (-120:-420:.3);
+\draw[track,motion=.65] (3.15,-2.58)--(3.15,-3.86);
+\draw[track,motion=.52] (3.15,-3.86)--(6.18,-3.86);
+\fill[ForceRed] (3,-2.3202) circle (1.8pt) node[above=10pt,black] {$\omega_k$};
+\end{tikzpicture}

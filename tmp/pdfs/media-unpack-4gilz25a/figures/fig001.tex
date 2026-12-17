@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-2,0)--(4.16,0) node[below] {$x$};
+\draw[axisline] (0,-.97)--(0,4.91) node[left] {$T$};
+% The extrapolated tangent cuts the axes at -g and delta T.
+\draw[FieldTeal,dashed,thick] (-1.54,0)--(3.1,4.64);
+\draw[track,domain=0:3.1,samples=90] plot(\x,{\x+1.54-.69*exp(-1.4*\x)});
+\draw[Guide,thin] (-1.54,0)--(-1.54,-.9) (0,1.54)--(-.95,1.54);
+\draw[dim] (-1.54,-.65)--node[below] {$g$} (0,-.65);
+\draw[dim] (-.67,0)--node[fill=white,inner sep=1.5pt] {$\delta T$} (-.67,1.54);
+\end{tikzpicture}

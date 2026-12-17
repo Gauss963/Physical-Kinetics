@@ -1,0 +1,19 @@
+\begin{tikzpicture}[mechanics]
+\path[fill=BodyBlue!6,even odd rule] (0,0)--(0,5) .. controls (.32,5.45) and (1.97,5.45) .. (2.28,5)
+ --(2.28,0) .. controls (1.97,-.45) and (.32,-.45) .. cycle
+ (.94,0)--(.94,5) .. controls (1.16,5.17) and (1.72,5.17) .. (1.92,5)
+ --(1.92,0) .. controls (1.72,-.17) and (1.16,-.17) .. cycle;
+\draw[track] (0,0)--(0,5) (.94,0)--(.94,5) (1.92,0)--(1.92,5) (2.28,0)--(2.28,5);
+\foreach \y/\s/\lab/\colorname in {5/1/1/FieldTeal,0/-1/2/ForceRed}{
+ \draw[\colorname,thick] (0,\y) .. controls (.32,\y+\s*.45) and (1.97,\y+\s*.45) .. (2.28,\y)
+ (.94,\y) .. controls (1.16,\y+\s*.17) and (1.72,\y+\s*.17) .. (1.92,\y);
+ \node[\colorname] at (1.14,\y+\s*.65) {$T_\lab$};
+}
+\foreach \y in {1.04,3.89}{
+ \draw[vec] (.47,\y-.4)--++(0,.8);
+ \draw[alt] (2.1,\y+.4)--++(0,-.8);
+}
+\draw[dim] (0,2.5)--node[below] {$2R_2$} (.94,2.5);
+\draw[axisline] (1.49,2.5)--(1.92,2.5);
+\draw[axisline] (2.93,2.5) node[right] {$2R_1$}--(2.28,2.5);
+\end{tikzpicture}

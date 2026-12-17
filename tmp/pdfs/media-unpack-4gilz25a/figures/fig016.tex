@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.46,0)--(3.62,0) node[above] {$\omega-\omega_{Be}$};
+\draw[axisline] (0,-3.42)--(0,3.84);
+\foreach \a in {0,180}{
+ \begin{scope}[rotate=\a]
+ \draw[Guide,dashed,domain=.36:.95,samples=65] plot (-\x,{1.36/\x-.35});
+ \draw[track] (-3.18,.16)..controls (-2.38,.19) and (-1.35,.453)..(-.95,1.08158)
+ ..controls (-.65,1.553) and (-.51,2.57)..(0,0);
+ \end{scope}
+}
+\end{tikzpicture}

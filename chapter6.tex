@@ -3,11 +3,11 @@
 \origpage{265}%
 \section{Beam instability}
 
-ACCORDING to the results of \S{}34, the amplitude of a perturbation with wave vector $\mathbf{k}$ in a homogeneous unbounded medium has the asymptotic form (a, $t \rightarrow \infty$)
+\lead{According} to the results of \S{}34, the amplitude of a perturbation with wave vector $\mathbf{k}$ in a homogeneous unbounded medium has the asymptotic form (a, $t \rightarrow \infty$)
 \[\e^{-\ii \omega(\mathbf{k})t},\tag{61.1}\]
 where $\omega(\mathbf{k})$ is the frequency of waves propagating in the medium. In particular, for longitudinal waves in a plasma the frequencies $\omega(\mathbf{k})$ are the roots of the equation\fn{For an anisotropic plasma, this dispersion relation refers to quasi-longitudinal ``slow'' waves (see \S{}32).}
-\[\epsilon_\ii (\omega, \mathbf{k}) = 0.\tag{61.2}\]
-The frequencies $\omega(\mathbf{k})$ are in general complex. If the imaginary part $\ii \omega \equiv -\gamma < 0$, the perturbation is damped in the course of time. If, however, $\gamma < 0$ in some range of $\mathbf{k}$, such perturbations grow: the medium is unstable with respect to oscillations in that range of wavelengths, and $|\gamma|$ is then called the \emph{instability growth rate}. We should emphasize immediately that, in referring to an ``unlimited'' increase of the perturbation, as $\exp(|\gamma|t)$, we are considering here and subsequently only the behaviour in the linear approximation. In reality, of course, the increase is limited by non-linear effects.
+\[\epsilon_l(\omega, \mathbf{k}) = 0.\tag{61.2}\]
+The frequencies $\omega(\mathbf{k})$ are in general complex. If the imaginary part $\operatorname{im}\omega \equiv -\gamma < 0$, the perturbation is damped in the course of time. If, however, $\gamma < 0$ in some range of $\mathbf{k}$, such perturbations grow: the medium is unstable with respect to oscillations in that range of wavelengths, and $|\gamma|$ is then called the \emph{instability growth rate}. We should emphasize immediately that, in referring to an ``unlimited'' increase of the perturbation, as $\exp(|\gamma|t)$, we are considering here and subsequently only the behaviour in the linear approximation. In reality, of course, the increase is limited by non-linear effects.
 
 In a collisionless plasma, the imaginary part of the frequency is due to Landau damping. The thermodynamic equilibrium state of the plasma, corresponding to the absolute maximum of the entropy, is stable with regard to any perturbation. However, it has already been noted in \S{}30 that, for non-equilibrium distributions in plasmas, the absorption of energy of the oscillations may be replaced by amplification. This is shown by the appearance of a range of values of the independent variables $\mathbf{k}$ and $\omega$ ($\omega > 0$) in which the imaginary part of the permittivity is negative: $\epsilon''(\omega, \mathbf{k}) < 0$. It must be emphasized, however, that the existence of such ranges does not in itself necessarily signify that the plasma is unstable (at least in the linear approximation); some branch of the plasma oscillation spectrum must also actually fall in this range.
 
@@ -44,10 +44,10 @@ If $(\mathbf{k} \cdot \mathbf{V})^2 > \Omega_e^2$, then both roots (61.8) are re
 the two values of $\delta$ are imaginary, and the one for which $\text{im } \omega = \text{im } \delta > 0$ corresponds to growing oscillations. The system is thus unstable with respect to oscillations having sufficiently small values of $\mathbf{k} \cdot \mathbf{V}$.
 
 A different situation occurs when the thermal motion of the electrons is taken into account. In the general case, we have in place of (61.3)
-\[\epsilon_\ii (\omega, \mathbf{k}) = \epsilon_i^{[p]}(\omega, \mathbf{k}) - \Omega_e^{\prime 2}/(\omega - \mathbf{k} \cdot \mathbf{V})^2,\tag{61.10}\]
-where $\epsilon_i^{[p]}$ pertains to the plasma in the absence of the beam. Solving the equation $\epsilon_i = 0$ by the same method, we now find
-\[\delta = \pm \Omega_e'/[\epsilon_i^{[p]}(\mathbf{k} \cdot \mathbf{V}, \mathbf{k})]^{1/2}.\tag{61.11}\]
-Because of the Landau damping, $\epsilon_i^{[p]}$ always has an imaginary part (for any $\mathbf{k}$). Consequently, $\delta$ is always complex, and by virtue of the double sign in (61.11) $\text{im } \delta > 0$ for one branch of the oscillations, i.e.~these are unstable. For large $\mathbf{V}$, corresponding to the cold-plasma case discussed above, the part of $\text{im } \epsilon_i$ due to the Landau damping becomes exponentially small, and we return to (61.8).
+\[\epsilon_l(\omega, \mathbf{k}) = \epsilon_l^{(p)}(\omega, \mathbf{k}) - \Omega_e^{\prime 2}/(\omega - \mathbf{k} \cdot \mathbf{V})^2,\tag{61.10}\]
+where $\epsilon_l^{(p)}$ pertains to the plasma in the absence of the beam. Solving the equation $\epsilon_l = 0$ by the same method, we now find
+\[\delta = \pm \Omega_e'/[\epsilon_l^{(p)}(\mathbf{k} \cdot \mathbf{V}, \mathbf{k})]^{1/2}.\tag{61.11}\]
+Because of the Landau damping, $\epsilon_l^{(p)}$ always has an imaginary part (for any $\mathbf{k}$). Consequently, $\delta$ is always complex, and by virtue of the double sign in (61.11) $\text{im } \delta > 0$ for one branch of the oscillations, i.e.~these are unstable. For large $\mathbf{V}$, corresponding to the cold-plasma case discussed above, the part of $\text{im } \epsilon_l$ due to the Landau damping becomes exponentially small, and we return to (61.8).
 
 In the above analysis, the thermal spread of electron speeds in the beam has been neglected. This is justifiable if the amount of it
 \[v_{Te}' \ll |\delta|/k.\tag{61.12}\]
@@ -55,23 +55,23 @@ In the above analysis, the thermal spread of electron speeds in the beam has bee
 
 \problem Determine the boundary of the beam instability region in a cold plasma for values of $\mathbf{k} \cdot \mathbf{V}$ close to $\Omega_e$.
 
-\solution For small values of $(\mathbf{k} \cdot \mathbf{V})^2 - \Omega_e^2$, (61.7) is insufficiently accurate. Retaining the term of the next order in $\delta$ in the equation $\epsilon_i = 0$, with $\epsilon_i$ from (61.3), we obtain
-\[\frac{\Omega_e^{\prime 2}}{\delta^2} \approx 1 - \frac{\Omega_e^{\prime 2}}{(\mathbf{k} \cdot \mathbf{V})^2} + \frac{2\Omega_e^{\prime 2}\delta}{(\mathbf{k} \cdot \mathbf{V})^3} \approx \frac{2(\mathbf{k} \cdot \mathbf{V} - \Omega_e)}{\Omega_e} + \frac{2\delta}{\Omega_e}.\]
+\solution For small values of $(\mathbf{k} \cdot \mathbf{V})^2 - \Omega_e^2$, (61.7) is insufficiently accurate. Retaining the term of the next order in $\delta$ in the equation $\epsilon_l = 0$, with $\epsilon_l$ from (61.3), we obtain
+\[\frac{\Omega_e^{\prime 2}}{\delta^2} \approx 1 - \frac{\Omega_e^2}{(\mathbf{k} \cdot \mathbf{V})^2} + \frac{2\Omega_e^2\delta}{(\mathbf{k} \cdot \mathbf{V})^3} \approx \frac{2(\mathbf{k} \cdot \mathbf{V} - \Omega_e)}{\Omega_e} + \frac{2\delta}{\Omega_e}.\]
 With new variables $\xi$ and $\tau$ defined by
 \[\delta = \xi (\frac{1}{2}\Omega_e^{\prime 2}\Omega_e)^{1/3}, \quad \tau = (2/\Omega_e^{\prime 2}\Omega_e)^{1/3}(\mathbf{k} \cdot \mathbf{V} - \Omega_e),\]
 % Source PDF 277
 \origpage{268}%
 we reduce this equation to
 \[\xi^3 + \tau\xi^2 = 1\tag{1}\]
-(taking the particular case where $k \cdot V$ is close to $+\Omega_e$, not to $-\Omega_e$). All three roots of equation (1) are real if $\tau > 3.2^{-2/3}$, and this determines the instability region. Two of them correspond to the two roots of (61.6), and the other corresponds to the oscillation frequency of the plasma at rest, which is close to them if $\Omega_e \approx k \cdot V$.
+(taking the particular case where $\mathbf k \cdot \mathbf V$ is close to $+\Omega_e$, not to $-\Omega_e$). All three roots of equation (1) are real if $\tau > 3\cdot 2^{-2/3}$, and this determines the instability region. Two of them correspond to the two roots of (61.6), and the other corresponds to the oscillation frequency of the plasma at rest, which is close to them if $\Omega_e \approx \mathbf k \cdot \mathbf V$.
 
 \problem Investigate the stability of ion-sound waves in a two-temperature plasma ($T_e \gg T_i$) in which the electron component moves relative to the ion component with a macroscopic velocity $V$, and $V \ll v_{Te}$.
 
 \solution With the condition $V \ll v_{Te}$, the directed motion of the electrons has little effect on the dispersion relation for the ion-sound waves, which is again given by (33.4):
 \[\frac{\omega}{k} = \left(\frac{zT_e}{M}\right)^{1/2} \frac{1}{(1+k^2 a_e^2)^{1/2}}\tag{2}\]
 The electronic part of the damping rate is found from (33.6) by the change (61.4):
-\[\gamma = (k \cdot V - \omega)(\pi zm/8M)^{1/2}\tag{3}\]
-The instability condition is $k \cdot V > \omega$; for this to be so, we must always have $V < \omega/k$. Near the instability limit, the factor $k \cdot V - \omega$ in (3) is small, and it may then be necessary to take account in $\gamma$ of the ionic part of the damping, which in ordinary conditions is small.
+\[\gamma = (\mathbf k \cdot \mathbf V - \omega)(\pi zm/8M)^{1/2}\tag{3}\]
+The instability condition is $\mathbf k \cdot \mathbf V > \omega$; for this to be so, we must always have $V > \omega/k$. Near the instability limit, the factor $\mathbf k \cdot \mathbf V - \omega$ in (3) is small, and it may then be necessary to take account in $\gamma$ of the ionic part of the damping, which in ordinary conditions is small.
 
 \section{Absolute and convective instabilities}
 
@@ -87,7 +87,7 @@ This, however, does not mean that the difference between the two types of instab
 unable to develop before the packet is carried out of the system (tor example, by the flow of liquid in a pipe).
 
 The theory below, which leads to criteria distinguishing the two types of instability, is a very general one.\fn{Such a criterion was first established by P. A. Sturrock (1958). The formulation given below is due to R. J. Briggs (1964), whose analysis we shall largely follow in \S{}\S{}62--64.} The system may be any that is homogeneous and infinite in at least one (the $x$) direction. We shall therefore not specify here the nature of the medium and the perturbation in it, denoting the latter by some $\psi(t, \mathbf{r})$ and considering only the case of a one-dimensional packet. For a three-dimensional system, this means that the perturbations considered have the form
-\[\psi(t, \mathbf{r}) = \psi(t, x)\e^{i(k_y \mathbf{r} + k_z z)}\]
+\[\psi(t, \mathbf{r}) = \psi(t, x)\e^{\ii(k_y y + k_z z)}\]
 with given $k_y$ and $k_z$.
 
 Let us express $\psi(t, x)$ as a one-sided Fourier expansion with respect to the time from $t = 0$ (the instant when the perturbation arises) to $t = \infty$. The components will be denoted by $\varphi(\omega, x)$:
@@ -108,20 +108,20 @@ The function $\psi_{\omega k}^{(+)}$ is obtained in each specific case by solvin
 \origpage{270}%
 where $g_{\omega k}$ is determined by the initial perturbation, and $\Delta(\omega, k)$ is a characteristic of the system itself. For example, in a plasma the ``equation of motion'' is the transport equation, $\Delta(\omega, k)$ is the longitudinal permittivity of the plasma, and $g_{\omega k}$ is expressed in terms of the Fourier component of the initial perturbation by (34.12).
 
-We shall assume that $g_{\omega k}$ as a function of the complex variables $\omega$ and $k$ has no singularity for finite values of these variables, i.e.~is an entire function of them.\fn{For this to be so, it is always necessary that the initial wave packet should diminish in space sufficiently rapidly (faster than $\exp(-\alpha|x|)$).} Then all the singularities of $\psi_{\omega k}^{(\dagger)}$ are singularities of the factor $1/\Delta(\omega, k)$. The equation
+We shall assume that $g_{\omega k}$ as a function of the complex variables $\omega$ and $k$ has no singularity for finite values of these variables, i.e.~is an entire function of them.\fn{For this to be so, it is always necessary that the initial wave packet should diminish in space sufficiently rapidly (faster than $\exp(-\alpha|x|)$).} Then all the singularities of $\psi_{\omega k}^{(+)}$ are singularities of the factor $1/\Delta(\omega, k)$. The equation
 \[\Delta(\omega, k) = 0\tag{62.5}\]
 is the dispersion relation of the system. Its roots $\omega(k)$ give the frequencies of oscillations with specified (real) values of the wave number $k$. As we have seen in \S{}34, it is these frequencies which determine the asymptotic (as $t \rightarrow \infty$) law of time variation of the Fourier component of a perturbation with a specified value of $k$:
 \[\psi_k(t) \propto \e^{-\ii \omega(k)t} = \e^{-\ii \omega'(k)t + \omega''(k)t}.\]
 On this basis, the determination of the asymptotic law of variation of the perturbation at a given point in space would require the investigation of the integral
-\[\psi(t, x) \propto \int \e^{-\ii \omega''(k)t} \e^{\ii \omega''(k)t} e^{\ii kx} \dd k.\tag{62.6}\]
+\[\psi(t,x)\propto\int \e^{-\ii\omega'(k)t}\e^{\omega''(k)t}\e^{\ii kx}\dd k.\tag{62.6}\]
 In the presence of instability, when $\omega''(k) > 0$ for some range of values of $k$, one factor in the integrand increases without limit as $t \rightarrow \infty$, and the other oscillates indefinitely rapidly. These opposite tendencies make it difficult to estimate the integral.
 
 Instead, let us return to the form (62.2) for $\psi(t, x)$, before the integration with respect to $\omega$ is carried out. We move the $\omega$-contour downwards until it ``catches'' on the first (the highest, i.e.~with the largest $\omega''$) singularity of $\varphi(\omega, x)$; let this point be at $\omega = \omega_c$ (it will become clear that $\omega_c$ is independent of $x$). Evidently, the asymptotic value of the integral is determined by the neighbourhood of that point, so that
 \[\psi(t, x) \propto \e^{-\ii \omega_c t} = \exp(-\ii \omega_c' t + \omega_c'' t).\tag{62.7}\]
 If $\omega_c'' > 0$, the perturbation increases at any fixed point $x$, i.e.~the instability is absolute, but if $\omega_c'' < 0$ the perturbation tends to zero at a fixed point, i.e.~the instability is convective. Thus the required criterion involves simply a determination of $\omega_c$.
 
-The function $\varphi(\omega, x)$ is given by the integral (62.3) with $\psi_{\omega k}^{(\dagger)}$ from (62.4):
-\[\varphi(\omega, x) = \int_{-\infty}^{\infty} \frac{g_{\omega k}}{\Delta(\omega, k)} e^{\ii kx} \frac{\dd k}{2\pi}.\tag{62.8}\]
+The function $\varphi(\omega, x)$ is given by the integral (62.3) with $\psi_{\omega k}^{(+)}$ from (62.4):
+\[\varphi(\omega, x) = \int_{-\infty}^{\infty} \frac{g_{\omega k}}{\Delta(\omega, k)} \e^{\ii kx} \frac{\dd k}{2\pi}.\tag{62.8}\]
 % Source PDF 280
 \origpage{271}%
 Since $g_{\omega k}$ is assumed to be an entire function of $k$, the singularities of the integrand as a function of the complex variable $k$ are at the singularities of $1/\Delta(\omega, k)$; these are usually poles, the roots $k(\omega)$ of (62.5).
@@ -145,17 +145,17 @@ condition
 i.e.~$\omega_c$ is a saddle point of the analytic function $\omega(k)$.
 
 The integral (62.8) taken over the neighbourhood of the point $k = k_c$ is
-\[\varphi(\omega, x) \propto \frac{\e^{ik_c x}}{\sqrt{(\omega - \omega_c)}};\tag{62.11}\]
+\[\varphi(\omega, x) \propto \frac{\e^{\ii k_c x}}{\sqrt{(\omega - \omega_c)}};\tag{62.11}\]
 the function $\varphi(\omega, x)$ thus has a square-root pole at $\omega = \omega_c$. The integral (62.2), taken now over the neighbourhood of the point $\omega = \omega_c$, as a function of $t$ and $x$, has the form
-\[\psi(t, x) \propto \frac{1}{\sqrt{t}} \e^{-\ii (\omega_c t - k_c t)};\tag{62.12}\]
+\[\psi(t, x) \propto \frac{1}{\sqrt{t}} \e^{-\ii (\omega_c t - k_c x)};\tag{62.12}\]
 since this asymptotic expression has been derived for $t \rightarrow \infty$ and fixed $x$, it is valid only if $|k_c x| \ll |\omega_c t|$.
 
-Although the coalescence of roots of the dispersion relation is the principal source of singularities of $\varphi(\omega, x)$ (and usually determines the nature of the instability), another type of singularity may be mentioned, which occurs at a frequency for which the root $|k| \rightarrow \infty$.\fn{Such a root causes an essential singularity of $\varphi(\omega, x)$. For example, if $|k| \rightarrow \infty$ according to $k$" = $C(\omega - \omega_c)$, the contribution from the neighbourhood of the singularity to the integral (62.8) is
-\[\varphi(\omega, x) \propto \exp\left\{\frac{ix}{[C(\omega - \omega_c)]^{1/n}}\right\}.\]} The imaginary part of such a frequency $\omega_c$, however, is in practice always negative and therefore certainly cannot cause absolute instability (if $\omega_c$" were positive, the system under consideration would be unstable with respect to oscillations of infinitesimal wavelength). We shall meet such a case later; see (63.10).
+Although the coalescence of roots of the dispersion relation is the principal source of singularities of $\varphi(\omega, x)$ (and usually determines the nature of the instability), another type of singularity may be mentioned, which occurs at a frequency for which the root $|k| \rightarrow \infty$.\fn{Such a root causes an essential singularity of $\varphi(\omega, x)$. For example, if $|k| \rightarrow \infty$ according to $k^{-n} = C(\omega - \omega_c)$, the contribution from the neighbourhood of the singularity to the integral (62.8) is
+\[\varphi(\omega, x) \propto \exp\left\{\frac{\ii x}{[C(\omega - \omega_c)]^{1/n}}\right\}.\]} The imaginary part of such a frequency $\omega_c$, however, is in practice always negative and therefore certainly cannot cause absolute instability (if $\omega_c''$ were positive, the system under consideration would be unstable with respect to oscillations of infinitesimal wavelength). We shall meet such a case later; see (63.10).
 
 As has already been emphasized, an instability convective in one frame of reference (the laboratory frame) may be absolute in another frame. Let us seek the speed $V$ of the frame in which the instability is absolute and has the greatest growth rate.
 
-The change from the laboratory frame to one moving with speed $V$ is made by changing $\omega$ to $\omega - kV$ in all formulae. As we have seen, the value $\omega_c$ corresponds to the instant when, as $\omega$" decreases on the $\omega$-contour, two poles of the function $1/\Delta(\omega, k)$ in the $k$-plane coalesce, and these poles must approach from opposite sides of the real axis, so that one of them must first cross that axis. Let $\omega_{max}$" denote the maximum value of $\omega$" (independent of $V$) for real $k$. Since $\omega_c$"($k, V$) is certainly less than the value of $\omega$" at which the pole crossed the real axis, we have $\omega_c$"($k, V$) $\leq \omega_{max}$" for all $V$. This means that the highest value of $\omega_c$" is reached if the poles coalesce on the real axis at the maximum of $\omega$"($k$). Replacing $\omega(k)$ by $\omega(k) - kV$ in (62.10), and separating the real and imaginary parts of the equation
+The change from the laboratory frame to one moving with speed $V$ is made by changing $\omega$ to $\omega - kV$ in all formulae. As we have seen, the value $\omega_c$ corresponds to the instant when, as $\omega''$ decreases on the $\omega$-contour, two poles of the function $1/\Delta(\omega, k)$ in the $k$-plane coalesce, and these poles must approach from opposite sides of the real axis, so that one of them must first cross that axis. Let $\omega_{\max}''$ denote the maximum value of $\omega''$ (independent of $V$) for real $k$. Since $\omega_c''(k,V)$ is certainly less than the value of $\omega''$ at which the pole crossed the real axis, we have $\omega_c''(k,V)$ $\leq \omega_{\max}''$ for all $V$. This means that the highest value of $\omega_c''$ is reached if the poles coalesce on the real axis at the maximum of $\omega''(k)$. Replacing $\omega(k)$ by $\omega(k) - kV$ in (62.10), and separating the real and imaginary parts of the equation
 % Source PDF 282
 \origpage{273}%
 (for real $k$), we find two equations:
@@ -174,7 +174,7 @@ The fact that the wave numbers are complex may have various meanings. In some ca
 It is physically obvious that only an unstable medium can amplify. Hence, for example, it is clear immediately that there is non-transparency for transverse electromagnetic waves in a plasma with dispersion relation $\omega^2 = \Omega_e^2 + c^2 k^2$ (see \S{}32, Problem 1) at frequencies $\omega < \Omega_e$, for which $k(\omega)$ is imaginary: the function $\omega(k)$ given by this equation is real for all real $k$, so that the system is certainly stable.
 
 For an exact formulation of the problem let us consider a point source as regards the coordinate $x$, called a \emph{signal}, which starts at $t = 0$ and thereafter creates a monochromatic perturbation $\psi$ (with some frequency $\omega_0$), called the \emph{response} of the system to the signal. The source strength is then
-\[\left. \begin{aligned} g(t, x) &= 0 \\ &= \text{constant} \times \delta(x) \e^{-\ii \omega_0 t} \end{aligned} \right\} \quad \text{for } t < 0, \quad \text{for } t > 0.\tag{63.1}\]
+\[\left.\begin{aligned}g(t,x)&=0 &&\text{for }t<0,\\&=\text{constant}\times\delta(x)\e^{-\ii\omega_0t} &&\text{for }t>0.\end{aligned}\right\}\tag{63.1}\]
 % Source PDF 283
 \origpage{274}%
 We shall not specify the physical nature of the perturbation $\psi$, nor therefore that of the source strength $g$. The only important point is that the $\omega k$-components of the perturbation are determined from the source by
@@ -182,8 +182,8 @@ We shall not specify the physical nature of the perturbation $\psi$, nor therefo
 This expression is derived from the inhomogeneous linearized ``equation of motion'' of the system, in which $g(t, x)$ acts as the ``right-hand side'', just as (62.4) was the solution of the homogeneous equation with the initial condition specified by the function $g(0, x)$. The source (63.1) is\fn{In calculating $g_{\omega k}$, it must be remembered that the integration in the inverse transformation formula is taken along a contour with $\text{im } \omega > 0$; hence $\e^{\ii \omega t} \rightarrow 0$ as $t \rightarrow \infty$.}
 \[g_{\omega k} = \text{constant}/\ii (\omega - \omega_0).\tag{63.3}\]
 The function $\psi(t, x)$ is then found from the inversion formula
-\[\psi(t, x) = \text{constant} \times \int_{-\infty+i\sigma}^{\infty+i\sigma} \Phi(\omega, x) \frac{\e^{-\ii \omega t}}{\ii (\omega - \omega_0)} \frac{\dd \omega}{2\pi},\tag{63.4}\]
-\[\Phi(\omega, x) = \int_{-\infty}^{\infty} \frac{e^{\ii kx}}{\Delta(\omega, k)} \dd k.\tag{63.5}\]
+\[\psi(t, x) = \text{constant} \times \int_{-\infty+\ii \sigma}^{\infty+\ii \sigma} \Phi(\omega, x) \frac{\e^{-\ii \omega t}}{\ii (\omega - \omega_0)} \frac{\dd \omega}{2\pi},\tag{63.4}\]
+\[\Phi(\omega, x) = \int_{-\infty}^{\infty} \frac{\e^{\ii kx}}{\Delta(\omega, k)} \dd k.\tag{63.5}\]
 This expression necessarily satisfies the equation $\psi(t, x) = 0$ for $t < 0$ in accordance with the conditions of the problem: the perturbation occurs only after the source comes in at $t = 0$.
 
 The problem is now to find the asymptotic expression for $\psi(t, x)$ far from the source ($|x| \rightarrow \infty$) in steady conditions, i.e.~at a long time after the source begins to operate ($t \rightarrow \infty$). If the perturbation then tends to zero as $x \rightarrow \pm\infty$, we have non-transparency: if it increases in one or other direction from the source, there is amplification. In either case, we can evidently speak of only a convectively unstable (or a stable) system. With absolute instability, the perturbation increases without limit in the course of time at every point in space, so that no steady conditions can possibly be reached.
@@ -197,7 +197,7 @@ As in \S{}62, we move the contour of integration with respect to $\omega$ in (63
 To find the asymptotic form of $\Phi(\omega_0, x)$ as $|x| \rightarrow \infty$, we must now move the path of integration with respect to $k$ upwards for $x > 0$ or downwards for $x < 0$, until it catches on the pole of the integrand in (63.5), i.e.~the root of the equation $\Delta(\omega_0, k) = 0$.
 
 Let $k_+(\omega)$ and $k_-(\omega)$ denote the poles which as $\text{im } \omega \rightarrow \infty$ are respectively in the upper and lower half-planes of $k$. As $\text{im } \omega$ decreases, the poles move, and for a real $\omega = \omega_0$ they may either remain in their original half-plane or enter the other half-plane. In the first case, the contour of integration in $\Phi(\omega_0, x)$ remains on the real axis as in Fig.~22a; in the second case, it is deformed as shown in Fig.~22b, so as to embrace the poles $k_+(\omega_0)$ and $k_-(\omega_0)$ (points $A$ and $C$) that have ``escaped'' into the other half-plane. In either case, when the contour is moved up or down, it catches on the poles $k_+$ and $k_-$ respectively. The asymptotic form of $\psi(t, x)$ as $x \rightarrow +\infty$ is determined by the contribution from the lowest pole $k_+(\omega_0)$; that as $x \rightarrow -\infty$ is determined by the highest pole $k_-(\omega_0)$. The pole concerned is thus the closest to the real axis (if all poles of a given class are still in their original half-planes), or the farthest from the real axis among those which have moved into the other half-plane. With these values of $k_+$ and $k_-$, we have
-\[\left. \begin{aligned} \psi(t, x) &\propto \exp\{ik_+(\omega_0)x - \ii \omega_0 t\} & \text{for } x > 0, \\ &\exp\{ik_-(\omega_0)x - \ii \omega_0 t\} & \text{for } x < 0. \end{aligned} \right\}\tag{63.7}\]
+\[\left. \begin{aligned} \psi(t, x) &\propto \exp\{\ii k_+(\omega_0)x - \ii \omega_0 t\} & \text{for } x > 0, \\ &\exp\{\ii k_-(\omega_0)x - \ii \omega_0 t\} & \text{for } x < 0. \end{aligned} \right\}\tag{63.7}\]
 For a stable system, all poles remain in their original half-planes when $\omega = \omega_0$, since the absence of oscillation branches with $\text{im } \omega(k) > 0$ (for real $k$) means that a pole $k(\omega)$ can cross the real axis only with $\text{im } \omega < 0$. Hence, in (63.7),
 \[\text{im } k_+(\omega_0) > 0, \quad \text{im } k_-(\omega_0) < 0,\]
 so that the waves are damped in both directions from the source.
@@ -217,7 +217,7 @@ from which we see that, if $\omega$ acquires an imaginary part $\text{im } \omeg
 
 As a simple example of the application of the criteria derived in \S{}\S{}62 and 63, let us consider the instability of a cold electron beam in a cold plasma, discussed in \S{}61. The dispersion relation for this system is
 \[\frac{\Omega_e^2}{\omega^2} + - \frac{\Omega_e^{\prime 2}}{(\omega - kV)^2} = 1;\tag{63.8}\]
-see (61.6) (for waves propagating in the direction of the beam, $k \cdot V = kV$). The roots $k(\omega)$ of this equation have, as $|\omega| \rightarrow \infty$, the form\fn{Note that (63.9) is the same as the dispersion relation for the beam itself in the absence of the plasma at rest.}
+see (61.6) (for waves propagating in the direction of the beam, $\mathbf k \cdot \mathbf V = kV$). The roots $k(\omega)$ of this equation have, as $|\omega| \rightarrow \infty$, the form\fn{Note that (63.9) is the same as the dispersion relation for the beam itself in the absence of the plasma at rest.}
 \[k = (\omega \pm \Omega_e')/V.\tag{63.9}\]
 When $\text{im } \omega \rightarrow \infty$, the two roots are in the same (upper) half-plane, i.e.~both are in the $k_+(\omega)$ class. In their movement, therefore, they cannot pinch the $k$-contour as $\text{im } \omega$ decreases, so that the instability is convective. The asymptotic behaviour of a perturbation created at the initial instant is governed by the frequency $\omega = \Omega_e$, near which the roots of equation (63.8) tend to infinity according to
 \[k^2 = \Omega_e \Omega_e^{\prime 2} / 2V^2(\omega - \Omega_e).\tag{63.10}\]
@@ -276,7 +276,7 @@ Since the left-hand side is real, the right-hand side must be so, even if $\omeg
 and from (64.3) the corresponding maximum growth rate is
 \[(\text{im } \omega)_{\text{max}} = |\epsilon|^{1/2}.\tag{64.12}\]
 (D) The functions $k(\omega)$ are real for all (real) $\omega$, but the $\omega(k)$ are complex in the range (64.8), so that the system is unstable. To determine the nature of this instability, we note that from (64.9) (with opposite signs of $v_1$ and $v_2$), as $\text{im } \omega \rightarrow \infty$, the roots $k(\omega)$ are in opposite half-planes. These two roots coalesce at a point in the upper half-plane of $\omega$ given by
-\[\omega = \omega_c = \omega_0 + 2i\sqrt{(v_1v_2\epsilon)}/|v_1 - v_2|.\tag{64.13}\]
+\[\omega = \omega_c = \omega_0 + 2\ii \sqrt{(v_1v_2\epsilon)}/|v_1 - v_2|.\tag{64.13}\]
 The instability is therefore absolute, with growth rate $\text{im } \omega_c$. For $v_1 = -v_2$, corresponding to the perturbation in a frame of reference moving with the speed (64.11), the growth rate reaches its maximum value (64.12).
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
@@ -286,19 +286,19 @@ Determine the nature of the instability of low-frequency ($\omega \sim \omega_{B
 % Source PDF 289
 \origpage{280}%
 \solution To establish the dispersion relation, we first write it for the beam electrons only, in a frame of reference for which the beam is at rest. According to (56.9), we have in this frame
-\[k^2 c^2 - \omega^2 = -\Omega_e^2 \omega / (\omega \pm \omega_{Be}),\]
-where $\Omega_e$ is the plasma frequency corresponding to the beam density. On returning to the laboratory frame, in which the beam moves with velocity $v$ (which we take to be in the $x$-direction), we must replace $\omega$ by $\omega - kV$ on the right of the equation; the difference $k^2 c^2 - \omega^2$ is invariant with respect to a change in the frame of reference. Now adding, in the laboratory frame, the terms due to the plasma electrons and ions, we obtain
-\[k^2 c^2 - \omega^2 = -\frac{\Omega_e^2 (\omega - kV)}{\omega - kV \pm \omega_{Be}} - \frac{\omega \Omega_e^2}{\omega \pm \omega_{Be}} - \frac{\omega \Omega_e^2}{\omega \mp \omega_{Be}}\]
-Neglecting here (in accordance with the conditions of the problem) $\omega$ in comparison with $ck$ and $\omega_{Be}$, and noting also that $\Omega_e^2 / \omega_{Be} = \Omega_e^2 / \omega_{B0}$, we bring the dispersion relation to the form
-\[\begin{aligned} [k^2 c^2 - \Omega_e^2 \omega^2 / \omega_{B0} (\omega_{B0} \mp \omega)] (\omega - kV \pm \omega_{Be}) \\ = -\Omega_e^2 (\omega - kV). \end{aligned}\tag{1}\]
+\[k^2 c^2 - \omega^2 = -\Omega_e^{\prime 2} \omega / (\omega \pm \omega_{Be}),\]
+where $\Omega_e'$ is the plasma frequency corresponding to the beam density. On returning to the laboratory frame, in which the beam moves with velocity $V$ (which we take to be in the $x$-direction), we must replace $\omega$ by $\omega - kV$ on the right of the equation; the difference $k^2 c^2 - \omega^2$ is invariant with respect to a change in the frame of reference. Now adding, in the laboratory frame, the terms due to the plasma electrons and ions, we obtain
+\[k^2 c^2 - \omega^2 = -\frac{\Omega_e^{\prime 2} (\omega - kV)}{\omega - kV \pm \omega_{Be}} - \frac{\omega \Omega_e^2}{\omega \pm \omega_{Be}} - \frac{\omega \Omega_i^2}{\omega \mp \omega_{Bi}}\]
+Neglecting here (in accordance with the conditions of the problem) $\omega$ in comparison with $ck$ and $\omega_{Be}$, and noting also that $\Omega_e^2 / \omega_{Be} = \Omega_i^2 / \omega_{Bi}$, we bring the dispersion relation to the form
+\[\begin{aligned} [k^2 c^2 - \Omega_i^2 \omega^2 / \omega_{Bi} (\omega_{Bi} \mp \omega)] (\omega - kV \pm \omega_{Be}) \\ = -\Omega_e^{\prime 2} (\omega - kV). \end{aligned}\tag{1}\]
 The first factor on the left corresponds to the ``principal'' oscillation branch, and the second to the beam branch; the right-hand side describes the ``interaction'' of these branches.
 
 With the upper signs in (1), the dispersion relations for the two independent branches are shown by the continuous curves in Fig.~24; it is, as always, sufficient to consider the branches with $\omega > 0$. Near the point $\omega_0$, $k_0$, where they intersect, the expansion of equation (1) is
-\[2k_0 c^2 [k - k_0 - (\omega - \omega_0) / v_1] [\omega - \omega_0 - V(k - k_0)] = \Omega_e^2 \omega_{Be}\]
+\[2k_0 c^2 [k - k_0 - (\omega - \omega_0) / v_1] [\omega - \omega_0 - V(k - k_0)] = \Omega_e^{\prime 2} \omega_{Be}\]
 with a positive coefficient $v_1$ (as is clear from the slope of the curves in Fig.~24). Comparison with (64.3) shows that we have case C, convective instability. The broken curves in Fig.~24 show the form of the branches when their interaction is taken into account.
 
 Similar diagrams for the lower signs in (1) are given in Fig.~25. Near the point of intersection, the dispersion relation is
-\[2k_0 c^2 [k - k_0 + (\omega - \omega_0) / v_1] [\omega - \omega_0 - V(k - k_0)] = -\Omega_e^2 \omega_{Be},\]
+\[2k_0 c^2 [k - k_0 + (\omega - \omega_0) / v_1] [\omega - \omega_0 - V(k - k_0)] = -\Omega_e^{\prime 2} \omega_{Be},\]
 where again $v_1 > 0$. We now have case D, absolute instability. The second intersection in this case is seen from the diagram to occur at $\omega \geq \omega_{Be}$, which contradicts the conditions of the problem.
 \begin{figure}[htbp]
   \centering\input{figures/fig024}
@@ -319,7 +319,7 @@ Let us now consider stability in the opposite situation where the finiteness of 
 
 Thus the problem of determining the stability or instability of a finite system is equivalent to that of finding its (complex) eigenfrequencies. The dispersion relation which gives these frequencies can be derived in a general form for a system with finite but sufficiently large dimensions $L$, such that $\text{im} |k|$. $L \gg 1$ (A. G. Kulikovskii, 1966).
 
-Let $k(\omega)$ be solutions of the dispersion relation for an infinite medium. We again divide the branches of this many-valued function into two groups, $k_+(\omega)$ and $k_-(\omega)$, as defined in \S{}63. The characteristic oscillations of a finite system may be regarded as resulting from the superposition of travelling waves reflected by the two boundaries (in a medium without absorption and amplification, they would be ordinary stationary waves). The reflection is in general accompanied by a mutual transformation of waves belonging to different branches of the spectrum. The travelling wave of a given frequency is therefore a superposition of all branches. Far from the boundaries, however, the main contribution to each wave comes from only one term in the superposition. For example, in a wave propagating from 'left-hand boundary $x = 0$ (Fig.~26) in the positive $x$-direction, the asymptotic
+Let $k(\omega)$ be solutions of the dispersion relation for an infinite medium. We again divide the branches of this many-valued function into two groups, $k_+(\omega)$ and $k_-(\omega)$, as defined in \S{}63. The characteristic oscillations of a finite system may be regarded as resulting from the superposition of travelling waves reflected by the two boundaries (in a medium without absorption and amplification, they would be ordinary stationary waves). The reflection is in general accompanied by a mutual transformation of waves belonging to different branches of the spectrum. The travelling wave of a given frequency is therefore a superposition of all branches. Far from the boundaries, however, the main contribution to each wave comes from only one term in the superposition. For example, in a wave propagating from the left-hand boundary $x = 0$ (Fig.~26) in the positive $x$-direction, the asymptotic
 % Source PDF 291
 \origpage{282}%
 \begin{figure}[htbp]
@@ -327,17 +327,17 @@ Let $k(\omega)$ be solutions of the dispersion relation for an infinite medium. 
   \caption{}\label{fig:26}
 \end{figure}
 expression far from that boundary is
-\[\psi = a \exp\{i[k_+(\omega)x - \omega t]\},\tag{65.1}\]
+\[\psi = a \exp\{\ii [k_+(\omega)x - \omega t]\},\tag{65.1}\]
 and $k_+(\omega)$ must be taken as the branch in this group for which $\text{im } k_+(\omega)$ has its algebraically least value for the given real $\omega$.\fn{That is, the least positive value if all $\text{im } k_-(\omega) > 0$, and the greatest (in absolute magnitude) negative value if there are branches for which $\text{im } k_-(\omega) < 0$. In the first case, (65.1) is the wave least rapidly damped (with increasing $x$); in the second case, it is the one most rapidly amplified.}
 
 After reflection from the right-hand boundary $x = L$, the wave propagates to the left, and at sufficiently great distances from that boundary has the asymptotic form
-\[\psi = R_2 a \exp\{ik_-(\omega)L\} \exp\{i[k_-(\omega)(x - L) - \omega t]\},\tag{65.2}\]
+\[\psi = R_2 a \exp\{\ii k_-(\omega)L\} \exp\{\ii [k_-(\omega)(x - L) - \omega t]\},\tag{65.2}\]
 where $k_-(\omega)$ is the branch in this group for which $\text{im } k_-(\omega)$ has its algebraically greatest value. The coefficient $R_2$ depends on the wave transformation law at a particular boundary.
 
 Lastly, after a second reflection, this time at the left-hand boundary, we again have a wave propagating to the right:
-\[\psi = R_1 R_2 a \e^{i(k_+ - k_-)L} \e^{i(k_+ x - \omega t)}.\tag{65.3}\]
+\[\psi = R_1 R_2 a \e^{\ii (k_+ - k_-)L} \e^{\ii (k_+ x - \omega t)}.\tag{65.3}\]
 Since $\psi(t, x)$ is one-valued, this must coincide with (65.1), so that
-\[R_1 R_2 \exp\{i[k_+(\omega) - k_-(\omega)]L\} = 1.\tag{65.4}\]
+\[R_1 R_2 \exp\{\ii [k_+(\omega) - k_-(\omega)]L\} = 1.\tag{65.4}\]
 This determines the frequency spectrum for the finite system, i.e.~is its dispersion relation.
 
 Taking the modulus of each side, we have

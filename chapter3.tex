@@ -3,7 +3,7 @@
 \origpage{115}%
 \section{The self-consistent field}
 
-A WIDE field of application of transport theory occurs for \emph{plasmas}, by which we shall mean completely ionized gases.\fn{The term is due to I. Langmuir (1923), who laid the foundations of the systematic theoretical study of plasmas.} The thermodynamic theory of the equilibrium state of plasmas has been discussed in SP 1, \S{}\S{}78--80; SP 2, \S{}85. Chapters III--V will be devoted to the transport properties of plasmas. To avoid complications having no fundamental significance, we shall (where necessary) regard the plasma as having only two components: electrons with charge $-e$, and positive ions of one type with charge $ze$.
+\lead{A wide} field of application of transport theory occurs for \emph{plasmas}, by which we shall mean completely ionized gases.\fn{The term is due to I. Langmuir (1923), who laid the foundations of the systematic theoretical study of plasmas.} The thermodynamic theory of the equilibrium state of plasmas has been discussed in SP 1, \S{}\S{}78--80; SP 2, \S{}85. Chapters III--V will be devoted to the transport properties of plasmas. To avoid complications having no fundamental significance, we shall (where necessary) regard the plasma as having only two components: electrons with charge $-e$, and positive ions of one type with charge $ze$.
 
 As in ordinary gases, the plasma must be sufficiently rarefied if the transport equation is to be applicable to it; the gas must be almost ideal. However, because Coulomb forces decrease only slowly, this condition is more stringent for a plasma than for a gas of neutral particles. At present making no distinction between particles having different charges, we can write the condition for the plasma to be almost ideal as
 \[T \gg e^2/\bar{r} \sim e^2 N^{1/3},\tag{27.1}\]
@@ -138,11 +138,11 @@ this was first established by L. D. Landau (1946).
 The rule (29.6) can also be arrived at from a different standpoint, by including in the transport equation an infinitesimal collision integral $C(f) = -\nu\delta f$. The addition
 % Source PDF 132
 \origpage{123}%
-of such a term on the right of (29.1) is equivalent to the change $\omega \rightarrow \omega + i\nu$ in the term $\partial\delta f / \partial t = -\ii \omega\delta f$; then, as $\nu \rightarrow 0$, we again have the rule (29.6).\fn{In this analysis, there are essentially two limits taken: those of small fields (linearization of the equation) and of $\nu \rightarrow 0$. It should be noted that the former limit is taken first. The necessity of this sequence arises from that of fulfilling the condition $\delta f \ll f_0$ in linearization; when $\nu = 0$, the increment $\delta f$ tends to infinity at $\mathbf{k} \cdot \mathbf{v} = \omega$.}
+of such a term on the right of (29.1) is equivalent to the change $\omega \rightarrow \omega + \ii\nu$ in the term $\partial\delta f / \partial t = -\ii \omega\delta f$; then, as $\nu \rightarrow 0$, we again have the rule (29.6).\fn{In this analysis, there are essentially two limits taken: those of small fields (linearization of the equation) and of $\nu \rightarrow 0$. It should be noted that the former limit is taken first. The necessity of this sequence arises from that of fulfilling the condition $\delta f \ll f_0$ in linearization; when $\nu = 0$, the increment $\delta f$ tends to infinity at $\mathbf{k} \cdot \mathbf{v} = \omega$.}
 
 The integrations using the rule (29.6) involve integrals of the form
-\[\int_{-\infty}^{\infty} \frac{f(z) \dd z}{z - i\delta}, \quad \delta > 0.\]
-In such an integral, the path of integration in the complex $z$-plane passes below the point $z = i\delta$; as $\delta \rightarrow 0$, this is equivalent to an integration along the real axis but passing along an infinitesimal semicircle below the pole $z = 0$. The contribution to the integral from this semicircle is given by half the residue of the integrand, and the result is
+\[\int_{-\infty}^{\infty} \frac{f(z) \dd z}{z - \ii\delta}, \quad \delta > 0.\]
+In such an integral, the path of integration in the complex $z$-plane passes below the point $z = \ii\delta$; as $\delta \rightarrow 0$, this is equivalent to an integration along the real axis but passing along an infinitesimal semicircle below the pole $z = 0$. The contribution to the integral from this semicircle is given by half the residue of the integrand, and the result is
 \[\int_{-\infty}^{\infty} \frac{f(z)}{z - \ii0} \dd z = P \int_{-\infty}^{\infty} \frac{f(z)}{z} \dd z + \ii \pi f(0),\tag{29.7}\]
 where $P$ denotes the principal value of the integral. This may also be written symbolically
 \[\frac{1}{z - \ii0} = P \frac{1}{z} + \ii \pi\delta(z),\tag{29.8}\]
@@ -177,7 +177,7 @@ It has already been noted that the permittivity of a collisionless plasma is a c
 \origpage{125}%
 or
 \[\epsilon_l'' = -\frac{4\pi^2 e^2 m}{k^2} \left[ \frac{\dd f(p_x)}{\dd p_x} \right]_{v_x=\omega/k}.\tag{30.2}\]
-The complex permittivity signifies that there is dissipation of the electric field energy in the medium. The formulae for the mean energy $Q$ of a monochromatic electric field dissipated per unit time and volume are as follows.\fn{This expression is derivedfrom the general formula
+The complex permittivity signifies that there is dissipation of the electric field energy in the medium. The formulae for the mean energy $Q$ of a monochromatic electric field dissipated per unit time and volume are as follows.\fn{This expression is derived from the general formula
 \[Q = \langle\mathbf{E} \cdot \dot{\mathbf{D}}\rangle/4\pi,\]
 where the angle brackets denote time averaging; see ECM, \S{}61. Here it is assumed that $\mathbf{E}$ and $\mathbf{D}$ are real. If $\mathbf{E}$ is written in the complex form, it has to be replaced in the expression for $Q$ by $\frac{1}{2}(\mathbf{E} + \mathbf{E}^*)$. The corresponding vector $\mathbf{D}$ has the components
 \[\frac{1}{2} \{ \epsilon_{\alpha\beta}(\omega, \mathbf{k}) E_\beta + \epsilon_{\alpha\beta}(-\omega, -\mathbf{k}) E_\beta^* \},\]
@@ -499,7 +499,7 @@ To solve these equations, it is sufficient to use a one-sided Fourier transforma
 % Source PDF 148
 \origpage{139}%
 The inverse transformation is given by
-\[f_k(t, \mathbf{p}) = \int_{-\infty+i\sigma}^{\infty+i\sigma} \e^{-\ii \omega t} f_{\omega k}^{(+)}(\mathbf{p}) \frac{\dd \omega}{2\pi},\tag{34.9}\]
+\[f_k(t, \mathbf{p}) = \int_{-\infty+\ii\sigma}^{\infty+\ii\sigma} \e^{-\ii \omega t} f_{\omega k}^{(+)}(\mathbf{p}) \frac{\dd \omega}{2\pi},\tag{34.9}\]
 where the integral is taken along a straight line in the complex $\omega$-plane, parallel to and above the real axis ($\sigma > 0$), and also passing above all singularities of $f_{\omega k}$.\fn{The transformation (34.8), (34.9) is just the familiar Laplace transformation
 \[f_p=\int_0^\infty f(t)\e^{-pt}\,\dd t,\qquad f(t)=\frac{1}{2\pi\ii}\int_{-\ii\infty+\sigma}^{\ii\infty+\sigma} f_p\e^{pt}\,\dd p,\]
 in which $p$ has been replaced by $-\ii \omega$ and the contour of integration correspondingly changed in the expression giving the function $f(t)$ in terms of its transform $f_p$.}
@@ -973,7 +973,7 @@ Let us now consider the dielectric properties of the plasma without imposing the
 when $\bar{\epsilon} \sim \epsilon_F$, this becomes $N_e^{1/3} \gg m e^2 / \hbar^2$, or $e^2 / \hbar v_F \ll 1$ (cf.~SP 1, \S{}80; SP 2, \S{}85).
 
 The abandonment of the condition (40.2) means that the quantum-mechanical equation for the density matrix must be applied from the start. Since the interaction between electrons is neglected, we can immediately write a closed equation for the one-particle density matrix $\rho_{\sigma_1 \sigma_2}(t, \mathbf{r}_1, \mathbf{r}_2)$ (where $\sigma_1$ and $\sigma_2$ are the spin indices). We shall assume that the electron distribution is independent of the spin, i.e.~the dependence of the density matrix on the spin indices is separated as a factor $\delta_{\sigma_1 \sigma_2}$, which will be omitted. The spin-independent density matrix $\rho(t, \mathbf{r}_1, \mathbf{r}_2)$ satisfies the equation
-\[i\hbar \partial \rho / \partial t = (\hat{H}_1 - \hat{H}_2^*) \rho,\tag{40.5}\]
+\[\ii\hbar \partial \rho / \partial t = (\hat{H}_1 - \hat{H}_2^*) \rho,\tag{40.5}\]
 where $\hat{H}$ is the electron Hamiltonian in the external field, and the suffixes 1 and 2 indicate the variable ($\mathbf{r}_1$ or $\mathbf{r}_2$) on which the operator acts (see QM, \S{}14). This equation replaces the classical Liouville's theorem $\dd f/\dd t = 0$ for the classical one-particle distribution function.
 
 As in \S{}29, we shall calculate the longitudinal permittivity. Accordingly, we consider an electric field with a scalar potential $\varphi(t, \mathbf{r})$, and the electron Hamiltonian thus becomes
@@ -1027,7 +1027,7 @@ where $\omega_{\pm} = \omega \pm \hbar k^2/2m$. An elementary though fairly labo
 the logarithm is to be taken as $\log |u| - \ii \pi$ if its argument $u < 0$. The ``plasma frequency'' $\Omega_e$ is again defined as $\Omega_e = (4\pi N_e e^2/m)^{1/2}$.
 
 In the quasi-classical limit $\hbar k \ll p_F$, $\hbar\omega \ll \epsilon_F$,\fn{At $T = 0$, these conditions are sufficient, since the limiting value of $\epsilon_l$ as $\hbar k v_F/\epsilon_F \rightarrow 0$ and $T \rightarrow 0$ is independent of the order of passage to the limits. The relation between $\hbar k v_F$ and $T$ is therefore unimportant.} formula (40.16) leads to a simple expression that does not involve $\hbar$:
-\[\epsilon_l - 1 = \frac{3\Omega_e^2}{k^2 v_F^2} \left[ 1 - \frac{\omega}{2kv_F} \log \frac{\omega + kv_F}{\omega - kv_F} \right] + \begin{cases} 0 & \text{for } |\omega| > kv_F, \\ i \cdot 3\pi\Omega_e^2 \omega/2(kv_F)^3 & \text{for } |\omega| < kv_F. \end{cases}\tag{40.17}\]
+\[\epsilon_l - 1 = \frac{3\Omega_e^2}{k^2 v_F^2} \left[ 1 - \frac{\omega}{2kv_F} \log \frac{\omega + kv_F}{\omega - kv_F} \right] + \begin{cases} 0 & \text{for } |\omega| > kv_F, \\ \ii \cdot 3\pi\Omega_e^2 \omega/2(kv_F)^3 & \text{for } |\omega| < kv_F. \end{cases}\tag{40.17}\]
 The static case is of particular interest. When $\omega = 0$, the expression (40.16) as a function of $k$ has a singularity at the point where $\hbar k$ is equal to the dimension of the Fermi sphere,
 \[\hbar k = 2p_F;\tag{40.18}\]
 at this point, the argument of one of the logarithms is zero. Near it,

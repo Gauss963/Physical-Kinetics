@@ -1,9 +1,9 @@
-toc [(9, 'Preface'), (11, 'Notation'), (12, 'Kinetic Theory of Gases'), (83, 'The Diffusion Approximation'), (104, 'Collisionless Plasmas'), (147, 'Collisions in Plasmas'), (187, 'Plasmas in Magnetic Fields'), (226, 'Instability Theory'), (242, 'Insulators'), (264, 'Quantum Liquids'), (277, 'Metals'), (325, 'The Diagram Technique for Non-equilibrium Systems'), (343, 'Superconductors'), (354, 'Kinetics of Phase Transitions'), (371, 'Index')]
+toc [(9, 'Preface'), (11, 'Notation'), (12, 'Kinetic Theory of Gases'), (83, 'The Diffusion Approximation'), (104, 'Collisionless Plasmas'), (147, 'Collisions in Plasmas'), (187, 'Plasmas in Magnetic Fields'), (227, 'Instability Theory'), (243, 'Insulators'), (265, 'Quantum Liquids'), (278, 'Metals'), (326, 'The Diagram Technique for Non-equilibrium Systems'), (344, 'Superconductors'), (355, 'Kinetics of Phase Transitions'), (372, 'Index')]
 anchors 450 sections 103
-blank [2, 370]
+blank [2, 371]
 expected 396 actual 396 wrong 0
 targets missing Counter()
-447 1635 310
+447 1635 313
 sections per scan []
 1 imspection utles
 3 clectronie limiled lonized reserced sertes
@@ -22,21 +22,32 @@ sections per scan []
 113 quasi
 120 above mentioned
 125 right
-134 next
+128 curl
 181 mechanically
 201 ution
 207 sections
+221 istropic
 254 equilibrium local
+264 curl
 266 constancy
+295 photons
 299 defect free
+305 formulat
+315 curl
+320 resenblance
 344 delta
 353 ther
 357 momentum quasi
+366 caucels
 369 direction
+383 pheromena
+395 titeica
 416 ence
 419 classicality quasi
+421 vanhshing
+422 formulaf
 448 brium
 458 alfven bucruntions coeficient elecirons eppronation gasin generate instabilily reid
 459 agnetoplasma continued eleciron gascousness integra lonized ncenetoactive peretration
 461 continued sccond
-48391 66
+48391 77

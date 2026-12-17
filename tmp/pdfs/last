@@ -1,0 +1,6 @@
+set -e
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+Q=tmp/pdfs
+for i in {2..12}; do $P $Q/part.py "$i";done
+zsh $Q/assemble final
+$P $Q/pixelverify.py

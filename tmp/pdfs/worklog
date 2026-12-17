@@ -1,14 +1,14 @@
-note: Writing `main.log` (45.09375 KiB)
-note: Writing `main.pdf` (2.0009565353393555 MiB)
+note: Writing `main.log` (45.099609375 KiB)
+note: Writing `main.pdf` (2.0033092498779297 MiB)
 note: Skipped writing 4 intermediate files (use --keep-intermediates to keep them)
 chapter checks passed 1635
 figures 35 index 396 entries 313
 missing vertical edge tags 0 []
-new 373
+new 374
 old 462
-[51, 54, 63, 65, 73, 75, 111, 123, 125, 129, 131, 146, 176, 184, 194, 197, 200, 202, 202, 206, 207, 231, 236, 238, 239, 240, 251, 288, 288, 306, 306, 346, 346, 360, 363]
+[51, 54, 63, 65, 73, 75, 111, 123, 125, 129, 131, 146, 176, 184, 194, 197, 200, 202, 202, 206, 207, 232, 237, 239, 240, 241, 252, 289, 289, 307, 307, 347, 347, 361, 364]
 short 202 '§56. Electromagnetic waves in a magnetoactive cold plasma\n191\nθ = 0\nθ = π'
-short 251 '240\nCHAPTER VII. INSULATORS\nkx\nω(kx)\n(a)\nfu\nkx\nω(kx)\n(b)\nfu\nkx0\nkx\nω(kx)\n'
-short 306 '§85. Galvanomagnetic phenomena in strong fields. Particular cases\n295\nB\nθ'
-short 370 ''
-offline viewer 835 images 17 sections 35 figures
+short 252 '§68. Thermal conduction in insulators. High temperatures\n241\nkx\nω(kx)\n(a)'
+short 307 '296\nCHAPTER IX. METALS\nB\nθ\nFig. 30\npx\npz\n−p1\np1\nFig. 31\n'
+short 371 ''
+offline viewer 836 images 17 sections 35 figures

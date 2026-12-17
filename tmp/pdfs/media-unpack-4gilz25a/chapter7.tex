@@ -1,0 +1,514 @@
+% Source PDF 293
+\chapter{Insulators}
+\origpage{284}%
+\section{Interaction of phonons}
+
+\lead{The} physical nature of transport processes such as thermal and electrical conduction in gases consists in transfer by the thermal motion of the gas particles; in solids, the particles are replaced by quasi-particles. In going on to study these processes, we shall begin with thermal conduction in non-magnetic insulators. The relative simplicity of the physical picture here, as compared with transport processes in solids of other kinds, arises from the presence of quasi-particles of only one sort, namely \emph{phonons}.
+
+The concept of free phonons is the result of quantization of the vibrational motion of atoms in the crystal lattice in the harmonic approximation, i.e.~with only the quadratic terms (in the displacements of the atoms) included in the Hamiltonian; see SP 1, \S{}72. The various phonon interaction processes result when terms of higher orders of smallness are considered: the anharmonic terms of the third and subsequent orders in the displacements.\fn{The need to take account of the anharmonicity of atomic vibrations in the lattice in considering thermal conduction in a crystal was first noted by P. Debye (1914) and M. Born (1914).}
+
+The first anharmonic (the cubic) terms in the classical lattice energy are
+\[H^{(3)} = \frac{1}{6} \sum_{(\mathbf n,s)} \Lambda_{\alpha\beta\gamma}^{s_1 s_2 s_3} (\mathbf n_1 - \mathbf n_3, \mathbf n_2 - \mathbf n_3) U_{s_1 \alpha}(\mathbf n_1) U_{s_2 \beta}(\mathbf n_2) U_{s_3 \gamma}(\mathbf n_3).\tag{66.1}\]
+Here $\mathbf U_s(\mathbf n)$ are the atomic displacement vectors in the lattice; $\alpha, \beta, \gamma$ are vector suffixes taking the values $x, y, z$; $s_1, s_2, s_3$ number the atoms in the unit cell; $\mathbf n_1, \mathbf n_2, \mathbf n_3$ are integral ``vectors'' giving the position of the cell in the lattice; $(\mathbf n, s)$ under the summation sign denotes summation over all $\mathbf n$ and $s$. Because the crystal is homogeneous, the functions $\Lambda$ depend only on the relative positions $\mathbf n_1 - \mathbf n_3, \mathbf n_2 - \mathbf n_3$ of the cells, not on their absolute positions in the lattice.
+
+The second-quantized Hamiltonian is found by replacing the displacement vectors in (66.1) by the operators $\hat{\mathbf U}_s(\mathbf n)$ expressed in terms of the creation and annihilation operators $\hat{c}_{\mathbf k g}^\dagger, \hat{c}_{\mathbf k g}$ for phonons of type $g$ (i.e.~branch $g$ of the phonon spectrum) with quasi-momentum $\mathbf k$:
+\[\hat{\mathbf U}_s(\mathbf n) = \sum_{g,\mathbf k} [2M\mathcal N\omega_g(\mathbf k)]^{-1/2} \{ \hat{c}_{\mathbf k g} \mathbf e_s^{(g)}(\mathbf k) \e^{\ii\mathbf k\cdot\mathbf r_{\mathbf n}} + \hat{c}_{\mathbf k g}^\dagger \mathbf e_s^{(g)*}(\mathbf k) \e^{-\ii\mathbf k\cdot\mathbf r_{\mathbf n}} \},\tag{66.2}\]
+% Source PDF 294
+\origpage{285}%
+where $\mathcal{N}$ is the number of cells in the lattice, $M$ the total mass of the atoms in the cell, $\mathbf e_s^{(g)}(\mathbf{k})$ the phonon polarization vectors, and $\omega_g(\mathbf{k})$ the energy of phonons of type $g$.\fn{In this chapter, we use units such that $\hbar = 1$. The dimensions of the momentum and the wave vector are then the same, and those of the energy and the frequency are the same.} The substitution gives rise to terms which contain the operators $\hat{c}$ and $\hat{c}^\dagger$ in sets of three. These terms represent processes involving three phonons: products of the form $\hat{c}^\dagger \hat{c}^\dagger \hat{c}$ for the decay of one phonon into two, and $\hat{c}^\dagger \hat{c} \hat{c}$ for the coalescence of two colliding phonons into one; terms $\hat{c} \hat{c} \hat{c}$ and $\hat{c}^\dagger \hat{c}^\dagger \hat{c}^\dagger$ would correspond to processes that are prohibited by the law of conservation of energy.
+
+Let us write down, for example, the terms corresponding to the decay of a phonon $\mathbf{k}_1$, $g_1$ into two phonons $\mathbf{k}_2$, $g_2$ and $\mathbf{k}_3$, $g_3$. Changing in (66.1) from summation over $\mathbf{n}_1$, $\mathbf{n}_2$, $\mathbf{n}_3$ to summation over $\bm{\nu}_1 = \mathbf{n}_1 - \mathbf{n}_3$, $\bm{\nu}_2 = \mathbf{n}_2 - \mathbf{n}_3$, $\mathbf{n}_3$, we can put these terms in the form
+\[\hat{H}_{\mathrm{dec}}^{(3)} = \Omega \frac{\hat{c}_1 \hat{c}_2^\dagger \hat{c}_3^\dagger}{\mathcal{N}^{3/2}(\omega_1 \omega_2 \omega_3)^{1/2}} \sum_{\mathbf{n}_3} \exp\{\ii(\mathbf{k}_1 - \mathbf{k}_2 - \mathbf{k}_3) \cdot \mathbf{r}_{\mathbf{n}_3}\}.\tag{66.3}\]
+where
+\[\Omega = (2M)^{-3/2} \sum_{\bm{\nu},s} \Lambda_{\alpha\beta\gamma}^{s_1s_2s_3}(\bm{\nu}_1, \bm{\nu}_2) e_{1\alpha} e_{2\beta}^* e_{3\gamma}^* \exp\{\ii(\mathbf{k}_1 \cdot \mathbf{r}_{\bm{\nu}_1} - \mathbf{k}_2 \cdot \mathbf{r}_{\bm{\nu}_2})\},\tag{66.4}\]
+\[\hat{c}_1\equiv\hat{c}_{\mathbf k_1g_1},\quad\omega_1\equiv\omega_{g_1}(\mathbf k_1),\quad\mathbf e_1\equiv\mathbf e_{s_1}^{(g_1)}(\mathbf k_1),\dots\]
+The exponential factor is separated in (66.3) which depends on the absolute position $\mathbf{n}_3$ of the cell in the lattice. Summation of this factor over all $\mathbf{n}_3$ gives $\mathcal{N}$ if $\mathbf{k}_1 - \mathbf{k}_2 - \mathbf{k}_3$ is equal to any reciprocal lattice period $\mathbf{b}$; otherwise, it is zero. Hence
+\[\hat{H}_{\mathrm{dec}}^{(3)} = \Omega \frac{\hat{c}_1 \hat{c}_2^\dagger \hat{c}_3^\dagger}{\mathcal{N}^{1/2}(\omega_1 \omega_2 \omega_3)^{1/2}},\tag{66.5}\]
+and the phonon quasi-momenta satisfy the conservation law
+\[\mathbf{k}_1 = \mathbf{k}_2 + \mathbf{k}_3 + \mathbf{b}.\tag{66.6}\]
+The condition (66.6) is to be regarded as an equation giving the value of, say, the quasi-momentum $\mathbf{k}_3$ from specified values of $\mathbf{k}_1$ and $\mathbf{k}_2$. The latter have to be taken within some one chosen unit cell of the reciprocal lattice (including all the physically different values of the quasi-momentum), and we have to verify that $\mathbf{k}_3$ is also in that cell. This last condition determines the necessary value of $\mathbf{b}$ in (66.6), and does so unambiguously. For, if with specified $\mathbf{k}_1$, $\mathbf{k}_2$ and $\mathbf{b}$ the vector $\mathbf{k}_3$ lies in the chosen cell, then any change in $\mathbf{b}$ will certainly bring $\mathbf{k}_3$ outside that cell. Processes (in this case, phonon decay) for which the law of conservation of quasi-momentum involves a non-zero vector $\mathbf{b}$ are called \emph{Umklapp processes}, in contrast to \emph{normal processes}, for which $\mathbf{b} = 0$. Note that the difference between these two classes of processes is to some extent conventional: any particular process may be of either class, depending on the choice of the base cell. It is important, however,
+
+% Source PDF 295
+\origpage{286}%
+that no choice can make $\mathbf{b}$ zero simultaneously for all possible processes. It is convenient to choose the base cell of the reciprocal lattice so that the point $\mathbf{k} = 0$ (infinite wavelength) is at its centre; this will be assumed henceforward. With this choice, low values of the quasi-momentum ($k \ll 1/d$, where $d$ is the lattice constant) correspond to all low-frequency phonons, and all processes involving only low-frequency phonons are normal processes.\fn{If, on the other hand, the base cell is chosen so that the point $\mathbf{k} = 0$ is at one of its vertices, for example, low frequencies will also correspond to the neighbourhoods of the other vertices, near which $\mathbf{k}$ is not small.} Large values of the quasi-momentum ($k \sim 1/d$) correspond to short-wavelength phonons with high energy (of the order of the Debye temperature $\Theta$).
+
+Let us return to the phonon decay process. According to the general principles of quantum mechanics (see QM (43.1)), the probability of a decay in which the quasi-momentum of one of the two newly formed phonons lies in the range $\dd^3k_2$ is given by the square of the corresponding matrix element of the perturbation operator (66.5):
+\[\dd W = 2\pi|\langle N_1 - 1, N_2 + 1, N_3 + 1 | H^{(3)} | N_1, N_2, N_3 \rangle|^2 \times \delta(\omega_1 - \omega_2 - \omega_3) \mathcal{V} \dd^3k_2 / (2\pi)^3,\tag{66.7}\]
+where $N_1 \equiv N_{\mathbf{k}_1 g_1}$, $N_2, N_3$ are the phonon occupation numbers in the initial state of the crystal. The matrix elements of the phonon creation and annihilation operators are given by
+\[\langle N - 1 | \hat{c} | N \rangle = \langle N | \hat{c}^\dagger | N - 1 \rangle = \sqrt{N}.\tag{66.8}\]
+We thus obtain the decay probability in the form
+\[\dd W = w N_1 (N_2 + 1) (N_3 + 1) \delta(\omega_1 - \omega_2 - \omega_3) \dd^3k_2 / (2\pi)^3,\tag{66.9}\]
+where
+\[w = w(g_2 \mathbf{k}_2, g_3 \mathbf{k}_3; g_1 \mathbf{k}_1) = 2\pi v |\Omega|^2 / \omega_1 \omega_2 \omega_3,\tag{66.10}\]
+and $v = \mathcal{V}/\mathcal N$ is the volume of the crystal lattice cell. The probability of the processes is therefore proportional to the number $N_1$ of initial phonons in the initial state of the crystal, and also to the numbers $N_2 + 1$ and $N_3 + 1$ of final phonons in the final state. The latter property is related to the Bose statistics obeyed by the phonons, and is true of all processes involving bosons.\fn{The phonon distribution function $N_{\mathbf{k}}$ or $N(\mathbf{k})$ will be defined as the occupation numbers of quantum states with various values of the quasi-momentum $\mathbf{k}$. The number of states belonging to an element $\dd^3k$ in $\mathbf{k}$-space is $\dd^3k/(2\pi)^3$, and so the distribution relative to $\dd^3k$ is $N_{\mathbf{k}}/(2\pi)^3$.}
+
+The process inverse to decay is the coalescence of two phonons $\mathbf{k}_2$ and $\mathbf{k}_3$ to form one phonon $\mathbf{k}_1$. We can easily show that the terms in the Hamiltonian that are responsible for this process differ from (66.5) in that the $c$-operators in the numerator are replaced by $\hat{c}_1^\dagger \hat{c}_2 \hat{c}_3$, and $\Omega$ by $\Omega^*$. The probability of this process is therefore given by a formula which differs from (66.9) only as regards the
+% Source PDF 296
+\origpage{287}%
+N-factors:
+\[\dd W = wN_2N_3(N_1 + 1)\delta(\omega_1 - \omega_2 - \omega_3) \dd^3k_2/(2\pi)^3.\tag{66.11}\]
+The functions $w$ here and in (66.9) are the same, in accordance with the general rule that in the Born approximation (the first approximation of perturbation theory) the probabilities of direct and reverse scattering events are equal; see QM, \S{}126.
+
+The branches of the phonon spectrum always include three \emph{acoustic} branches, for which the energy tends to zero as $k \rightarrow 0$; for long-wavelength (small $k$) acoustic phonons, the function $\omega(k)$ is linear. The behaviour of the function $w$ in (66.10) for such phonons will be important below. It can be determined by noting the property of the coefficients $\Lambda$ in the Hamiltonian (66.1) which expresses the fact that a simple displacement of the crystal as a whole leaves its energy unchanged, whether or not the crystal is deformed. This means that the energy $H^{(3)}$ must be unaffected if any of the factors $\mathbf U_s(\mathbf n)$ in it is replaced by $\mathbf U_s + \mathbf a$ with a vector $\mathbf a$ that is independent of $\mathbf n$ and $s$. For this to be so, we must have
+\[\sum_{\mathbf n_1, s_1} \Lambda_{\alpha\beta\gamma}^{s_1s_2s_3}(\mathbf n_1, \mathbf n_2, \mathbf n_3) = 0,\tag{66.12}\]
+where the summation is over at least one pair of variables $\mathbf n_1, s_1$.
+
+Of the three phonons involved in the process, either one or all three may be long-wavelength acoustic phonons: if there are two such phonons and a short-wavelength one, the momentum and energy conservation laws cannot be satisfied. For an acoustic phonon in the limit $k \rightarrow 0$, the polarization vectors $\mathbf e_s(\mathbf k)$ tend to a constant independent of $s$, since all the atoms in the cell vibrate in unison, and the factors $\exp(\ii\mathbf k \cdot \mathbf r_{\mathbf n})$ tend to unity. Because of the property (66.12), the quantity $\Omega$ (66.4) therefore tends to zero, and for small $k$ it is proportional to $k$ or (the same thing for an acoustic phonon) to $\omega$. The result is
+\[w \propto k_1\tag{66.13}\]
+if there is one long-wavelength phonon, or
+\[w \propto k_1k_2k_3\tag{66.14}\]
+if there are three.
+
+The results (66.13) and (66.14) can also be reached in a more obvious way by noting that the long-wavelength acoustic phonons correspond to macroscopic sound waves, which can be treated by macroscopic elasticity theory. Then the energy of the deformed crystal is expressed in terms of the strain tensor
+\[U_{\alpha\beta} = \frac{1}{2} \left( \frac{\partial U_\alpha}{\partial x_\beta} + \frac{\partial U_\beta}{\partial x_\alpha} \right),\tag{66.15}\]
+where $\mathbf U(\mathbf r)$ is the macroscopic displacement vector for points in the elastic medium. The components of this tensor are the small quantities used in the expansion of the elastic energy. In second quantization, the vector $\mathbf U$ is replaced by
+% Source PDF 297
+\origpage{288}%
+the operator $\hat{\mathbf U}$ analogous to (66.2). The differentiation of $\hat{\mathbf U}$ with respect to the coordinates to obtain the operators $\hat{U}_{\alpha\beta}$ gives the additional factor $k$ which leads to the results (66.13) and (66.14).
+
+\section{The transport equation for phonons in an insulator}
+
+In a solid crystal, the phonons form a rarefied gas, and their transport equation is obtained in a similar way to that for an ordinary gas.
+
+Let $N \equiv N_g(t, \mathbf{r}, \mathbf{k})$ be the distribution function for phonons of type $g$. The transport equation for each type of phonon is written as
+\[\frac{\partial N}{\partial t} + \mathbf{u} \cdot \frac{\partial N}{\partial \mathbf{r}} = C(N),\tag{67.1}\]
+where $\mathbf{u} = \partial\omega/\partial\mathbf{k}$ is the phonon velocity.
+
+An important difference from the case of ordinary gases, however, is that in collisions in the phonon gas neither the number of phonons nor (because of Umklapp processes) their total quasi-momentum is in general conserved. The only remaining conservation law is that of energy, expressed by
+\[\sum_g \int \omega C(N) \dd^3k / (2\pi)^3 = 0.\tag{67.2}\]
+Multiplying (67.1) by $\omega$, integrating over $\dd^3k$, and summing over $g$, we obtain the law of conservation of energy in the form
+\[\partial E / \partial t + \nabla\cdot \mathbf{q} = 0,\tag{67.3}\]
+where the thermal energy density $E$ of the crystal and the energy flux $\mathbf{q}$ are given by the obvious expressions
+\[E = \sum_g \int \omega N \dd^3k / (2\pi)^3, \quad \mathbf{q} = \sum_g \int \omega \mathbf{u} N \dd^3k / (2\pi)^3.\tag{67.4}\]
+The collision integral in (67.1) must in principle include all processes that can occur as a result of the interaction of phonons of type $g$ with all other phonons. In practice, however, the chief contribution to it comes from the three-phonon processes discussed in \S{}66. Processes involving a greater number of phonons arise from subsequent terms in the expansion of the Hamiltonian in powers of the displacements of the atoms: these terms decrease rapidly as their order increases. The reason for the decrease is that the ratio of the vibration amplitude $\xi$ to the lattice constant $d$ is small; in solid crystals, it remains small at all temperatures up to the melting-point.\fn{Except in the ``quantum crystal'', solid helium.} For a rough estimate, we can begin from the classical relation
+% Source PDF 298
+\origpage{289}%
+$M\omega^2\xi^2 \sim T$; estimating the characteristic frequency as $\omega \sim u/d$,\fn{In the estimates, we shall regard $u$ as the speed of sound, although this is of course literally correct only for long-wavelength acoustic phonons.} we find
+\[(\xi/d)^2 \sim T/Mu^2 \ll 1.\tag{67.5}\]
+The collision integral is, as always, the difference between the numbers of processes (per unit time) which create phonons in a given state $g$, $\mathbf{k}$, and which remove phonons from that state. Taking account of three-phonon processes only, we have
+\[\begin{aligned}
+C(N)=\int\Bigl\{&\tfrac12\sum_{g_1,g_2} w(\mathbf k_1,\mathbf k_2;\mathbf k)\delta(\omega-\omega_1-\omega_2)\\
+&\quad\times[(N+1)N_1N_2-N(N_1+1)(N_2+1)]\\
+&+\sum_{g_1,g_3} w(\mathbf k,\mathbf k_1;\mathbf k_3)\delta(\omega_3-\omega-\omega_1)\\
+&\quad\times[(N+1)(N_1+1)N_3-NN_1(N_3+1)]\Bigr\}\dd^3 k_1/(2\pi)^3,
+\end{aligned}\tag{67.6}\]
+where $N_1 \equiv N_{g_1}(\mathbf{k}_1)$, $\omega_1 \equiv \omega_{g_1}(\mathbf{k}_1), \dots$ The first term in the braces corresponds to the direct and reverse processes
+\[(g, \mathbf{k}) \rightleftharpoons (g_1, \mathbf{k}_1) + (g_2, \mathbf{k}_2), \quad \mathbf{k}_2 = \mathbf{k} - \mathbf{k}_1 - \mathbf{b};\tag{67.7}\]
+the factor $\frac{1}{2}$ in this term takes into account the fact that, because of the identity of the phonons, we have to sum only over half of the final states. The second term in the braces corresponds to processes
+\[(g_3,\mathbf k_3)\rightleftharpoons(g,\mathbf k)+(g_1,\mathbf k_1),\quad\mathbf k_3=\mathbf k+\mathbf k_1+\mathbf b;\tag{67.8}\]
+the factor $\frac{1}{2}$ is not needed in this term, since one of the two phonons formed by the decay is specified. In the integrand of (67.6), it should be noted, the triple products $NN_1N_2$ and $NN_1N_3$ cancel.
+
+The collision integral is identically zero for the equilibrium phonon distribution, the Planck distribution
+\[N_0 = (\e^{\omega/T} - 1)^{-1}.\tag{67.9}\]
+This is easily shown for the integral (67.6) by direct calculation: multiplication of the factors gives
+\[N_0(N_{01} + 1)(N_{02} + 1) = (N_0 + 1)N_{01}N_{02} \exp[(\omega_1 + \omega_2 - \omega)/T],\tag{67.10}\]
+and by the law of conservation of energy the exponential factor on the right is equal to unity.
+
+If Umklapp processes were absent, not only the total energy but also the total quasi-momentum of the phonons would be zero. Then not only the distribution
+
+% Source PDF 299
+\origpage{290}%
+function (67.9), but also the functions
+\[N_0 = \left[ \exp \frac{\omega - \mathbf{k} \cdot \mathbf{V}}{T} - 1 \right]^{-1}\tag{67.11}\]
+corresponding to the translational motion (\emph{drift}) of the phonon gas as a whole relative to the lattice with any velocity $\mathbf{V}$, would be equilibrium functions. This result is in accordance with the general principles of statistical physics. It can also be proved directly: with the functions (67.11) as $N_0$, a further factor $\exp[\mathbf{V} \cdot (\mathbf{k} - \mathbf{k}_1 - \mathbf{k}_2)/T]$ appears on the right of (67.10), and is equal to unity for non-Umklapp processes, where $\mathbf{k} = \mathbf{k}_1 + \mathbf{k}_2$.
+
+The distribution (67.11) leads, of course, to a non-zero energy flux $\mathbf{q}$. Thus, in the absence of Umklapp processes, a heat flux could exist in the crystal although the temperature were constant throughout the body; that is, the crystal would have an infinite thermal conductivity. A finite conductivity arises only because Umklapp processes exist.\fn{The quantum theory of thermal conduction in insulators, based on the transport equation for phonons, is due to R. E. Peierls (1929), who also first drew attention to the role of Umklapp processes in transport processes in solids.}
+
+To calculate the thermal conductivity, we have to write the transport equation for a crystal in which the temperature varies slowly through the volume. As usual, we seek the phonon distribution functions in the form
+\[N(\mathbf{r}, \mathbf{k}) = N_0(\mathbf{k}) + \delta N(\mathbf{r}, \mathbf{k}),\tag{67.12}\]
+where $\delta N$ is a small correction to the equilibrium function. The transport equations are then
+\[(\mathbf{u} \cdot \nabla T) \partial N_0 / \partial T = I(\delta N),\tag{67.13}\]
+where $I(\delta N)$ is the linearized collision integral.
+
+The functions $\delta N$ must also satisfy the further condition
+\[\sum_g \int \omega \delta N \dd^3 k / (2\pi)^3 = 0,\tag{67.14}\]
+which signifies that the perturbed distribution functions give the same value of the lattice energy density as do the equilibrium functions. As already noted in \S{}6, this condition essentially specifies the definition of the temperature in a non-equilibrium body. The other conditions imposed on $\delta N$ in \S{}6 do not apply to a phonon gas, in contrast to an ordinary gas. The number of particles in the phonon gas is not a fixed quantity, but depends on the temperature. The total actual momentum (not quasi-momentum) of the phonons in the crystal is necessarily zero, since otherwise there would be a flow of the solid, which is certainly impossible for an ideal (defect-free) crystal lattice. Each atom in the lattice executes only a finite motion, the oscillation about the lattice site; the mean momentum of such a motion is identically zero.
+
+% Source PDF 300
+\origpage{291}%
+Thus the phonon flux (associated with the energy flux) in a solid crystal is not accompanied by a transfer of mass.\fn{Unlike a liquid, where the phonon momentum is the actual momentum and the phonon flux does involve a transfer of mass. In a liquid, the atoms execute an infinite motion: in a sufficiently long time, any atom can reach any point in the volume}
+
+Let us write explicitly the linearized collision integral (67.6). Here, it is convenient to use instead of $\delta N$ new unknown functions $\chi$ defined by
+\[\delta N = -(\partial N_0 / \partial \omega) \chi = N_0(N_0 + 1) \chi / T.\tag{67.15}\]
+The process of linearization is simplified by noting that
+\[\delta \frac{N}{1 + N} = \frac{N_0}{1 + N_0} \frac{\chi}{T}.\tag{67.16}\]
+The expression in square brackets in the first integral in (67.6), for example, may be written
+\[(N + 1)(N_1 + 1)(N_2 + 1) \left[ \frac{N_1}{N_1 + 1} \frac{N_2}{N_2 + 1} - \frac{N}{N + 1} \right].\]
+In the factors taken outside the brackets, we can put immediately $N = N_0$. The difference in the brackets gives
+\[\frac{1}{T} \frac{N_0}{N_0 + 1} (\chi_1 + \chi_2 - \chi),\]
+where we have used the formula
+\[\frac{N_{01}}{N_{01} + 1} \frac{N_{02}}{N_{02} + 1} = \frac{N_0}{N_0 + 1}.\]
+The collision integral is thus brought to the form
+\[\begin{aligned} C(N) \approx I(\chi) &= \frac{1}{T} \int \left\{ \frac{1}{2} \sum_{g_1, g_2} w(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}) N_0(N_{01} + 1)(N_{02} + 1) \times \right. \\ &\quad \times \delta(\omega_1 + \omega_2 - \omega)(\chi_1 + \chi_2 - \chi) \\ &\quad \left. + \sum_{g_1, g_2} w(\mathbf{k}, \mathbf{k}_1; \mathbf{k}_3) N_0 N_{01}(N_{03} + 1) \times \right. \\ &\quad \left. \times \delta(\omega + \omega_1 - \omega_3)(\chi_3 - \chi_1 - \chi) \right\} \dd^3 k_1 / (2\pi)^3. \end{aligned}\tag{67.17}\]
+Note that $\chi(\mathbf{k})$ appears in the integrands as simple sums of its values for various $\mathbf{k}$, as in the classical collision integral for gases (6.4), (6.5).
+
+% Source PDF 301
+\origpage{292}%
+To a solution of (67.13), we can always add the obvious solution of the homogeneous equation,
+\[\chi = \text{constant} \times \omega,\tag{67.18}\]
+which makes the integral (67.17) identically zero because of the conservation of energy in collisions. As already explained in \S{}6, this ``extra'' solution corresponds simply to a small constant change in the temperature, and is excluded by the further condition (67.14).
+
+A second ``extra'' solution,
+\[\chi = \mathbf k \cdot \delta\mathbf V,\tag{67.19}\]
+with $\delta\mathbf V$ a constant, corresponds to a small change in the velocity of the phonon gas as a whole (cf.~(6.6)), and is excluded by the presence of Umklapp processes, which have the effect that the total phonon quasi-momentum is not conserved.
+
+\section{Thermal conduction in insulators. High temperatures}
+
+Equation (67.13) allows us to determine immediately the temperature dependence of the thermal conductivity of an insulator at temperatures much greater than the Debye temperature $\Theta \sim u/d$ (or $\hbar u/d$ in ordinary units).
+
+The maximum phonon energy in all branches of the spectrum is of the order of $\Theta$. Hence, when $T \gg \Theta$, the energies of all phonons $\omega \ll T$, and for most of them $\omega \sim \Theta$. The equilibrium distribution function (67.9) then becomes
+\[N_0 \approx T/\omega \gg 1.\tag{68.1}\]
+In the collision integral (67.17), the temperature separates as a factor $T^2$; the function $w$ for frequencies $\omega \sim \Theta$ does not affect the temperature dependence of the integral. On the left-hand side of (67.13), $\partial N_0 / \partial T \approx 1/\omega$ does not involve the temperature. Hence
+\[\chi \propto \nabla T / T^2, \quad \delta N = -(\partial N_0 / \partial \omega) \chi \propto \nabla T / T,\]
+and so the heat flux\fn{The obvious vanishing of $\mathbf q$ in equilibrium follows formally from the vanishing of the integral over $\dd^3k$ because the integrand is an odd function of $\mathbf k$: the frequency $\omega(\mathbf k)$, and therefore $N_0(\omega)$, are even functions of $\mathbf k$, and the velocity $\mathbf u = \partial \omega / \partial\mathbf k$ is an odd function. The function $\omega(\mathbf k)$ is even because of the symmetry under time reversal, whatever the symmetry of the crystal lattice (see SP 1, \S{}69).}
+\[\mathbf q = \sum_g \int \omega\mathbf u \delta N \dd^3k / (2\pi)^3 \propto \nabla T / T.\]
+The thermal conductivity is thus inversely proportional to the temperature:
+\[\kappa \propto 1/T, \quad T \gg \Theta;\tag{68.2}\]
+% Source PDF 302
+\origpage{293}%
+in the classical theory, this result was obtained by Debye. In an anisotropic crystal, the directions of $\mathbf q$ and $\nabla T$ are in general not the same, and the conductivity is therefore a tensor of rank two, not a scalar; we shall not take account of this when considering its temperature dependence.
+
+Let us estimate the phonon mean free path in the temperature range concerned. According to the elementary relation (7.10) in the kinetic theory of gases, $\kappa \sim C\bar{v}l$, where $C$ is the specific heat per unit volume, $\bar{v}$ the mean speed of the energy carriers, and $l$ their mean free path. The specific heat of the crystal is constant at high temperatures, and so is the speed of the phonons, which may be estimated as the speed of sound $u$. We then see that the mean free path $l \propto 1/T$. This would have to become of the order of the lattice constant $d$ at temperatures so high that the vibration amplitudes of the atoms are also of the order of $d$. According to the estimate (67.5), such a temperature is $\sim Mu^2$, and we have for the mean free path and the effective collision frequency $\nu \sim u/l$ the estimates
+\[l \sim Mu^2 d/T, \quad \nu \sim T/Mud.\tag{68.3}\]
+From this we see that $l \gg d$ at almost all temperatures below the melting-point.
+
+In this analysis, it has essentially been assumed that the three-phonon mechanism of thermal resistance in a crystal lattice is operative for all phonons. The energy fluxes carried by the various groups of phonons are additive, and therefore so are their contributions to the thermal conductivity. If that mechanism were insufficient for even one group of phonons, it would be insufficient to provide a finite conductivity. The long-wavelength acoustic phonons need special consideration here.
+
+Let us first consider processes involving only such phonons with small quasi-momenta of comparable magnitude, denoted by $f$ with the appropriate suffix. We shall estimate for these processes the collision integral (67.17) as regards its dependence on $f$. According to (66.14), in this case $w \propto ff_1 f_2 \propto f^3$. The factors $N_0 \sim T/\omega \propto 1/f$. The integration in $k$-space is over a volume $\sim f^3$, but the delta function separates within the volume a surface with area $\sim f^2$. We thus find for the collision integral
+\[I(\chi) \propto f^2 \chi \propto f^4 \delta N,\]
+where the last expression uses the fact that $\delta N \propto \chi/f^2$ by (67.15); the result can also be written in terms of the effective collision frequency as
+\[\nu(f) \propto f^4.\tag{68.4}\]
+On the left-hand side of the transport equation (67.13), the factor $\mathbf u$ is (for acoustic phonons) independent of $f$, and $\partial N_0 / \partial T \propto 1/f$. Hence
+\[\delta N \propto 1/f \nu.\]
+The contribution of the long-wavelength phonons to the energy flux $\mathbf q$ is given by
+% Source PDF 303
+\origpage{294}%
+the integral (67.4) taken over a volume $\sim f^3$. This integral,
+\[\int\omega\mathbf u\,\delta N\,\dd^3f/(2\pi)^3\propto\int\dd^3f/\nu(f),\tag{68.5}\]
+diverges as $1/f$ for small $f$, however. Thus the three-phonon processes between only long-wavelength acoustic phonons would lead to an infinite thermal conductivity; to arrive at a finite conductivity, collisions between these and short-wavelength phonons are necessary (I. Ya. Pomeranchuk 1941).
+
+Let a short-wavelength phonon with quasi-momentum $\mathbf k$ decay into a long-wavelength acoustic phonon $\mathbf f$ and a short-wavelength phonon $\mathbf k - \mathbf f - \mathbf b$ belonging to the same branch of the spectrum $\omega(\mathbf k)$ as the phonon $\mathbf k$; in the following analysis, the absolute value of $k$ is less important than the fact that $k \gg f$. Since $\omega(\mathbf k)$ is periodic in the reciprocal lattice, we have $\omega(\mathbf k - \mathbf f - \mathbf b) = \omega(\mathbf k - \mathbf f)$, and the law of conservation of energy states that
+\[\omega(\mathbf k) = \omega(\mathbf k - \mathbf f) + u(\mathbf n)f.\tag{68.6}\]
+The second term on the right, the acoustic phonon frequency, is a linear function of $f$; $u(\mathbf n) = \omega(\mathbf f)/f$ is the phase velocity of sound, which depends on the direction $\mathbf n = \mathbf f/f$. Expanding $\omega(\mathbf k - \mathbf f)$ in powers of the small vector $\mathbf f$, we can put this equation in the form
+\[\mathbf f \cdot \partial \omega / \partial\mathbf k = f u(\mathbf n).\tag{68.7}\]
+It can be satisfied only if the speed of the short-wavelength phonon exceeds that of sound:
+\[|\partial \omega / \partial\mathbf k| > u(\mathbf n).\tag{68.8}\]
+In this sense, the most ``dangerous'' acoustic branch is that with the highest speed of sound, and this is the branch we shall have in mind when referring to acoustic phonons.\fn{In an isotropic solid, one branch of the acoustic spectrum corresponds to longitudinal vibrations, and the other two to transverse ones; the speed of longitudinal sound waves exceeds that of transverse waves. In an anisotropic crystal, the division of the waves into longitudinal and transverse has in general no meaning. However, in the literature the branch with the highest speed of sound is often arbitrarily called longitudinal.}
+
+Other possibilities for three-phonon processes occur when there are points of degeneracy in $k$-space, where the energies of two or more branches of the phonon spectrum coincide (C. Herring 1954); the presence of such points (either isolated, or forming a line or plane) is in many cases a necessary consequence of the crystal lattice symmetry. The resulting possibilities are illustrated by a graphical construction which we shall first give for the case already discussed, that of emission by a ``supersonic'' short-wavelength phonon.
+
+For a given direction of $\mathbf f$, we take that direction as the $x$-axis; in Fig.~27a, the continuous curve represents the function $\omega(k_x)$ (with given $k_y$ and $k_z$) for short-
+% Source PDF 304
+\origpage{295}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig027}
+  \caption{}\label{fig:27}
+\end{figure}
+wavelength phonons. Writing the condition (68.7) in the form
+\[v_x \equiv \partial\omega/\partial k_x = u(\mathbf n_x),\]
+we see that the emission of an acoustic phonon is possible if at some point the slope of the curve is equal to the speed of sound. The frequencies $\omega(\mathbf k)$ and $\omega(\mathbf k-\mathbf f)$ of the short-wavelength phonons near this point are then given by the intersections of the curve with the broken line, whose slope is $u(\mathbf n_x)$; the difference between the ordinates of these points gives the frequency $fu$.
+
+% Source PDF 305
+\origpage{296}%
+If, however, the curves of two branches $\omega(k_x)$ intersect at a point $k_x = k_{x0}$, a three-phonon process is always possible near that point, whatever the slopes of the curves, and whether or not $k_{x0}$ is a simple intersection (Fig.~27b) or a point of contact (Fig.~27c). The two short-wavelength phonons then belong to different branches of the spectrum.
+
+Let us now estimate the effective number of collisions of a long-wavelength acoustic phonon when there are points of degeneracy. These must be processes (67.8) of absorption and emission of the phonon: the decay of the phonon by the processes (67.7) would lead to two long-wavelength phonons, i.e.~the case already discussed. We have therefore to estimate the second term in (67.17) with the assumption that
+\[\omega_1, \omega_3 \gg \omega \propto f \rightarrow 0.\]
+Here we use the facts that $w \propto f$, $N_0 \propto 1/f$, and the remaining factors in the integrand may be replaced by mean values independent of $f$, since the integration is taken only over the neighbourhood of the degeneracy points. Again using $\delta N \propto \chi/f^2$, we obtain an estimate of the dependence of the collision integral on $f$ in the form $I(\chi) \propto \nu(f)\delta N$, where
+\[\nu(f) \propto f^2 \int \delta[\omega_1(\mathbf{k}-\mathbf{f}) + u(\mathbf{n})f - \omega_3(\mathbf{k})] \dd^3k.\tag{68.9}\]
+The integral can be transformed into a surface integral in $\mathbf{k}$-space, the surface being defined by
+\[\omega_1(\mathbf{k}-\mathbf{f}) + u(\mathbf{n})f - \omega_3(\mathbf{k}) = 0,\tag{68.10}\]
+by means of the formula\fn{This is derived immediately by noting that
+\[\dd^3k = \dd S \dd l = \dd S \dd F/|\nabla_{\mathbf{k}} F|.\]
+where $l$ is the distance along the normal to the surface.}
+\[\int \delta(F) \dd^3k = \oint \dd S/|\nabla_{\mathbf{k}} F|,\tag{68.11}\]
+the integral being taken over the surface $F(\mathbf{k}) = 0$. We then have
+\[\nu(f) \propto f^2 \Delta S(f) \left\langle \left| \frac{\partial \omega_3(\mathbf{k})}{\partial \mathbf{k}} - \frac{\partial \omega_1(\mathbf{k}-\mathbf{f})}{\partial \mathbf{k}} \right|^{-1} \right\rangle,\tag{68.12}\]
+where $\Delta S(f)$ is the area of the surface (68.10), and the angle brackets denote averaging over the surface.
+
+Let us consider a typical case, in which the degeneracy points form a curve in $\mathbf{k}$-space. Then, as $f \rightarrow 0$, the surface (68.10) contracts to a curve on which the
+% Source PDF 306
+\origpage{297}%
+degeneracy points lie, and for small $f$ it is a narrow tube surrounding this line; the dependence of the area $\Delta S$ on $f$ is therefore the same as the $f$-dependence of the tube diameter.
+
+If the surfaces $\omega(\mathbf k)$ meet on the degeneracy curve but do not touch (Fig.~27b), the distance of the point $k$ from the degeneracy point varies linearly with $f$, and so $\Delta S \propto f$ also. Since the difference of the derivatives in this case is finite at the point of intersection, we have
+\[\nu(f) \propto f^3.\tag{68.13}\]
+The integral (68.5) now diverges only logarithmically. This divergence is to be removed in the same way as when there is no degeneracy (see below). Because the divergence is weak, it usually does not cause any significant change in the law (68.2).
+
+Now let the surfaces $\omega(\mathbf k)$ have a quadratic contact at the degeneracy point. Then, as we see from Fig.~27c, $f$ is proportional to the square of the distance from the point of contact. The area $\Delta S$, being proportional to this distance itself, is $\Delta S \propto f^{1/2}$. In the case concerned, the same dependence on $f$ occurs for the difference of the derivatives in (68.12), since the derivative curves intersect without contact. In this case, therefore,
+\[\nu(f) \propto f^2,\tag{68.14}\]
+and there is no divergence in the thermal conductivity.
+
+Other types of degeneracy may be treated similarly.\fn{A discussion of them may be found in the original paper by C. Herring, \emph{Physical Review} 95, 954, 1954.}
+
+If there are no degeneracy points in the phonon spectrum, the condition (68.6) must be satisfied for all directions $n$ in at least one branch of the spectrum $\omega(\mathbf k)$ in order to ensure a finite thermal conductivity from three-phonon processes. Otherwise, a finite conductivity results only from higher-order (four-phonon) processes, and the law (68.2) does not hold. At low temperatures the mean free path increases and may become comparable with the size $L$ of the body; the divergence of the integral (68.5) can then be cut off at $f \sim 1/L$, which would make the thermal conductivity dependent on $L$.
+
+\section{Thermal conduction in insulators. Low temperatures}
+
+At low temperatures ($T \ll \Theta$), heat transfer in insulators becomes quite different. The reason is that under such conditions the number of Umklapp processes becomes exponentially small, as is clear from the following arguments.
+
+The conservation of quasi-momentum in a three-phonon process with Umklapp, expressed by $\mathbf k = \mathbf k_1 + \mathbf k_2 + \mathbf b$, requires that at least one of the three quasi-momenta should be large; let this one be $k_1 \sim b$. Then the energy $\omega_1 \sim \Theta$, and the conservation of energy ($\omega = \omega_1 + \omega_2$) requires that the energy $\omega \sim \Theta$ should also be large. When
+% Source PDF 307
+\origpage{298}%
+$T \ll \Theta$, however, the majority of the phonons have energies $\sim T$, and the number with energies $\sim \Theta$ is exponentially small. Thus, both for the phonon decay process and for the inverse process of coalescence of two phonons, the numbers of initial phonons, and therefore the numbers of processes, are exponentially small. It is easy to see that the fact that it is a three-phonon process is unimportant in these arguments, which apply equally to processes involving a greater number of phonons.
+
+In this situation, the physical picture of heat transfer is as follows. Numerous normal collisions of phonons, in which the total quasi-momentum is conserved, establish only ``internal'' equilibrium in the phonon gas, which may still be moving relative to the lattice with any velocity $\mathbf V$. The small number of collisions with Umklapp change the distribution function only slightly, but establish a definite value of $\mathbf V$, proportional to the temperature gradient; this in turn determines the heat flux. We shall now show how this picture is represented in the mathematical solution of the problem.\fn{It should be noted that the unambiguous separation of Umklapp processes as a small effect is achieved by precisely the choice described in \S{}66 for the base cell in the reciprocal lattice, as a result of which all collisions between long-wavelength phonons only, with low energies, are normal ones.}
+
+The transport equation is written as
+\[(\partial N_0 / \partial T) \mathbf u \cdot \nabla T = I_N(\chi) + I_U(\chi),\tag{69.1}\]
+the collision integral being separated into parts associated with normal and Umklapp collisions. The equilibrium distribution function corresponding to the movement of the gas as a whole with velocity $\mathbf V$ is obtained from $N_0(\omega)$ on replacing the argument $\omega$ by $\omega - \mathbf k \cdot \mathbf V$; when $\mathbf V$ is small, we have
+\[N_0(\omega - \mathbf k \cdot \mathbf V) \approx N_0(\omega) - \mathbf k \cdot \mathbf V \partial N_0 / \partial \omega.\tag{69.2}\]
+In accordance with the picture described above, we seek the solution of equation (69.1) in the form
+\[\chi = \chi_N + \chi_U, \quad \chi_N = \mathbf k \cdot \mathbf V;\tag{69.3}\]
+$\chi_U$ is the part of the change in the distribution function that is due to Umklapp processes, and is small in comparison with $\chi_N$. If $\nu_U$ and $\nu_N$ denote the orders of magnitude of the effective collision frequencies with and without Umklapp ($\nu_U \ll \nu_N$), then
+\[\chi_U / \chi_N \sim \nu_U / \nu_N.\tag{69.4}\]
+Substitution in (69.1) gives
+\[(\partial N_0 / \partial T) \mathbf u \cdot \nabla T = I_N(\chi_U) + I_U(\chi_N),\tag{69.5}\]
+where the linear operators acting on the functions $\chi$ are defined by (67.17). In (69.5) we have used the fact that $I_N(\chi_N) = 0$, and omitted $I_U(\chi_U)$ as a small quantity; the
+% Source PDF 308
+\origpage{299}%
+two remaining terms on the right are of the same order of magnitude if (69.4) is valid.
+
+Let us emphasize first of all that, when Umklapp processes are neglected and the temperature gradient is not zero, the transport equation has no solution. For, let us multiply equation (69.5) by $\mathbf{k}$, integrate over $\dd^3k/(2\pi)^3$, and sum over all branches of the phonon spectrum. Since normal collisions conserve the total quasi-momentum, the term $I_N(\chi_U)$ becomes zero, leaving
+\[\sum_g \int \mathbf{k}(\mathbf u \cdot \nabla T) \frac{\partial N_0}{\partial T} \frac{\dd^3k}{(2\pi)^3} = \sum_g \int \mathbf{k} I_U(\chi_N) \frac{\dd^3k}{(2\pi)^3}.\tag{69.6}\]
+When Umklapp processes are neglected, the right-hand side is zero, whereas the left-hand side is certainly not zero, the integrand being an even function, since $\omega(\mathbf{k})$ is even and $\mathbf u = \partial\omega/\partial\mathbf{k}$ is odd. This contradiction means that the transport equation has no solution.
+
+With Umklapp processes taken into account, however, equation (69.6) determines the unknown quantity $\mathbf V$ in the solution (69.3). To simplify the notation, we shall suppose that the crystal has cubic symmetry. The anisotropy of the crystal then does not appear\fn{For cubic symmetry, any tensor of rank two reduces to a scalar: $a_{\alpha\beta} = \frac{1}{3} a \delta_{\alpha\beta}$, $a \equiv a_{\alpha\alpha}$.} in the integrals in (69.6), and this equation becomes, after substitution of $\chi_N$ from (69.3),
+\[\beta_1 \nabla T = -\nu_U \beta_2 T \mathbf V.\tag{69.7}\]
+with the notation
+\[\left. \begin{aligned} \beta_1 &= \frac{1}{3} \frac{\partial}{\partial T} \sum_g \int \mathbf{k} \cdot \mathbf u N_0 \frac{\dd^3k}{(2\pi)^3}, \\ \beta_2 &= \frac{1}{3} \frac{\partial}{\partial T} \sum_g \int \frac{k^2}{\omega} N_0 \frac{\dd^3k}{(2\pi)^3}, \\ T \nu_U \beta_2 &= -\frac{1}{3} \sum_g \int \mathbf{k} \cdot I_U(\mathbf{k}) \frac{\dd^3k}{(2\pi)^3}; \end{aligned} \right\}\tag{69.8}\]
+the factor $\beta_2$ is separated in order to simplify the later formulae.
+
+Equation (69.7) determines $\mathbf V$, and the energy flux is then calculated as the integral (67.4), in which $N$ is to be replaced by
+\[\delta N_N = -\mathbf{k} \cdot \mathbf V \partial N_0 / \partial \omega = \mathbf{k} \cdot \mathbf V(T/\omega) \partial N_0 / \partial T.\]
+Then $\mathbf{q} = T\beta_1 V$, and together with (69.7) this gives $\mathbf{q} = -\kappa \nabla T$, with the thermal conductivity
+\[\kappa = \beta_1^2 / \nu_U \beta_2.\tag{69.9}\]
+It is noteworthy that in this case the calculation of $\kappa$ does not require the transport equation (69.5) to be solved, but only the integrals (69.8) to be calculated.
+
+% Source PDF 309
+\origpage{300}%
+The integrals $\beta_1$ and $\beta_2$ are governed by the frequency range $\omega \sim T$, which contains the majority of the phonons. They depend on $T$ only by a power law. Since only acoustic phonons can have low energies, $\beta_1$ and $\beta_2$ need in practice be summed only over the three acoustic branches of the spectrum. It is easy to see that we then have
+\[\beta_1, \beta_2 \propto T^3.\tag{69.10}\]
+The exponential dependence is contained in the integral $\nu_U$. Its specific form can be obtained by means of (67 17). For Umklapp processes,
+\[\chi_{N_1} + \chi_{N_2} - \chi_N = \mathbf{V} \cdot (\mathbf{k}_1 + \mathbf{k}_2 - \mathbf{k}) = \mathbf{V} \cdot \mathbf{b}.\]
+For the majority of phonons, $\omega \sim T$ and the distribution function $N_0 \sim 1$; for phonons with $\omega \gg T$, however, $N_0 \ll 1$. The factors $N_0 + 1 \sim 1$ therefore need not be considered in estimating the integral. The functions
+\[N_0 = \e^{-\omega/T}(N_0 + 1)\]
+contain factors $\e^{-\omega/T}$, which may be exponentially small, and which have a decisive effect on the estimate of the integral.
+
+Thus, if we consider only the exponential temperature dependence of $\nu_U$, we have
+\[\nu_U \propto \sum_{(g,\mathbf{b})} \e^{-\omega/T} \delta(\omega - \omega_1 - \omega_2) \dd^3 k \dd^3 k_1;\tag{69.11}\]
+the summation is over all branches $g$, $g_1$, $g_2$ of the spectrum and over all non-zero values of $\mathbf{b}$ occurring in Umklapp processes. The equation
+\[\omega_g(\mathbf{k}) = \omega_{g_1}(\mathbf{k}_1) + \omega_{g_2}(\mathbf{k} - \mathbf{k}_1)\tag{69.12}\]
+defines a five-dimensional surface in six-dimensional $\mathbf{k}\mathbf{k}_1$-space. Let $\Delta(g, g_1, g_2)$ be the minimum value of $\omega_g(\mathbf{k})$ on this hypersurface; since the energies of phonons involved in Umklapp processes are large, these values are $\sim \Theta$. Each of the integrals in the sum over $(g)$ in (69.11) is proportional to $\exp[-\Delta(g, g_1, g_2)/T]$. Retaining only the largest of them, we have
+\[\nu_U \propto \exp(-\Delta_{\min}/T),\tag{69.13}\]
+where $\Delta_{\min}$ is the smallest of the $\Delta(g, g_1, g_2)$.
+
+· We thus conclude that the thermal conductivity depends on the temperature essentially according to the exponential relation
+\[\kappa \propto \exp(\Delta_{\min}/T),\tag{69.14}\]
+with $\Delta_{\min} \sim \Theta$ (R. E. Peierls, 1929).
+
+% Source PDF 310
+\origpage{301}%
+The higher-order processes, involving a larger number of phonons, lead to a temperature dependence of a similar type, with $\Delta$ the lowest possible value of the energy of the initial phonons in each process (or, equivalently, half the least total energy of all phonons, initial and final, taking part in the process). In principle, it may happen that this value is less than for three-phonon processes, in which case the contribution of higher-order processes to the thermal conductivity may become predominant, despite the fact that the coefficient of the exponential decreases, of course, as the order of the process increases.
+
+Unlike the Umklapp process frequency $\nu_U$, the effective frequency $\nu_N$ of normal collisions decreases as a power of the temperature; we shall determine the relationship, in order to use it in \S{}71.
+
+Normal collisions take place between acoustic phonons with $\omega \sim T$, which form the majority. Their quasi-momenta $k \sim \omega/u \sim T/u$. In the collision integral (67.17), the integration is over a surface with area $\sim k^2$ distinguished by the delta function in a volume $\sim k^3$. In this region, the functions $N_0 \sim 1$ and $w \propto k^3$, according to (66.14). Hence $\nu_N \propto T^5$. The proportionality coefficient is most simply determined from the condition that when $T \sim \Theta$ this expression and the estimate (68.3) must give the same result, so that
+\[\nu_N \sim T^5/\Theta^4 Mud.\tag{69.15}\]
+\section{Phonon scattering by impurities}
+
+In \S{}68 and 69 we have assumed that the crystal lattice is ideal and free from defects. Let us now consider the possible significance of phonon scattering by impurity atoms as regards thermal conduction in insulators.
+
+In relation to the long-wavelength acoustic phonons, the impurity atom is a point defect in the lattice. A characteristic property of scattering by such defects is that it is elastic (the phonon frequency is unchanged), and the scattering cross-section decreases rapidly with the frequency, i.e.~with the wave number, as $k^4$.\fn{This is a general property of sound wave scattering by obstacles small compared with the wavelength; cf.~FM, \S{}76. Compare also the corresponding case in the scattering of long electromagnetic waves (Fields, \S{}79).}
+
+The collision integral for phonon scattering by impurities is
+\[C(N_{\mathbf k}) = N_{\text{imp}} \int w(\mathbf{k}, \mathbf{k}') \{N_{\mathbf k'}(1+N_{\mathbf k})-N_{\mathbf k}(1+N_{\mathbf k'})\} \delta(\omega' - \omega) \dd^3 \mathbf{k}' / (2\pi)^3.\tag{70.1}\]
+As usual, the first term in the braces gives the number of scattering events per unit time which bring a phonon into a state with a given quasi-momentum $\mathbf{k}$ from states with any other values $\mathbf{k}'$ that correspond to the same energy. Similarly, the second term gives the number of scattering events that take phonons from that state into any other. If the impurity atoms are arranged randomly, and the mean distance between them is much greater than the scattering amplitude, then different atoms scatter independently and the probabilities are additive. Under these conditions, which have been assumed in (70.1), the total number of scattering events is
+% Source PDF 311
+\origpage{302}%
+proportional to the impurity atom concentration $N_{\text{imp}}$. For scattering in an anisotropic medium, the function $w(\mathbf{k}, \mathbf{k}')$ depends on the directions of both vectors $\mathbf{k}$ and $\mathbf{k}'$, but its dependence on the magnitude $k$ is $w \propto k^4$. In (70.1) we have put $w(\mathbf{k}, \mathbf{k}') = w(\mathbf{k}', \mathbf{k})$. In the Born approximation, this follows from the unitarity condition and the smallness of the scattering amplitude when second-order terms are neglected (see QM, \S{}126). The Born approximation is not in general applicable to phonon scattering by an impurity atom. At low temperatures, however, when phonons with small $\mathbf{k}$ are concerned, the scattering amplitude is small for another reason, being proportional to $k^2$; if terms $\propto k^4$ are neglected, we again have the same equation.
+
+The products $N_{\mathbf{k}}N_{\mathbf{k}'}$ in the braces in (70.1) cancel, and after the substitution $N = N_0 + \delta N$ the collision integral is immediately linearized:
+\[C(N) \equiv I_{\text{imp}}(\delta N) = N_{\text{imp}} \int w(\delta N_{\mathbf{k}'} - \delta N_{\mathbf{k}}) \delta(\omega' - \omega) \dd^3 k' / (2\pi)^3.\tag{70.2}\]
+This integral is, like $w$, proportional to $k^4$. Since $\partial N_0 / \partial T \propto 1/\omega \propto 1/k$ when $\omega \ll T$, in this frequency range we have
+\[\delta N \propto k^{-5}\tag{70.3}\]
+A similar case has already occurred in \S{}68; cf.~(68.4). The relation (70.3) leads to divergence of the integral for the heat flux. Thus the presence of impurities in the crystal cannot in itself ensure a finite thermal conductivity of an insulator.
+
+This does not mean, however, that impurities play no part in determining the conductivity. The reason is that the scattering by impurity atoms does not conserve the quasi-momentum of the phonons, and in this sense may take the place of Umklapp processes. In sufficiently pure samples, there may exist a range of low temperatures in which the effective frequency $\nu_{\text{imp}}$ of scattering by impurities (for phonons with $\omega \sim T$) is intermediate between the frequencies of normal and Umklapp collisions between phonons:
+\[\nu_N \gg \nu_{\text{imp}} \gg \nu_U.\tag{70.4}\]
+Under such conditions, the role of the Umklapp processes is taken by the impurity scattering, and equations (69.6)--(69.8) remain valid if $I_U$ is replaced by $I_{\text{imp}}$. The thermal conductivity is then given by (69.9) with $\nu_{\text{imp}}$ in place of $\nu_U$:
+\[\kappa = \beta_1^2 / \beta_2 \nu_{\text{imp}}.\]
+According to (70.2), $\nu_{\text{imp}} \propto \omega^4 \sim T^4$. The quantities $\beta_1$ and $\beta_2$ for acoustic phonons are proportional to $T^3$; see (69.10). We thus have $\kappa \propto 1/T$ in this case.
+
+\section{Phonon gas dynamics in insulators}
+
+The approximate conservation of quasi-momentum when the mean free path ($I_N$) for normal collisions is small compared with that ($I_U$) for Umklapp processes,
+% Source PDF 312
+\origpage{303}%
+\[l_N/l_U \sim \nu_U/\nu_N \ll 1,\tag{71.1}\]
+makes the phonon system in the crystal at low temperatures similar in many respects to an ordinary gas. The normal collisions establish internal equilibrium in each volume element of the gas (large compared with $l_N$), which may still be moving with any velocity $\mathbf{V}$. If $\mathbf{V}$ and the temperature $T$ vary appreciably only over distances large compared with $l_N$ (and over times long compared with $1/\nu_N$), a system of ``hydrodynamic'' equations can be derived for them. We shall construct these in the linear approximation with respect to the velocity $\mathbf{V}$ and the temperature gradient, which will be regarded as small quantities of the same order. Moreover, to simplify the formulae we shall again (as in \S{}69) suppose that the crystal has cubic symmetry.
+
+One of the required equations expresses the law of conservation of energy. It is obtained by substituting the distribution function (69.2) in (67.3) and (67.4). The integrals of $\omega(\mathbf{k} \cdot \mathbf{V}) \partial N_0/\partial \omega$ and of $\omega \mathbf{u} N_0$ are zero when the integration over the directions of $\mathbf{k}$ is carried out; cf.~the first footnote to \S{}68. The function $N_0(\omega)$ depends on the coordinates and the time only through $T$. Neglecting terms which contain the product $\mathbf{V} \cdot \nabla T$, we find
+\[\beta_3 \partial T / \partial t + \beta_1 T \nabla\cdot \mathbf{V} = 0,\tag{71.2}\]
+where
+\[\beta_3 = \partial E_0 / \partial T,\tag{71.3}\]
+$E_0$ is the equilibrium energy density, and $\beta_1$ is defined in (69.8).
+
+The second equation expresses the (approximate) conservation of quasi-momentum. It is obtained from the transport equation
+\[\partial N / \partial t + \mathbf{u} \cdot \nabla N = C_N(N) + C_U(N)\tag{71.4}\]
+by substituting $N$ in the form (69.2), multiplying by $\mathbf{k}$, integrating over $\dd^3\mathbf{k}$, and summing over the types of phonon. The integral of $\mathbf{k} C_N(N)$ is zero by the conservation of quasi-momentum in normal collisions. The result is
+\[\beta_2 T \partial \mathbf{V} / \partial t + \beta_1 \nabla T = - \nu_U \beta_2 T \mathbf{V},\tag{71.5}\]
+with $\beta_2$ and $\nu_U$ given by (69.8). Equations (71.2) and (71.5) are the hydrodynamic equations for a phonon gas in an insulator.
+
+The exponentially small (like $\nu_U$) term on the right of (71.5) represents the effect of Umklapp processes. When this term is neglected, the quasi-momentum is exactly conserved. Under such conditions, undamped waves can propagate in the phonon gas, analogous to second sound waves in a superfluid (V. P. Peshkov 1946): eliminating $\mathbf{V}$ from (71.2) and (71.5), we have in that case
+\[\partial^2 T / \partial t^2 = (\beta_1^2 / \beta_2 \beta_3) \nabla^2 T,\tag{71.6}\]
+i.e.~the wave equation describing the propagation of temperature oscillations with
+% Source PDF 313
+\origpage{304}%
+speed
+\[u_2 = (\beta_1^2/\beta_2\beta_3)^{1/2}.\tag{71.7}\]
+As already mentioned, contributions to the integrals $\beta_1$, $\beta_2$, $\beta_3$ at low temperatures come almost entirely from the acoustic branches of the spectrum. For linear dispersion relations $\omega(k)$, these integrals are proportional to $T^3$; the speed (71.7) is then independent of the temperature, and of the same order as the speed of sound.\fn{In an isotropic liquid with a phonon energy spectrum (superfluid helium at low temperatures) there is only one acoustic branch, in which $\omega = uk$. Then $\beta_1/\beta_2 = u^2$, $\beta_1/\beta_3 = 1$, and the speed of second sound is $u_2 = u/\sqrt{3}$.}
+
+So far we have assumed the crystal to be of infinite size. At low temperatures, when the phonon mean free path rapidly increases, a situation may actually occur in which the mean free path becomes comparable with or even much greater than the size $L$ of the crystal. This applies in particular to the exponentially increasing $l_U$.
+
+Let us consider heat transfer in an insulator with $l_U \gg L$ (the condition will be more precisely specified below), but still $l_N \ll L$; the latter inequality enables us to use the equations of phonon hydrodynamics (J. A. Sussmann and A. Thellung 1963, R. N. Gurzhi 1964).
+
+Because of the microscopic unevennesses of the crystal surface, phonons are usually reflected from it randomly (or \emph{diffusely}); this means that the macroscopic velocity $\mathbf V$ of the phonon gas is zero at the surface. Equations (71.2) and (71.5), however, do not allow such a boundary condition; their solutions can satisfy only the condition that the normal component of the velocity is zero at the surface. As in the hydrodynamics of ordinary liquids, the boundary condition that the tangential velocity component is zero demands that the viscosity be taken into account.
+
+In the steady state, equation (71.2) gives $\nabla\cdot\mathbf V = 0$. The inclusion of the viscosity adds a term in $\nabla^2\mathbf V$ to the right-hand side of (71.5), similar to the corresponding term in the Navier-Stokes equation for an ordinary viscous liquid. In the steady state, this equation is
+\[(\dot{\beta}_1/\beta_2 T) \nabla T = \mu \nabla^2\mathbf V - \nu_U\mathbf V.\tag{71.8}\]
+The quantity $\mu$ has the dimensions $[L^2/T]$, and acts as the kinematic viscosity of the phonon gas.\fn{Considering the problem purely qualitatively, we here neglect entirely the anisotropy of the crystal. It should be remembered that, even with cubic symmetry, the viscosity is described not by a scalar coefficient but by a tensor of rank four having more than one independent component.} Its calculation requires in principle the solution of the corresponding transport equation. However, for an order-of-magnitude estimate we can use the ordinary formula from the kinetic theory of gases, whereby
+\[\mu \sim l_N \bar{v} \sim u^2/\nu_N.\tag{71.9}\]
+Size effects are predominant when the term $\nu_U\mathbf V$ in (71.8) is negligible in comparison with $\mu \nabla^2\mathbf V$. For example, let us consider heat transfer along a cylindrical rod with diameter $R$, which is the characteristic length as regards the variation
+% Source PDF 314
+\origpage{305}%
+of the velocity $\mathbf V$, so that $\nabla^2\mathbf V \sim \mathbf V/R^2$. We see that the term $\nu_U\mathbf V$ is negligible if $\mu/R^2 \gg \nu_U$. With the estimate (71.9), this condition becomes $l_U \gg l_{\mathrm{eff}}$, where
+\[l_{\mathrm{eff}} \sim R^2/l_N\tag{71.10}\]
+acts as an effective phonon mean free path in the finite body. If $l_{\mathrm{eff}} \gg l_U$, on the other hand, the size of the body is unimportant, and (69.14) is valid.
+
+The process of heat transfer along the rod when $l_U \gg l_{\mathrm{eff}}$ is a Poiseuille flow of a viscous phonon gas, and may be described by an effective thermal conductivity which determines the energy flux as $-\kappa_{\mathrm{eff}} \nabla T$, where $\nabla T$ is the temperature gradient along the rod. This flux may be estimated by substituting (71.10) in the expression $\kappa_{\mathrm{eff}} \sim Cul_{\mathrm{eff}}$. At low temperatures, the lattice specific heat $C \propto T^3$, and $l_N \sim u/\nu_N \propto T^{-5}$ according to (69.15). The effective thermal conductivity is therefore
+\[\kappa_{\mathrm{eff}} \propto R^2 T^8 \quad \text{when} \quad R^2/l_U \ll l_N \ll R;\tag{71.11}\]
+it decreases with falling temperature.
+
+Lastly, at still lower temperatures, when also $l_N \gg R$, collisions between phonons become unimportant, as in the Knudsen case for highly rarefied ordinary gases. The role of the mean free path is then taken by the size $R$ of the body, and the effective thermal conductivity is
+\[\kappa_{\mathrm{eff}} \sim CuR \propto T^3 R\tag{71.12}\]
+(H. B. G. Casimir 1938).
+
+\section{Sound absorption in insulators. Long waves}
+
+The nature of sound absorption in insulator crystals depends greatly on the relation between the wavelength and the mean free path $l$ of thermal phonons. If the wavelength is much greater than $l$ ($fl \ll 1$, where $\mathbf f$ is the sound wave vector), the macroscopic theory based on the equations of elasticity theory is valid (see TE, \S{}35), according to which the sound absorption coefficient comprises two terms which are respectively determined by the thermal conductivity and the viscosity of the medium. Both terms are proportional to the square of the frequency. Our aim here is to find their dependence on the temperature.
+
+The thermal conductivity contribution to the sound absorption coefficient is given in order of magnitude by\fn{We give the absorption coefficient per unit path length. The frequency and temperature dependences are the same for the coefficient per unit time, since the two coefficients differ only by a constant factor, the velocity of sound.}
+\[\gamma_{\mathrm{th}} \sim \omega^2 \kappa T \alpha^2 \rho / u C^2,\tag{72.1}\]
+where $\alpha$ is the thermal expansion coefficient of the body, $C$ the specific heat per unit volume and $\rho$ the density. At high temperatures $T \gg \Theta$, the thermal conductivity
+% Source PDF 315
+\origpage{306}%
+$\kappa \propto 1/T$, while $C$ and $\alpha$ are independent of the temperature; see SP 1, \S{}\S{}65, 67. In this range, therefore, $\gamma_{\mathrm{th}}$ is independent of the temperature. At low temperatures, its temperature dependence is governed mainly (in an ideal lattice) by the thermal conductivity, which increases exponentially as $T$ decreases.
+
+Let us now determine the viscosity part of the sound absorption coefficient (A. I. Akhiezer 1938). The external sound field alters the phonon dispersion relation by causing a macroscopic deformation of the crystal lattice. The wavelength of thermal phonons is small in comparison with the wavelength of sound; hence the deformation may be regarded as uniform in relation to a thermal phonon, i.e.~the latter may be regarded as being in a lattice that is still regular but has slightly altered periods. In the first approximation with respect to the small deformation, the phonon frequency $\omega(\mathbf{k})$ in such a lattice is related to its value $\omega^0(\mathbf{k})$ in the undeformed lattice by
+\[\omega(\mathbf{k}) = \omega^0(\mathbf{k})(1 + \lambda_{\alpha\beta} U_{\alpha\beta}),\tag{72.2}\]
+where
+\[U_{\alpha\beta} = \frac{1}{2} \left( \frac{\partial U_\alpha}{\partial x_\beta} + \frac{\partial U_\beta}{\partial x_\alpha} \right)\]
+is the strain tensor and $\mathbf U$ the displacement vector. The characteristic tensor $\lambda_{\alpha\beta}$ of the crystal in general depends on $\mathbf{k}$; for long-wavelength acoustic phonons with a linear dispersion relation, however, it does not depend on the magnitude of $\mathbf{k}$.
+
+The parentheses in (72.2) should also contain a term of the form $\lambda\nabla\times\mathbf U$ expressing the trivial fact that, if the deformation causes rotation of a lattice volume element ($\nabla\times\mathbf U \neq 0$), this changes the direction of the axes (of the reciprocal lattice) with respect to which the quasi-momentum of a phonon in the dispersion relation is to be defined; the term $\lambda\nabla\times\mathbf U$ would represent the corresponding change in $\mathbf{k}$. We have not written this term in (72.2), since it is evident \emph{a priori} that it cannot influence the energy dissipation in the sound wave, which concerns us here: the actual physical effect (dissipation) cannot depend on the vector $\nabla\times\mathbf U$, which differs from zero even for a mere rotation of the body as a whole.
+
+The change in the phonon distribution function due to the lattice deformation is given by the transport equation
+\[(\partial N/\partial \omega)\dot{\omega} + (\partial N/\partial T)\dot{T} = C(N),\tag{72.3}\]
+where $C(N)$ is the phonon-phonon collision integral (67.6), and $\dot{T}$ the rate of variation of the temperature at a given point in the crystal that necessarily results from the deformation. Linearizing this equation in the usual way, and using the function $\chi$ defined by (67.15), we can reduce it to the form
+\[\omega \frac{\partial N_0}{\partial \omega} (\lambda_{\alpha\beta} \dot{U}_{\alpha\beta} - \dot{T}/T) = I(\chi),\tag{72.4}\]
+where $I(\chi)$ is the linearized collision integral (67.17). On the left-hand side, the
+% Source PDF 316
+\origpage{307}%
+derivative $\dot{\omega}$ has been transformed by means of (72.2); the superscript (0) to the unperturbed frequency is omitted, here and henceforward.
+
+The derivative $\dot{T}$ can in principle be expressed in terms of the same tensor $\lambda_{\alpha\beta}$. Multiplying both sides of equation (72.4) by $\omega$, integrating over $\mathbf{k}$-space, and summing over all branches of the phonon spectrum, reduces the right-hand side to zero by virtue of the conservation of energy in collisions. The left-hand side gives
+\[\dot{T}/T = \bar{\lambda}_{\alpha\beta} \dot{U}_{\alpha\beta},\tag{72.5}\]
+where $\bar{\lambda}_{\alpha\beta}$ is the tensor $\lambda_{\alpha\beta}$ averaged over $\omega^2 \partial N_0 / \partial \omega$. In both the limiting cases of high and low temperature, $\bar{\lambda}_{\alpha\beta}$ is independent of temperature: when $T \gg \Theta$, the important phonons in the averaging are those with the temperature-independent quasi-momentum $k \sim k_{\max} \sim 1/d$, and when $T \ll \Theta$ the long-wavelength acoustic phonons are the important ones, with $\lambda_{\alpha\beta}$ independent of $k$, so that the averaging again causes no dependence on the temperature.
+
+With $\lambda_{\alpha\beta} - \bar{\lambda}_{\alpha\beta} = \tilde{\lambda}_{\alpha\beta}$, we write the transport equation as
+\[\omega(\partial N_0 / \partial \omega) \tilde{\lambda}_{\alpha\beta} \dot{U}_{\alpha\beta} = I(\chi).\tag{72.6}\]
+Next, let us derive a formula for the dissipation of energy in a non-equilibrium phonon gas. We start from the expression for the entropy per unit volume of a Bose gas:
+\[S = \sum_g \int [(N+1) \log(N+1) - N \log N] \dd^3k / (2\pi)^3\tag{72.7}\]
+(see SP 1, \S{}55). Differentiation with respect to time gives
+\[\dot{S} = \sum_g \int \dot{N} \log \frac{N+1}{N} \dd^3k / (2\pi)^3.\tag{72.8}\]
+Replacing $\dot{N}$ here by the integral $C(N)$ (cf.~\S{}4) and renaming appropriately the variables $\mathbf{k}$, $\mathbf{k}_1$ and $\mathbf{k}_2$ in the two terms in (67.6), we can put $\dot{S}$ in the form
+\[\begin{aligned} {}&\dot{S} = \frac{1}{2} \sum_{g_1, g_2, g_3} \int w(\mathbf{k}_2, \mathbf{k}_3; \mathbf{k}_1) \delta(\omega_1 - \omega_2 - \omega_3) \log \frac{(N_1+1)N_2N_3}{N_1(N_2+1)(N_3+1)}\\&\quad\times [(N_1+1)N_2N_3 - N_1(N_2+1)(N_3+1)] \dd^3k_1 \dd^3k_2 / (2\pi)^6.\end{aligned}\]
+Multiplication by $T$ gives the dissipative function, i.e.~the energy dissipated per unit time and volume. Substituting $N = N_0 + \delta N$, with $\delta N$ in the form (67.15), and keeping the first (quadratic) terms in the expansion in powers of $\delta N$, we find
+\[T \dot{S} = \frac{1}{2T} \sum_{g_1, g_2, g_3} \int w(\mathbf{k}_2, \mathbf{k}_3; \mathbf{k}_1) \delta(\omega_1 - \omega_2 - \omega_3) \times (N_{01} + 1) N_{02} N_{03} (\chi_1 - \chi_2 - \chi_3)^2 \dd^3k_1 \dd^3k_2 / (2\pi)^6.\tag{72.9}\]
+% Source PDF 317
+\origpage{308}%
+The above formulae are sufficient to determine the temperature dependence of the sound absorption coefficient. Let us first consider the range of high temperatures.
+
+In this case, the collision integral $I(\chi)$ contains the temperature as a factor $T^2$ (see the beginning of \S{}68). On the left-hand side of the transport equation (72.6), we have $\omega \partial N_0 / \partial \omega \approx -T/\omega$, and for the majority of the phonons the frequency $\omega \sim \Theta$ is independent of the temperature. For these frequencies, therefore,
+\[\chi \sim (1/T) \lambda_{\alpha\beta} \dot{U}_{\alpha\beta}.\]
+From (72.9), in which we must put $N_0 \approx T/\omega \gg 1$, we now find that the dissipative function is independent of the temperature. The same is true of the absorption coefficient, obtained by dividing the dissipative function by the energy flux in the sound wave, which is independent of the temperature. When $T \gg \Theta$, therefore, both the viscosity part and the thermal-conduction part of the sound absorption coefficient are independent of the temperature.
+
+At low temperatures there is, first of all, a fundamental difference from the problem of thermal conduction: the sound absorption coefficient is finite even when Umklapp processes (whose frequency is small at low temperatures) are neglected. In the thermal conduction case, the absence of any solution of the transport equation when Umklapp processes are neglected was shown by the contradiction arising on multiplication of this equation by $\mathbf{k}$ and integration over the whole phonon spectrum: the right-hand side is then zero, but the left-hand side is certainly not zero; cf.~(69.6). For equation (72.6), however, the contradiction does not occur: since its left-hand side is an even function of $\mathbf{k}$, it becomes an odd function on multiplication by $\mathbf{k}$, and vanishes on integration over $\dd^3k$. Here we assume that the integral of the term containing the Umklapp process operator, i.e.~of $\mathbf{k}I_U(\chi)$, is also zero. Since this is not ensured by any conservation law, a certain condition is thereby imposed on the solution of the transport equation: the function $\chi(\mathbf{k})$ must be even in $\mathbf{k}$ (and $\mathbf{k}I_U(\chi)$ is then an odd function, since it is easily shown that the operator $I$ does not change the parity of $\chi$). This condition eliminates the arbitrariness due to the existence (in contrast to Umklapp processes) of an ``extra'' solution of the form $\chi = \mathbf{k} \cdot \delta\mathbf V$, an odd function of $\mathbf{k}$, and ensures a correct passage to the limiting case where these processes are absent.
+
+When $T \ll \Theta$, phonons with energy $\omega \sim T$ are the most important in the collision integral (and in the dissipative function). These are long-wavelength phonons in the acoustic branches of the spectrum; their frequency varies linearly with $\mathbf{k}$, and they therefore have $k \sim T/u$. According to (66.14), the function $w$ in the integral (67.17) for collisions of such phonons is $w \propto kk_1k_2$. The distribution function $N_0$ depends only on the ratio $\omega/T$, so that $N_0 \sim 1$ when $\omega \sim T$. The integration is over $\dd^3k_1 = k_1^2 \dd k_1 \dd o_1$, and for $k_1$ over a region $\sim T$. Each factor $k, k_1, k_2$ therefore contributes a factor $T$ to the integral, and the delta function gives a factor $1/T$. Thus the whole integral, as regards its temperature dependence, is estimated as $\chi T^4$. The left-hand side of the transport equation (72.6) is independent of the temperature when $\omega \sim T$. Hence we have, when $\omega \sim T$,
+\[\chi \propto T^{-4} \tilde{\lambda}_{\alpha\beta} \dot{U}_{\alpha\beta}.\]
+
+% Source PDF 318
+\origpage{309}%
+A corresponding estimate of the integral (72.9) then leads to the result that the dissipative function, and therefore the viscosity part of the sound absorption coefficient, are inversely proportional to $T$. Thus
+\[\gamma_{\mathrm{vi}} \propto \omega^2/T \quad \text{when} \quad T \ll \Theta.\tag{72.10}\]
+The absence of any need for Umklapp processes has the result that this part of the absorption coefficient increases only by a power law with decreasing temperature, not exponentially.
+
+The use of the dissipative function in the foregoing analysis has made it possible to avoid expressing the viscous stress tensor in the crystal in terms of the phonon distribution function. This is not a trivial problem, because the actual momentum flux tensor is involved, and this momentum is not the same as the quasi-momentum of the phonons. We shall show how this expression can in turn be derived from the form of the dissipative function.
+
+To do so, we again start from the integral (72.8), and now write $\dot{N}$ in it as the expression on the left of the transport equation (72.6). The logarithm in the integrand is written in the form (see (67.16))
+\[-\log \frac{N}{N+1} = -\log \left[ \frac{N_0}{N_0+1} \left( 1 + \frac{\chi}{T} \right) \right] \approx \frac{\omega - \chi}{T}.\]
+The result is
+\[T\dot{S} = \sum_g \int \omega \tilde{\lambda}_{\alpha\beta} \delta N \frac{\dd^3k}{(2\pi)^3} \dot{U}_{\alpha\beta},\tag{72.11}\]
+where $\delta N = -\chi \partial N_0 / \partial \omega$; the term with the factor $\omega$ in place of $\chi$ is identically zero, by the definition of $\tilde{\lambda}_{\alpha\beta}$. Instead of $\tilde{\lambda}_{\alpha\beta} = \lambda_{\alpha\beta} - \bar{\lambda}_{\alpha\beta}$, we can here put simply $\lambda_{\alpha\beta}$, since the integral containing the constant factor $\bar{\lambda}_{\alpha\beta}$ is zero by the further condition (67.14) imposed on $\delta N$.
+
+The dissipative function (per unit volume) can be expressed in terms of the viscous stress tensor $\sigma'_{\alpha\beta}$ as $\sigma'_{\alpha\beta} \dot{U}_{\alpha\beta}$; cf.~\emph{TE}, \S{}34. A comparison with (72.11) thus gives the following expression for the viscous stress tensor:
+\[\sigma'_{\alpha\beta} = \sum_g \int \omega \lambda_{\alpha\beta} \delta N \dd^3k / (2\pi)^3\tag{72.12}\]
+(V. L. Gurevich 1980).
+
+\section{Sound absorption in insulators. Short waves}
+
+In the opposite case of short wavelengths, $fl \gg 1$, the process of sound wave damping may be regarded as the result of absorption of individual sound quanta when they collide with thermal phonons (L. D. Landau and Yu. B. Rumer, 1937). For this treatment to be permissible, the energy and momentum of the thermal
+% Source PDF 319
+\origpage{310}%
+phonons must be defined with sufficient precision: when changed by the absorption of a sound quantum, they must come into a range outside the quantum uncertainty due to the finite mean free path, and this is ensured by the inequality $fl \gg 1$. In practice, such a situation can occur only at low temperatures, when the mean free path becomes sufficiently long.
+
+In the first approximation, i.e.~when processes involving the smallest number of phonons are considered, we have three-phonon processes:
+\[\mathbf{k}_1 + \mathbf{f} = \mathbf{k}_2, \quad \omega_1 + \omega = \omega_2,\tag{73.1}\]
+where $\omega$ and $\mathbf{f}$ are the energy and quasi-momentum of the sound quantum, while $\omega_1, \mathbf{k}_1$ and $\omega_2, \mathbf{k}_2$ belong to thermal phonons. The latter are $\omega_1, \omega_2 \sim T$; $\mathbf{k}_1, \mathbf{k}_2 \sim T/u$. We shall assume that
+\[\hbar\omega \ll T.\tag{73.2}\]
+Then $\omega_1, \omega_2$ and $\mathbf{k}_1, \mathbf{k}_2$ are large compared with $\omega$ and $\mathbf{f}$ respectively.
+
+As we have seen in \S{}68, the conservation laws (73.1) can be obeyed only if the speed of the thermal phonon exceeds that of the sound quanta absorbed (or emitted). Without entering into a discussion of various possible cases, we shall suppose that the sound wave is not ``longitudinal'' (i.e.~does not correspond to the acoustic branch of the phonon spectrum for which the speed is greatest), and that the condition stated may therefore be satisfied. Since $\omega$ and $\mathbf{f}$ are small, the initial and final thermal phonons belong in general to the same acoustic branch of the phonon spectrum; at low temperatures, they are long-wavelength phonons.
+
+The probabilities of phonon emission or absorption in a three-phonon process are given by (66.9) or (66.11). The occupation numbers $N_1 \equiv N(\mathbf{k}_1)$ and $N_2 \equiv N(\mathbf{k}_2)$ are given by the Planck equilibrium distribution function (67.9). A macroscopic sound wave corresponds to a very large occupation number for a given phonon state $\mathbf{f}$; in comparison with it, unity is of course negligible. Omitting the factor $N(\mathbf{f})$, we obtain the probability per sound quantum.
+
+Thus the probability of absorption of a sound quantum in its collisions with thermal phonons having all possible values of $\mathbf{k}_1$ is given by the integral
+\[\int A k_1 k_2 f N_1(N_2 + 1) \delta(\omega_1 + \omega - \omega_2) \dd^3 k_1 / (2\pi)^3.\tag{73.3}\]
+The probability of the inverse process of emission of a phonon $\mathbf{f}$ by all possible phonons $\mathbf{k}_2$ is
+\[\int A k_1 k_2 f N_2(N_1 + 1) \delta(\omega_1 + \omega - \omega_2) \dd^3 k_1 / (2\pi)^3.\tag{73.4}\]
+The function $w$ in (66.9) and (66.11) is written, in accordance with (66.14), in the form $A k_1 k_2 f$, all three phonons being long-wavelength ones ($A$ is a function of the directions of all the phonons).
+
+The phonon absorption (the relative rate of decrease of the number of phonons)
+% Source PDF 320
+\origpage{311}%
+is determined by the difference of these two probabilities. Since the frequency $\omega$ is small in comparison with $\omega_1$ and $\omega_2$, we have
+\[N_1(N_2 + 1) - (N_1 + 1)N_2 = N_1 - N_2 = -(\partial N_1 / \partial \omega_1)\omega.\]
+The absorption coefficient is therefore
+\[\gamma \propto \omega f \int Ak_1k_2|\partial N_1 / \partial \omega_1| \delta(\omega_1 + \omega - \omega_2) \dd^3k_1.\tag{73.5}\]
+We are concerned with the dependence of this quantity on the sound frequency $\omega$ and the crystal temperature $T$. It is governed entirely by the fact that all the frequencies in (73.5) are first-order homogeneous functions of the wave vectors. To simplify the discussion, it is sufficient to take $\omega = Uf$, $\omega_1 = uk_1$, $\omega_2 = uk_2$, where $U$ and $u$ are speeds independent of direction.
+
+Since $f$ is small, we can put $k_1 \approx k_2$. For the same reason,
+\[\omega_2 - \omega_1 \approx (\partial \omega_1 / \partial\mathbf k_1) \cdot\mathbf f = uf \cos \theta = \omega(u/U) \cos \theta,\]
+where $\theta$ is the angle between $\mathbf f$ and $\mathbf k$. Then
+\[\delta(\omega_1 + \omega - \omega_2) = \frac{1}{\omega} \delta\left(1 - \frac{u}{U} \cos \theta\right),\]
+and the integral (73.5) becomes
+\[\gamma \propto \omega \int Ak_1^2 \left| \frac{\partial N_1}{\partial \omega} \right| \delta\left(1 - \frac{u}{U} \cos \theta\right) k_1^2 \dd k_1 \dd \cos \theta,\tag{73.6}\]
+or, after removing the delta function,
+\[\gamma \propto \omega \int k_1^4 |\partial N_1 / \partial k_1| \dd k_1.\]
+Since $N_1$ is a function only of the ratio $\omega_1/T = uk_1/T$ (because of the rapid convergence, the integration with respect to $k_1$ can be extended to infinity), the remaining integral is proportional to $T^4$. Thus
+\[\gamma \propto \omega T^4,\tag{73.7}\]
+Here, the sound absorption coefficient varies linearly with the frequency.
+
+With the condition (73.2) assumed above, the sound attenuation mechanism in question is exactly analogous to Landau damping in a plasma. The ``resonance electrons'' are here represented by phonons moving in phase with the sound wave. There is therefore naturally a resemblance between (73.6) and the Landau damping formula (30.1).

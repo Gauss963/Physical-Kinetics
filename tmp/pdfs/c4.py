@@ -86,4 +86,10 @@ for i in (222,223,224):page(i,lambda t:t.replace(r'\epsilon_1',r'\epsilon_l').re
 edit(224,(r'\epsilon_2^*',r'\epsilon_l^*'),(r"\epsilon''",r"\epsilon_l''"),('E_a','E_\\alpha'),('k_a','k_\\alpha'))
 edit(225,(r'\epsilon_\ii ',r'\epsilon_t'),(r'\epsilon_a',r'\epsilon_l'),(r'\epsilon_i /',r'\epsilon_t /'),(r'\epsilon_i}',r'\epsilon_l}'))
 edit(213,('(ml)','(nl)'))
+s=re.sub(r'^(A CONSIDERABLE|A WIDE|THE|THIS|ACCORDING|FORMULAF) ',lambda m:r'\lead{'+m[1].replace('FORMULAF','FORMULAE').capitalize()+'} ',s,count=1,flags=re.M)
+for a,b in [('resenblance','resemblance'),('coilscrew','corkscrew'),('derivedfrom','derived from'),('vanhshing','vanishing'),('caucels','cancels'),('pheromena','phenomena'),('sum over (g)',r'sum over $(g)$')]:
+ s=s.replace(a,b)
+s=re.sub(r'(?<![\\a-zA-Z_])e\^(?!\{\\prime|[0-9])',r'\\e^',s)
+s=re.sub(r'(?<![\\a-zA-Z_])i(?=\\(?:delta|nu|sigma|epsilon|hbar|gamma|Omega|nabla|tau)\b)',r'\\ii',s)
+
 Path('chapter4.tex').write_text(final(s))

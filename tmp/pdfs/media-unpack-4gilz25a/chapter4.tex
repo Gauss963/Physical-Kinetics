@@ -1,0 +1,975 @@
+% Source PDF 177
+\chapter{Collisions in Plasmas}
+\origpage{168}%
+\section{The Landau collision integral}
+
+\lead{The} study of the properties of plasmas, with collisions between particles taken into account, must start with the derivation of the transport equation for the electron and ion distribution functions.
+
+The specific feature of this case is the slow decrease of the Coulomb interaction forces between charged particles. If the Boltzmann collision integral is used as it stands, the result is that the integrals diverge for large distances between the colliding particles. This means that distant encounters are important. At large distances, the particles are deflected with only a slight change in their momenta. The collision integral can consequently be put in a form similar to that which it has in the Fokker--Planck equation. In contrast to this, however, the collision integral is no longer linear in the required distribution functions. But the relative smallness of the changes of momentum in collisions certainly means that the process described by the collision integral may be treated as diffusion in momentum space. Accordingly, it may be written as
+\[C(f)=-\nabla_{\mathbf p}\cdot\mathbf s\equiv-\partial s_\alpha/\partial p_\alpha,\]
+where $\mathbf s$ is the particle flux in momentum space. The problem is to express this flux in terms of the distribution functions.
+
+We write as
+\[wf(\mathbf p)f'(\mathbf p')\,\dd^3q\,\dd^3p'\]
+the number of collisions occurring per unit time between a particle with momentum $\mathbf p$ and particles with momentum $\mathbf p'$ in the range $\dd^3p'$; in a collision, $\mathbf p$ and $\mathbf p'$ become respectively $\mathbf p + \mathbf q$ and $\mathbf p' - \mathbf q$. The conservation of momentum in collisions has been taken into account here. The arguments $t$ and $\mathbf r$ of the distribution functions are omitted, for brevity. The particles $\mathbf p$ and $\mathbf p'$ may be of the same or different types (electrons, ions). We shall take $w$ to be expressed as a function of half the sum of the momenta of each particle before and after the collision, and of the momentum transfer $\mathbf \mathbf q$:
+\[w(\mathbf p+\tfrac12\mathbf q,\mathbf p'-\tfrac12\mathbf q;\mathbf q);\]
+it depends, of course, also on the types of particle involved. By virtue of the
+% Source PDF 178
+\origpage{169}%
+principle of detailed balancing (2.8), the function $w$ is symmetrical with regard to the interchange of the initial and final particles:
+\[w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; \mathbf{q}) = w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; -\mathbf{q}).\tag{41.1}\]
+The function $w$ contains a delta-function factor which expresses the conservation of energy in collisions (the conservation of momentum has already been taken into account).
+
+Let us consider a unit area at some point $\mathbf{p}$ in momentum space (of particles of a given kind), perpendicular to the $p_\alpha$-axis. By definition, the flux component $s_\alpha$ is the excess of particles (of that kind) crossing this area from left to right per unit time over those crossing it from right to left. The movement in momentum space is due to collisions. If a particle receives in a collision an $\alpha$-component of momentum equal to $q_\alpha$ ($> 0$), the result of such collisions will be for those particles to cross the area from left to right whose values of this component before the collision were from $p_\alpha - q_\alpha$ to $p_\alpha$. Hence the total number of particles crossing the area from left to right is
+\[\sum \int_{q_\alpha > 0} \dd^3q \int \dd^3p' \int_{p_\alpha - q_\alpha}^{p_\alpha} w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; \mathbf{q}) f(\mathbf{p}) f'(\mathbf{p}') \dd p_\alpha.\]
+The summation is taken over all types of particle to which the primed quantities refer (including, of course, the given type to which the unprimed quantities refer). Similarly, the number of particles crossing that area from right to left may be written
+\[\sum \int_{q_\alpha > 0} \dd^3q \int \dd^3p' \int_{p_\alpha - q_\alpha}^{p_\alpha} w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; -\mathbf{q}) f(\mathbf{p} + \mathbf{q}) f'(\mathbf{p}' - \mathbf{q}) \dd p_\alpha.\]
+Because of (41.1), the functions $w$ in the two integrals are the same. The difference of these integrals therefore has in the integrand the difference
+\[f(\mathbf{p}) f'(\mathbf{p}') - f(\mathbf{p} + \mathbf{q}) f'(\mathbf{p}' - \mathbf{q}').\]
+We now use the fact that the momentum transfer $\mathbf{q}$ is small (more precisely, that the values of $\mathbf{q}$ important in the integrals are small in comparison with $\mathbf{p}$ and $\mathbf{p}'$). Expanding the above difference in powers of $\mathbf{q}$, we find as far as the first-order terms
+\[\left[ -\frac{\partial f(\mathbf{p})}{\partial p_\beta} f'(\mathbf{p}') + f(\mathbf{p}) \frac{\partial f'(\mathbf{p}')}{\partial p_\beta'} \right] q_\beta.\]
+We can then, to the same accuracy, put in the integrands
+\[w(\mathbf{p} + \frac{1}{2}\mathbf{q}, \mathbf{p}' - \frac{1}{2}\mathbf{q}; \mathbf{q}) \approx w(\mathbf{p}, \mathbf{p}'; \mathbf{q}).\]
+The integration over $\dd p_\alpha$, which covers the short range from $p_\alpha - q_\alpha$ to $p_\alpha$, may be replaced by a simple multiplication by the length $q_\alpha$ of this range. The result is
+\[s_\alpha = \sum \int_{q_\alpha > 0} \dd^3q \int w(\mathbf{p}, \mathbf{p}'; \mathbf{q}) \left[ f(\mathbf{p}) \frac{\partial f'(\mathbf{p}')}{\partial p'_\beta} - f'(\mathbf{p}') \frac{\partial f(\mathbf{p})}{\partial p_\beta} \right] q_\alpha q_\beta \dd^3p'.\tag{41.2}\]
+% Source PDF 179
+\origpage{170}%
+Because of (41.1), $w(\mathbf{p}, \mathbf{p}'; \mathbf{q})$ is an even function of $\mathbf{q}$, and therefore so is the whole integrand in (41.2). This enables us to replace the integral over the half-space $q_\alpha > 0$ by half the integral over the whole of $\mathbf{q}$-space.
+
+In rewriting (41.2) we also express $w$ in terms of the collision cross-section by
+\[w \dd^3q = |\mathbf{v} - \mathbf{v}'| \dd \sigma.\]
+As already explained in connection with the form (3.9) for the collision integral, we can then suppose that the number of independent integrations has already been decreased by using the law of conservation of energy. Thus the momentum flux in the momentum space of particles of each type is
+\[s_\alpha = \sum \int \left[ f(\mathbf{p}) \frac{\partial f'(\mathbf{p}')}{\partial p_\beta'} - f'(\mathbf{p}') \frac{\partial f(\mathbf{p})}{\partial p_\beta} \right] B_{\alpha\beta} \dd^3p',\tag{41.3}\]
+where
+\[B_{\alpha\beta} = \frac{1}{2} \int q_\alpha q_\beta |\mathbf{v} - \mathbf{v}'| \dd \sigma.\tag{41.4}\]
+It remains to calculate the quantities $B_{\alpha\beta}$ for collisions of particles with Coulomb interaction.
+
+For a deviation through a small angle, the change $\mathbf{q}$ in the momentum of the colliding particles is perpendicular to their relative velocity $\mathbf{v} - \mathbf{v}'$. The tensor $B_{\alpha\beta}$ also is therefore transverse to this vector:
+\[B_{\alpha\beta}(v_\beta - v_\beta') = 0.\tag{41.5}\]
+It may be noted at once that this automatically ensures the vanishing of the fluxes (41.3) for an equilibrium distribution of all the particles. With Maxwellian distributions $f$ and $f'$ (having the same temperature $T$), the integrand in (41.3) becomes
+\[(ff'/T)(v_\beta' - v_\beta)B_{\alpha\beta} = 0.\]
+The vector $\mathbf{v} - \mathbf{v}'$ is also the only vector on which the tensor $B_{\alpha\beta}$ can depend. Such a tensor, transverse to $\mathbf{v} - \mathbf{v}'$, must have the form
+\[B_{\alpha\beta} = \frac{1}{2} B \left[ \delta_{\alpha\beta} - \frac{(v_\alpha - v_\alpha')(v_\beta - v_\beta')}{(\mathbf{v} - \mathbf{v}')^2} \right],\]
+where the scalar
+\[B = B_{\alpha\alpha} = \frac{1}{2} \int q^2 |\mathbf{v} - \mathbf{v}'| \dd \sigma.\]
+Let $\chi$ be the angle of deviation of the relative velocity (in the centre-of-mass system of the two particles). For small values of this angle, the momentum change
+% Source PDF 180
+\origpage{171}%
+has magnitude $q \approx \mu|\mathbf{v} - \mathbf{v}'|\chi$, where $\mu$ is the reduced mass of the particles. Hence
+\[B = \frac{1}{2}\mu^2|\mathbf{v} - \mathbf{v}'|^3 \int \chi^2 \dd \sigma = \mu^2|\mathbf{v} - \mathbf{v}'|^3\sigma_t,\]
+where
+\[\sigma_t = \int (1 - \cos \chi) \dd \sigma \approx \frac{1}{2} \int \chi^2 \dd \sigma\]
+is the transport cross-section. The differential cross-section for small-angle scattering in a Coulomb field is given by the Rutherford formula
+\[\dd \sigma \approx \frac{4(ee')^2 \dd o}{\mu^2(\mathbf{v} - \mathbf{v}')^4 \chi^4} \approx \frac{8\pi(ee')^2\dd\chi}{\mu^2(\mathbf{v} - \mathbf{v}')^4 \chi^3},\tag{41.6}\]
+where $e$ and $e'$ are the charges on the colliding particles. Hence the transport cross-section is
+\[\sigma_t = \frac{4\pi(ee')^2}{\mu^2(\mathbf{v} - \mathbf{v}')^4} L, \quad L = \int \dd \chi / \chi.\tag{41.7}\]
+The value of $B_{\alpha\beta}$ is consequently
+\[B_{\alpha\beta} = \frac{2\pi(ee')^2}{|\mathbf{v} - \mathbf{v}'|} L \left[ \delta_{\alpha\beta} - \frac{(v_\alpha - v'_\alpha)(v_\beta - v'_\beta)}{(\mathbf{v} - \mathbf{v}')^2} \right].\tag{41.8}\]
+The integral $L$ is logarithmically divergent. The divergence at the lower limit has a physical cause---the slowness of the decrease of the Coulomb forces, which leads to a high probability of small-angle scattering. In reality, however, in an electrically neutral plasma the Coulomb field of a particle at sufficiently large distances is screened by other charges; let $\chi_{\min}$ denote the order of magnitude of the smallest angles for which the scattering can still be regarded as Coulomb scattering. The divergence at the upper limit arises simply because all formulae have been written on the assumption of small angles, and cease to be valid when $\chi \sim 1$. Since a logarithm of a large argument is fairly insensitive to small changes in that argument, we can take the limits of integration from estimates of their orders of magnitude, writing
+\[L = \log(1/\chi_{\min}).\tag{41.9}\]
+This quantity is called the \emph{Coulomb logarithm}. It must be stressed at once that such a method of determining it restricts the whole discussion to what is called \emph{logarithmic accuracy}, which neglects quantities small compared not only with the large quantity $1/\chi_{\min}$ but also with its logarithm.
+
+A practical estimate of $\chi_{\min}$ depends on whether the scattering of particles is to be described in classical or quantum-mechanical terms; the expression (41.8) itself is valid in either case, since purely Coulomb scattering is described by the Rutherford formula in both classical and quantum mechanics.\fn{In the quantum case, the exchange effect has to be taken into account in the scattering of like particles (electrons). This effect does not, however, alter the limiting form (41.6) of the cross-section at small angles.}
+
+% Source PDF 181
+\origpage{172}%
+The Coulomb field of a particle in a plasma is screened at distances of the order of the Debye length $a$. In the classical case, $\chi_{\min}$ is defined as the scattering angle for a passage at impact parameter $\sim a$. The corresponding momentum change $q \sim |ee'|/a\bar{v}_{\mathrm{rel}}$, the product of the force $\sim |ee'|/a^2$ and the transit time $\sim a/\bar{v}_{\mathrm{rel}}$. Dividing $q$ by the momentum $\sim \mu\bar{v}_{\mathrm{rel}}$, we have $\chi_{\min} \sim |ee'|/a\mu\bar{v}_{\mathrm{rel}}^2$. The condition for classical scattering is $|ee'|/\hbar\bar{v}_{\mathrm{rel}} \gg 1$; see QM, \S{}127. Thus we have
+\[L = \log(a\mu\bar{v}_{\mathrm{rel}}^2/|ee'|) \quad \text{with} \quad |ee'|/\hbar\bar{v}_{\mathrm{rel}} \gg 1.\tag{41.10}\]
+In the opposite limiting case $|ee'|/\hbar\bar{v}_{\mathrm{rel}} \ll 1$, the scattering must be treated quantum-mechanically, using the Born approximation. The scattering cross-section in this case is expressed in terms of the Fourier component of the scattering potential with wave vector $q/\hbar$. The contribution to this component from the screening charge ``cloud'' (with dimensions $\sim a$) becomes small when $qa/\hbar \geq 1$; this is then the condition for purely Coulomb scattering. The angle $\chi_{\min}$ is therefore found from the condition
+\[q_{\min}a/\hbar \sim \mu\bar{v}\chi_{\min}a/\hbar \sim 1.\]
+In this case, then,
+\[L = \log(\mu a\bar{v}_{\mathrm{rel}}/\hbar) \quad \text{with} \quad |ee'|/\hbar\bar{v}_{\mathrm{rel}} \ll 1.\tag{41.11}\]
+When $|ee'| \sim \hbar\bar{v}_{\mathrm{rel}}$, the expressions (41.10) and (41.11) coincide, of course.
+
+Let us now write the final expression for the fluxes in momentum space by substituting (41.8) in (41.3):
+\[s_\alpha = \sum 2\pi(ee')^2 L \int \left( f \frac{\partial f'}{\partial p'_\beta} - f' \frac{\partial f}{\partial p_\beta} \right) \frac{(\mathbf{v} - \mathbf{v}')^2 \delta_{\alpha\beta} - (v_\alpha - v'_\alpha)(v_\beta - v'_\beta)}{|\mathbf{v} - \mathbf{v}'|^3} \dd^3p'.\tag{41.12}\]
+The corresponding transport equations are
+\[\frac{\partial f}{\partial t} + \mathbf{v} \cdot \frac{\partial f}{\partial \mathbf{r}} + e(\mathbf{E} + \mathbf{v} \times \mathbf{B}/c) \cdot \frac{\partial f}{\partial \mathbf{p}} = -\nabla_{\mathbf p}\cdot\mathbf s,\tag{41.13}\]
+where $e$ is the charge on the particles to which $f$ relates, i.e.~$-e$ for electrons and $ze$ for ions. The collision integral in the logarithmic approximation for a gas with Coulomb interaction between the particles was determined by L. D. Landau (1936).
+
+The validity of the Landau collision integral depends on the fulfilment of certain conditions. The characteristic lengths $1/k$ over which the distribution function varies significantly must be large compared with the screening radius $a$, and the characteristic times $1/\omega$ must be large compared with $a/\bar{v}_{\mathrm{rel}}$\fn{Here, and in all analogous places below, $\bar{v}_{\mathrm{rel}}$ is the mean relative velocity $|\mathbf{v} - \mathbf{v}'|$ of the two particles. If they are of the same type it is the mean value $\bar{v}$; if they are of different types, it is the larger of $\bar{v}$ and $\bar{v}'$.}; in the logarithmic approximation, however, it is sufficient in practice if these conditions are satisfied
+
+% Source PDF 182
+\origpage{173}%
+in the weak form
+\[ka < 1, \quad \omega < \bar{v}_{\text{rel}}/a,\]
+with $<$ in place of $\ll$.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+It has been shown in \S{}34 that, after the perturbations of the electron density with wave vector $\mathbf{k}$ have been removed by Landau damping, the perturbations of the distribution function continue to oscillate as $\e^{-\ii\mathbf k \cdot \mathbf{v}t}$ (34.16). Find the damping of these oscillations by Coulomb collisions at times $t \gg 1/k\bar{v}$.
+
+\solution We seek the distribution function in the form
+\[f = f_0 + \delta f, \quad \delta f = a(t, \mathbf{v}) \e^{-\ii\mathbf k \cdot \mathbf{v}t + \ii\mathbf k \cdot \mathbf{r}}.\tag{1}\]
+where $\delta f$ is the perturbation of the equilibrium-distribution $f_0$, and $a$ is a slowly varying function of the velocity (changing appreciably only over ranges $\sim\bar{v} \gg 1/kt$). On substituting (1) in (41.12), we need retain in the integrand only the term
+\[-f_0(\mathbf{p}') \partial \delta f(\mathbf{p}) / \partial \mathbf{p} \approx (\ii/m) \mathbf{k} t \delta f(\mathbf{p}) f_0(\mathbf{p}');\]
+the remaining terms make only a small contribution, either because the integral is made small by the rapidly oscillating factor $\exp(-\ii\mathbf k \cdot \mathbf{v}' t)$ or because they do not contain the factor $kt \gg 1/\bar{v}$. For the latter reason, too, only the exponential factor need be differentiated in the calculation of $\nabla_{\mathbf p}\cdot\mathbf s$. The transport equation then gives
+\[\partial a / \partial t = -k_\alpha k_\beta b_{\alpha\beta} t^2 a,\]
+where in order of magnitude the coefficients $b_{\alpha\beta} \sim \bar{v}^2 \nu$, with $\nu$ the collision frequency. Hence
+\[a(t, \mathbf{v}) = a_0(\mathbf{v}) \exp\{-\frac{1}{3} k_\alpha k_\beta b_{\alpha\beta} t^3\},\tag{2}\]
+and so the damping time of the oscillations is
+\[\tau_d \sim \nu^{-1/3} (k\bar{v})^{-2/3}.\]
+Since the whole theory of Landau damping is valid only if $k\bar{v} \gg \nu$, we have $\tau_d \ll 1/\nu$. The result (2) is correct if the exponent in it is small compared with the exponent $kvt$ in (1); for this to be so, we must have $t \ll (\nu k\bar{v})^{-1/2}$. In this time, the oscillations are damped by a factor $\exp[-\sqrt{k\bar{v}/\nu}]$.
+
+\section{Energy transfer between electrons and ions}
+
+The large difference between the electron mass $m$ and the ion mass $M$ impedes the transfer of energy between electrons and ions: when a heavy and a light particle collide, the energy of each is almost unchanged. The establishment of equilibrium among the electrons alone and the ions alone therefore takes place considerably more quickly than that between electrons and ions. This may easily give rise to a situation where the electron and ion components of the plasma each have a Maxwellian distribution but with different temperatures $T_e$ and $T_i$, of which $T_e$ is usually the greater.
+
+The difference between the electron and ion temperatures causes an energy transfer between the two components of the plasma, which may be determined as follows (L. D. Landau 1936).
+
+We shall temporarily denote by a prime the quantities pertaining to electrons, leaving unmarked those pertaining to ions. The change in the ion energy per unit
+% Source PDF 183
+\origpage{174}%
+volume and unit time is given by the integral
+\[\dd E/\dd t = \int \epsilon C(f) \dd^3p = - \int \epsilon \nabla_{\mathbf p}\cdot\mathbf s \dd^3p,\]
+or, integrating by parts,
+\[\dd E/\dd t = \int\mathbf s \cdot (\partial \epsilon / \partial\mathbf p) \dd^3p = \int\mathbf s \cdot \mathbf v \dd^3p;\tag{42.1}\]
+the integral over an infinite surface in momentum space is, as usual, zero.
+
+In the sums (41.3) which determine the electron and ion fluxes in momentum space, the only terms remaining are those which correspond to electron-ion collisions; the electron-electron and ion-ion terms are zero for Maxwellian distributions. Substituting in these remaining terms the Maxwellian distributions with temperatures $T'$ and $T$, we obtain for the ion flux
+\[s_\alpha = \int ff' \left( \frac{v_\beta}{T} - \frac{v'_\beta}{T'} \right) B_{\alpha\beta} \dd^3p'.\]
+From (41.5), $B_{\alpha\beta} v'_\beta = B_{\alpha\beta} v_\beta$; making this change and substituting the flux in (42.1), we find
+\[\frac{\dd E}{\dd t} = \left( \frac{1}{T} - \frac{1}{T'} \right) \int \int ff' v_\alpha v_\beta B_{\alpha\beta} \dd^3p \dd^3p'.\tag{42.2}\]
+Since the electrons have small masses, their mean speeds are large compared with those of the ions. We can therefore put $v'_\alpha - v_\alpha \approx v'_\alpha$ in $B_{\alpha\beta}$. Then the quantities $B_{\alpha\beta}$ no longer depend on the $v_\alpha$, and in (42.2) we can carry out the integration over $\dd^3p$:
+\[\int f v_\alpha v_\beta \dd^3p = \frac{1}{3} \delta_{\alpha\beta} N\overline{v^2} = \delta_{\alpha\beta} NT/M.\]
+Thus
+\[\frac{\dd E}{\dd t} = \frac{NT}{M} \left( \frac{1}{T} - \frac{1}{T'} \right) \int f' B \dd^3p'.\tag{42.3}\]
+Finally, substituting here from (41.8) $B = 4\pi e^4 z^2 L / v'$ (where $ze$ is the ion charge), and noting that for a Maxwellian distribution
+\[\int f' \dd^3p' / v' = N' \sqrt{2m/\pi T'},\]
+we obtain
+\[\frac{\dd E}{\dd t} = \frac{4NN'z^2 e^4 \sqrt{2\pi m} L}{MT^{\prime 3/2}} (T' - T).\tag{42.4}\]
+% Source PDF 184
+\origpage{175}%
+The same expression, with the opposite sign, gives the decrease in the energy of the electron component of the plasma, $-\dd E'/\dd t$. Expressing the electron energy per unit volume in terms of the electron temperature by $E' = 3N'T'/2$ and resuming the use of the suffixes $e$ and $i$ for electron and ion quantities, we can write the following final expression for the rate of change of the electron temperature:
+\[\frac{\dd T_e}{\dd t} = -\frac{T_e - T_i}{\tau_{ei}^\epsilon}, \quad \tau_{ei}^\epsilon = \frac{T_e^{3/2}M}{8N_i z^2 e^4 L_e (2\pi m)^{1/2}}.\tag{42.5}\]
+The Coulomb logarithm here is
+\[L_e = \begin{cases} \log(aT_e/ze^2) & \text{for } ze^2/\hbar v_{Te} \gg 1, \\ \log[\sqrt{mT_e}\,a/\hbar] & \text{for } ze^2/\hbar v_{Te} \ll 1. \end{cases}\tag{42.6}\]
+The quantity $\tau_{ei}^\epsilon$ is the relaxation time for the establishment of electron-ion equilibrium.
+
+\section{Mean free path of plasma particles}
+
+We have seen from the derivation in \S{}41 that the transport cross-section $\sigma_t$ (41.7) serves as a collision parameter in the transport equation. It must therefore also occur in the definition of the mean free path.
+
+For electron-electron (\emph{ee}) and electron-ion (\emph{ei}) collisions, the reduced mass $\mu \sim m$, and, since the speeds of the electrons are much greater than those of the ions, we have
+\[\mu(\mathbf{v}_e - \mathbf{v}_i)^2 \sim m v_{Te}^2 \sim T_e.\]
+Hence follows the estimate of the electron mean free path
+\[l_e \sim T_e^2/4\pi e^4 NL_e,\tag{43.1}\]
+with $L_e$ from (42.6). The factors $z$ are omitted from the estimates, it being assumed that $z \sim 1$. The electron mean free time $\tau_e$ (or its reciprocal, the collision frequency $\nu_e$) is
+\[\tau_e \sim 1/\nu_e \sim l_e/v_{Te} \sim T_e^{3/2} m^{1/2}/4\pi e^4 NL_e.\tag{43.2}\]
+Note that
+\[l_e/a_e \sim (1/L_e)(T_e/N^{1/3}e^2)^{3/2},\]
+and $l_e \gg a_e$ by virtue of the condition (27.1) for the plasma to be rarefied. Accordingly, the collision frequency is small in comparison with the electron plasma frequency:
+\[\nu_e \ll v_{Te}/a_e = \Omega_e.\tag{43.3}\]
+% Source PDF 185
+\origpage{176}%
+Similarly, the ion mean free path with regard to ion-ion collisions is
+\[l_i \sim T_i^2/4\pi e^4 NL_i, \quad L_i = \log(aT_i/e^2),\tag{43.4}\]
+where $L_i$ is the Coulomb logarithm with ion quantities in place of electron ones. The corresponding mean free time is
+\[\tau_{ii} \sim 1/\nu_{ii} \sim T_i^{3/2} M^{1/2}/4\pi e^4 NL_i.\tag{43.5}\]
+The quantity $\tau_e$ determines the order of magnitude of the relaxation time for the establishment of local thermal equilibrium of the electron component of the plasma, and $\tau_{ii}$ the corresponding time for the ion component. Since the frequencies $\nu_{ee}$ and $\nu_{ei}$ for $ee$ and $ei$ collisions are of the same order, $\tau_e$ is not the relaxation time for the establishment of equilibrium between the electrons and the ions; it describes only the rate of momentum transfer from the electrons to the ions, not the rate of energy exchange between them. The relaxation time for electron-ion equilibrium is given by the quantity $\tau_{ei}^\epsilon$ determined in \S{}42. A comparison of these various times shows that
+\[\tau_{ee}:\tau_{ii}:\tau_{ei}^\epsilon \sim 1:(M/m)^{1/2}:(M/m).\tag{43.6}\]
+The mean free path can be used to estimate the transport coefficients of the plasma. To estimate the electrical conductivity $\sigma$, we use the familiar elementary ``kinetic theory of gases'' formula. The particles (carriers) with charge $e$ and mass $m$, in free motion during a time $\tau$, acquire from the electric field $E$ an ``ordered'' speed $V \sim \tau e E/m$. The electric current density created by this motion is $j \sim e NV$. The conductivity, which is the proportionality factor between $j$ and $E$, is therefore
+\[\sigma \sim e^2 N \tau/m \sim e^2 N l/m v_T,\tag{43.7}\]
+where $l$, $m$ and $v_T$ are to be taken as the quantities pertaining to the lighter particles, i.e.~the electrons. An estimate using this formula gives
+\[\sigma \sim T_e^{3/2}/e^2 m^{1/2} L_e.\tag{43.8}\]
+The thermal conductivity is estimated similarly with the elementary formula (7.10). Electrons play the main part, and we have $\kappa \sim N_e l_e v_T c_e$ (where $c_e \sim 1$ is the electronic specific heat), whence
+\[\kappa \sim T_e^{5/2}/e^4 m^{1/2} L_e.\tag{43.9}\]
+The viscosity of the plasma, unlike the electrical and thermal conductivities, is due mainly to the movement of the ions, since most of the momentum of the plasma is concentrated in the ion component. Moreover, the momentum of an ion is not much changed by collisions with electrons, and for this reason it is sufficient to consider $ii$ collisions only. From (8.11), the viscosity is estimated as $\eta \sim N_i M l_i v_{Ti}$, whence
+\[\eta \sim M^{1/2} T_i^{5/2}/e^4 L_i.\tag{43.10}\]
+% Source PDF 186
+\origpage{177}%
+The calculation of the coefficients for the expressions (43.8)--(43.10) requires the solution of the linearized transport equation with the Landau collision integral, which can be done only by approximate numerical methods. As an example, in a hydrogen plasma ($z = 1$) the coefficients in the expressions for $\sigma$, $\kappa$ and $\eta$ are respectively 0.6, 0.9 and 0.4.
+
+\section{Lorentzian plasmas}
+
+In calculating the electron contribution to the transport coefficients in a plasma, it is in general necessary to take account of both $ei$ and $ee$ collisions. However, if the ion charge is sufficiently large, $ei$ collisions may have a predominant effect: the $ee$ collision cross-section is proportional to $(e^2)^2$ and the frequency $\nu_{ee}$ of such collisions is proportional also to the electron density $N_e$; similarly, the frequency of $ei$ collisions is proportional to $(ze^2)^2 N_i = e^4 z N_e$, so that $\nu_{ei} \gg \nu_{ee}$ if $z \gg 1$. A plasma in which $ee$ collisions may be neglected in comparison with $ei$ collisions is called a \emph{Lorentzian plasma}. Although this is not a very realistic case, it is interesting both methodologically and for possible application to other systems.\fn{For example, a weakly ionized gas, where $ei$ collisions are replaced by collisions between electrons and neutral atoms.}
+
+Since the ion speeds are small compared with the electron speeds, they may be neglected in the first approximation, i.e.~the ions may be regarded as at rest with a given distribution. In the problem of the behaviour of the plasma in an external electric field there is a preferred direction, that of the field $\mathbf{E}$. If the electron distribution function differs only slightly from the equilibrium form, $f = f_0(p) + \delta f$, the small correction $\delta f$ is linear in the field, i.e.~has the form $\delta f = \mathbf{p} \cdot \mathbf{E}g(p)$. Under these conditions, the electron--ion collision integral has the same form as that of the collision integral in \S{}11 for the problem of diffusion of a light gas in a heavy gas:
+\[C(f) = -\nu_{ei}(v)\delta f,\tag{44.1}\]
+with the speed-dependent \emph{effective collision frequency}
+\[\nu_{ei}(v) = N_i v \sigma_t^{(ei)},\tag{44.2}\]
+and $\sigma_t^{(ei)}$ the transport cross-section for scattering of electrons by ions. With this quantity given by (41.7), and $zN_i = N_e$, we find
+\[\nu_{ei}(v) = 4\pi z e^4 N_e L / m^2 v^3.\tag{44.3}\]
+In the rest of this section we shall write $\nu(v)$ simply, omitting the suffixes $ei$.
+
+Let us now calculate the permittivity of a Lorentzian plasma in a spatially uniform (wave vector $\mathbf{k} = 0$) but periodically varying ($\propto \e^{-\ii \omega t}$) electric field. The correction $\delta f$ to the equilibrium distribution depends on the time in the same manner, and the transport equation for it is
+\[-\ii \omega \delta f - e\mathbf{E} \cdot \partial f_0 / \partial \mathbf{p} + \nu(v)\delta f = 0.\tag{44.4}\]
+% Source PDF 187
+\origpage{178}%
+Noting also that $\partial f_0 / \partial \mathbf{p} = -\mathbf{v}f_0 / T$, we therefore have
+\[\delta f = -(e/T)\mathbf{E} \cdot \mathbf{v}f_0 / [\nu(v) - \ii \omega].\tag{44.5}\]
+The permittivity is found by means of the relation (29.4): $-\ii \omega \mathbf{P} = \mathbf{j}$, or
+\[-\ii \omega(\epsilon - 1)\mathbf{E}/4\pi = -e \int \mathbf{v} \delta f \dd^3p.\tag{44.6}\]
+Substitution of (44.5) and averaging over the directions of $\mathbf{v}$ (with $\langle v_\alpha v_\beta \rangle = \frac{1}{3} \delta_{\alpha\beta} v^2$), we obtain
+\[\epsilon(\omega) = 1 - \frac{4\pi e^2}{3\omega T} \int \frac{v^2 f_0 \dd^3p}{\omega + \ii\nu(v)}.\tag{44.7}\]
+In the limit $\omega \gg \nu$,\fn{The symbol $\nu$ (without argument) means the value of $\nu(v)$ for $v = v_T$. In the present case, $\nu = 4\pi ze^4 N_e L / m^{1/2} T^{3/2}$.} this gives
+\[\epsilon(\omega) = 1 - \frac{4\pi e^2 N_e}{m\omega^2} + \ii \frac{4\pi e^2 N_e}{3\omega^3 T} \langle v^2 \nu(v) \rangle,\tag{44.8}\]
+where the averaging is over the Maxwellian electron distribution. Calculating the mean value for $\nu(v)$ as in (44.3), we obtain
+\[\epsilon(\omega) = 1 - \frac{\Omega_e^2}{\omega^2} + \ii \frac{4\sqrt{2\pi}}{3} \frac{ze^4 L N_e}{T^{3/2} m^{1/2}} \frac{\Omega_e^2}{\omega^3} \quad (\omega \gg \nu).\tag{44.9}\]
+However, the range of validity of this formula also has an upper limit given by the general condition (41.4) for the logarithmic approximation in the collision integral to be applicable, $\omega \ll v_{Te}/a_e = \Omega_e$ (the frequency must be small in comparison with the electron plasma frequency).\fn{The calculation of $\epsilon''$ for $\omega \gg \Omega_e$ is discussed in \S{}48.}
+
+Formula (44.9) has a special significance, since it is valid for any (not only large) values of $z$. When $\omega \gg \nu$, the collisions cause only small corrections, and so the $ei$ and $ee$ collisions may be treated independently. In the absence of ions, a uniform electric field would cause only a shift of the electrons as a whole, and collisions in such a system could not cause dissipation (represented by the imaginary part $\epsilon''$ of the permittivity); under such conditions, the dissipation is due only to the $ei$ collisions taken into account in (44.9).
+
+In the opposite limiting case, when $\omega \ll \nu$, the permittivity is
+\[\epsilon = \ii \cdot 4\pi\sigma/\omega, \quad \sigma = (e^2 N_e / 3T) \langle v^2 / \nu(v) \rangle.\tag{44.10}\]
+The quantity $\sigma$ in this limiting expression is the static conductivity of the plasma; see ECM, \S{}58. The calculation with $\nu(v)$ from (44.3) gives
+\[\sigma = \frac{4\sqrt{2}}{\pi^{3/2}} \frac{T^{3/2}}{ze^2 L m^{1/2}}.\tag{44.11}\]
+% Source PDF 188
+\origpage{179}%
+The same result could, of course, also be reached by a direct calculation of the electric current density
+\[\mathbf{j} = -e \int \mathbf{v} \delta f \dd^3p,\]
+with $\delta f$ from (44.5) (with $\omega = 0$).
+
+We shall also calculate the other transport coefficients for a Lorentzian plasma, which are related to its behaviour in a constant ($\omega = 0$) electric field and a temperature gradient. Let us first recall the definition of these coefficients (see ECM, \S{}25).
+
+The conditions of thermal equilibrium require, as we know, not only the constancy of temperature but also that of $\mu + U$ throughout the medium, where $\mu$ is the chemical potential of the particles and $U$ their energy in the external field. In the present case, we are concerned with equilibrium with respect to the electrons, so that $\mu$ is to be taken as their chemical potential, and $U = -e\varphi$, where $\varphi$ is the electric field potential. Accordingly, the electric current $\mathbf{j}$ and the dissipative energy flux $\mathbf{q}'$ are simultaneously zero only if $T = \text{constant}$ and $\mu - e\varphi = \text{constant}$, i.e.~$\nabla T = 0$, $\nabla \mu + e\mathbf{E} = 0$. The expressions for $\mathbf{j}$ and $\mathbf{q}'$ are written as follows, satisfying the condition stated:
+\[\mathbf{E} + \frac{1}{e} \nabla \mu = \frac{1}{\sigma} \mathbf{j} + \alpha \nabla T,\tag{44.12}\]
+\[\mathbf{q}' = \mathbf{q} - (\varphi - \mu/e)\mathbf{j} = \alpha T \mathbf{j} - \kappa \nabla T.\tag{44.13}\]
+Here $\sigma$ is the electrical conductivity of the medium, $\kappa$ the thermal conductivity, $\alpha$ the thermoelectric coefficient; the relation between the coefficients of $\nabla T$ in (44.12) and $\mathbf{j}$ in (44.13) follows from Onsager's principle. The quantity $(\varphi - \mu/e)\mathbf{j}$ which is subtracted from the total energy flux is the convective energy flux.\fn{The relations (44.12) and (44.13) are written with a different notation in ECM, \S{}25, where $\varphi$ and $\mathbf{E}$ stood for $\varphi - \mu/e$ and $\mathbf{E} + \nabla \mu/e$. That definition is permissible in the phenomenological approach, but not appropriate in the kinetic theory, where $-e\mathbf{E}$ must be the force acting on the electron.}
+
+To calculate the transport coefficients, we start from the transport equation
+\[-e\mathbf{E} \cdot \frac{\partial f_0}{\partial \mathbf{p}} + \mathbf{v} \cdot \frac{\partial f_0}{\partial \mathbf{r}} = -\nu(v)\delta f.\tag{44.14}\]
+Substituting the equilibrium distribution in the form\fn{The use of the same letter $\epsilon$ to denote both the permittivity and the electron energy $\frac{1}{2}mv^2$ is unlikely to cause any misunderstanding.}
+\[f_0 = \exp[(\mu - \epsilon)/T],\tag{44.15}\]
+we find
+\[\delta f = -\frac{f_0}{T\nu(v)} (e\mathbf{E} + \nabla \mu) \cdot \mathbf{v} + f_0 \frac{\mu - \epsilon}{T^2\nu(v)} \mathbf{v} \cdot \nabla T.\tag{44.16}\]
+The thermoelectric coefficient is calculated from the coefficient in the equation
+% Source PDF 189
+\origpage{180}%
+$\mathbf{j} = -\alpha\sigma\nabla T$ with $\mathbf{E} + \nabla\mu/e = 0$. We write
+\[\begin{aligned}\mathbf{j} &= -e \int \mathbf{v} \delta f \dd^3p \\ &= -\frac{e}{T^2} \int f_0 \frac{\mu - \epsilon}{\nu(v)} \mathbf{v}(\mathbf{v} \cdot \nabla T) \dd^3p,\end{aligned}\]
+and find after the averaging over directions
+\[\alpha = \frac{N_e e}{3\sigma T^2} \left\langle \frac{v^2(\mu - \epsilon)}{\nu(v)} \right\rangle = \frac{1}{eT} \left\{ \mu - \frac{\langle v^2 \epsilon / \nu(v) \rangle}{\langle v^2 / \nu(v) \rangle} \right\}.\tag{44.17}\]
+Calculation with $\nu(v)$ from (44.3) gives\fn{In classical statistical physics, the chemical potential contains a term of the form $\xi T$ with an indefinite constant $\xi$ (corresponding to the indefinite additive constant in the entropy). This in turn gives an indefinite constant $\xi/e$ in $\alpha$. The indefiniteness does not, however, influence any observable effects, since such terms $(\xi/e)\nabla T$ cancel on the two sides of (44.12). If $f_0$ is written in the form (44.15), this fixes the choice of the constant $\xi$; $\mu = T \log[N_e/(2\pi m T)^{3/2}]$.}
+\[\alpha = \frac{1}{e} \left( \frac{\mu}{T} - 4 \right).\tag{44.18}\]
+To calculate the thermal conductivity we note that for $\mathbf{j} = 0$ we must have $\mathbf{E} + \nabla\mu/e = \alpha\nabla T$. Substituting this value in (44.16), with $\alpha$ from (44.18), gives
+\[\delta f = \frac{f}{T\nu(v)} \left( 4 - \frac{\epsilon}{T} \right) \mathbf{v} \cdot \nabla T.\]
+With this function, the calculation of the energy flux
+\[\mathbf{q} = \int \mathbf{v} \epsilon \delta f \dd^3p\]
+leads to
+\[\kappa = \frac{N_e}{3T^2} \left\langle \frac{v^2 \epsilon (4T - \epsilon)}{\nu(v)} \right\rangle\tag{44.19}\]
+and finally
+\[\kappa = \frac{16\sqrt{2}}{\pi^{3/2}} \frac{T^{5/2}}{ze^4 L m^{1/2}}.\tag{44.20}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the collisional part of the damping of electron plasma waves.
+
+\solution If the imaginary part of the permittivity is small, the contributions to it from Landau damping and from collisions are additive. Then $\epsilon$ is given by (44.9), and equating it to zero gives $\omega = \Omega_e - \ii\gamma$, where the damping ratio is
+\[\gamma = \frac{\nu_{ei}}{3\sqrt{(2\pi)}} = \frac{2\sqrt{(2\pi)}}{3} \frac{ze^4 L N_e}{m^{1/2} T_e^{3/2}}.\]
+
+% Source PDF 190
+\origpage{181}%
+The ratio
+\[\gamma/\Omega_e=(\sqrt{2}zL/3)(e^2 N_e^{1/3}/T_e)^{3/2}\ll1\]
+by virtue of the condition for the plasma to be rarefied, and this justifies the use of (44.9).
+
+\section{Runaway electrons}
+
+The rapid decrease of the Coulomb cross-section with increasing speed of the colliding particles has the result, as we shall see, that in an electric field, however weak, the distribution function of sufficiently fast electrons in a plasma is highly distorted.
+
+An electron moving at the thermal speed $v$ in an electric field $E$ acquires during its mean free time a directed speed
+\[V \sim eEl/mv \sim eEl/mvN_e\sigma_t(v) \sim v^3mE/4\pi e^3 LN_e,\]
+with the cross-section $\sigma_t$ from (41.7). For $v > v_c$, where
+\[v_c = (4\pi N_e e^3 L/mE)^{1/2}, \tag{45.1}\]
+we have $V \sim v$, and for $v > v_c$ the mean free path and time are governed by the speed $V$. The momentum acquired by the electron in the mean free time is then
+\[eEl/V \sim eEl/VN_e\sigma_t(V) \sim V^3 m^2 E/4\pi e^3 LN_e \sim mV(V/v_c)^2.\]
+The momentum transferred by the electron at the end of its free path is $\sim mV$. Hence we see that electrons with sufficiently high speeds will be accelerated without limit; these are called \emph{runaway electrons}. If $v_c \gg (T_e/m)^{1/2}$, the phenomenon will be observed only in the tail of the Maxwellian distribution; the electric field must then satisfy the condition
+\[E \ll E_c = 4\pi e^3 LN_e/T_e. \tag{45.2}\]
+Under these circumstances the problem of runaway electrons may be solved as a stationary one. The majority of the electrons, whose distribution is Maxwellian, act as a large reservoir from which a small steady flux moves towards high energies.\fn{The phenomenon of runaway electrons was pointed out by H. Dreicer (1958); the quantitative theory given here is due to A. V. Gurevich (1960).}
+
+It is evident, from the fact that the runaway electrons result from directed acceleration by the electric field, that they move chiefly at small angles $\theta$ to the direction of the field. If, however, we seek to calculate only the flux of runaway electrons, their distribution function need not be determined completely; it is sufficient to find the energy distribution $\bar{f}$ averaged over angles.
+
+The transport equation for the electron momentum distribution in the electric field is
+\[\frac{\partial f}{\partial t} - e\mathbf{E} \cdot \frac{\partial f}{\partial \mathbf{p}} + \nabla_{\mathbf p}\cdot \mathbf{s} = 0, \tag{45.3}\]
+% Source PDF 191
+\origpage{182}%
+where $\mathbf{s}$ is the collisional flux in momentum space. In spherical polar coordinates $p, \theta, \varphi$ in momentum space, with the polar axis along the force $-e\mathbf{E}$, we have
+\[\begin{aligned} -e\mathbf{E} \cdot \partial f / \partial \mathbf{p} &= eE[\cos \theta \partial f / \partial p - (\sin \theta / p) \partial f / \partial \theta] \\ &= eE \left[ \frac{\cos \theta}{p^2} \frac{\partial}{\partial p} (p^2 f) - \frac{1}{p \sin \theta} \frac{\partial}{\partial \theta} (f \sin^2 \theta) \right]. \end{aligned}\]
+The divergence of the flux is
+\[\nabla_{\mathbf p}\cdot \mathbf{s} = \frac{1}{p^2} \frac{\partial}{\partial p} (p^2 s_p) + \frac{1}{p \sin \theta} \frac{\partial}{\partial \theta} (s_\theta \sin \theta).\]
+We average (45.3) over angles, i.e.~multiply by $2\pi \sin \theta \dd \theta/4\pi$ and integrate. All terms containing $\partial/\partial \theta$ disappear, and the factor $\cos \theta$ may in the first approximation be replaced by unity. We thus obtain for the averaged function $\bar{f}$ the equation
+\[\frac{\partial \bar{f}}{\partial t} + \frac{eE}{p^2} \frac{\partial}{\partial p} (p^2 \bar{f}) + \frac{1}{p^2} \frac{\partial}{\partial p} (p^2 \overline{s_p}) = 0.\tag{45.4}\]
+This contains only the radial component of the flux in momentum space, which is related to the energy transfer in collisions. The contribution to it from $ei$ collisions is evidently small in comparison with that from $ee$ collisions.
+
+Since the runaway electrons are only a very small fraction of the total, in calculating the flux $s_p$ we need consider only their collisions with the main mass of Maxwellian electrons (not with one another), whose speeds are much less than those of the runaway electrons. Under these conditions there is no need to calculate $s_p$ afresh; we can write by direct analogy with (22.5)
+\[s_p = -T_e \nu_{ee}(v) m \left[ \frac{\partial f}{\partial p} + \frac{p}{m T_e} f \right],\tag{45.5}\]
+where $\nu_{ee}(v) = 4\pi e^4 N_e L / m^2 v^3$ is the frequency of Coulomb collisions between fast and slow electrons (cf.~(44.3)).\fn{In deriving (22.5), we used only the smallness of the energy transfer in collisions, and that of the target particle speed relative to the incident electron speed. To change to the present case, we need only replace $M$ in (22.5) by $m$ and take as the mean free path $l$ that for $ee$ collisions.} Since the expression (45.5) refers to electrons with speeds $v \sim v_c$, we have for the Coulomb logarithm
+\[L = \log(m v_c^2 a / e^2).\tag{45.6}\]
+The quantity
+\[\overline{S_p} = \overline{s_p} + eE \bar{f}\tag{45.7}\]
+is seen from the form of (45.4) to be the total radial flux (from collisions and from the action of the field) in momentum space. According to the foregoing discussion, the distribution of runaway electrons may be sought in a stationary form, i.e.~the time
+% Source PDF 192
+\origpage{183}%
+derivative in the transport equation (45.4) may be neglected. Then
+\[4\pi p^2 \bar{S}_p = \text{constant} \equiv n_{\text{run}}.\tag{45.8}\]
+This equation, with $\bar{s}_p$ given by (45.5), is a differential equation determining the distribution function $\bar{f}$. The constant $n_{\text{run}}$ gives the required total number of runaway electrons per unit time and volume.
+
+We use the dimensionless variable $u$ and constant $b$ defined by
+\[u = p/p_c, \quad b = E/E_c, \quad p_c = (mT_e/b)^{1/2}.\tag{45.9}\]
+Then equation (45.8) becomes
+\[-\frac{b}{u} \frac{\dd \bar{f}}{\dd u} - (1-u^2)\bar{f} = C,\tag{45.10}\]
+where the constant $C$ differs from $n_{\text{run}}$ by a constant factor. Since we assume the field $E \ll E_c$, the parameter $b \ll 1$; in the present problem, this is the small parameter which gives the order of the approximation.\fn{In particular, analysis of the angular part of the transport equation shows that the directions of motion of the runaway electrons lie in the range of angles $\theta \sim b^{1/4}$.}
+
+The solution of (45.10) is
+\[\bar{f} = F - CF \int_0^u (u/F) \dd u,\tag{45.11}\]
+where
+\[F = \frac{N_e}{(2\pi m T_e)^{3/2}} \exp \left\{ \frac{1}{2b} (\frac{1}{2}u^4 - u^2) \right\}\tag{45.12}\]
+is the solution of the homogeneous equation. The normalization factor in $F$ is determined from the condition that as $u \rightarrow 0$ the function $\bar{f}$ should become the Maxwellian distribution
+\[f_0 = \frac{N_e}{(2\pi m T_e)^{3/2}} \exp(-u^2/2b).\]
+As $u \rightarrow \infty$, the function $F$ increases without limit, whereas $\bar{f}(u)$ must remain finite. Hence we have the condition $\bar{f}/F \rightarrow 0$ as $u \rightarrow \infty$, from which the constant $C$ is found:\fn{The formulation of the boundary conditions here is analogous to that in \S{}24.}
+\[C = \frac{N_e}{(2\pi m T_e)^{3/2}} \left[ \int_0^\infty \exp \left\{ -\frac{1}{2b} (\frac{1}{2}u^4 - u^2) \right\} u \dd u \right]^{-1}.\tag{45.13}\]
+The integral is calculated by the saddle-point method, the exponent being expanded near its maximum at $u = 1$. This yields the following dependence of the number of runaway electrons per unit time and volume on the field $E$:
+\[n_{\text{run}} \sim N_e \nu_{ee} (v_{Te}) \exp(-E_c/4E).\tag{45.14}\]
+% Source PDF 193
+\origpage{184}%
+The coefficient of the exponential here is only dimensionally correct; a more accurate calculation would go beyond the approximation being used and call for a more accurate solution of the transport equation from the start.
+
+\section{Convergent collision integrals}
+
+The transport equation with the Landau collision integral allows problems of plasma physics to be solved only with logarithmic accuracy: the large argument of the Coulomb logarithm is not fully determined. This uncertainty is due to the divergence of the integrals at large and small scattering angles. As already mentioned, the divergence at large angles has no fundamental significance: it results only from the expansion in powers of the momentum transfer $q$, and does not occur in the Boltzmann collision integral itself. The divergence at small angles is due to neglecting the screening effect of the plasma on the scattering of particles by one another in it. To calculate the collision integral to a higher than logarithmic accuracy, we must consistently take account of screening throughout, and not only when determining the range of integration in the Coulomb logarithm.
+
+It has been noted in \S{}41 that the conditions for the collision integral with screened interaction between charged particles to be applicable require that the distribution functions should not vary greatly in times $\sim a/\bar{v}_{\mathrm{rel}}$ and over distances $\sim a$. These same conditions enable us to treat the screening of the charges macroscopically as the result of dielectric polarization of the plasma.
+
+We shall consider the problem in two limiting cases: (1) when the Born approximation of quantum mechanics can be applied to particle collisions, (2) when the collision process is quasi-classical.
+
+\subsection*{The Born case}
+
+The first case occurs when
+\[|ee'|/\hbar\bar{v}_{\mathrm{rel}} \ll 1.\tag{46.1}\]
+The influence of the dielectric medium on particle scattering is most clearly expressed in the language of the diagram technique. In the Born approximation, the scattering of two particles is described (in the non-relativistic case) by the diagram\fn{As in \S{}41, the unprimed and primed quantities refer to the two colliding particles (which may be of the same or different types).}
+\[\vcenter{\hbox{\input{figures/eq46-2}}}\tag{46.2}\]
+
+% Source PDF 194
+\origpage{185}%
+in which the broken line corresponds to the function $4\pi/q^2$, the Fourier component of the Coulomb potential of a unit charge ($\mathbf q$ being the momentum transferred in scattering). The only effect of the medium is to replace this function by the potential component in the medium, $4\pi/q_\alpha q_\beta \epsilon_{\alpha\beta}$, where $\epsilon_{\alpha\beta}(\omega, \mathbf q/\hbar)$ is the permittivity tensor of the medium, and $\hbar\omega$ is the energy transferred; cf.~SP 2, \S{}85. The scattering amplitude correspondingly contains an extra factor $q^2/q_\alpha q_\beta \epsilon_{\alpha\beta}$, and the cross-section contains the squared modulus of this. Thus
+\[\dd \sigma = \dd \sigma_{\mathrm{Ru}} q^4/|\epsilon_{\alpha\beta} q_\alpha q_\beta|^2.\tag{46.3}\]
+For simplicity, we shall henceforward assume the plasma to be isotropic. Then the tensor $\epsilon_{\alpha\beta}$ reduces to two scalars $\epsilon_t$ and $\epsilon_l$, and the product $\epsilon_{\alpha\beta} q_\alpha q_\beta = \epsilon_l q^2$ involves only one of these; we shall omit the suffix $l$, and denote by $\epsilon$ the longitudinal permittivity.
+
+Thus the scattering cross-section becomes
+\[\dd \sigma = \dd \sigma_{\mathrm{Ru}}/|\epsilon(\omega, q/\hbar)|^2,\tag{46.4}\]
+where $\dd \sigma_{\mathrm{Ru}}$ is the ordinary Rutherford cross-section for scattering in a vacuum.\fn{In the scattering of identical particles (through angles that are not small), $\dd \sigma_{\mathrm{Ru}}$ is to be taken as the Coulomb scattering cross-section with exchange effects (see QM, \S{}137).} Note also that the energy transferred in a collision is related to the momentum transfer by
+\[\hbar\omega = \mathbf q \cdot \mathbf V,\tag{46.5}\]
+where $\mathbf V$ is the velocity of the centre of mass of the colliding particles.\fn{This is easily shown by expressing the velocities $\mathbf v$ and $\mathbf v'$ of the particles in terms of $\mathbf V$ and the velocity $\mathbf v - \mathbf v'$ of their relative motion, and using the fact that $\mathbf V$ and $|\mathbf v - \mathbf v'|$ are unchanged in scattering.} The magnitude of the vector $\mathbf q$ is related to the scattering angle $\chi$ in the centre-of-mass system by the usual formula
+\[q = 2\mu |\mathbf v - \mathbf v'| \sin \frac{1}{2}\chi,\tag{46.6}\]
+where $\mu = mm'/(m + m')$.
+
+The collision integral which automatically gives a correct treatment of large and small scattering angles, and is free from divergence, is obtained by substituting (46.4) in the usual Boltzmann integral (cf.~(3.9)):
+\[C(f) = \sum \int \{f(\mathbf p + \mathbf q)f'(\mathbf p' - \mathbf q) - f(\mathbf p)f'(\mathbf p')\} \frac{|\mathbf v - \mathbf v'| \dd \sigma_{\mathrm{Ru}}}{|\epsilon(\omega, q/\hbar)|^2} \dd^3p';\tag{46.7}\]
+the summation is over all types of particle to which the primed quantities refer.
+
+The transport equation with the collision integral (46.7) is very complicated, not only because the integrand cannot be expanded in powers of $\mathbf q$, but because the permittivity of the plasma is itself defined in terms of the distribution functions sought. An important simplification is attainable only in the case of a slight departure from equilibrium, when the transport equation can be linearized. Then the permittivity is to be calculated with the equilibrium distribution functions, and so is independent of the corrections sought.
+
+% Source PDF 195
+\origpage{186}%
+\subsection*{The quasi-classical case}
+
+Let us now go to the opposite limiting case, where
+\[|ee'|/\hbar\bar{v}_{\mathrm{rel}} \gg 1\tag{46.8}\]
+and the quasi-classical approximation is applicable to the scattering of particles. In this case, we cannot take into account the effect of the medium on the scattering in the same manner for small and large scattering angles (as was possible in the Born case); it is necessary to consider these two ranges separately and then join the results at intermediate angles.
+
+The field of a charge $e$ moving with velocity $\mathbf{v}$ in a dielectric medium is given by the equation
+\[\nabla\cdot \mathbf{D} = 4\pi e\delta(\mathbf{r} - \mathbf{v}t).\]
+In Fourier components, this gives for the field potential\fn{The derivation of (46.9) assumes a linear relation between $\mathbf{D}$ and $\mathbf{E}$, and therefore a sufficiently weak field. This condition is certainly satisfied (in a slightly non-ideal gas) at distances $r \geq a$, from which arises the divergence that is to be eliminated by the use of formula (46.9). These distances correspond to values of $k \leq 1/a$, for which the permittivity is considerably different from unity.}
+\[\varphi_{\mathbf{k}} = \frac{4\pi e}{k^2\epsilon(\mathbf{k} \cdot \mathbf{v}, k)} \e^{-\ii \mathbf{k} \cdot \mathbf{v}t}.\tag{46.9}\]
+For small scattering angles, the change in the momentum of the particle is given (see \emph{Mechanics}, \S{}20) by the classical formula
+\[\mathbf{q} = -\int (\partial U/\partial \mathbf{r}) \dd t,\tag{46.10}\]
+where $U$ is the interaction energy of the two particles, and the integration is taken along the straight path $\mathbf{r} = \boldsymbol{\rho} + \mathbf{v}'t$ ($\boldsymbol{\rho}$ being the impact parameter vector).\fn{It does not matter whether $\mathbf{q}$ is calculated as the change in momentum of each of the colliding particles, or as the change in momentum of their relative motion.} Expressing the energy $U = e'\varphi$ as a Fourier integral:
+\[U = 4\pi e e' \int \frac{\e^{\ii \mathbf{k} \cdot \mathbf{r} - \ii\omega t}}{k^2\epsilon(\omega, k)} \frac{\dd^3k}{(2\pi)^3},\tag{46.11}\]
+with $\omega = \mathbf{k} \cdot \mathbf{v}$, and substituting in (46.10), we obtain
+\[\mathbf{q} = -4\pi\ii e e' \int \frac{\dd^3k}{(2\pi)^3} \left\{ \frac{\mathbf{k} \e^{\ii \mathbf{k} \cdot \boldsymbol{\rho}}}{k^2\epsilon(\omega, k)} \int_{-\infty}^{\infty} \e^{-\ii \mathbf{k} \cdot (\mathbf{v} - \mathbf{v}')t} \dd t \right\}.\]
+The inner integral gives $2\pi\delta(k_{\parallel})/|\mathbf{v} - \mathbf{v}'|$, where $k_{\parallel}$ is the component of the vector $\mathbf{k}$ in the
+% Source PDF 196
+\origpage{187}%
+direction of $\mathbf{v} - \mathbf{v}'$. Then, eliminating the delta function by integration over $\dd k_\parallel$, we find
+\[\mathbf{q} = -\frac{4\pi\ii ee'}{|\mathbf{v} - \mathbf{v}'|} \int \frac{\mathbf{k}_{\perp} \e^{\ii \mathbf{k}_{\perp} \cdot \boldsymbol{\rho}}}{k_{\perp}^2 \epsilon(\omega, k_{\perp}) (2\pi)^2} \dd^2 k_{\perp}\tag{46.12}\]
+where $\mathbf{k}_{\perp}$, like $\boldsymbol{\rho}$, is a two-dimensional vector in the plane perpendicular to $\mathbf{v} - \mathbf{v}'$. The frequency is
+\[\omega = \mathbf{k}_{\perp} \cdot \mathbf{v} = \mathbf{k}_{\perp} \cdot \mathbf{V}.\tag{46.13}\]
+In the rest of this section we shall omit the suffix $\perp$ and denote by $\mathbf{k}$ this two-dimensional vector.
+
+We now calculate from (46.12) the quantities
+\[B_{\alpha\beta} = \frac{1}{2} \int q_{\alpha} q_{\beta} |\mathbf{v} - \mathbf{v}'| \dd^2 \rho,\tag{46.14}\]
+which appear in the collision integral when it is expanded in powers of the small quantity $\mathbf{q}$; the cross-section $\dd \sigma$ in (41.4) is here written as the impact area $\dd^2 \rho$. Writing the product of two integrals (46.12) as a double integral over $\dd^2 k \dd^2 k'$, we carry out the integration over $\dd^2 \rho$ by means of the formula
+\[\int \e^{\ii \boldsymbol{\rho} \cdot (\mathbf{k} + \mathbf{k}')} \dd^2 \rho = (2\pi)^2 \delta(\mathbf{k} + \mathbf{k}').\]
+The integration over $\dd^2 k'$ then simply removes the delta function, leaving
+\[B_{\alpha\beta} = \frac{2e^2 e^{\prime 2}}{|\mathbf{v} - \mathbf{v}'|} \int \frac{k_\alpha k_\beta \dd^2 k}{k^4 |\epsilon(\mathbf{k} \cdot \mathbf{V}, k)|^2}\tag{46.15}\]
+where we have also used the fact that $\epsilon(-\omega, k) = \epsilon^*(\omega, k)$ by (28.9). These integrals converge for small $k$, since $|\epsilon|^{-2} \rightarrow 0$ as $\omega, k \rightarrow 0$.\fn{The elimination of the divergence due to Coulomb field screening in the Landau collision integral is due to R. Balescu (1960) and A. Lenard (1960). The completely convergent expression (46.7) was given by A. A. Rukhadze and V. P. Silin (1961).}
+
+Equation (46.15) involves the permittivity at the non-zero frequency $\omega = \mathbf{k} \cdot \mathbf{V}$; it is therefore sometimes said to take account of \emph{dynamic screening}. The integrand in (46.15) depends on the direction of $\mathbf{V}$ through the argument $\mathbf{k} \cdot \mathbf{V}$ of the function $\epsilon$. This dependence disappears when the integral is calculated in the logarithmic approximation, in which the integration is limited to the range from $k \sim 1/a$ to $k \sim \mu v^2 / |ee'|$. The most important values of $k$ in the integral are those far from both these limits; in that range, $|\epsilon|^2 = 1$, and the integral reduces to $\int k_{\alpha} k_{\beta} \dd^2 k / k^4$. Averaging the integrand over all directions of $\mathbf{k}$ in the plane perpendicular to $\mathbf{v} - \mathbf{v}'$, we return to the previous expression (41.8) with $L = \int \dd k / k$.
+
+To eliminate the divergence at large momentum transfers we must, as already mentioned, join the collision integral expanded in powers of $\mathbf{q}$ to the unexpanded integral (J. Hubbard 1961, O. Aono 1962).
+
+% Source PDF 197
+\origpage{188}%
+Let us consider the difference
+\[C_{\mathrm{cl}}(f) - C_B(f),\tag{46.16}\]
+where $C_{\mathrm{cl}}$ is the required convergent collision integral, and $C_B$ is given by (46.7), which in the Born case is the correct collision integral, but here has only an auxiliary role.
+
+We divide the range of variation of the scattering angle into two parts: (I) $\chi < \chi_1$, (II) $\chi > \chi_1$, where $\chi_1$ is chosen so that
+\[|ee'|/\mu a \bar{v}_{\mathrm{rel}}^2 \ll \chi_1 \ll 1.\tag{46.17}\]
+In classical scattering through small angles in a Coulomb field, the scattering angle $\chi$ is related to the impact parameter $\rho$ by
+\[\rho = 2|ee'|/\mu(\mathbf{v} - \mathbf{v}')^2\chi.\]
+Hence the value $\chi = \chi_1$ corresponds, with the condition (46.17), to $\rho = \rho_1 \ll a$, so that the screening at this distance is unimportant and the scattering may in fact be regarded as purely Coulomb scattering. The same applies to the whole of the range $\rho < \rho_1$, i.e.~$\chi > \chi_1$. The scattering cross-section in this range consequently has the Rutherford form, and the corresponding contribution to the collision integral is
+\[C_{\mathrm{cl}}^{\mathrm{II}}(f) = \sum \int_{\chi > \chi_1} [f(\mathbf{p} + \mathbf{q})f'(\mathbf{p}' - \mathbf{q}) - f(\mathbf{p})f'(\mathbf{p}')]|\mathbf{v} - \mathbf{v}'| \dd \sigma_{\mathrm{Ru}}.\]
+The contribution from the range $\chi > \chi_1$ to the integral (46.7) is exactly similar: in that range, $q > q_1$, and by the condition (46.8)
+\[q_1/\hbar \sim \mu \bar{v}_{\mathrm{rel}}\chi_1/\hbar \gg |ee'|/\hbar \bar{v}_{\mathrm{rel}}a \gg 1/a,\]
+so that we may put $|\epsilon|^2 = 1$ in (46.7). Thus a contribution to the difference (46.16) arises only from the range $\chi < \chi_1$ ($\rho > \rho_1$), which remains to be considered.
+
+Throughout this range, the momentum transfer is small, and so the collision integral may be expanded in powers of $\mathbf{q}$. The quantities $B_{\alpha\beta}$ which appear in the expanded $C_{\mathrm{cl}}$ are calculated as the integrals (46.14) with $\mathbf{q}$ from (46.12). The contribution to these integrals from the range $\rho > \rho_1$ is
+\[(B_{\alpha\beta})_{\mathrm{cl}}^{\mathrm{I}} = \frac{(ee')^2}{2\pi^2|\mathbf{v} - \mathbf{v}'|} F_{\alpha\beta},\]
+\[F_{\alpha\beta} = \int_{\rho_1}^{\infty} \dd^2\rho \left( \int_0^{\infty} \frac{\ii k_{\alpha}\e^{\ii\mathbf k\cdot\boldsymbol{\rho}}}{k^2\epsilon} \dd^2k \int_0^{\infty} \frac{\ii k_{\beta}\e^{\ii\mathbf k\cdot\boldsymbol{\rho}}}{k^2\epsilon} \dd^2k \right),\tag{46.18}\]
+where the limits in the double integrals (over $\dd^2\rho$ and $\dd^2k$) are conventionally shown
+% Source PDF 198
+\origpage{189}%
+by the limits for $\rho$ and $k$. We can rewrite the $F_{\alpha\beta}$ identically as
+\[\begin{aligned} F_{\alpha\beta} = & \int_0^\infty \dd^2\rho \left( \int_0^{q_1/\hbar} \dots \dd^2k \right)_\alpha \left( \int_0^{q_1/\hbar} \dots \dd^2k \right)_\beta \\ & - \int_0^{\rho_1} \dd^2\rho \left( \int_0^{q_1/\hbar} \dots \dd^2k \right)_\alpha \left( \int_0^{q_1/\hbar} \dots \dd^2k \right)_\beta \\ & + \int_{\rho_1}^{\infty} \dd^2\rho \left( \int_0^\infty \dots \dd^2k \right)_\alpha \left( \int_{q_1/\hbar}^{\infty} \dots \dd^2k \right)_\beta \\ & + \int_{\rho_1}^{\infty} \dd^2\rho \left( \int_{q_1/\hbar}^{\infty} \dots \dd^2k \right)_\alpha \left( \int_0^{q_1/\hbar} \dots \dd^2k \right)_\beta. \end{aligned}\tag{46.19}\]
+The first term here, when transformed as in the derivation of (46.15), gives a contribution to (46.18)
+\[\frac{2(ee')^2}{|\mathbf{v} - \mathbf{v}'|} \int_0^{q_1/\hbar} \frac{k_\alpha k_\beta}{k^4 |\epsilon|^2} \dd^2k.\]
+This expression is the same as would be obtained by an expansion of the integral (46.7) taken over the range $\chi < \chi_1$;\fn{The Rutherford cross-section for scattering through small angles, expressed in terms of $q$, is
+\[\dd \sigma_{\mathrm{Ru}} = \frac{4(ee')^2}{q^4 |\mathbf{v} - \mathbf{v}'|^2} \dd^2q,\]
+if we use the formulae $q \approx \mu |\mathbf{v} - \mathbf{v}'| \chi$, $\dd o \approx \dd^2 q / \mu^2 (\mathbf{v} - \mathbf{v}')^2$.} it therefore makes no contribution to the difference (46.16).
+
+To transform the remaining terms in (46.19), we note that we may put $\epsilon = 1$ in their integrands: the integrals then remain convergent, and their values are determined by the range $k \sim q_1/\hbar$, in which $ka \gg 1$ and therefore $|\epsilon| \approx 1$. It is also important that, by virtue of the condition (46.8),
+\[q_1 \rho_1 / \hbar = 2|ee'|/\hbar v_{\mathrm{rel}} \gg 1;\tag{46.20}\]
+we need therefore retain only the terms that remain finite as $q_1 \rho_1 / \hbar \rightarrow 0$. In this limit, the third and fourth terms in (46.19) vanish. Thus there remains only
+\[(B_{\alpha\beta})_{\mathrm{cl}}^{\mathrm{I}} - (B_{\alpha\beta})_B^{\mathrm{I}} = -\frac{(ee')^2}{2\pi^2 |\mathbf{v} - \mathbf{v}'|} \int_0^{\rho_1} \dd^2\rho \left( \int_0^{q_1/\hbar} \ii k_\alpha \e^{\ii\mathbf k\cdot\boldsymbol{\rho}} \frac{\dd^2k}{k^2} \int_0^{q_1/\hbar} \ii k_\beta \e^{\ii\mathbf k\cdot\boldsymbol{\rho}} \frac{\dd^2k}{k^2} \right),\tag{46.21}\]
+where the suffixes $cl$ and $B$ signify that the values of $B_{\alpha\beta}$ relate to the expansions of the integrals $C_{\mathrm{cl}}$ and $C_B$ respectively.
+
+Each of the two integrals over $\dd^2k$ is parallel to the vector $\rho$; after integration over these directions (in the plane perpendicular to $\mathbf{v} - \mathbf{v}'$), we obtain for the difference (46.21) the expression (41.8) with the opposite sign and
+\[L = \int_0^{\rho_1} \rho \dd \rho \left[ \frac{\ii}{2\pi} \int_0^{q_1/\hbar} \int_0^{2\pi} \cos \varphi \cdot \e^{\ii k\rho \cos \varphi} \dd \varphi \dd k \right]^2.\]
+
+% Source PDF 199
+\origpage{190}%
+Using the familiar integral representation of the Bessel functions, and the equation $J'_0(x) = -J_1(x)$, we can rewrite this integral as
+\[\begin{aligned} L &= \int_0^{\rho_1} \rho \, \dd \rho \left[ \int_0^{q_1/\hbar} J_1(k\rho) \, \dd k \right]^2 \\ &= \int_0^{\rho_1 q_1/\hbar} [J_0(x) - 1]^2 \frac{\dd x}{x}, \end{aligned}\]
+or, integrating by parts,
+\[L = \log(q_1 \rho_1 / \hbar) + 2 \int_0^\infty J_1(x) [J_0(x) - 1] \log x \, \dd x.\]
+Here we have used the fact that the parameter $\rho_1 q_1 / \hbar$ (which does not involve the auxiliary quantity $\chi_1$) is large; accordingly, the upper limit is replaced by infinity in the remaining integral, and in the first term we put $J_0(q_1 \rho_1 / \hbar) \approx 0$. With the values
+\[\begin{aligned} \int_0^\infty J_1(x) \log x \, \dd x &= -C + \log 2, \\ \int_0^\infty J_0(x) J_1(x) \log x \, \dd x &= \frac{1}{2}(\log 2 - C), \end{aligned}\]
+where $C = 0.577\dots$ is Euler's constant ($\gamma = \e^C = 1.78\dots$), and with (46.20), we have finally
+\[L = \log \frac{\gamma |ee'|}{\hbar |\mathbf v - \mathbf v'|}\tag{46.22}\]
+The total result of these calculations is that in the quasi-classical case the collision integral without divergence may be expressed as
+\[C_{\mathrm{cl}}(f) = C_B(f) - C_L(f),\tag{46.23}\]
+where $C_B$ is given by (46.7), and $C_L$ is the Landau collision integral with the Coulomb logarithm (46.22). It must be emphasized that, in the latter, $|\mathbf v - \mathbf v'|$ is the exact variable, not the mean value $\bar{v}_{\mathrm{rel}}$.
+
+Because of the approximations made in the derivation, this result is of course valid only with ``improved logarithmic'' accuracy: the transport equation with the collision integral (46.23) enables us to improve the accuracy of the calculations only as regards determining the exact coefficient in the argument of the large logarithm. To this accuracy, the quantity $\hbar$ naturally drops out of all the results; in (46.23) it acts only as an auxiliary parameter.
+
+\problems
+
+\problem In the Born case with improved logarithmic accuracy, calculate the imaginary part of the permittivity of a singly charged ($z = 1$) equilibrium ($T_i = T_e$) plasma for frequencies $\omega \gg \nu_{ei}$.
+
+% Source PDF 200
+\origpage{191}%
+\solution In calculating $\epsilon''$ when $\omega \gg \nu$, we need consider only $ei$ collisions, as explained in connection with the derivation of (44.8). Since the collision integral (46.7) differs from the usual Boltzmann integral only by the factor $|\epsilon|^{-2}$ in front of $\dd \sigma_{\text{Ru}}$, the required $\epsilon''$ can be calculated by means of the same formula (44.8):
+\[\epsilon''(\omega) = \frac{4\pi e^2 N_i N_e}{3T\omega^3} (v_e^3(\sigma_t)_i)_e,\tag{1}\]
+where $(...)_e$ and $(...)_i$, denote averaging over the equilibrium distribution of electron velocities $v_e$ and ion velocities $v_i$ respectively. The only difference from the calculations in \S{}44 is that $\sigma_t$ is now defined as
+\[\sigma_t = \int (1 - \cos \chi) |\epsilon(\mathbf{q} \cdot \mathbf{v}_i/\hbar, q/\hbar)|^{-2} \dd \sigma_{\text{Ru}},\tag{2}\]
+and that $\sigma_t$ has to be averaged over the ion velocities (which of course are not negligible here); in the argument $\omega = \mathbf{q} \cdot \mathbf{V}/\hbar$ of the function $\epsilon$, the velocity of the centre of mass of the electron and the ion has been replaced, as an approximation, by the velocity of the ion. The Rutherford cross-section is written as
+\[\dd \sigma_{\text{Ru}} = \frac{(ze^2)^2 m^2}{4p_e^4} \cdot \frac{2\pi \sin \chi \dd \chi}{\sin^4 \frac{1}{2}\chi} = \frac{8\pi(ze^2)^2 m^2}{p_e^2 q^3} \dd q,\tag{3}\]
+where
+\[q = 2p_e \sin \frac{1}{2} \chi, \quad 1 - \cos \chi = q^2/2p_e^2, \quad 0 \leq q \leq 2p_e.\]
+and $p_e = mv_e$ is the electron momentum.
+
+The function $\epsilon(\omega, q/\hbar) - 1$ is determined by (31.11), and consists of electronic and ionic parts. Since its argument in (2) $\hbar\omega = \mathbf{q} \cdot \mathbf{v}_i \ll qv_e$, the electronic part may be taken with $\omega = 0$. Then
+\[\epsilon(\mathbf{q} \cdot \mathbf{v}_i/\hbar, q/\hbar) - 1 = (\hbar^2/q^2 a_e^2)\{2 + F(v_{iq}/\sqrt{2}v_{Ti})\},\tag{4}\]
+where $v_{iq}$ is the component of $\mathbf{v}_i$ along $\mathbf q$, and we have used the fact that $a_i = a_e$ if $z = 1$.
+
+Substitution of (3) and (4) in (2) and an obvious change of variables gives
+\[(\sigma_t)_i = \frac{2\sqrt{\pi}e^4}{p_e^4} \int_0^{4p_e^2a_e^2/\hbar^2} \int_0^\infty \frac{\zeta \e^{-\xi^2} \dd \xi \dd \zeta}{[\zeta + 2 + F'(\xi)]^2 + [F''(\xi)]^2},\]
+where $F = F' + \ii F''$. The integration over $\dd \zeta$ is elementary; in substituting the limits, we must note that $\hbar^2/p_e^2 a_e^2 \ll 1$, and reject all terms $\sim \hbar^2/p_e^2 a_e^2$ and those of higher orders. The result is
+\[(\sigma_t)_i = (4\pi e^4/m^2 v_e^4) [\log(2mv_e a_e/\hbar + A)],\tag{5}\]
+where
+\[A = \frac{1}{\sqrt{\pi}} \int_0^\infty \e^{-\xi^2} \left\{ \frac{2 + F'}{F''} \left[ \tan^{-1} \frac{2 + F'}{F''} - \frac{1}{2}\pi \right] - \frac{1}{2} \log[(2 + F')^2 + F^{\prime \prime 2}] \right\} \dd \xi.\]
+Here we have used the fact that $F'$ and $F''$ are respectively even and odd functions. A numerical calculation gives $A = -0.69$.
+
+The averaging in (1) is carried out by means of the formulae
+\[\begin{gathered} (v^{-1}) = (2m/\pi T)^{1/2}, \\ \left\langle \frac{\log v}{v} \right\rangle = \left( \frac{m}{2\pi T} \right)^{1/2} \left[ \log \frac{2T}{m} - C \right], \end{gathered}\]
+C being Euler's constant. The final result is
+\[\begin{gathered} \epsilon'' = \frac{4\sqrt{(2\pi)}}{3} \frac{e^4 N_e}{T^{3/2} m^{1/2}} \frac{\Omega_e^2}{\omega^3} L_B, \quad L_B = \log \frac{\alpha_B(mT)^{1/2} a_e}{\hbar}, \\ \log \alpha_B = \frac{3}{2} \log 2 - \frac{1}{2} C + A = \log 1.06 \end{gathered}\tag{6}\]
+(V. I. Perel' and G. M. Éliashberg 1961).
+
+\problem The same as Problem 1, but in the quasi-classical case.
+
+% Source PDF 201
+\origpage{192}%
+\solution From (46.23) the expression for $\sigma_t$ in the quasi-classical case is found by subtracting $\log(\gamma e^2/\hbar v)$ from the logarithm in (5):
+\[(\sigma_t)_i = \frac{2\pi e^4}{m^2 v_e^4} \left[ \log \frac{2mv_e^2 a_e}{\gamma e^2} + A \right].\tag{7}\]
+For $\epsilon''$, we get formula (6), with the logarithm $L_B$ replaced by
+\[L_{\mathrm{cl}} = \log(Ta_e\alpha_{\mathrm{cl}}/e^2), \quad \log \alpha_{\mathrm{cl}} = 2 \log 2 - 2C + A = \log 0.63.\tag{8}\]
+\problem Determine with improved logarithmic accuracy the rate of energy transfer from electrons to ions in a singly charged ($z = 1$) plasma, assuming the temperature difference between the electrons and the ions to be small ($\delta T = T_e - T_i \ll T_e$).\fn{This problem was discussed by R. R. Ramazashvili, A. A. Rukhadze and V. P. Silin (1962).}
+
+\solution Since the ratio $m/M$ is small (and therefore so is the energy transfer per event), it is clear from the start that the equation for the electron distribution function reduces to one of the Fokker--Planck type. It is (see \S{}21)
+\[\frac{\partial f_e}{\partial t} = \frac{1}{p_e^2} \frac{\partial}{\partial p_e} \left\{ p_e^2 B(p_e) \left[ \frac{\partial f_e}{\partial p_e} + \frac{v_e}{T_i} f_e \right] \right\}.\]
+We multiply by $p_e^2/2m$ and integrate over $4\pi p_e^2 \dd p_e$. After integrating by parts, we find as the rate of change of the electron energy
+\[\frac{\dd E_e}{\dd t} = - \int B v_e \left[ \frac{\partial f_e}{\partial p_e} + \frac{v_e}{T_i} f_e \right] \dd^3 p_e.\]
+Assuming the electron distribution function Maxwellian, and the temperature difference small, we have
+\[\begin{aligned} \frac{\dd E_e}{\dd t} &= \left( \frac{1}{T_e} - \frac{1}{T_i} \right) \int B v_e^2 f_e \dd^3 p_e \\ &\approx - (\delta T/T^2) N_e (B v_e^2)_e. \end{aligned}\tag{9}\]
+The coefficient $B$, as in (21.11), is expressed in terms of the mean square of the change in the electron momentum in a collision with an ion:
+\[B = \frac{\Sigma(\Delta p_e)^2}{2\delta t} = \frac{1}{2} N_i v_e \int ((\Delta p_e)^2)_i \dd \sigma.\tag{10}\]
+The value of $\Delta p_e$ is given by (46.5):
+\[\Delta p_e \approx -\mathbf V\cdot\mathbf q/v_e \approx -\mathbf v_i\cdot\mathbf q/v_e \equiv v_{iq}q/v_e.\]
+Substituting in (10) and thence in (9), and using the relation between $q$ and the scattering angle $\chi$ from Problem 1, we get
+\[\dd E_e/\dd t = - (\delta T/T^2) N m^2 (v_e^3 (v_{iq}^2 \sigma_t)_i)_e \quad (N_i = N_e \equiv N).\tag{11}\]
+Formula (11) is exactly analogous to (1) in Problem 1, and the subsequent calculations are therefore practically identical. In the Born case,
+\[(v_{iq}^2 \sigma_t)_i = \frac{4\pi e^4 T}{m^2 M v_e^4} \left[ \log \frac{2mv_e a_e}{\hbar} + A_1 \right],\]
+where $A_1$ is an integral which differs from $A$ in Problem 1 by having an additional factor $2\xi^2$ in the integrand, a numerical calculation gives $A_1 = -0.52$. The averaging over electron velocities is as in Problem 1. The final result is
+\[\frac{\dd E_e}{\dd t} = - \frac{4\sqrt{2\pi m} N^2 e^2}{M T^{3/2}} L_B \delta T, \quad L_B = \log(\beta_B(mT)^{1/2} a_e/\hbar),\tag{12}\]
+% Source PDF 202
+\origpage{193}%
+where
+\[\log \beta_B = \frac{1}{2} \log 2 - \frac{1}{2} C + A_1 = \log 1.26.\]
+Similarly, in the quasi-classical case, we obtain an expression in the same form (12) but with $L_B$ replaced by
+\[L_{\mathrm{cl}} = \log(Ta_e \beta_{\mathrm{cl}} / e^2), \quad \log \beta_{\mathrm{cl}} = 2 \log 2 - 2C + A_1 = \log 0.75.\tag{13}\]
+Formulae (12) and (13) refine the results of \S{}42 by determining (for the case of a small temperature difference) the numerical factor in the argument of the logarithm in (42.6).
+
+\section{Interaction via plasma waves}
+
+In some cases, the inclusion of dynamic screening of the Coulomb interaction of particles in a plasma not only refines the argument of the Coulomb logarithm, but also leads to qualitatively new effects. To investigate these, we can put the collision integral in a form that gives the exact contribution from small-angle scattering, but only with logarithmic accuracy the contribution from large-angle scattering.
+
+In the quasi-classical case, the large scattering angles ($\chi \sim 1$) arise from small impact parameters:
+\[\rho \lesssim |ee'| / \mu \bar{v}_{\mathrm{rel}}^2.\]
+The required collision integral has the Landau form, with the $B_{\alpha\beta}$ from (46.15):
+\[B_{\alpha\beta} = \frac{2(ee')^2}{|\mathbf{v} - \mathbf{v}'|} \int \frac{k_\alpha k_\beta \dd^2 k}{k^4 |\epsilon(\mathbf{k} \cdot \mathbf{V}, k)|^2},\tag{47.1}\]
+where the integration is taken over the range up to
+\[k_{max} \sim \mu \bar{v}_{\mathrm{rel}}^2 / |ee'|.\tag{47.2}\]
+In the opposite (Born) case, the required form of the collision integral is found by expanding the integrand in (46.7) in powers of $q$. The result is again a Landau integral, with the $B_{\alpha\beta}$ given by the same formula (47.1), except that
+\[k_{max} \sim \mu \bar{v}_{\mathrm{rel}} / \hbar;\tag{47.3}\]
+the value of $k$ is $q/\hbar$ for a momentum transfer $q \sim \mu \bar{v}_{\mathrm{rel}}$. Let us mention once more that the physical significance of the cut-off at large $k$ is the same in the classical and Born cases: it takes place at scattering angles $\chi \sim 1$. The different relations between $k$ and $\chi$ in the two cases lead, however, to different expressions for $k_{max}$.
+
+The Landau collision integral with the $B_{\alpha\beta}$ from (47.1) is called the \emph{Bulescu-Lenard integral}.\fn{The formal derivation of this integral will be given at the end of \S{}51.} We can rewrite (47.1) in a form more convenient for the subsequent analysis:
+\[B_{\alpha\beta} = 2(ee')^2 \int_{-\infty}^{\infty} \int_{k \leq k_{max}} \delta(\omega - \mathbf{k} \cdot \mathbf{v}) \delta(\omega - \mathbf{k} \cdot \mathbf{v}') \frac{k_\alpha k_\beta \dd^3 k \dd \omega}{k^4 |\epsilon(\omega, \mathbf{k})|^2},\tag{47.4}\]
+% Source PDF 203
+\origpage{194}%
+where the integration is now over three-dimensional (instead of two-dimensional) vectors $\mathbf{k}$. The two delta functions in the integrand ensure the equality $\mathbf{k} \cdot \mathbf{v} = \mathbf{k} \cdot \mathbf{v}'$, i.e.~that $\mathbf{k}$ is transverse to $\mathbf{v} - \mathbf{v}'$. The integration over $\omega$ replaces the argument $\omega$ in $\epsilon(\omega, k)$ by the necessary value $\omega = \mathbf{k} \cdot \mathbf{v} = \mathbf{k} \cdot \mathbf{v}' = \mathbf{k} \cdot \mathbf{V}$.
+
+Note that the factor $|\epsilon(\omega, k)|^{-2}$ in the integrand in (47.4) becomes infinite for values of $\omega = \mathbf{k} \cdot \mathbf{V}$ and $\mathbf{k}$ such that $\epsilon(\omega, k) = 0$, i.e.~for values corresponding to the dispersion relation for longitudinal plasma waves. These values of $\mathbf{k}$ may make a large contribution to the collision integral. This contribution may be physically described as the result of interaction between particles by their emission and absorption of plasma waves. The effect will be considerable, however, only if the plasma contains sufficiently many particles whose speeds are comparable with or greater than the phase velocity $v_{ph} = \omega/k$ of the waves, since only such particles can satisfy the necessary relation $\omega = \mathbf{k} \cdot \mathbf{V}$.
+
+Let us consider a plasma in which the electrons and ions have different temperatures $T_e$ and $T_i$. When $T_e \approx T_i$, only electron plasma waves with phase velocity $v_{ph} \gg v_{Te}$ can propagate in the plasma without appreciable damping; the number of electrons that can ``exchange'' waves in this case is therefore exponentially small.
+
+If $T_e \gg T_i$, however, ion-sound waves also are able to propagate in the plasma; their phase velocity satisfies the inequalities
+\[v_{Ti} \ll \omega/k \ll v_{Te}.\tag{47.5}\]
+These waves can make an important contribution to the collision integral between electrons (V. P. Silin 1962).
+
+Let $B_{\alpha\beta}^{(pl)}$ denote the part due to this effect in the electron-electron quantities $B_{\alpha\beta}^{(ee)}$. It arises from the range of integration in (47.4) that lies near the root of $\epsilon(\omega, k) = 0$ corresponding to the dispersion relation for ion-sound waves. This root $\omega(k)$ has a small imaginary part (the damping ratio of the wave); when $\omega$ has real values in the range of integration, the real part of the function $\epsilon = \epsilon' + \ii\epsilon''$ passes through zero, while the imaginary part remains small. Using formula (30.9), we write the factor $|\epsilon|^{-2}$ in the integrand in (47.4) as
+\[\frac{1}{|\epsilon|^2} = \frac{1}{\epsilon^{\prime 2} + \epsilon^{\prime \prime 2}} = \frac{\pi}{|\epsilon''|} \delta(\epsilon').\]
+For the electron-electron collision integral, the velocities $\mathbf{v}$ and $\mathbf{v}'$ in (47.4) relate to electrons, and because of the inequality $\omega \ll kv_{Te}$ the terms $\omega$ may be omitted from the arguments of the two delta functions. Thus the relevant part of $B_{\alpha\beta}^{(ee)}$ is
+\[B_{\alpha\beta}^{(pl)} = 2\pi e^4 \int_{-\infty}^{\infty} \int \delta(\mathbf{k} \cdot \mathbf{v}) \delta(\mathbf{k} \cdot \mathbf{v}') \delta(\epsilon') \frac{k_\alpha k_\beta \dd^3 k \dd \omega}{k^4 |\epsilon''(\omega, k)|},\tag{47.6}\]
+the integration over $\dd^3 k$ being over the range (47.5) for a given $\omega$.
+
+We can transform the integral over $\dd^3 k$ to new variables
+\[\kappa = \mathbf{k} \cdot \mathbf{n}, \quad k_1 = \mathbf{k} \cdot \mathbf{v}, \quad k_2 = \mathbf{k} \cdot \mathbf{v}',\]
+% Source PDF 204
+\origpage{195}%
+where $\mathbf n$ is a unit vector along $\mathbf{v} \times \mathbf{v}'$. Direct calculation of the Jacobian of the transformation shows that $\dd^3k$ is replaced by $\dd \kappa \dd k_1 \dd k_2 / |\mathbf{v} \times \mathbf{v}'|$. The integration over $\dd k_1 \dd k_2$ removes the delta functions (which make $k_1 = k_2 = 0$), and then $\mathbf{k} = \kappa \mathbf{n}$. The variable $\kappa$ takes both positive and negative values; with integration over positive values only, we write
+\[B_{\alpha\beta}^{(pl)} = \frac{2\pi e^4 n_\alpha n_\beta}{|\mathbf{v} \times \mathbf{v}'|} 2 \int \int_{-\infty}^{\infty} \frac{\delta[\epsilon'(\omega, \kappa)]}{\kappa^2 |\epsilon''(\omega, \kappa)|} \dd \omega \dd \kappa.\tag{47.7}\]
+The permittivity of a two-temperature plasma in the ion-sound wave region (47.5) is given by\fn{See (33.3). The ionic contribution to $\epsilon''$ is also included in (47.8). Although it is exponentially small in the region (47.5), it determines the range of integration in (47.9) below.}
+\[\left. \begin{aligned} \epsilon' &= 1 - \Omega_i^2 / \omega^2 + 1/k^2 a_e^2, \\ \epsilon'' &= \sqrt{\frac{\pi}{2}} \frac{\omega}{k^3} \left\{ \frac{\Omega_e^2}{v_{Te}^3} + \frac{\Omega_i^2}{v_{Ti}^3} \exp(-\omega^2 / 2k^2 v_{Ti}^2) \right\}. \end{aligned} \right\}\tag{47.8}\]
+The main contribution to the integral over $\dd \kappa$ in (47.7) comes (as will be confirmed by the subsequent calculation) from the range $a_e \kappa \gg 1$; the last term in $\epsilon'(\omega, \kappa)$ is therefore negligible. Since
+\[\delta(1 - \Omega_i^2 / \omega^2) = \frac{1}{2} \Omega_i [\delta(\omega - \Omega_i) + \delta(\omega + \Omega_i)],\]
+the integration over $\dd \omega$ in (47.7) gives
+\[B_{\alpha\beta}^{(pl)} = n_\alpha n_\beta \frac{4\pi e^4 \Omega_i}{|\mathbf{v} \times \mathbf{v}'|} \int \frac{\dd \kappa}{\kappa^2 \epsilon''(\Omega_i, \kappa)},\]
+or, substituting the expression for $\epsilon''$ and using the variable $\xi = \kappa^2 a_i^2$,
+\[B_{\alpha\beta}^{(pl)} = n_\alpha n_\beta \frac{2\sqrt{(2\pi)} e^4 v_{Te} a_e^2}{|\mathbf{v} \times \mathbf{v}'| a_i^2} \int \frac{\dd \xi}{1 + \exp(-1/2\xi + \frac{1}{2}L_1)},\tag{47.9}\]
+where
+\[L_1 = \log(\Omega_i^4 v_{Te}^6 / \Omega_e^4 v_{Ti}^6) = \log(z^2 M T_e^3 / m T_i^3).\tag{47.10}\]
+Because of the conditions (47.5), the integration in (47.9) must be taken over the range $(\Omega_i a_i / \Omega_e a_e)^2 \ll \xi \ll 1$. Since the integral converges for small $\xi$, the lower limit may be taken as zero.
+
+As $L_1 \rightarrow \infty$, the integral in (47.9) tends to zero; assuming that $L_1$ is fairly large, we shall calculate it in the logarithmic approximation, i.e.~take only the first term in the expansion in powers of $1/L_1$. The main contribution to the integral comes from the range where the exponential term in the denominator is negligible. For this, we must have $-1/2\xi + \frac{1}{2}L_1 > 1$, i.e.~the integral is to be taken from 0 to $1/(L_1 - 1) \approx 1/L_1$,
+% Source PDF 205
+\origpage{196}%
+which gives simply $1/L_1$.\fn{In the range that is important in the integral, $\xi \sim 1/L_1$, i.e.~$\kappa \sim 1/a_i L_1^{1/2}$. Then $\kappa a_e \sim a_e / a_i L_1^{1/2} \sim (T_e / T_i L_1)^{1/2} \gg 1$, in accordance with the assumption made above.} The final result is therefore
+\[B_{\alpha\beta}^{(pl)} = n_{\alpha} n_{\beta} \frac{2\sqrt{(2\pi)}e^4 z v_{Te} T_e}{|\mathbf v \times \mathbf v'| T_i L_1}.\tag{47.11}\]
+The total value of the $B_{\alpha\beta}^{(pl)}$ in the electron--electron collision integral is found by adding (47.11) to the ordinary Coulomb expression (41.8), with the Debye length
+\[a = (a_e^{-2} + a_i^{-2})^{-1/2} \approx a_i\]
+in the argument of the Coulomb logarithm $L$. The contribution (47.11) of the plasma waves becomes predominant when
+\[z T_e / T_i L L_1 \gg 1.\tag{47.12}\]
+\section{Plasma absorption in the high-frequency limit}
+
+The frequency range in which the formula (44.9) is valid for the imaginary part of the plasma permittivity is limited by the inequalities $\Omega_e \gg \omega \gg \nu_e$. The first inequality is the general condition for the collision integral with screened Coulomb interaction to be applicable. Let us now consider the limit opposite to this, for which
+\[\omega \gg \Omega_e.\tag{48.1}\]
+We can note immediately that here the real part $\epsilon'$ of the permittivity is certainly close to unity, and the imaginary part $\epsilon''$ is small.
+
+Dissipation of the energy of the variable external field is caused by $ei$ collisions, whose duration is of the order of, or less than, the period of the field. This means that, for $\omega \gg \Omega_e$, collisions will be important which occur at distances $\sim v_{Te} / \omega \ll v_{Te} / \Omega_e = a_e$. At such distances the Coulomb field of the ions is not screened, and the collisions are therefore purely two-particle ones, not multi-particle as they essentially are when the interaction is screened. Under these conditions, the individual field energy absorption events become processes inverse to bremsstrahlung in pair collisions of charged particles. This enables us to use the principle of detailed balancing to express $\epsilon''$ in terms of the bremsstrahlung cross-section (V. L. Ginzburg 1949).
+
+The dissipation $Q$ of the electromagnetic field energy per unit volume of the medium and per unit time is expressed in terms of $\epsilon''$ by (30.5). In order to relate this quantity to the bremsstrahlung cross-section, we assume that the field is created by a monochromatic plane wave in which the energy density is
+\[\mathcal{E} = (\overline{E^2} + \overline{H^2})/8\pi = |\mathbf{E}|^2/8\pi;\]
+% Source PDF 206
+\origpage{197}%
+in the latter expression, it is assumed that $\mathbf E$ is expressed as a complex quantity (cf.~the third footnote to \S{}30). Since the permittivity is nearly unity, we put here $\epsilon = 1$. Then formula (30.5) may be written
+\[Q = \omega\epsilon'' \mathcal{E}.\tag{48.2}\]
+On the other hand, the dissipation is equal to the difference between the energy $Q_{\text{abs}}$, absorbed in electron-ion collisions and the energy radiated in these collisions. That is, the energy $Q_{\text{st}}$ of the stimulated (not the spontaneous) emission, which generates photons coherent with the original field and in that sense indistinguishable from it.
+
+The cross-section for spontaneous emission of a photon, i.e.~the ordinary bremsstrahlung, may be written as
+\[\dd \sigma_{\text{sp}} = \frac{w(\mathbf{p}', \mathbf{p})}{v} \delta(\epsilon - \epsilon' - \hbar\omega) \frac{\dd^3k}{(2\pi)^3} \dd^3p',\tag{48.3}\]
+where $\mathbf{k}$ is the photon wave vector, $\mathbf{p}$ and $\mathbf{p}'$ the initial and final momenta of the electron. The product $N_i v \dd \sigma_{\text{sp}}$, where $N_i$ is the number density of ions, is the probability per unit time for the electron to undergo emission of a photon; the function $w(\mathbf{p}', \mathbf{p})$ depends also on the polarization of the photon emitted. Integrating over the directions of $\mathbf{p}'$ and $\mathbf{k}$, and summing over the polarizations of the photon, we obtain the frequency-differential bremsstrahlung cross-section $\dd \sigma_\omega$; the delta function in (48.3) is removed by integration with respect to $\epsilon' = p^{\prime 2}/2m$. Thus
+\[\dd \sigma_\omega = (4m^2 v' / \pi v c^3) \bar{w} \omega^2 \dd \omega,\]
+where $\bar{w}(\mathbf{p}, \mathbf{p}')$ is the value of $w(\mathbf{p}, \mathbf{p}')$ averaged over the directions of $\boldsymbol{\nu}$ and $\mathbf{p}'$; this value is independent of the polarization of the photon, and hence the summation over the latter amounts to multiplication by 2. With the ``effective emission'' $\kappa_\omega$ defined by
+\[\hbar\omega \dd \sigma_\omega = \kappa_\omega \dd \omega,\]
+we can then write
+\[\bar{w} = (\pi v c^3 / 4m^2 v' \hbar\omega^3) \kappa_\omega.\tag{48.4}\]
+The stimulated emission cross-section differs from (48.3) only by the factor $N_{\mathbf k\mathbf e}$, the number of photons in the quantum state with wave vector $\mathbf{k}$, and polarization $\mathbf e$ parallel to $\mathbf E$ (see RQT, \S{}44). Hence the total energy of the stimulated emission is
+\[Q_{\text{st}} = N_i \sum_{\mathbf e} \int N_{\mathbf k\mathbf e} \hbar\omega w(\mathbf{p}', \mathbf{p}) f(\mathbf{p}) \delta(\epsilon - \epsilon' - \hbar\omega) \frac{\dd^3k}{(2\pi)^3} \dd^3p \dd^3p',\]
+where $f(\mathbf{p})$ is the electron distribution function. We shall take this function to be Maxwellian, depending only on the magnitude $p$. Averaging over the directions of $\mathbf{p}$
+% Source PDF 207
+\origpage{198}%
+and $\mathbf p'$, and noting that from the monochromaticity of the field
+\[\sum_{\mathbf e} \int N_{\mathbf k\mathbf e} \frac{\dd^3k}{(2\pi)^3} = \mathcal{E}/\hbar\omega,\]
+we can write
+\[Q_{\mathrm{st}} = N_i \mathcal{E} \int \bar{w} f(p) \delta(\epsilon - \epsilon' - \hbar\omega) \dd^3p \dd^3p'.\tag{48.5}\]
+The energy absorbed in the inverse transitions with change of electron momentum $\mathbf p' \rightarrow \mathbf p$ (inelastic electron scattering in the electromagnetic field) is calculated similarly. According to the principle of detailed balancing, the probability functions $w$ which determine the cross-sections for the direct and reverse processes are equal. We therefore get an expression for $Q_{\mathrm{abs}}$ that differs from (48.5) only in that the distribution function $f(p)$ is replaced by $f(p')$. The dissipation $Q = Q_{\mathrm{abs}} - Q_{\mathrm{st}}$; a comparison with (48.2) shows that
+\[\epsilon'' = (N_i/\omega) \int \bar{w} [f(p') - f(p)] \delta(\epsilon - \epsilon' - \hbar\omega) \dd^3p \dd^3p'.\tag{48.6}\]
+We shall consider only frequencies such that
+\[\hbar\omega \ll T.\tag{48.7}\]
+Then the difference $p' - p$ is small, and we can put
+\[f(p') - f(p) = -(\dd f/\dd \epsilon)\hbar\omega = (\hbar\omega/T)f(p),\]
+and in the remaining factors $p = p'$. Substituting this in (48.6) and expressing $\bar{w}$ in terms of $\kappa_\omega$ by (48.4), we finally obtain the following expression for the imaginary part of the permittivity:
+\[\epsilon''(\omega) = N_i N_e (\pi^2 c^3 / T \omega^3) \langle v \kappa_\omega \rangle,\tag{48.8}\]
+where the angle brackets denote averaging over the Maxwellian distribution of electrons.
+
+Let us apply this formula in two limiting cases: the quasi-classical case and the Born case. In the first of these, i.e.~when
+\[ze^2/\hbar v \gg 1,\tag{48.9}\]
+the frequency range $\omega \gg \Omega_e$ can be reduced further to
+\[m v_{Te}^3 / ze^2 \gg \omega \gg \Omega_e.\tag{48.10}\]
+The quantity on the left is the reciprocal of the electron time of flight at a distance from the ion such that the scattering angle is of the order of unity. It is easily seen that (48.7) necessarily follows from the conditions (48.9) and (48.10). In the
+% Source PDF 208
+\origpage{199}%
+quasi-classical case the effective emission at the frequencies (48.10) in a collision between an electron and an ion at rest is given by
+\[\kappa_\omega = (16z^2e^6/3v^2c^3m^2) \log(2mv^3/\gamma\omega ze^2),\tag{48.11}\]
+where $\gamma = \e^C = 1.78 \dots$, and $C$ is Euler's constant; see \emph{Fields} (70.21). Substituting in (48.8) and carrying out the averaging we obtain\fn{Using the result that
+\[\int_0^\infty \e^{-x} \log x \, \dd x = -C.\]}
+\[\epsilon'' = \frac{4\sqrt{(2\pi)}}{3} \frac{ze^4 N_e}{T^{3/2} m^{1/2}} \frac{\Omega_e^2}{\omega^3} \log \frac{2^{5/2} T^{3/2}}{\gamma^{5/2} \omega ze^2 m^{1/2}}.\tag{48.12}\]
+In the Born case, i.e.~when $ze^2/\hbar v \ll 1$, the effective emission at frequencies $\hbar\omega \ll T$ is given by\fn{See \emph{RQT} (92.16). In going from this formula to (48.14), we have also used the fact that when $\hbar\omega \ll T = mv_{Te}^2$ the electron loses only a small part of its energy by radiation.}
+\[\kappa_\omega = (16z^2e^6/3v^2c^3m^2) \log(2mv^2/\hbar\omega).\tag{48.13}\]
+A calculation with (48.8) gives
+\[\epsilon'' = \frac{4\sqrt{(2\pi)}}{3} \frac{ze^4 N_e}{m^{1/2} T^{3/2}} \frac{\Omega_e^2}{\omega^3} \log \frac{4T}{\gamma\hbar\omega},\tag{48.14}\]
+which differs from (44.9) only in the argument of the logarithm.
+
+\section{Quasi-linear theory of Landau damping}
+
+The theory of plasma oscillations in \S{}\S{}29--32 is based on solving the transport equation in the linear approximation of perturbation theory. The condition for its validity is that the correction $\delta f$ (29.2) to the distribution function be small in comparison with the unperturbed function $f_0$:
+\[\frac{eE}{|\mathbf{k} \cdot \mathbf{v} - \omega|} \cdot \frac{\partial f_0}{\partial \mathbf{p}} \ll f_0.\tag{49.1}\]
+For only slightly damped plasma oscillations with frequency $\approx \Omega_e$ and wave number $k \ll \Omega_e/v_{Te}$, it is thus necessary that
+\[(eE/\Omega_e) \partial f_0 / \partial \mathbf{p} \ll f_0.\]
+For a Maxwellian plasma, this condition (with both sides squared) can be written
+\[E^2/4\pi \ll N_e T_e.\tag{49.2}\]
+% Source PDF 209
+\origpage{200}%
+This form has a simple physical significance: the wave-field energy density must be much less than the kinetic energy density of the plasma electrons.
+
+The condition (49.2) ensures that the correction $\delta f$ is small for most of the electrons. However, even if it is satisfied, there are a relatively small number of \emph{resonant particles} for which (49.1) may not be satisfied, which are moving almost in phase with the wave ($\mathbf{k} \cdot \mathbf{v} \approx \omega$) and thus take part in Landau damping; their distribution function may be considerably altered by even a weak field. This change is a non-linear effect, and its nature therefore depends greatly on the spectrum (in $\omega$ and $\mathbf{k}$) of the wave field, since it is only in the linear approximation that the various Fourier components of the field act independently on the particles.
+
+Here we shall consider electromagnetic perturbations in a plasma that are an assembly of plasma waves with wave vectors taking a continuous range of values in some interval $\Delta\mathbf k$.
+
+If the initial perturbation includes a wide range of wave numbers $k \sim \Omega_e/v_{Te}$, the Landau damping extends to a large number of electrons that are in the same conditions as regards the effect of the field on them. In consequence, the distortion of the distribution function is relatively small at all speeds; the linear theory, with the condition (49.2), is therefore valid throughout the development of the perturbation.
+
+On the other hand, if the perturbation contains wave vectors in only a narrow range $\Delta\mathbf k$ near a value $k_0 \ll \Omega_e/v_{Te}$, then the resonance range of electron velocities,
+\[|\Delta \mathbf{v}| \sim \Delta(\Omega_e/k) \sim (v_0/k_0)|\Delta \mathbf{k}|, \quad \mathbf{v}_0 = (\Omega_e/k_0)\mathbf{k}_0/k_0,\tag{49.3}\]
+is also small and lies near $v_0 \gg v_{Te}$. Thus only a comparatively small number of electrons participate in Landau damping, and the electron distribution function may be greatly changed.
+
+The quantitative theory of this phenomenon will be given here for the case where the perturbation is an almost monochromatic wave whose amplitude and phase are modulated in space according to some statistical law. The spectrum of $\mathbf{k}$ values for the initial perturbation is narrow:
+\[|\Delta \mathbf{k}|/k_0 \ll 1,\tag{49.4}\]
+but at the same time
+\[|\Delta \mathbf{k}|/k \gg (1/v_0)(e|\varphi_0|/m)^{1/2},\tag{49.5}\]
+where $\varphi_0$ is the order of magnitude of the wave electric field potential amplitude (the significance of this condition will be explained below). By (49.2) (where $E \sim k\varphi_0$) the expression on the right of the inequality (49.5) is small, $e|\varphi_0|/mv_0^2 \ll 1$. We shall also assume the field to be uniform on average throughout the plasma; this means that $E^2$ averaged over the statistical distribution of wave phases and amplitudes is independent of the coordinates. Such an averaging is equivalent to one over regions of space with dimensions $\Delta x \gg 1/|\Delta \mathbf{k}|$.
+
+The field $\mathbf{E}$ at the initial instant is expressed as a Fourier integral:
+\[\mathbf{E} = \int \mathbf{E}_{\mathbf k} \e^{\ii \mathbf{k} \cdot \mathbf{r}} \dd^3k/(2\pi)^3,\tag{49.6}\]
+% Source PDF 210
+\origpage{201}%
+where $\mathbf E_{-\mathbf k} = \mathbf E^*_{\mathbf k}$ since $\mathbf E$ is real. The hypothesis (49.4) as to the nature of the initial perturbation signifies that the integration in (49.6) is in practice taken only over the neighbourhoods of the points $\mathbf k = \pm \mathbf k_0$. The condition of spatial uniformity of the perturbation is easily formulated by writing the quadratic tensor $E_\alpha E_\beta$ as a double integral:
+\[E_\alpha E_\beta = \iint E_{\mathbf k\alpha} E_{\mathbf k'\beta} \e^{\ii(\mathbf k+\mathbf k') \cdot \mathbf r} \frac{\dd^3 k \dd^3 k'}{(2\pi)^6}.\]
+After averaging over the statistical distribution, this expression should be independent of $\mathbf r$.\fn{For perturbations of the type under consideration, the integrals $\mathbf E_{\mathbf k} = \int \mathbf E(\mathbf r) \e^{-\ii\mathbf k \cdot \mathbf r} \dd^3 x$ in fact diverge, since $\mathbf E(\mathbf r)$ is not zero at infinity. This, however, is not important in the formal derivations, which involve mean squares that are certainly finite.} For this to be so, the mean value $\langle E_{\mathbf k\alpha} E_{\mathbf k'\beta} \rangle$ must contain the delta function $\delta(\mathbf k+\mathbf k')$. Since the plasma waves are longitudinal, we then write
+\[\langle E_{\mathbf k\alpha} E_{\mathbf k'\beta} \rangle = (2\pi)^3 \frac{k_\alpha k_\beta}{k^2} (E^2)_{\mathbf k} \delta(\mathbf k+\mathbf k').\tag{49.7}\]
+This relation is to be regarded as a definition of the quantities symbolically denoted by $(E^2)_{\mathbf k}$. These are real quantities. The expression (49.7) is zero except when $\mathbf k = -\mathbf k'$, and is symmetrical with respect to the interchange of $\mathbf k$ and $\mathbf k'$. Hence $(E^2)_{\mathbf k} = (E^2)_{-\mathbf k}$; and a change in the sign of $\mathbf k$ is equivalent to taking the complex conjugate. The mean square $\langle E^2 \rangle$ is expressed in terms of these quantities by
+\[\langle E^2 \rangle = \int (E^2)_{\mathbf k} \dd^3 k / (2\pi)^3.\tag{49.8}\]
+The integration in (49.6), and therefore in (49.8), is (as already mentioned) taken over the neighbourhoods of the points $\mathbf k_0$ and $-\mathbf k_0$. It is, however, more convenient to eliminate $-\mathbf k_0$ by putting (49.6) in the form
+\[\mathbf E = \int_{\mathbf k\sim\mathbf k_0} \mathbf E_{\mathbf k} \e^{\ii\mathbf k \cdot \mathbf r} \frac{\dd^3 k}{(2\pi)^3} + \text{c.c.},\tag{49.9}\]
+where the integration is taken only over the neighbourhood of the point $\mathbf k = \mathbf k_0$, and c.c. denotes the complex conjugate. Accordingly, (49.8) is written as
+\[\langle E^2 \rangle = 2 \int_{\mathbf k\sim\mathbf k_0} (E^2)_{\mathbf k} \dd^3 k / (2\pi)^3,\tag{49.10}\]
+and the relations (49.7) as
+\[\left. \begin{aligned} \langle E_{\mathbf k\alpha} E^*_{\mathbf k'\beta} \rangle &= (2\pi)^3 (E^2)_{\mathbf k} \frac{k_\alpha k_\beta}{k^2} \delta(\mathbf k-\mathbf k'), \\ \langle E_{\mathbf k\alpha} E_{\mathbf k'\beta} \rangle &= 0. \end{aligned} \right\}\tag{49.11}\]
+% Source PDF 211
+\origpage{202}%
+The time variation of the perturbation (49.9) is represented by
+\[\mathbf{E} = \int_{\mathbf{k}\sim\mathbf{k}_0} \e^{\ii(\mathbf{k}\cdot\mathbf{r}-\omega t)} \mathbf{E}_{\mathbf{k}}(t) \frac{\dd^3k}{(2\pi)^3} + \text{c.c.},\tag{49.12}\]
+where $\omega(\mathbf{k}) \approx \Omega_e$ is the plasma wave frequency, and the coefficients $\mathbf{E}_{\mathbf{k}}(t)$ vary slowly on account of Landau damping. The electron distribution function is expressed similarly:
+\[f = f_0(t, \mathbf{p}) + \left\{ \int_{\mathbf{k}\sim\mathbf{k}_0} f_{\mathbf{k}}(t, \mathbf{p}) \e^{\ii(\mathbf{k}\cdot\mathbf{r}-\omega t)} \frac{\dd^3k}{(2\pi)^3} + \text{c.c.} \right\}.\tag{49.13}\]
+The expression in the braces is the ``random'' part of the variation of the distribution function, oscillating rapidly in space and time; it vanishes on statistical averaging of the waves. The term $f_0(t, \mathbf{p})$ is the slowly varying averaged distribution.\fn{Not to be confused with the Maxwellian equilibrium distribution.}
+
+Our object is to derive a set of equations to determine the time variation of averaged characteristics of the state of the plasma, namely the functions $(\mathbf{E}^2)_{\mathbf{k}}$ and $f_0(t, \mathbf{p})$. For such a set of equations to be closed, these characteristics must embrace all electrons participating in the non-linear effects concerned. In turn, the velocity range (49.3) corresponding to the spread of wave vectors $\Delta\mathbf{k}$ must then always widely overlap the amplitude of the electron velocity oscillations due to the field of the waves in resonance with the electrons. This is the condition expressed by the inequality (49.5); $(e|\varphi_0|/m)^{1/2}$ is the order of magnitude of the amplitude in question. For, in coordinates moving with the phase velocity of the wave, the wave field is static and consists of a sequence of potential humps with height $|\varphi_0|$. In these coordinates, a resonant electron oscillates between two humps, and its speed varies in the range between $\pm (2e|\varphi_0|/m)^{1/2}$.
+
+One of the equations relating $(\mathbf{E}^2)_{\mathbf{k}}$ and $f_0$ expresses the Landau damping of each Fourier component of the field:
+\[\dd (\mathbf{E}^2)_{\mathbf{k}}/\dd t = -2\gamma_{\mathbf{k}}(\mathbf{E}^2)_{\mathbf{k}},\tag{49.14}\]
+where
+\[\gamma_{\mathbf{k}} = 2\pi^2 e^2 \Omega_e \int \frac{\partial f_0}{\partial \mathbf{p}} \cdot \frac{\mathbf{k}}{k^2} \delta(\omega - \mathbf{k} \cdot \mathbf{v}) \dd^3p\tag{49.15}\]
+is, from (32.6) and (30.1), the wave amplitude damping ratio; the factor 2 on the right of (49.14) appears because $(\mathbf{E}^2)_{\mathbf{k}}$ is quadratic.
+
+The second equation is derived from the transport equation for a collisionless plasma:
+\[\frac{\partial f}{\partial t} + \mathbf{v} \cdot \frac{\partial f}{\partial \mathbf{r}} - e\mathbf{E} \cdot \frac{\partial f}{\partial \mathbf{p}} = 0.\tag{49.16}\]
+Let us first apply this in the linear approximation to an individual Fourier component of the perturbation. In the last term in the equation, which already contains
+% Source PDF 212
+\origpage{203}%
+the small quantity $\mathbf E_{\mathbf k} \e^{\ii(\mathbf k \cdot \mathbf r - \omega t)}$, we put $f \approx f_0$. In the first term, we neglect the slow variation of $f_{\mathbf k}$ with $t$. Then we get for $f_{\mathbf k}$ the usual expression
+\[f_{\mathbf k} = \frac{\ii e\mathbf E_{\mathbf k}}{\omega - \mathbf k \cdot \mathbf v} \cdot \frac{\partial f_0}{\partial\mathbf p},\tag{49.17}\]
+where, in the subsequent integrations, $\omega$ is to be taken to have the customary meaning $\omega + \ii 0$.
+
+Next, we substitute in (49.16) the complete expressions (49.12) and (49.13) for $\mathbf E$ and $f$, with $f_{\mathbf k}$ from (49.17), and average over the statistical distribution of waves by means of (49.11). All terms linear in the perturbation drop out; the quadratic terms determine the derivative $\partial f_0 / \partial t$ as
+\[\frac{\partial f_0}{\partial t} = e^2 \frac{\partial}{\partial p_\alpha} \left\{ \frac{\partial f_0}{\partial p_\beta} \int_{\mathbf k\sim\mathbf k_0} \frac{k_\alpha k_\beta}{k^2} (E^2)_{\mathbf k} \left[ \frac{\ii}{\omega - \mathbf k \cdot \mathbf v + \ii 0} - \frac{\ii}{\omega - \mathbf k \cdot \mathbf v - \ii 0} \right] \frac{\dd^3 k}{(2\pi)^3} \right\}\]
+Replacing the difference in the square brackets by $2\pi\delta(\omega - \mathbf k \cdot \mathbf v)$ according to (29.8), we have finally
+\[\frac{\partial f_0}{\partial t} = \frac{\partial}{\partial p_\alpha} \left( D_{\alpha\beta}^{(nl)} \frac{\partial f_0}{\partial p_\beta} \right),\tag{49.18}\]
+where
+\[D_{\alpha\beta}^{(nl)}(p) = 2\pi e^2 \int_{\mathbf k\sim\mathbf k_0} (E^2)_{\mathbf k} \frac{k_\alpha k_\beta}{k^2} \delta(\omega - \mathbf k \cdot \mathbf v) \frac{\dd^3 k}{(2\pi)^3}.\tag{49.19}\]
+Equations (49.14) and (49.18) constitute the required complete set. The theory of plasma waves based on them is called the \emph{quasi-linear theory}.\fn{It was developed by A. A. Vedenov, E. P. Velikhov and R. Z. Sagdeev (1961). Equations (49.14) and (49.18) were independently derived by Yu. A. Romanov and G. F. Filippov (1961) and by W. E. Drummond and D. Pines (1961).}
+
+Equation (49.18) has the form of a diffusion equation in velocity space, with $D_{\alpha\beta}^{(nl)}$ as the diffusion coefficient tensor; the superscript $nl$ indicates that this ``diffusion'' is due to non-linearity effects. The coefficients as functions of the electron velocity are zero except in a range $\Delta v$ near $v_0$, which is related to the spread $\Delta k$ by (49.3). In this velocity range, diffusion occurs and there is a corresponding distortion of the distribution function (which remains Maxwellian for the bulk of the electrons). The nature of the distortion is evident from the general properties of diffusion processes: diffusion causes a smoothing, or in this case a plateau of width $\sim \Delta v$ on the tail of the function $f_0(p)$ at $v \approx v_0 \gg v_{Te}$, as shown diagrammatically in Fig.~13. With this type of distortion, the principal change is in the derivative $\partial f_0 / \partial p$, while $f_0$ itself remains close to the Maxwellian value.
+
+Let us estimate the relaxation time $\tau_{nl}$ for this process. Since the equalization is to take place over a range $\Delta p = m\Delta v$, we have
+\[\tau_{nl} \sim m^2(\Delta v)^2 / D^{(nl)}.\tag{49.20}\]
+To estimate the diffusion coefficient, we note that from (49.10) $(E^2)_{\mathbf k} (\Delta k / 2\pi)^3 \sim \langle E^2 \rangle$. The presence of the delta function in (49.19) is equivalent, in order of magnitude, to
+% Source PDF 213
+\origpage{204}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig013}
+  \caption{}\label{fig:13}
+\end{figure}
+multiplying the integral by $1/v_0\Delta k$. Thus
+\[D^{(nl)} \sim e^2 \langle E^2 \rangle / v_0 \Delta k \sim e^2 \langle E^2 \rangle / k_0 \Delta v.\tag{49.21}\]
+Lastly, expressing $\langle E^2 \rangle$ in terms of the amplitude $\varphi_0$ of the potential oscillations ($\sim k^2 |\varphi_0|^2$), and substituting (49.21) in (49.20), we find\fn{When $\Delta v \sim (e |\varphi_0| / m)^{1/2}$ and the theory given here is, strictly speaking, inapplicable (the sign $\gg$ in (49.5) becoming $\sim$), this estimate gives $\tau_{nl} \sim k_0^{-1} (m / e |\varphi_0|)^{1/2}$. This result was to be expected when the spread $\Delta v$ of resonant speeds coincides with the speed amplitude of the electrons oscillating in the wave field: $\tau_{nl}$ has the same order of magnitude as the period of these oscillations.}
+\[\tau_{nl} \sim (\Delta v)^3 / k_0 (e |\varphi_0| / m)^2.\tag{49.22}\]
+In the above discussion, it is assumed of course that $\tau_{nl}$ is much less than the Landau damping time $1/\gamma$; otherwise, the waves are damped before non-linearity effects can appear. The applicability of (49.14), however, presupposes that $1/\gamma$ is much less than the electron mean free time: $1/\gamma \ll 1/\nu_e$, where $\nu_e$ is the mean collision frequency. The latter condition does not guarantee the legitimacy of neglecting collisions in the phenomenon considered, i.e.~of using the transport equation in the form (49.16): what is significant as regards the competition with non-linear effects is not the total collisional relaxation time but only the time for collisional relaxation in the range $\Delta v$, which we denote by $\tau_{coll}$.
+
+For relaxation in the range $\Delta v$ near $v_0 \gg v_{Te}$, which contains only a relatively small fraction of all the electrons, the position is similar to that in the problem of runaway electrons. The process is a diffusion in momentum space, the diffusion coefficient
+\[D^{(coll)} = m^2 \nu_{ee}(v) v_{Te}^2 = 4\pi e^4 L N_e T_e / m v^3 \approx m^2 \nu_{ee}(v_{Te}) v_{Te}^5 / v^3,\tag{49.23}\]
+i.e.~the coefficient of $\partial f / \partial p$ in the flux (45.5) in momentum space.
+
+% Source PDF 214
+\origpage{205}%
+The required collisional relaxation time in the range $\Delta v$ differs from (49.20) in that $D^{(nl)}$ is replaced by $D^{(coll)}$:
+\[\tau_{coll} \sim m^2(\Delta v)^2/D^{(coll)} \sim \frac{(\Delta v)^2}{v_{Te}^2 \nu_{ee}(v_{Te})} \left( \frac{v_0}{v_{Te}} \right)^3.\tag{49.24}\]
+When
+\[\tau_{nl} \gg \tau_{coll},\tag{49.25}\]
+i.e.~$D^{(nl)} \ll D^{(coll)}$, the non-linear effects play no part: the collisions are able to maintain the Maxwellian distribution near $v_0$ despite the perturbation from the wave field, and accordingly the Landau damping ratio is given by the usual expression corresponding to the Maxwellian value of the derivative $\partial f_0/\partial p$ in the neighbourhood of $v_0$. Thus the inequality (49.25) is the condition for the strictly linear theory of Landau damping to be applicable. The quasi-linear theory given here is valid with the much weaker condition (49.2). The condition (49.25) may be written
+\[E^2/4\pi \ll N_e T_e [\sqrt{4\pi} L \eta^{3/2} (v_{Te}/v_0)^3 \Delta v/v_0],\tag{49.26}\]
+where $\eta = e^2 N^{1/3}/T$ is the gaseousness parameter. The smallness of the factor in the brackets shows that the condition (49.2) is weak in comparison with (49.25).\fn{It has already been mentioned that a strictly linear theory is inapplicable if $\tau_{nl} \gg 1/\gamma$. This may be rewritten as
+\[E^2/4\pi \ll N_e T_e [(\Delta v/v_{Te})^2 (\Delta v/v_0) \gamma/\Omega_e],\]
+which may prove to be a weaker condition than (49.26).}
+
+In the opposite limiting case where $\tau_{nl} \ll \tau_{coll}$, the non-linear effects cause a great decrease of the derivative $\partial f_0/\partial p$ in the range concerned, roughly in the ratio $D^{(coll)}/D^{(nl)}$. The Landau damping ratio is correspondingly reduced.
+
+\section{The transport equation for a relativistic plasma}
+
+If the velocities of the particles (electrons) in a plasma are not small compared with that of light, the transport equation has to take account of relativistic effects (S. T. Belyaev and G. I. Budker 1956).
+
+We shall first show that the distribution function in phase space, $f(t, \mathbf{r}, \mathbf{p})$, is a relativistic invariant. This is shown by noting that the spatial density and the flux of particles, i.e.~the integrals
+\[N = \int f \dd^3p, \quad \mathbf{i} = \int \mathbf{v} f \dd^3p,\]
+must form the 4-vector $i^k = (cN, \mathbf{i})$; cf.~\emph{Fields}, \S{}28.\fn{In this section, the Latin letters $k$ and $l$ denote four-dimensional vector indices. The scalar product of two 4-vectors $a$ and $b$ is denoted by $(ab) \equiv a_k b^k$.} Since in relativistic mechanics the velocity of a particle with momentum $\mathbf{p}$ and energy $\epsilon$ is $\mathbf{v} = \mathbf{p}c^2/\epsilon$, we can write this 4-vector as
+\[i^k = c^2 \int (p^k f/\epsilon) \dd^3p,\tag{50.1}\]
+% Source PDF 215
+\origpage{206}%
+where $p^k = (\epsilon/c, \mathbf{p})$ is the 4-momentum. The expression $\dd^3p/\epsilon$ is a 4-scalar (see \emph{Fields}, \S{}10). It is therefore clear, since the integral (50.1) is a 4-vector, that $f$ is a 4-scalar.\fn{The distribution function with respect to momenta only, i.e.~$f(t, \mathbf{p}) = \int f(t, \mathbf{r}, \mathbf{p}) \dd^3x$, is not a 4-scalar, however; such a function is discussed in \emph{Fields}, \S{}10.}
+
+Going on now to derive the transport equation, we note that the calculations in \S{}41 remain valid in the relativistic case as far as the expression (41.3), (41.4) for the flux in momentum space. We need only recalculate the quantities
+\[B_{\alpha\beta} = \frac{1}{2} \int q_\alpha q_\beta v_{\text{rel}} \dd \sigma.\tag{50.2}\]
+The quantity $v_{\text{rel}}$ is, as before, the relative velocity of the two particles. In relativistic mechanics, however, it is defined as the velocity of one particle in the rest frame of the other, and does not in general reduce to the difference $\mathbf{v} - \mathbf{v}'$ (see \emph{Fields}, \S{}12).
+
+Let us first ascertain the transformation properties of these quantities. The product
+\[v_{\text{rel}} \dd \sigma \cdot ff' \dd^3p \dd^3p' \dd^3x \dd t\]
+is the number of scattering events in the volume $\dd^3x$ and the time $\dd t$, between two particles with momenta in given ranges $\dd^3p$ and $\dd^3p'$; this number is, by definition, invariant. Writing it in the form
+\[\epsilon\epsilon' v_{\text{rel}} \dd \sigma \cdot f \cdot f' \cdot (\dd^3p/\epsilon) \cdot (\dd^3p'/\epsilon') \cdot \dd^3x \dd t\]
+and noting that the last five factors (between points) are invariant, we conclude that the first factor $\epsilon\epsilon' v_{\text{rel}} \dd \sigma$ is also invariant. Hence it follows in turn that the integrals
+\[W^{kl} = \frac{1}{2} \epsilon\epsilon' \int q^k q^l v_{\text{rel}} \dd \sigma\tag{50.3}\]
+form a symmetric 4-tensor. The quantities (50.2) are related to the space components of this 4-tensor by
+\[B_{\alpha\beta} = W^{\alpha\beta}/\epsilon\epsilon'.\tag{50.4}\]
+We first calculate the 4-tensor (50.3) in a frame of reference where one particle, say $e$, is at rest. The relativistic cross-section for Rutherford scattering of particles $e'$ by particles $e$ at rest (before the collision) with small scattering angles $\chi$ is\fn{This expression applies to the scattering of electrons by either electrons or ions. In the first case it follows from \emph{RQT} (81.7); in the second case, from the cross-section for scattering by a fixed Coulomb centre, \emph{RQT} (80.7).}
+\[\dd \sigma = \frac{4(ee')^2\epsilon^{\prime 2}}{p^{\prime 4}\chi^4} 2\pi\chi \dd \chi.\tag{50.5}\]
+% Source PDF 216
+\origpage{207}%
+A calculation similar to the derivation of (41.8) gives the following expression for the space components of the tensor (50.3):
+\[W^{\alpha\beta} = 2\pi(ee')^2 L(v^{\prime 2} \delta_{\alpha\beta} - v'_\alpha v'_\beta) m c^2 \epsilon' / v^{\prime 3}.\tag{50.6}\]
+The remaining components are to be taken as zero:
+\[W^{00} = W^{0\alpha} = 0,\tag{50.7}\]
+since the change in the particle energy in the collision ($q^0$) in this frame of reference is of the second order with respect to the small scattering angle, and so $W^{0\alpha}$ and $W^{00}$ would be of the third or fourth order, whereas the whole calculation of the collision integral is accurate only as far as second-order quantities.
+
+From (50.6) and (50.7),
+\[W_k^k = -W_\alpha^\alpha = -4\pi(ee')^2 L m c^2 \epsilon' / v'.\]
+This 4-scalar may be written in an invariant form by noting that in the rest frame of the particle $e$ we have
+\[(uu') = \epsilon' / m' c^2, \quad \frac{[(uu')^2 - 1]^{1/2}}{uu'} = v' / c,\]
+where $u^k = p^k / mc$, $u^{\prime k} = p^{\prime k} / m' c$ are the 4-velocities of the two particles. Hence
+\[W_k^k = -4\pi(ee')^2 L m m' c^4 \frac{(uu')^2}{c[(uu')^2 - 1]^{1/2}}.\tag{50.8}\]
+From (50.6) and (50.7) we also find that
+\[W^{kl} u_l = W^{kl} u'_l = 0,\tag{50.9}\]
+and, since these equations are relativistically invariant in form, they are valid in any frame of reference.
+
+The expression for the 4-tensor $W^{kl}$ valid in any frame of reference must evidently be symmetrical in the two particles. The general form of such a 4-tensor depending only on the 4-vectors $u^k$ and $u^{\prime k}$ is
+\[W^{kl} = \alpha g^{kl} + \beta(u^k u^l + u^{\prime k} u^{\prime l}) + \delta(u^k u^{\prime l} + u^{\prime k} u^l),\]
+where $\alpha$, $\beta$ and $\delta$ are scalars. Determining these from the conditions (50.8) and (50.9), we obtain
+\[\begin{aligned} W^{kl} = & 2\pi(ee')^2 L \frac{m m' c^4 (uu')^2}{c[(uu')^2 - 1]^{3/2}} \times \\ & \times \{ -[(uu')^2 - 1]g^{kl} - (u^k u^l + u^{\prime k} u^{\prime l}) + (uu')(u^k u^{\prime l} + u^{\prime k} u^l) \}. \end{aligned}\tag{50.10}\]
+% Source PDF 217
+\origpage{208}%
+Lastly, taking the space part of this 4-tensor in an arbitrary frame of reference, we have the following final expression for the quantities $B_{\alpha\beta}$ in the collision integral:
+\[\begin{aligned} {}&B_{\alpha\beta} = 2\pi(ee')^2 L \frac{\gamma\gamma'(1-\mathbf v\cdot\mathbf v'/c^2)^2}{c[\gamma^2\gamma^{\prime 2}(1-\mathbf v\cdot\mathbf v'/c^2)^2-1]^{3/2}}\\&\quad\times \left\{ \left( \gamma^2\gamma^{\prime 2} \left( 1 - \frac{\mathbf v\cdot\mathbf v'}{c^2} \right)^2 - 1 \right) \delta_{\alpha\beta} - \frac{\gamma^2}{c^2} v_\alpha v_\beta - \frac{\gamma^{\prime 2}}{c^2} v'_\alpha v'_\beta\right.\\&\qquad\left. + \frac{\gamma^2\gamma^{\prime 2}}{c^2} \left( 1 - \frac{\mathbf v\cdot\mathbf v'}{c^2} \right) (v_\alpha v'_\beta + v'_\alpha v_\beta) \right\},\end{aligned}\tag{50.11}\]
+where
+\[\gamma = \epsilon/mc^2 = (1 - v^2/c^2)^{-1/2},\]
+\[\gamma' = \epsilon'/m'c^2 = (1 - v^{\prime 2}/c^2)^{-1/2},\]
+are the Lorentz factors for the two particles. Despite its more complex form in comparison with the non-relativistic case, the three-dimensional tensor (50.11) again satisfies the relations
+\[B_{\alpha\beta}v_\beta = B_{\alpha\beta}v'_\beta.\tag{50.12}\]
+To estimate the Coulomb logarithm, we note that in the relativistic case the Born situation occurs: $ze^2/\hbar v \sim ze^2/\hbar c \ll 1$. Hence, for $ee$ and $ei$ collisions,
+\[L \approx \log(pa/\hbar) \approx \log(T_e a/\hbar c).\tag{50.13}\]
+For $ii$ collisions, $T_e$ must be replaced by $T_i$ (if the ions too are relativistic), or else the ordinary non-relativistic expressions should be used.
+
+The transport equation with the Coulomb collision integral is valid so long as Rutherford scattering is the principal cause of variation of the electron momentum and energy. The competing process here is bremsstrahlung (and also the Compton effect, if the plasma contains an appreciable number of photons). The Rutherford scattering (transport) cross-section is in order of magnitude
+\[\sigma_{\mathrm{Ru}} \sim z^2(e^2/mc^2)^2(mc^2/\epsilon)^2 L \sim z^2(e^2/mc^2)^2(mc^2/T_e)^2 L.\tag{50.14}\]
+The cross-section for bremsstrahlung emission of a photon with energy $\hbar\omega \sim T_e$ is
+\[\sigma_{\mathrm{br}} \sim (z^2/137)(e^2/mc^2)^2 \log(T_e/mc^2);\tag{50.15}\]
+cf.~RQT (93.17). These cross-sections are comparable if
+\[T_e/mc^2 \sim (137L/\log 137L)^{1/2}.\]
+\problems
+
+\problem Find the rate of energy transfer from electrons with temperature $T_e \gg mc^2$ to ions with temperature $T_i \ll Mc^2$.
+
+% Source PDF 218
+\origpage{209}%
+\solution The calculations in \S{}42 remain valid as far as (42.3). We take the $B_{\alpha\beta}^{(ei)}$ from (50.4) and (50.6) with $v' \approx c$:
+\[B_{\alpha\beta}^{(ei)} = 4\pi e^4 z^2 L / c.\]
+The result is
+\[\frac{\dd E_i}{\dd t} = - \frac{\dd E_e}{\dd t} = \left(1 - \frac{T_i}{T_e}\right) \frac{4\pi z^2 e^4 N_i N_e L}{Mc}.\]
+Expressing the energy of ultra-relativistic electrons in terms of their temperature by $E_e = 3T_e N_e$ (see SP 1, \S{}44, Problem), we obtain
+\[\frac{\dd T_e}{\dd t} = - (T_e - T_i) \frac{4\pi z^2 e^4 N_i L}{3Mc T_e}.\]
+\problem Find the electrical conductivity of a relativistic Lorentzian plasma.
+
+\solution When we neglect \emph{ee} collisions and go to the limit $M \rightarrow \infty$, the process of solution in the relativistic case is the same as for the non-relativistic problem in \S{}44. The correction to the distribution function in a constant ($\omega = 0$) electric field is again
+\[\delta f = - [e \mathbf E \cdot \mathbf v / T_e \nu_{ei}(p)] f_0\]
+(cf.~(44.5)), the only difference being that the collision frequency is now determined by the relativistic Rutherford scattering cross-section:
+\[\nu_{ei}(p) = N_i v\sigma_t, \quad \sigma_t \approx \int \frac{1}{2} \chi^2 \dd \sigma = 4\pi z^2 e^4 L / v^2 p^2.\]
+Calculating the current as the integral $-e \int\mathbf v \delta f \dd^3p$, we find as the conductivity
+\[\sigma = \langle v^3 p^2 \rangle / 12\pi z e^2 T_e L.\]
+In the ultra-relativistic case, $v \approx c$, $\langle p^2 \rangle = 12(T_e / c)^2$, and so
+\[\sigma = c T_e / \pi z e^2 L.\]
+\section{Fluctuations in plasmas}
+
+The theory of fluctuations in plasmas is in principle constructed in the same way as for an ordinary gas (\S{}\S{}19 and 20). The different-time correlation functions such as
+\[\langle \delta f_a(t_1, \mathbf r_1, \mathbf p_1) \delta f_b(t_2, \mathbf r_2, \mathbf p_2) \rangle, \quad \langle \delta \varphi(t_1, \mathbf r_1) \delta f_a(t_2, \mathbf r_2, \mathbf p_2) \rangle,\]
+where $\varphi$ is the electric field potential and $a, b$ distinguish the types of particle, satisfy (when $t = t_1 - t_2 > 0$) the same equations, namely the linearized transport equation and the linearized Poisson's equation, as the distribution functions $\bar{f}_a$ and the potential $\bar{\varphi}$. To solve these equations, the corresponding single-time correlation functions are needed as an initial condition. But, in contrast to an equilibrium gas of neutral particles, there is in a plasma a single-time correlation between the positions of different particles due to their Coulomb interaction and extending to a large distance ($\sim a$). In the equilibrium case, this correlation is described by the density correlation functions calculated in SP 1, \S{}79. In non-equilibrium cases, the determination of the single-time correlation functions is a difficult problem.
+
+% Source PDF 219
+\origpage{210}%
+This difficulty may, however, be overcome in a general manner for the case of a collisionless plasma. For such a plasma, the problem of fluctuations in a stationary non-equilibrium state has a particularly natural formulation, since in the absence of an external field any distribution functions $\bar{f}_a(\mathbf{p})$ depending only on the particle momenta are a stationary solution of the transport equation. The correlation function of fluctuations relative to such a distribution will depend, as in the equilibrium case, on the coordinates of the two points and on the two times only through the differences $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, $t = t_1 - t_2$. If the plasma is collisionless, the times $t$ considered are much less than $1/\nu$, where $\nu$ is the effective collision frequency. The method given below is applicable in just these conditions; the plasma is throughout treated as collisionless. The method is based on a direct averaging of the products of the exact fluctuating distribution functions $f_a(t, \mathbf{r}, \mathbf{p})$.\fn{It is due to N. Rostoker (1961) and to Yu. L. Klimontovich and V. P. Silin (1962)}
+
+These functions satisfy the equations
+\[\frac{\dd f_a}{\dd t} = \frac{\partial f_a}{\partial t} + \mathbf{v} \cdot \frac{\partial f_a}{\partial \mathbf{r}} - e_a \frac{\partial \varphi}{\partial \mathbf{r}} \cdot \frac{\partial f_a}{\partial \mathbf{p}} = 0,\tag{51.1}\]
+where $\varphi$ is the exact electric field potential, which satisfies the equation
+\[\nabla^2 \varphi = -4\pi \sum_a e_a \int f_a \dd^3p.\tag{51.2}\]
+Equations (51.1) are the analogue of Liouville's theorem. In these exact equations, collisions have not yet been neglected. The exact distribution functions
+\[f_a(t, \mathbf{r}, \mathbf{p}) = \sum \delta[\mathbf{r} - \mathbf{r}_a(t)]\delta[\mathbf{p} - \mathbf{p}_a(t)]\tag{51.3}\]
+(with summation over all particles of type $a$) take account of particle motion along paths $\mathbf{r} = \mathbf{r}_a(t)$ that are exact solutions of the equations of motion for interacting particles. Equations (51.1) are easily verified by direct differentiation of the expressions (51.3), using the equations of motion of particles in a self-consistent field.
+
+Equations (51.1) and (51.2) themselves are not very useful; to apply the distribution functions in the form (51.3) would mean following the motion of each particle separately. However, if they are averaged over physically infinitesimal volumes,\fn{Or, equivalently, over the initial conditions of the exact mechanical problem, corresponding to a specified macroscopic state.} the ordinary transport equations are obtained. Putting $f_a = \bar{f}_a + \delta f_a$, $\varphi = \bar{\varphi} + \delta \varphi$, and averaging the equations (without any approximation), we obtain
+\[\frac{\partial \bar{f}_a}{\partial t} + \mathbf{v} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{r}} - e_a \frac{\partial \bar{\varphi}}{\partial \mathbf{r}} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}} = e_a \left\langle \frac{\partial \delta \varphi}{\partial \mathbf{r}} \cdot \frac{\partial \delta f_a}{\partial \mathbf{p}} \right\rangle,\tag{51.4}\]
+\[\nabla^2 \bar{\varphi} = -4\pi \sum_a e_a \int \bar{f}_a \dd^3p.\tag{51.5}\]
+The right-hand side of (51.4) is the collision integral.\fn{We shall return to this expression at the end of the section, and meanwhile note only that it corresponds to the right-hand side of (16.7) in the case where the particles have a Coulomb interaction.}
+
+% Source PDF 220
+\origpage{211}%
+Subtracting (51.4) and (51.5) from the exact equations (51.1) and (51.2), we obtain equations for the fluctuating parts of the distribution functions and the potential. The terms in the transport equation that are quadratic in $\delta\varphi$ and $\delta f_a$ describe the influence of collisions on the fluctuations. Neglecting these terms and considering the case of spatial homogeneity, i.e.~putting
+\[\bar{f}_a = \bar{f}_a(\mathbf{p}), \quad \bar{\varphi} = 0,\tag{51.6}\]
+we obtain the equations
+\[\frac{\partial \delta f_a}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f_a}{\partial \mathbf{r}} - e_a \frac{\partial \delta \varphi}{\partial \mathbf{r}} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}} = 0,\tag{51.7}\]
+\[\nabla^2 \delta \varphi = -4\pi \sum_a e_a \int \delta f_a \dd^3p.\tag{51.8}\]
+These equations enable us to express the functions $\delta f_a(t, \mathbf{r}, \mathbf{p})$ at any instant $t$ in terms of their values at some initial instant $t = 0$, and hence to express the correlation function
+\[\langle \delta f_a(t_1, \mathbf{r}_1, \mathbf{p}_1) \delta f_b(t_2, \mathbf{r}_2, \mathbf{p}_2) \rangle\tag{51.9}\]
+in terms of its value for $t_1 = t_2 = 0$. This initial value of the correlation function, which we denote by $g_{ab}(\mathbf{r}_1 - \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2)$, is a largely (see below) arbitrary function. It must be emphasized immediately that this is not the single-time correlation function which (together with the complete different-time correlation function) we are trying to find. The central point which ensures the effectiveness of the method under discussion is that with an arbitrary choice of the function $g$ the correlation function (51.9) thus calculated reduces in the course of time (when $t_1$ and $t_2$ are of the order of the Landau damping time) to a function only of the difference $t = t_1 - t_2$, independent of the choice of $g$. The problem is thereby solved: this limiting function is the required different-time correlation function, and its value for $t_1 - t_2 = 0$ is the single-time correlation function.
+
+To carry out the above programme, we use the components of a Fourier expansion with respect to the coordinates and a one-sided Fourier expansion with respect to the time:
+\[\delta f_{a\omega\mathbf{k}}^{(+)}(\mathbf{p}) = \int \dd^3x \int_0^\infty \dd t \e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)} \delta f_a(t, \mathbf{r}, \mathbf{p}),\tag{51.10}\]
+and similarly for $\varphi_{\omega\mathbf{k}}^{(+)}$. Multiplying equations (51.7) and (51.8) by $\e^{-i(\mathbf{k} \cdot \mathbf{r} - \omega t)}$ and integrating over $\dd t$ from 0 to $\infty$ and over $\dd^3x$, we obtain
+\[\ii(\mathbf{k} \cdot \mathbf{v} - \omega) \delta f_{a\omega\mathbf{k}}^{(+)} - \ii e_a \mathbf{k} \cdot (\partial \bar{f}_a / \partial \mathbf{p}) \delta \varphi_{\omega\mathbf{k}}^{(+)} = \delta f_{a\mathbf{k}}(0, \mathbf{p}),\]
+\[-k^2 \delta \varphi_{\omega\mathbf{k}}^{(+)} = 4\pi \sum_a e_a \int \delta f_{a\omega\mathbf{k}}^{(+)} \dd^3p.\tag{51.11}\]
+% Source PDF 221
+\origpage{212}%
+Similar equations have already been encountered several times (cf.~(34.10), (34.11)); they lead to the result
+\[\delta\varphi_{\omega\mathbf{k}}^{(+)} = -\frac{4\pi}{k^2\epsilon_l(\omega, \mathbf{k})} \sum_a e_a \int \frac{\delta f_{a\mathbf{k}}(0, \mathbf{p})}{\ii(\mathbf{k} \cdot \mathbf{v} - \omega)} \dd^3p,\tag{51.12}\]
+where $\epsilon_l$ is the permittivity of a plasma with distribution $\bar{f}(p)$.\fn{We shall assume, merely to simplify the subsequent formulae, that the function $\bar{f}(p)$ is isotropic, so that the corresponding permittivity tensor $\epsilon_{\alpha\beta}$ reduces to scalars $\epsilon_l$ and $\epsilon_t$.} Multiplication of two such expressions, followed by statistical averaging, gives
+\[\langle\delta\varphi_{\omega\mathbf{k}}^{(+)}\delta\varphi_{\omega'\mathbf{k}'}^{(+)}\rangle = \frac{16\pi^2}{k^4\epsilon_l(\omega, \mathbf{k})\epsilon_l(\omega', \mathbf{k}')} \times \sum_{a,b} e_a e_b \int \frac{\langle\delta f_{a\mathbf{k}}(0, \mathbf{p})\delta f_{b\mathbf{k}}(0, \mathbf{p}')\rangle}{\ii(\mathbf{k} \cdot \mathbf{v} - \omega)\ii(\mathbf{k}' \cdot \mathbf{v}' - \omega')} \dd^3p \dd^3p'.\tag{51.13}\]
+The mean value in the numerator of the integrand is related to the Fourier component $g_{ab\mathbf{k}}(\mathbf{p}_1, \mathbf{p}_2)$ of the ``initial'' correlation function $g_{ab}(\mathbf{r}_1 - \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2)$ by
+\[\langle\delta f_{a\mathbf{k}}(0, \mathbf{p})\delta f_{b\mathbf{k}}(0, \mathbf{p}')\rangle = (2\pi)^3\delta(\mathbf{k} + \mathbf{k}')g_{ab\mathbf{k}}(\mathbf{p}_1, \mathbf{p}_2);\]
+cf.~(19.13). Like any single-time correlation function, the initial correlation function must contain a delta-function term expressing the cases where there is only one particle in coinciding elements of phase space:
+\[\delta_{ab}\bar{f}(p)\delta(\mathbf{r}_1 - \mathbf{r}_2)\delta(\mathbf{p}_1 - \mathbf{p}_2);\]
+see (19.6). The Fourier transform of this term is $\delta_{ab}\bar{f}(p)\delta(\mathbf{p}_1 - \mathbf{p}_2)$. Thus we must put in (51.13)
+\[\begin{aligned} &\langle\delta f_{a\mathbf{k}}(0, \mathbf{p})\delta f_{b\mathbf{k}}(0, \mathbf{p}')\rangle \\ &= (2\pi)^3\delta(\mathbf{k} + \mathbf{k}')[\delta_{ab}f_a(p)\delta(\mathbf{p} - \mathbf{p}') + \mu_{\mathbf{k}}(\mathbf{p}, \mathbf{p}')], \end{aligned}\tag{51.14}\]
+where $\mu_{\mathbf{k}}(\mathbf{p}, \mathbf{p}')$ is an arbitrary smooth (non-singular for real $\mathbf{p}$ and $\mathbf{p}'$) function, the Fourier transform of some function $\mu(\mathbf{r}_1 - \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2)$ which tends to zero as $|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty$.
+
+On substitution in (51.13), the term containing this arbitrary function in (51.14) gives
+\[\frac{4(2\pi)^5\delta(\mathbf{k} + \mathbf{k}')}{k^4\epsilon_l(\omega, \mathbf{k})\epsilon_l(\omega', \mathbf{k}')} \sum_{a,b} \int \frac{\mu_{\mathbf{k}}(\mathbf{p}, \mathbf{p}') \dd^3p \dd^3p'}{\ii(\mathbf{k} \cdot \mathbf{v} - \omega)\ii(\mathbf{k} \cdot \mathbf{v}' - \omega')}.\tag{51.15}\]
+We shall show that this expression corresponds to a function in the time representation that decreases rapidly with increasing $t$ or $t'$.
+
+The change from the Laplace transform $\langle\delta\varphi_{\omega\mathbf{k}}^{(+)}\delta\varphi_{\omega'\mathbf{k}'}^{(+)}\rangle$ (see the first footnote to
+% Source PDF 222
+\origpage{213}%
+\S{}34) to a function of the times $t_2$ and $t_1 = t_2 + t$ is made by means of the formula
+\[\langle \delta \varphi_{\mathbf k}(t_1) \delta \varphi_{\mathbf k'}(t_2) \rangle = \int \e^{-\ii \omega t_1 - \ii \omega' t_2} \langle \delta \varphi_{\omega\mathbf k}^{(+)} \delta \varphi_{\omega'\mathbf k'}^{(+)} \rangle \dd \omega \dd \omega' / (2\pi)^2,\tag{51.16}\]
+where the integration is taken along contours in the complex $\omega$ and $\omega'$ planes which pass above all singularities of the integrand. We are interested in the asymptotic form of (51.16) as $t_1, t_2 \rightarrow \infty$. To find this, we must lower the contours of integration until they ``catch'' on the singularities; for instance, a singularity at $\omega = \omega_c$ gives an asymptotic time dependence $\exp(-\ii \omega_c t)$ of the integral with respect to $\omega$. It is easy to see that (51.15) has singularities only in the lower half-planes of $\omega$ and $\omega'$ (and not on the real axes), and therefore the asymptotic form of the integral (51.16), with (51.15) as $\langle \delta \varphi_{\omega\mathbf k}^{(+)} \delta \varphi_{\omega'\mathbf k'}^{(+)} \rangle$, contains only damped terms.
+
+Let us consider, for example, the integral with respect to $\omega$. The factor $1/\epsilon_l(\omega, k)$ in (51.15) has poles at the zeros of $\epsilon_l(\omega, k)$, which are all in the lower half of the $\omega$-plane.\fn{It is assumed that the distribution $\bar{f}(p)$ corresponds to a stable state of the plasma, so that the plasma waves are damped. It is evident that only in this case is there any meaning in the problem of stationary fluctuations.} The integral over $\dd^3p$ in (51.15) has a similar property: it has the form
+\[\int \frac{\psi(z) \dd z}{z - \omega/k - \ii 0}\]
+with $z \equiv v_x$ the component of $\mathbf{v}$ along $\mathbf{k}$, and the factor $\psi(z)$ can (according to the assumed properties of $\mu_{\mathbf k}(\mathbf{p}, \mathbf{p}')$) have singularities only for complex $z$; an integral of this form has already been discussed at the end of \S{}29, and shown to have poles only in the lower half of the $\omega$-plane.
+
+Thus the undamped part of the correlation function, which we wish to determine, arises only from the contribution of the first term in (51.14) to the integral (51.13):
+\[\langle \delta \varphi_{\omega\mathbf k}^{(+)} \delta \varphi_{\omega'\mathbf k'}^{(+)} \rangle = -\frac{4(2\pi)^5 \delta(\mathbf{k} + \mathbf{k}')}{k^4 \epsilon_l(\omega, k) \epsilon_l(\omega', k)} \sum_a e_a^2 \int \frac{\bar{f}_a(p) \dd^3p}{(\omega - \mathbf{k} \cdot \mathbf{v} + \ii 0)(\omega' + \mathbf{k} \cdot \mathbf{v} + \ii 0)}.\tag{51.17}\]
+The integrand is transformed by putting
+\[\frac{1}{(\omega - \mathbf{k} \cdot \mathbf{v} + \ii 0)(\omega' + \mathbf{k} \cdot \mathbf{v} + \ii 0)} = \frac{1}{\omega + \omega' + \ii 0} \left[ \frac{1}{\omega - \mathbf{k} \cdot \mathbf{v} + \ii 0} + \frac{1}{\omega' + \mathbf{k} \cdot \mathbf{v} + \ii 0} \right].\]
+On the further integration with respect to $\omega'$ in (51.16), a contribution not damped as $t \rightarrow \infty$ comes from the residue at the pole $\omega' = -\omega - \ii 0$, which is avoided by the contour of integration in the way shown in Fig.~14. In this sense, the factor $1/(\omega + \omega')$ is to be interpreted as $-2\pi\ii  \delta(\omega + \omega')$. The significance of the factors $1/(\omega \pm \mathbf{k} \cdot \mathbf{v})$ in the subsequent integration with respect to $\omega$ is given by (29.8), according to which
+\[\frac{1}{\omega - \mathbf{k} \cdot \mathbf{v} + \ii 0} - \frac{1}{\omega - \mathbf{k} \cdot \mathbf{v} - \ii 0} = -2\pi\ii  \delta(\omega - \mathbf{k} \cdot \mathbf{v});\]
+% Source PDF 223
+\origpage{214}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig014}
+  \caption{}\label{fig:14}
+\end{figure}
+this notation implies that the integrations with respect to $\omega$ and $\omega'$ are taken along the real axis.
+
+Thus, to calculate the correlation function in the asymptotic limit of long times $t$, we must make in the integral (51.17) the substitution
+\[[(\omega - \mathbf{k} \cdot \mathbf{v} + \ii 0)(\omega' + \mathbf{k} \cdot \mathbf{v} + \ii 0)]^{-1} \rightarrow -(2\pi)^2 \delta(\omega + \omega') \delta(\omega - \mathbf{k} \cdot \mathbf{v}).\tag{51.18}\]
+The result is\fn{To avoid misunderstanding, it may be mentioned that this is not the complete expression, but only the part with the singularity in $\omega + \omega'$, which governs the asymptotic form of the correlation function. In the complete expression, not all terms contain $\delta(\omega + \omega')$, since the corresponding function of $t_1$ and $t_2$ depends on the difference $t = t_1 - t_2$ only asymptotically for large $t_1$ and $t_2$.}
+\[\langle \delta\varphi_{\omega\mathbf{k}}^{(+)} \delta\varphi_{\omega'\mathbf{k}'}^{(+)} \rangle = (2\pi)^4 \delta(\omega + \omega') \delta(\mathbf{k} + \mathbf{k}') (\delta\varphi^2)_{\omega\mathbf{k}}.\tag{51.19}\]
+where
+\[(\delta\varphi^2)_{\omega\mathbf{k}} = \frac{32\pi^3}{k^4 |\epsilon_l(\omega, \mathbf{k})|^2} \sum_a e_a^2 \int \bar{f}_a(p) \delta(\omega - \mathbf{k} \cdot \mathbf{v}) \dd^3p.\tag{51.20}\]
+It is seen from the definition (51.19) (cf.~(19.13)) that the $(\delta\varphi^2)_{\omega\mathbf{k}}$ are the required Fourier transform of the correlation function---the frequency correlation function. Thus formula (51.20) gives the solution of the problem stated for fluctuations of the potential.
+
+The other correlation functions are determined similarly. For example, expressing $\delta f_{\omega'\mathbf{k}'}^{(+)}$ in terms of $\delta\varphi_{\omega'\mathbf{k}'}^{(+)}$ from (51.11), multiplying by $\delta\varphi_{\omega\mathbf{k}}^{(+)}$ from (51.12), and averaging, we obtain the correlation function for the potential and the distribution function:\fn{Note that the avoidance rule for the contour is opposite in the first term ($\omega - \ii 0$ instead of $\omega + \ii 0$). This is because, for $\omega = -\omega'$, $\mathbf{k} = -\mathbf{k}'$, we have $(\mathbf{k}' \cdot \mathbf{v} - \omega' - \ii 0)^{-1} = -(\mathbf{k} \cdot \mathbf{v} - \omega + \ii 0)^{-1}$.}
+\[(\delta\varphi \delta f_a)_{\omega\mathbf{k}} = \frac{e_a \mathbf{k}}{\mathbf{k} \cdot \mathbf{v} - \omega + \ii 0} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}} (\delta\varphi^2)_{\omega\mathbf{k}} + \frac{8\pi^2 e_a}{k^2 \epsilon_l(\omega, k)} \bar{f}_a(p) \delta(\omega - \mathbf{k} \cdot \mathbf{v}).\tag{51.21}\]
+The order of $\delta\varphi$ and $\delta f_a$ in $(\delta\varphi \delta f_a)_{\omega\mathbf{k}}$ is significant: by definition (cf.~SP 1 (122.11)), (51.21) is the Fourier transform of the space-time correlation function
+% Source PDF 224
+\origpage{215}%
+$\langle \delta\varphi(t, \mathbf{r}) \delta f_a(0, 0) \rangle$. If, however, the correlation function is defined as $\langle \delta f_a(t, \mathbf{r}) \delta\varphi(0, 0) \rangle$, then we have
+\[\langle \delta f_a \delta\varphi \rangle_{\omega \mathbf{k}} = (\delta\varphi \delta f_a)_{-\omega, -\mathbf{k}} = (\delta\varphi \delta f_a)_{\omega \mathbf{k}}^*;\tag{51.22}\]
+cf.~SP 1 (122.13).
+
+Lastly, the frequency correlation function of the distribution function is
+\[\begin{aligned} \langle \delta f_a \delta f_b \rangle_{\omega \mathbf{k}} = & 2\pi \delta_{ab} \delta(\mathbf{p}_1 - \mathbf{p}_2) \bar{f}_a(\mathbf{p}_1) \delta(\omega - \mathbf{k} \cdot \mathbf{v}_1) \\ & + \frac{e_a e_b (\delta\varphi^2)_{\omega \mathbf{k}}}{(\omega - \mathbf{k} \cdot \mathbf{v}_1 + \ii 0)(\omega - \mathbf{k} \cdot \mathbf{v}_2 - \ii 0)} \left( \mathbf{k} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}_1} \right) \left( \mathbf{k} \cdot \frac{\partial \bar{f}_b}{\partial \mathbf{p}_2} \right) \\ & - \frac{8\pi^2 e_a e_b}{k^2} \left\{ \left( \mathbf{k} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}_1} \right) \bar{f}_b \frac{\delta(\omega - \mathbf{k} \cdot \mathbf{v}_2)}{\epsilon_l(\omega, k)(\omega - \mathbf{k} \cdot \mathbf{v}_1 + \ii 0)} \right. \\ & \left. + \left( \mathbf{k} \cdot \frac{\partial \bar{f}_b}{\partial \mathbf{p}_2} \right) \bar{f}_a \frac{\delta(\omega - \mathbf{k} \cdot \mathbf{v}_2)}{\epsilon_l^*(\omega, k)(\omega - \mathbf{k} \cdot \mathbf{v}_2 - \ii 0)} \right\}. \end{aligned}\tag{51.23}\]
+This is the Fourier transform of the correlation function
+\[\langle \delta f_a(t, \mathbf{r}, \mathbf{p}_1) \delta f_b(0, 0, \mathbf{p}_2) \rangle.\]
+If the $\bar{f}_a$ in (51.20)--(51.23) are taken to be the Maxwellian functions $f_{0a}$, we obtain the correlation functions of fluctuations in an equilibrium collisionless plasma.
+
+Let us consider, for example, fluctuations of the potential. For a Maxwellian plasma, the imaginary part of the longitudinal permittivity may be expressed as
+\[\epsilon_l''(\omega, k) = \frac{4\pi^2 \omega}{k^2 T} \sum_a e_a^2 \int f_{0a}(p) \delta(\omega - \mathbf{k} \cdot \mathbf{v}) \dd^3p\tag{51.24}\]
+(cf.~(30.1)); the generalization to particles of several types is obvious. Substituting this expression in (51.20), we obtain
+\[\langle \delta\varphi^2 \rangle_{\omega \mathbf{k}} = 8\pi T \epsilon_l''(\omega, k) / \omega k^2 |\epsilon_l(\omega, k)|^2.\tag{51.25}\]
+The correlation function of the longitudinal electric field is
+\[(E_\alpha E_\beta)_{\omega \mathbf{k}} = k_\alpha k_\beta (\delta\varphi^2)_{\omega \mathbf{k}}.\tag{51.26}\]
+This result could, of course, also be derived from the general macroscopic theory of equilibrium electromagnetic fluctuations given in SP 2, \S{}\S{}75--77.\fn{The self-consistent field in a plasma is a macroscopic quantity, and the macroscopic theory of fluctuations is therefore applicable to it. The distribution function, however, is not a macroscopic quantity, and its fluctuations always require kinetic treatment.} According to that theory, the frequency correlation function of the electric field is expressed in terms of the retarded Green's function by a formula which in the classical limit
+% Source PDF 225
+\origpage{216}%
+($\hbar\omega \ll T$) becomes
+\[(E_\alpha E_\beta)_{\omega \mathbf{k}} = - (2\omega T/\hbar c^2) \text{im } D_{\alpha\beta}^R(\omega, \mathbf{k});\tag{51.27}\]
+see SP 2 (76.3), (77.2). In a medium with spatial dispersion, the Green's function is\fn{This is obtained from SP 2 (75.20), by dividing that expression into transverse and longitudinal parts, and replacing $\epsilon$ in the two parts by $\epsilon_t(\omega, k)$ and $\epsilon_l(\omega, k)$ respectively.}
+\[D_{\alpha\beta}^R(\omega, \mathbf{k}) = \frac{4\pi\hbar}{\omega^2 \epsilon_t / c^2 - k^2} \left( \delta_{\alpha\beta} - \frac{k_\alpha k_\beta}{k^2} \right) + \frac{4\pi\hbar c^2}{\omega^2 \epsilon_l} \frac{k_\alpha k_\beta}{k^2}.\tag{51.28}\]
+Substitution of the longitudinal part of this function (the second term) in (51.27) gives (51.25) and (51.26).
+
+Lastly, let us return to (51.4) and show that the expression
+\[e_a \frac{\partial}{\partial \mathbf{p}} \cdot \left\langle \frac{\partial \delta \varphi(t, \mathbf{r})}{\partial \mathbf{r}} \delta f_a(t, \mathbf{r}, \mathbf{p}) \right\rangle\tag{51.29}\]
+on the right-hand side is in fact the same as the familiar expression for the collision integral in a plasma. The quantity (51.29) is obtained from the correlation function $\langle \delta \varphi(t, \mathbf{r}) \delta f_a(0, 0) \rangle$ by differentiation with respect to $\mathbf{r}$ followed by putting $\mathbf{r} = 0$. Thus we find
+\[\left\langle \frac{\partial \delta \varphi}{\partial \mathbf{r}} \delta f_a \right\rangle = \int \ii \mathbf{k}(\delta \varphi \delta f_a)_{\omega \mathbf{k}} \dd \omega \dd^3k / (2\pi)^4 = - \int \mathbf{k} \text{im}(\delta \varphi \delta f_a)_{\omega \mathbf{k}} \dd \omega \dd^3k / (2\pi)^4,\tag{51.30}\]
+the latter expression being derived by means of (51.22). From (51.21), with (51.20) and (51.24), we have
+\[\begin{aligned} \text{im}(\delta \varphi \delta f_a)_{\omega \mathbf{k}} &= \left\{ -\pi \mathbf{k} \cdot \frac{\partial \bar{f}_a}{\partial \mathbf{p}_a} (\delta \varphi^2)_{\omega \mathbf{k}} - \frac{8\pi^2 \epsilon''}{k^2 |\epsilon|^2} \bar{f}_a \right\} e_a \delta(\omega - \mathbf{k} \cdot \mathbf{v}_a) \\ &= - \frac{32\pi e_a}{k^4 |\epsilon|^2} \sum_b e_b^2 \int \mathbf{k} \cdot \left\{ \frac{\partial \bar{f}_a}{\partial \mathbf{p}_a} \bar{f}_b - \bar{f}_a \frac{\partial \bar{f}_b}{\partial \mathbf{p}_b} \right\} \times \\ &\quad \times \delta(\omega - \mathbf{k} \cdot \mathbf{v}_b) \dd^3p_b \cdot \delta(\omega - \mathbf{k} \cdot \mathbf{v}_a). \end{aligned}\]
+Substitution of this in (51.30) easily converts (51.29) to the Balescu--Lenard collision integral (\S{}47).
+
+In this proof, it may appear strange that, to calculate the collision integral, it was sufficient to consider fluctuations in a collisionless plasma. This occurs because the important Fourier components of the electric field in collisions in plasmas are those with $k \geq 1/a \gg 1/l$, so that collisions may be neglected. The situation here is exactly similar to that in the derivation of the Boltzmann transport equation (\S{}16): equation (16.10) signifies the neglect of the influence of collisions on the pair correlation function.

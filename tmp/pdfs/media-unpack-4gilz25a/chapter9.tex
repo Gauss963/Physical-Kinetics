@@ -1,0 +1,1197 @@
+% Source PDF 338
+\chapter{Metals}
+\origpage{329}%
+\section{Residual resistance}
+
+\lead{The} transport properties of metals are considerably more complex than those of insulators, if only because they contain quasi-particles of different kinds (conduction electrons and phonons).
+
+The electric charge is, of course, transported by the conduction electrons. Heat transfer, on the other hand, is by both electrons and phonons. In practice, however, the electrons are also predominant in thermal conduction in metals of sufficiently high purity, mainly because their speeds ($v_F$ on the Fermi surface) are much greater than those of the phonons (the speed of sound). Moreover, at low temperatures the electron specific heat considerably exceeds the phonon specific heat.
+
+The conduction electrons undergo collisions of various types: with one another, with phonons and with impurity atoms (and other lattice defects). The collision frequency for the first two types decreases with the temperature. At sufficiently low temperatures, therefore, the scattering of electrons by impurities is the determining factor in transport phenomena. This range is called the \emph{residual resistance} range, and we shall consider it as the first topic in the kinetics of metals.
+
+The relations between the electric current $\mathbf{j}$ and the dissipative energy flux $\mathbf q'$ in a metal, and the electric field $\mathbf{E}$ and the temperature gradient, have the form (44.12), (44.13):
+\[\mathbf{E} + \nabla(\mu/e) = \mathbf{j}/\sigma + \alpha \nabla T,\tag{78.1}\]
+\[\mathbf q' = \mathbf q - (\varphi - \mu/e)\mathbf{j} = \alpha T \mathbf{j} - \kappa \nabla T.\tag{78.2}\]
+In this form they apply to crystals with cubic symmetry, and for simplicity this symmetry will everywhere be assumed. For crystals that do not have cubic symmetry, the coefficients $\sigma$, $\kappa$ and $\alpha$ are replaced by tensors of rank two. The relation (78.2) is more convenient to use if $\mathbf{j}$ in it is expressed in terms of $\mathbf{E}$ by means of (78.1):
+\[\mathbf q' = \sigma \alpha T [\mathbf{E} + \nabla(\mu/e)] - (\kappa + T \sigma \alpha^2) \nabla T.\tag{78.3}\]
+The discussion in \S{}74 about the transport equation for a Fermi liquid remains largely valid for an electron liquid in a metal. The momentum of the quasi-particles is here replaced by their quasi-momentum, and the form of the Fermi surface is in general complex and different for each individual metal.
+
+% Source PDF 339
+\origpage{330}%
+The transport coefficients for a metal are in principle calculated by means of the linearized transport equation
+\[-e\mathbf{E} \cdot \mathbf{v} \partial n_0 / \partial \epsilon + \mathbf{v} \cdot \partial n_0 / \partial \mathbf{r} = I(\delta \tilde{n}),\]
+where $\mathbf{v} = \partial \epsilon / \partial \mathbf{p}$, and the collision integral is linearized with respect to the required small function $\delta \tilde{n}$ defined by (74.13). Differentiation of $n_0$ with respect to $\mathbf{r}$ can be arbitrarily carried out with $\mu = \text{constant}$, since the gradient of $\mu$ would still enter in the combination $e\mathbf{E} + \nabla \mu$, as it should by (78.1). Then
+\[\frac{\partial n_0}{\partial T} = -\frac{\epsilon - \mu}{T} \frac{\partial n_0}{\partial \epsilon},\]
+and the transport equation takes the form
+\[-\left(e\mathbf{E} + \frac{\epsilon - \mu}{T} \nabla T\right) \cdot \mathbf{v} \frac{\partial n_0}{\partial \epsilon} = I(\delta \tilde{n}).\tag{78.4}\]
+The current density and the dissipative energy flux are given by the integrals
+\[\mathbf{j} = -e \int \mathbf{v} \delta \tilde{n} \cdot 2\dd^3p / (2\pi\hbar)^3, \quad \mathbf{q}' = \int (\epsilon - \mu) \mathbf{v} \delta \tilde{n} \cdot 2\dd^3p / (2\pi\hbar)^3;\tag{78.5}\]
+when $\mathbf{q}'$ is calculated as the flux of the kinetic energy $\epsilon - \mu$, there is no need to subtract the convective transport of potential energy, $\varphi$
+
+A characteristic of conduction electron scattering by impurity atoms is that it is elastic. Because the atoms have a large mass and are ``bound'' in the lattice, the electron energy may be regarded as unchanged in a collision. We shall show that the assumption of elastic scattering is by itself sufficient to give a simple relation between the electrical and thermal conductivities of the metal.
+
+To obtain this, we note that the elastic collision operator does not affect the dependence of the function $\delta \tilde{n}$ on the energy $\epsilon$; the collisions simply move the particles on the constant-energy surface. This means that any factor in $\delta \tilde{n}$ which depends only on $\epsilon$ can be taken outside the operator $I$. We can therefore seek the solution of the transport equation in the form
+\[\delta \tilde{n} = \frac{\partial n_0}{\partial \epsilon} \left( e\mathbf{E} + \frac{\epsilon - \mu}{T} \nabla T \right) \cdot \mathbf{l}(\mathbf{p}),\tag{78.6}\]
+where $\mathbf{l}(\mathbf{p})$ satisfies the equation
+\[I(\mathbf{l}) = -\mathbf{v}.\tag{78.7}\]
+The current density calculated from the distribution (78.6) is
+\[\mathbf{j} = -e \int \left\{ e(\mathbf{E} \cdot \mathbf{l}) \mathbf{v} + \frac{\epsilon - \mu}{T} (\mathbf{l} \cdot \nabla T) \mathbf{v} \right\} \frac{\partial n_0}{\partial \epsilon} \frac{2\dd^3p}{(2\pi\hbar)^3}.\tag{78.8}\]
+% Source PDF 340
+\origpage{331}%
+The first term gives the conductivity tensor
+\[\sigma_{\alpha\beta} = -e^2 \int v_{\alpha} l_{\beta} \frac{\partial n_0}{\partial \epsilon} \frac{2\dd^3 p}{(2\pi\hbar)^3}.\tag{78.9}\]
+In a crystal with cubic symmetry, $\sigma_{\alpha\beta} = \sigma \delta_{\alpha\beta}$, and the conductivity is
+\[\sigma = -\frac{1}{3}e^2 \int \mathbf l\cdot\mathbf v \frac{\partial n_0}{\partial \epsilon} \frac{2\dd^3 p}{(2\pi\hbar)^3},\]
+or, transforming the integral as in (74.18)--(74.20),
+\[\sigma = \frac{2}{3}e^2 J_F, \quad J = \int \mathbf l\cdot\mathbf v \dd S / v(2\pi\hbar)^3.\tag{78.10}\]
+The integration in $J_F$ is taken over all sheets of the Fermi surface within one unit cell of the reciprocal lattice.
+
+Similarly, the second term in (78.8) gives on comparison with (78.1)
+\[\alpha\sigma = \frac{2e}{3T} \int \eta(\mathbf v\cdot\mathbf l) \frac{\partial n_0}{\partial \epsilon} \frac{\dd^3 p}{(2\pi\hbar)^3},\]
+where $\eta \equiv \epsilon - \mu$. The integration over $\dd^3 p$ is replaced by integration over the constant-energy surfaces $\eta = \text{constant}$ and over $\eta$. Again with $J$ as in (78.10), we find
+\[\alpha\sigma = \frac{2e}{3T} \int J \eta \frac{\partial n_0}{\partial \eta} \dd \eta.\tag{78.11}\]
+The function
+\[\frac{\partial n_0}{\partial \epsilon} = -\frac{1}{T(\e^{\eta/T} + 1)(\e^{-\eta/T} + 1)}\]
+decreases exponentially as $\eta \rightarrow \pm\infty$; the integration with respect to $\eta$ can therefore be extended from $-\infty$ to $+\infty$. The integral is governed mainly by the range $|\eta| \sim T$; $J(\eta)$, on the other hand, varies significantly only in the range $\eta \sim \mu \gg T$. It is therefore sufficient to write
+\[J \approx J_F + \eta \dd J/\dd \epsilon_F.\]
+On substitution in (78.11), the integral of the first term is zero, because the integrand is an odd function of $\eta$; the second term gives
+\[\begin{aligned} \alpha\sigma &= \frac{2e}{3T} \frac{\dd J}{\dd \epsilon_F} 2 \int_0^\infty \eta^2 \frac{\partial n_0}{\partial \eta} \dd \eta \\ &= -\frac{8e}{3T} \frac{\dd J}{\dd \epsilon_F} \int_0^\infty \eta n_0 \dd \eta. \end{aligned}\]
+% Source PDF 341
+\origpage{332}%
+The integral
+\[\int_0^\infty \frac{\eta}{\e^{\eta/T} + 1} \dd \eta = \frac{\pi^2}{12} T^2;\]
+using also (78.10), we find
+\[\alpha = -\frac{\pi^2 T}{3e} \frac{d \log J}{\dd \epsilon_F}.\tag{78.12}\]
+In order of magnitude, $|\alpha| \sim T/e\epsilon_F$.
+
+Let us now put $\mathbf E = 0$ and calculate the energy flux. Again using the cubic symmetry, we find
+\[\mathbf q' = \frac{2\nabla T}{3T} \int_{-\infty}^\infty J\eta^2 \frac{\partial n_0}{\partial \eta} \dd \eta.\]
+Here it is sufficient to put $J = J_F$, which gives
+\[\mathbf q' = -\frac{2\pi^2}{9} T J_F \nabla T.\]
+Comparison with (78.3) and (78.10) shows that
+\[\kappa + T\sigma\alpha^2 = \pi^2\sigma T/3e^2.\]
+From the estimate of $\alpha$ given above, the term $T\sigma\alpha^2$ on the left is small compared with the right-hand side, in the ratio $(T/\epsilon_F)^2$. Neglecting this term, we have finally the following relation between the thermal and electrical conductivities:
+\[\kappa = (\pi^2 T/3e^2)\sigma,\tag{78.13}\]
+the \emph{Wiedemann--Franz law}.\fn{A formula of the type (78.13) was derived qualitatively by P. Drude (1900), who first formulated the concept of conduction electrons participating in the thermal equilibrium of the metal. The quantitative result in classical statistics was given by H. A. Lorentz (1905), and in Fermi statistics by A. Sommerfeld (1928).}
+
+We must again emphasize that the proof of this relation uses only the fact that the scattering of conduction electrons is elastic. An examination of the proof also readily shows that the assumption of cubic symmetry merely simplifies the formulae. In the general case where the crystal has any symmetry, a similar relation (78.13) exists between the tensors $\kappa_{\alpha\beta}$ and $\sigma_{\alpha\beta}$.
+
+To find the temperature dependence of the coefficients $\kappa$ and $\sigma$ separately, the collision integral is needed. For collisions with impurity atoms, its form is exactly analogous to the integral (70.3) for phonon scattering by impurities:
+\[C(n) = N_{\mathrm{imp}} \int w(\mathbf{p}, \mathbf{p}') [n'(1-n) - n(1-n')] \delta(\epsilon - \epsilon') \cdot 2\dd^3p' / (2\pi\hbar)^3.\tag{78.14}\]
+% Source PDF 342
+\origpage{333}%
+The factors $1 - n$ and $1 - n'$ take account of the Pauli principle (a transition can take place only to an unoccupied state); the factors $n'$ and $n$ signify that scattering can occur only from an occupied state. As in (70.3), it is assumed in the integral (78.14) that the impurity atoms are randomly distributed and that the mean distance between them is much greater than the scattering amplitude; the various atoms then scatter independently. The equation $w(\mathbf{p}, \mathbf{p}') = w(\mathbf{p}', \mathbf{p})$ has already been used in (78.14). The Born approximation is in general not applicable to the scattering of conduction electrons by impurity atoms. The equation as given can be justified by the arguments used in deriving the principle of detailed balancing in the form (2.8). Here, however, it is implied that the positions occupied by the impurity atoms in the metal lattice have a symmetry that allows inversion.
+
+The linearization of the collision integral amounts to replacing the difference $n'(1 - n) - n(1 - n') = n' - n$ by $\delta\tilde{n}' - \delta\tilde{n}$. Equation (78.7) then becomes
+\[N_{\mathrm{imp}} \int w(\mathbf{p}, \mathbf{p}')(\mathbf l' - \mathbf l)\delta(\epsilon - \epsilon') \cdot 2\dd^3p'/(2\pi\hbar)^3 = -\mathbf{v}.\tag{78.15}\]
+This does not involve the temperature. The solution $g(\mathbf{p})$ is therefore also independent of the temperature, as is the conductivity $\sigma$, by (78.10). Thus, at sufficiently low temperatures, when the scattering by impurities is the chief mechanism of electrical resistance, the resistance tends to a constant (residual) value. Accordingly, the thermal conductivity $\kappa$ in this range is proportional to $T$.\fn{In this analysis it is assumed that equation (78.15) does not contain quantities that vary rapidly near $\epsilon = \epsilon_F$, and so $l$ can be replaced by $l_F$ in (78.9). This is true for scattering by ordinary impurities, but not for scattering by paramagnetic atoms.}
+
+For a rough quantitative estimate of the residual resistance, we can use the elementary formula (43.7), putting (for electrons in a metal) $p \sim p_F$:
+\[\sigma \sim e^2 N l / p_F,\tag{78.16}\]
+where $N$ is the electron density. For scattering by impurities, the mean free path $l \sim 1/N_{\mathrm{imp}}\sigma_1$, where $\sigma_1$ is the transport scattering cross-section. Hence the residual resistance $\rho_{\text{res}} = 1/\sigma$ is
+\[\rho_{\text{res}} \sim N_{\mathrm{imp}}\sigma_1 p_F/e^2 N.\tag{78.17}\]
+A further comment should be added to the above discussion. The general condition for the applicability of the transport equation to a Fermi liquid requires that the quantum uncertainty of the electron energy should be small in comparison with the width ($\sim T$) of the thermal blurring of the Fermi distribution. This uncertainty is $\sim \hbar/\tau$, where $\tau \sim l/v_F$ is the mean free time. For scattering by impurities $l \sim 1/N_{\mathrm{imp}}\sigma_1$; the uncertainty $\hbar/\tau$ is independent of the temperature, and therefore blurs the Fermi boundary even when $T = 0$. At first sight, it follows from this that the whole of the above discussion is subject to the very severe condition
+\[T \gg \hbar v_F \sigma_1 N_{\mathrm{imp}},\tag{78.18}\]
+% Source PDF 343
+\origpage{334}%
+depending on the impurity concentration. In reality, however, there is no such limitation (L. D. Landau, 1934).
+
+The reason is that, because of the fixed positions of the impurity atoms and the elasticity of electron scattering by them, the whole problem of calculating the electric current can in principle be formulated as the quantum-mechanical problem of the motion of an electron in a given complex external field having a potential. For electron states determined as stationary states in this field, the energy has no uncertainty; at $T = 0$, the electrons occupy a range of states bounded by a sharp Fermi surface, but in the space of quantum numbers for motion in the field, not in momentum space. With this formulation of the problem, conditions of the type (78.18) do not arise.
+
+\section{Electron--phonon interaction}
+
+In sufficiently pure metals, the chief mechanism for the establishment of equilibrium over a wide temperature range is the interaction between conduction electrons and phonons.
+
+The condition for an electron to be able to emit (or absorb) a phonon requires that the speed of the electron be greater than that of the phonon; compare the analogous result in \S{}68 for the emission of a phonon by a phonon. The speed of electrons at the Fermi surface is, however, usually large in comparison with that of the phonons; the condition is therefore satisfied, and the main contribution to the electron-phonon collision integral comes from just these one-phonon processes.
+
+The collision integral then has the following form, analogous to the phonon-phonon integral (67.6):\fn{In \S{}\S{}79--83 the units used are such that $\hbar = 1$.}
+\[\begin{aligned} C_{e,ph}(n_p) = & \int w(\mathbf{p}', \mathbf{k}; \mathbf{p}) \{n_{p'}(1 - n_p)N_k - n_p(1 - n_{p'})(1 + N_k)\} \times \\ & \times \delta(\epsilon_p - \epsilon_{p'} - \omega_k) \dd^3k/(2\pi)^3 \\ & + \int w(\mathbf{p}'; \mathbf{p}, \mathbf{k}) \{n_{p'}(1 - n_p)(1 + N_k) - n_p(1 - n_{p'})N_k\} \times \\ & \times \delta(\epsilon_p + \omega_k - \epsilon_{p'}) \dd^3k/(2\pi)^3. \end{aligned}\tag{79.1}\]
+The first term corresponds to processes with emission of a phonon having quasi-momentum $\mathbf{k}$ by an electron having a given quasi-momentum $\mathbf{p}$, and the reverse processes with absorption of a phonon $\mathbf{k}$ by electrons $\mathbf{p}'$ with return to the quasi-momentum $\mathbf{p}$:
+\[\mathbf{p} = \mathbf{p}' + \mathbf{k} + \mathbf{b};\tag{79.2a}\]
+in these processes, the transitions take place between an electron state with given energy $\epsilon_p$ and states of lower energy. The second term corresponds to processes
+% Source PDF 344
+\origpage{335}%
+with absorption of a phonon by an electron $\mathbf{p}$ and the reverse processes of its emission by electrons $\mathbf{p}'$:
+\[\mathbf{p} + \mathbf{k} = \mathbf{p}' + \mathbf{b};\tag{79.2b}\]
+in these processes, the transitions take place between a specified electron state and ones of higher energy. For the same reasons as in the case of phonon emission by phonons (\S{}66), the value of $\mathbf{b}$ in the equations (79.2) is uniquely determined by specifying the values of $\mathbf{k}$ and $\mathbf{p}$ with the requirement that $\mathbf{p}'$ should be in the same selected cell of the reciprocal lattice. The delta-function factors in (79.1) express the law of conservation of energy; $\epsilon_p$ is the electron energy and $\omega_k$ the phonon energy. As in Chapter VII, the phonon distribution function (numbers of occupied states) is denoted by $N_k$; the electron distribution function is denoted by $n_p$. The subscripts marking the branch of the phonon spectrum, and the signs of summation with respect to these, will be omitted, for brevity. It is assumed that the transition probabilities are independent of the electron spin, which is unchanged in the transition.
+
+There is a similar expression for the phonon--electron collision integral which is to be added to the phonon--phonon integral on the right-hand side of the transport equation for the phonon distribution function:
+\[C_{ph,e}(N_k) = \int w(\mathbf p; \mathbf p', \mathbf k) \{ n_p(1 - n_{p'})(1 + N_k) - n_{p'}(1 - n_p)N_k \} \delta(\epsilon_{p'} + \omega_k - \epsilon_p) \cdot 2\dd^3p/(2\pi)^3,\tag{79.3}\]
+with $\mathbf{p} = \mathbf{p}' + \mathbf{k} + \mathbf{b}$. This is the difference between the number of phonons $\mathbf{k}$ emitted by electrons with any quasi-momenta $\mathbf{p}$ and the number absorbed by electrons with any $\mathbf{p}'$. The factor 2 allows for the two possible spin directions of the emitting or absorbing electron.
+
+In first-order perturbation theory, the probabilities of phonon emission or absorption by an electron which occur in these integrals are determined by the electron--phonon interaction operator linear in the phonon operators $\hat{U}_s(n)$ (66.2); the linearity corresponds to the fact that these operators are responsible for transitions in which only one of the phonon state occupation numbers changes by unity. Without repeating the discussion in \S{}66, we may note that, in the limit as the phonon quasi-momentum $\mathbf k$ tends to zero, the phonon emission or absorption probability is proportional to $k$:
+\[w \propto k.\tag{79.4}\]
+According to a general property of transition probabilities in the Born approximation, the probabilities of the direct and reverse transitions are equal, and so\fn{The quantum numbers $i$ and $f$ of the initial and final states are always written in the order $fi$ in the notation for the probability.}
+\[w(\mathbf{p}', \mathbf{k}; \mathbf{p}) = w(\mathbf{p}; \mathbf{p}', \mathbf{k}).\tag{79.5}\]
+
+% Source PDF 345
+\origpage{336}%
+This property has already been made use of in the integrals (79.1) and (79.3).
+
+A further simplification is achieved by taking into account the symmetry (expressed by the fact that the operators $\hat{U}_s$ are real) with which the phonon creation and annihilation operators appear in the electron-phonon interaction operator. Because of this, the emission of a phonon with quasi-momentum $\mathbf{k}$ is equivalent to the absorption of one with quasi-momentum $-\mathbf{k}$. We shall also use the fact that the electron energies $\epsilon_p$ and $\epsilon_{p'}$ are close to the Fermi energy $\epsilon_F$. Let $\mathbf{p}_F$ and $\mathbf{p}'_F$ be vectors in the directions of $\mathbf{p}$ and $\mathbf{p}'$, ending on the Fermi surface, and let the functions $w$ be expressed in terms of the directions of $\mathbf{p}_F$ and $\mathbf{p}'_F$ and the differences $\eta_p = \epsilon_p - \epsilon_F$, $\eta_{p'} = \epsilon_{p'} - \epsilon_F$ which represent the closeness of the electron energy to $\epsilon_F$. As regards these variables, $w$ is a slowly varying function, which changes appreciably only in ranges $\sim \epsilon_F \gg T$. Neglecting quantities $\sim \eta \sim T$, we can put $\eta_p = \eta_{p'} = 0$ in these functions. The equivalence mentioned above is then expressed by the equation
+\[w(\mathbf{p}'_F, \mathbf{k}; \mathbf{p}_F) = w(\mathbf{p}'_F; \mathbf{p}_F, -\mathbf{k}),\tag{79.6}\]
+the $w$ being functions only of the directions of $\mathbf{p}_F$ and $\mathbf{p}'_F$. If now we change the variable of integration $\mathbf{k}$ to $-\mathbf{k}$ in the second term in (79.1), the coefficients $w$ in the two integrals become equal; since $\omega_{-\mathbf{k}} = \omega_{\mathbf{k}}$, the change simply replaces $N_{\mathbf{k}}$ by $N_{-\mathbf{k}}$.
+
+The integrals (79.1) and (79.3) are, of course, zero when the equilibrium electron and phonon distribution functions are substituted. The linearization of these integrals for small deviations from equilibrium is carried out simultaneously with respect to both distribution functions, which we write as
+\[\left. \begin{aligned} n &= n_0(\epsilon) + \delta\tilde{n}, & N &= N_0(\omega) + \delta N, \\ \delta\tilde{n} &= -\frac{\partial n_0}{\partial \epsilon} \varphi = \frac{n_0(1 - n_0)}{T} \varphi, \\ \delta N &= -\frac{\partial N_0}{\partial \omega} \chi = \frac{N_0(1 + N_0)}{T} \chi. \end{aligned} \right\}\tag{79.7}\]
+The transformation is exactly similar to those in \S{}\S{}67 and 74. For example, the expression in the braces in the first term in (79.1), rewritten as
+\[(1 - n)(1 - n')(1 + N) \left[ \frac{n'}{1 - n'} \frac{N}{1 + N} - \frac{n}{1 - n} \right],\]
+is put into the form
+\[n_0(1 - n'_0)(1 + N_0) \frac{1}{T} (\varphi' - \varphi + \chi).\]
+This is conveniently transformed further by means of the equation
+\[n_0(\epsilon)[1 - n_0(\epsilon')] = [n_0(\epsilon) - n_0(\epsilon')]N_0(\epsilon - \epsilon'),\tag{79.8}\]
+% Source PDF 346
+\origpage{337}%
+which is easily verified by direct calculation. We then find
+\[(n_0 - n'_0) \frac{N_0(1 + N_0)}{T} (\varphi' - \varphi + \chi) = - \frac{\partial N_0}{\partial \omega} (n_0 - n'_0) (\varphi' - \varphi + \chi).\]
+The other terms are transformed similarly, leading to the following linearized collision integrals:
+\[\begin{aligned} {}&C_{e,ph}(n) = I_{e,ph}(\varphi, \chi) = - \int \frac{\partial N_0}{\partial \omega} w(n'_0 - n_0)\\&\quad\times\bigl\{(\varphi_{p'} - \varphi_p + \chi_k) \delta(\epsilon_p - \epsilon_{p'} - \omega_k) - (\varphi_{p'} - \varphi_p - \chi_k) \delta(\epsilon_p - \epsilon_{p'} + \omega_k)\bigr\} \dd^3k / (2\pi)^3,\end{aligned}\tag{79.9}\]
+\[C_{ph,e}(N) = I_{ph,e}(\chi, \varphi) = \frac{\partial N_0}{\partial \omega} \int w(n'_0 - n_0) (\varphi_p - \varphi_p + \chi_k) \delta(\epsilon_p - \epsilon_{p'} - \omega_k) \cdot 2\dd^3p / (2\pi)^3;\tag{79.10}\]
+in both integrals, $\mathbf{p} = \mathbf{p}' + \mathbf{k} + \mathbf{b}$.
+
+These integrals fall naturally into two parts, the linear integral operators acting on $\varphi$ and $\chi$ respectively. For instance,
+\[I_{e,ph}(\varphi, \chi) = I_{e,ph}^{(1)}(\varphi) + I_{e,ph}^{(2)}(\chi).\tag{79.11}\]
+An important property of the operator $I_{e,ph}^{(1)}$ is that it does not change the parity of the function $\varphi(\eta, \mathbf p_F)$ with respect to the variable $\eta$, i.e., it leaves even and odd functions the same: as regards its effect on a function of $\eta$,
+\[I_{e,ph}^{(1)}(\varphi(\eta)) \sim \int K(\eta, \eta') [\varphi(\eta') - \varphi(\eta)] \dd \eta,\]
+where
+\[K(\eta, \eta') = [n_0(\eta') - n_0(\eta)] [\delta(\eta - \eta' - \omega) - \delta(\eta' - \eta - \omega)].\]
+Since
+\[n_0(\eta) = \frac{1}{2} [1 - \tanh(\eta/2T)],\tag{79.12}\]
+and so
+\[n_0(\eta') - n_0(\eta) = \frac{1}{2} [\tanh(\eta/2T) - \tanh(\eta'/2T)],\]
+we see that
+\[K(\eta, \eta') = K(-\eta, -\eta'),\]
+and this immediately yields the above-mentioned property of the operator, which will be used in \S{}\S{}80 and 82.
+
+% Source PDF 347
+\origpage{338}%
+The collision integrals (79.9) and (79.10) are identically zero for the functions
+\[\varphi = \text{constant} \times \epsilon, \quad \chi = \text{constant} \times \omega,\tag{79.13}\]
+with the same constant. This ``spurious'' solution of the transport equation corresponds, like the solution (67.18) in the phonon-phonon equation, to a change in the temperature of the system by a small constant amount. The integrals (79.9) and (79.10) are, however, also zero when
+\[\varphi = \text{constant}\tag{79.14}\]
+and $\chi = 0$. This solution is due to the constancy of the total number of electrons (unlike the total number of phonons); formally, it corresponds to a change in the chemical potential of the electrons by a small constant amount.
+
+To proceed to quantitative estimates, we note that the orders of magnitude of the parameters of the electron spectrum in a metal can be expressed in terms of the lattice constant $d$ and the electron effective mass $m^*$ only; for example, the Fermi momentum (in ordinary units) is $p_F \sim \hbar/d$, the speed $v_F \sim p_F/m^* \sim \hbar/m^*d$, and the energy $\epsilon_F \sim v_F p_F \sim \hbar^2/m^*\dd^2$. The parameters of the phonon spectrum and the electron-phonon interaction also contain the mass $M$ of the atoms. The density of the substance $\rho \propto M$, and the speed of sound $u \propto \rho^{-1/2} \propto M^{-1/2}$; making the dimensions right by means of $\hbar$, $d$ and $m^*$ (which can be done in only one way), we obtain the estimate
+\[u \sim v_F(m^*/M)^{1/2}.\tag{79.15}\]
+Hence the Debye temperature is
+\[\Theta \sim \hbar\omega_{\text{max}} \sim \hbar u/d \sim \epsilon_F(m^*/M)^{1/2}.\tag{79.16}\]
+The mass $M$ appears in the electron-phonon interaction operator only through the displacement operators $\hat{U}_s$ (66.2) of the atoms; this interaction involves no other small terms in $1/M$, its energy being $\sim \epsilon_F$ when $U_s \sim d$. The matrix elements of the operators $\hat{U}_s$, and therefore those of the electron-phonon interaction operator, are $\propto (M\omega)^{1/2} \propto M^{-1/4}$; for a given quasi-momentum $\mathbf k$, the frequency $\omega \sim uk \propto M^{-1/2}$. The scattering probability is given by the square of the matrix element. Hence the function $w$ in the collision integral is proportional to $M^{-1/2}$, or, making the dimensions right,
+\[w \sim \Theta v_F \dd^2.\tag{79.17}\]
+This estimate needs modification in relation to the emission or absorption of a long-wavelength acoustic phonon. The fact that $w$ is then proportional to $k$ means that the estimate must include an extra factor $k/k_{\text{max}} \sim kd$:
+\[w \sim \Theta v_F kd^3.\tag{79.18}\]
+% Source PDF 348
+\origpage{339}%
+\section{Transport coefficients in metals. High temperatures}
+
+At high temperatures $T \gg \Theta$, phonons with all possible quasi-momenta are excited in the crystal, up to the maximum value, which has the same order of magnitude as the electron Fermi momentum: $k_{\max} \sim p_F \sim 1/d$. By the definition of the Debye temperature, the maximum phonon energy $\omega_{\max} \sim \Theta$, and so $\omega \ll T$ for all phonons.
+
+Under these conditions, therefore, the phonon energies are small compared with the width of the blurred region in the Fermi distribution of electrons. This enables us to treat phonon emission or absorption approximately as elastic scattering of an electron. The scattering angles are not small, since the electron and phonon quasi-momenta under these conditions are of the same order of magnitude.
+
+At high temperatures, when the phonon state occupation numbers are large, the establishment of equilibrium in each volume element of the phonon gas (phonon-phonon relaxation) takes place very quickly. We can therefore regard the phonon distribution function as being the equilibrium one when considering the electrical and thermal conductivities, i.e.~take $\chi = 0$ in the collision integrals (a quantitative estimate of $\chi$ will be made at the end of this section). That is, it is sufficient to deal with the transport equation for electrons only.
+
+It may be noted at once that, in an approximation which assumes the electron scattering elastic, the results of \S{}78 remain valid that were based only on this approximation, including the Wiedemann--Franz law (78.13) which gives the ratio $\sigma/\kappa$. To determine the temperature dependence of $\sigma$ and $\kappa$ separately, however, it is necessary to examine in more detail the electron-phonon collision integral (79.9).
+
+Under the conditions in question, this integral is greatly simplified. Because the phonon energy $\omega = \pm(\epsilon' - \epsilon)$ is small, we can expand the difference $n_0' - n_0$ in powers of $\omega$:\fn{The presence of $\omega$ in this difference is consistent with the approximation that the electron scattering is elastic. It is necessary because, in bringing the collision integral to the form (79.9), we used equation (79.8), the right-hand side of which becomes indeterminate when $\epsilon = \epsilon'$.}
+\[n_0' - n_0 \approx \pm \omega \partial n_0 / \partial \epsilon.\]
+We can then put $\omega = 0$ in the arguments of the delta functions, obtaining
+\[I_{e,ph}(\varphi) = 2 \int w \frac{\partial N_0}{\partial \omega} \frac{\partial n_0}{\partial \epsilon} \delta(\epsilon' - \epsilon) (\varphi' - \varphi) \omega \frac{\dd^3k}{(2\pi)^3}.\]
+When $\omega \ll T$ the phonon distribution function $N_0 \approx T/\omega$, so that $\partial N_0 / \partial \omega \approx -T/\omega^2$. The derivative $\partial n_0 / \partial \epsilon \sim -1/T$. The integral is governed by the range $k \sim k_{\max}$ in which $\omega \sim \Theta$. When the delta functions are taken into account, the integration over $\dd^3k$ adds a factor $k_{\max}^2/v_F$ to the estimate of the integral:
+\[I_{e,ph}(\varphi) \sim -w(T/\Theta)(k_{\max}^2/v_F)\varphi/T.\]
+With (79.17) this gives
+\[I_{e,ph}(\varphi) \sim -\varphi \sim -T \delta \tilde{n}.\tag{80.1}\]
+% Source PDF 349
+\origpage{340}%
+This means that the electron-phonon collision frequency $\nu_{e,ph} \sim T$ ($T/\hbar$ in ordinary units), the mean free path $l \sim v_F/T$, and (78.16) gives for the electrical conductivity (in ordinary units)\fn{Note that the quantum uncertainty of the electron energy, $\sim \hbar \nu_{e,ph} \sim T$, is of the order of the width of the blurred region in the electron distribution. This fact, however, does not make the results inapplicable, for a reason similar to that given at the end of \S{}78 in connection with scattering by impurities. Because of the relative slowness of the vibrations of atoms in the lattice, and the elasticity of electron scattering, the problem can in principle be formulated as that of electrons moving in the given potential field of the deformed lattice.}
+\[\sigma \sim Ne^2\hbar/m^*T.\tag{80.2}\]
+The electrical conductivity of the metal is thus inversely proportional to the temperature when $T \gg \Theta$. The Wiedemann-Franz law then shows that the thermal conductivity is constant:
+\[\kappa \sim N\hbar/m^*.\tag{80.3}\]
+Let us now estimate the correction functions $\varphi$ and $\chi$ in the electron and phonon distributions in order to justify neglecting $\chi$ in the collision integral. We can do this, for instance, in the case where there is an electric field but no temperature gradient.
+
+Since the electric field does not affect the motion of the phonons, the left-hand side of the transport equation for phonons is zero. The equation therefore reduces to the vanishing of the sum of the collision integrals for phonons with electrons and phonons with phonons:
+\[I_{ph,e}^{(1)}(\varphi) + I_{ph,e}^{(2)}(\chi) + I_{ph,ph}(\chi) = 0;\tag{80.4}\]
+the superscripts (1) and (2) distinguish the two parts of the integral (79.10) in the same way as was done in (79.11).
+
+The integral $I_{ph,e}$ is estimated similarly to $I_{e,ph}$ above. Here, however, we must take into account that the integration over the electron quasi-momenta $\mathbf{p}$ is in practice taken only near the Fermi surface, over the volume of a layer with thickness $\sim T/v_F$ and area $\sim p_F^2$. The delta function adds a factor $1/\epsilon_F$ to the estimate of the integral. The result is
+\[I_{ph,e}^{(2)}(\chi) \sim -w \frac{\chi}{T} \frac{T}{\Theta} \frac{Tp_F^2}{v_F\epsilon_F} \sim -\chi T/\epsilon_F, \quad I_{ph,e}^{(1)}(\varphi) \sim -\varphi T/\epsilon_F.\tag{80.5}\]
+The phonon-phonon collision integral is estimated as
+\[I_{ph,ph}(\chi) \sim -\nu_{ph,ph}\delta N \sim -\nu_{ph,ph}(T/\Theta^2)\chi,\]
+with the effective collision frequency from (68.3):
+\[\nu_{ph,ph} \sim T/Mud \sim T\sqrt{(m^*/M)}.\]
+
+% Source PDF 350
+\origpage{341}%
+Thus
+\[I_{\text{ph,ph}}(\chi) \sim -(T^2/\Theta^2) \sqrt{(m^*/M)}\chi \sim T^2 \chi / \Theta \epsilon_F.\tag{80.6}\]
+Comparison of (80.5) and (80.6) shows, first of all, that
+\[I_{\text{ph,e}}^{(2)}(\chi) / I_{\text{ph,ph}}(\chi) \sim \Theta / T \ll 1:\]
+the effective frequency of phonon-electron collisions (for equilibrium electrons, i.e.~with $\varphi = 0$) is small relative to the phonon-phonon collision frequency. We can therefore neglect the second term in (80.4). Comparison of the two remaining terms gives
+\[\chi / \varphi \sim \Theta / T \ll 1,\tag{80.7}\]
+and this justifies neglecting $\chi$ in the electron-phonon collision integral. It is easily seen that the same result (80.7) is obtained when a temperature gradient is present.
+
+The neglect of the function $\chi$ in the electron transport equation may, however, be impermissible in the treatment of thermoelectric phenomena.
+
+According to (78.12), the derivation of which was based only on the assumption of elastic scattering of electrons, the thermoelectric coefficient is
+\[\alpha^{\mathrm I} \sim T / e \epsilon_F;\tag{80.8}\]
+the meaning of the superscript $\mathrm I$ will be explained later. This quantity is ``anomalously'' small in the sense that the order of magnitude of the integral in (78.8) (the second term) was reduced in the ratio $T / \epsilon_F$ because
+\[\varphi^{\mathrm I} = -(\eta / T) \mathbf l \cdot \nabla T\tag{80.9}\]
+is an odd function of $\eta = \epsilon - \mu$. This property is in a sense accidental, and may have the result that a comparatively small addition to $\varphi$ due to the non-equilibrium of the phonons yields a contribution to $\alpha$ that is comparable with (80.8).
+
+We shall seek the solution of the electron transport equation
+\[\frac{\partial n_0}{\partial T} \mathbf v \cdot \nabla T = - \frac{\partial n_0}{\partial \epsilon} \frac{\eta}{T} \mathbf v \cdot \nabla T = I_{e,\text{ph}}^{(1)}(\varphi) + I_{e,\text{ph}}^{(2)}(\chi)\tag{80.10}\]
+as a sum $\varphi = \varphi^{\mathrm I} + \varphi^{\text{II}}$, where $\varphi^{\mathrm I}$ is the solution of the equation without the second term on the right, and $\varphi^{\text{II}}$ is the solution of the equation
+\[I_{e,\text{ph}}^{(1)}(\varphi) + I_{e,\text{ph}}^{(2)}(\chi) = 0.\tag{80.11}\]
+Here $\varphi^{\mathrm I}$ is the ``major'' part of $\varphi$; because the operator $I_{e,\text{ph}}^{(1)}$ is even with respect to the variable $\eta$ (\S{}79), this part has the form (80.9) and is an odd function of $\eta$. Equation (80.11) shows that $\varphi^{\text{II}} \sim \chi$, and therefore
+\[\varphi^{\text{II}} / \varphi^{\mathrm I} \sim \chi / \varphi^{\mathrm I} \sim \Theta / T \ll 1.\]
+
+% Source PDF 351
+\origpage{342}%
+Unlike $\varphi^{\mathrm I}$, however, $\varphi^{\text{II}}$ is not zero when $\epsilon = \mu$. In the calculation of the corresponding contribution to the current density, therefore, the leading term is not cancelled, and the result is small only in the sense that $\varphi^{\text{II}}$ is relatively small. This means that the latter's contribution to the thermoelectric coefficient is
+\[\alpha^{\text{II}} \sim \alpha^{\mathrm I}(\epsilon_F/T)(\Theta/T) \sim \Theta/eT.\tag{80.12}\]
+At the lower end of the temperature range considered, where $T \sim \Theta$, we have $e\alpha^{\text{II}} \sim 1$ in place of the small quantity $e\alpha^{\mathrm I} \sim \Theta/\epsilon_F$.
+
+The thermoelectric coefficient is thus composed of two additive parts. These may be of the same order of magnitude, but they vary differently with the temperature. The physical origin of the second term in $\alpha$ is that heat transfer in the crystal causes a flux of phonons (a ``phonon wind''), which carries the electrons with it.\fn{The role of phonon drag on electrons as regards transport effects in metals was elucidated by L. É. Gurevich (1946).}
+
+\section{Umklapp processes in metals}
+
+The nature of electron-phonon scattering at low temperatures is quite different from that when $T \gg \Theta$. When $T \ll \Theta$, phonons are excited with energies $\omega \sim T$ in the crystal (and belong in general to the acoustic branches of the spectrum). When such a phonon is emitted or absorbed, the electron energy changes by an amount $\sim T$, i.e.~by an amount of the order of the total width of the blurred region in the Fermi distribution. The change in the electron quasi-momentum is equal to the phonon quasi-momentum. Since $k \sim T/u \ll k_{\text{max}}$, and $k_{\text{max}} \sim p_F$, it follows that the electron quasi-momentum changes only by a relatively small amount. At low temperatures, therefore, there is a limiting case which is the opposite of elastic scattering: the electron relaxation in energy takes place considerably more rapidly than as regards the quasi-momentum direction.
+
+The energy relaxation is a rapid ``mixing'' in the blurred region of the Fermi distribution. The relaxation as regards direction is an equalization of the distribution over this surface; it takes place in small amounts ($\sim T/u$), i.e.~it is a slow diffusion over the surface.
+
+Before going on to a detailed consideration of the transport phenomena under these conditions, we shall make some general comments about the role of Umklapp processes. As in insulator crystals, the finiteness of the transport coefficients in an ideal metal crystal (without impurities or defects) is due to the occurrence of these processes. With only the normal processes that conserve the total quasi-momentum of electrons and phonons, the transport equations would have spurious solutions corresponding to the movement of the electron and phonon systems as a whole relative to the lattice. These are solutions of the type
+\[\varphi = \mathbf{p} \cdot \delta\mathbf{V}, \quad \chi = \mathbf{k} \cdot \delta\mathbf{V}\tag{81.1}\]
+with a constant vector $\delta\mathbf{V}$; cf.~(67.19). They reduce to zero the collision integrals
+% Source PDF 352
+\origpage{343}%
+(79.9), (79.10) if one emission or absorption of phonons by electrons takes place with conservation of quasi-momentum ($\mathbf{p} = \mathbf{p}' + \mathbf{k}$).
+
+At high temperatures, when the quasi-momenta of both electrons and phonons are large ($\sim 1/d$), Umklapp processes take place, in general, with the same frequency as normal processes. The need to take account of them therefore does not give rise to any specific features of the transport phenomena.
+
+The electron quasi-momenta lie near the Fermi surface, and in this sense are almost independent of the temperature. At low temperatures, however, the phonon quasi-momenta become small, and Umklapp processes may therefore be impeded. In this respect the situation is substantially different for closed and open Fermi surfaces.
+
+An open Fermi surface, for any choice of the unit cell in $\mathbf{p}$ space (the reciprocal lattice), crosses the cell boundaries. In this case, clearly, Umklapp processes are always possible with emission or absorption of a phonon with arbitrarily low energy: even a small change in the electron quasi-momentum near the cell boundary can transfer the electron to an adjacent cell. In the course of their diffusion over the Fermi surface, all the electrons will ultimately reach the cell boundaries and may thus take part in Umklapp processes. Consequently, in this case also the probability of such processes contains no additional small factor in comparison with normal processes. Indeed, the classification into normal and Umklapp processes depends on the choice of the reciprocal lattice cell, and is to that extent arbitrary. With an open Fermi surface, the property that there is no additional small factor in the frequency of Umklapp processes exists for any choice of cell. It is then desirable to avoid any distinction of two types of scattering event, and to regard all of them as normal (i.e.~conserving quasi-momentum) but allow electron quasi-momentum values anywhere in the reciprocal lattice. For the phonons, the unit cell is chosen so that the point $\mathbf{k} = 0$ is at its centre; then all the long-wavelength phonons (the only ones that need be considered when $T \ll \Theta$) are in a small part of the volume of one cell, near its centre. In this treatment, the spurious solution (81.1) is excluded by applying to the electron distribution function the condition of periodicity in the reciprocal lattice:
+\[n(\mathbf{p} + \mathbf{b}) = n(\mathbf{p}).\tag{81.2}\]
+The equilibrium distribution, depending only on the electron energy $\epsilon(\mathbf{p})$, necessarily satisfies this condition, since $\epsilon(\mathbf{p})$ is periodic. As well as $n_0(\mathbf{p})$, the derivative $\partial n_0 / \partial \epsilon$ is periodic, and so therefore is the factor $\varphi(\mathbf{p})$ in $\delta \tilde{n}$; this requirement eliminates the solution (81.1), which does not satisfy it.
+
+Let us now consider a closed Fermi surface. In this case, we can choose the basic reciprocal lattice cell in such a way that the Fermi surface nowhere crosses its boundaries.\fn{If, however, the Fermi surface consists of a number of closed cavities, it may be necessary to define the basic cell otherwise than as a parallelepiped with plane faces. This is illustrated schematically in Fig.~28 for the case of a plane lattice with two non-equivalent closed cavities forming the ``Fermi surface''. The broken line shows the basic cell, which does not intersect these cavities. Intersections could not be avoided by any choice of a rectangular cell.} Then Umklapp processes correspond to electron transitions between any points on the Fermi surface in the basic cell and its replica in the
+% Source PDF 353
+\origpage{344}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig028}
+  \caption{}\label{fig:28}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig029}
+  \caption{}\label{fig:29}
+\end{figure}
+adjacent cell, as shown schematically in Fig.~29. The vector $\mathbf{k}$ joining these points is the quasi-momentum of the emitted or absorbed phonon. The distance $k$ is in general large ($\sim 1/d$), and at low temperatures the number of phonons with energy $\omega(\mathbf{k})$ is exponentially small, being proportional to $\exp[-\omega(\mathbf{k})/T]$. The effective frequency of Umklapp scattering events then depends on the temperature according to
+\[\nu_U \propto \exp[-\omega(\mathbf{k}_{\min})/T],\tag{81.3}\]
+where $\mathbf{k}_{\min}$ is the value of the phonon quasi-momentum (among all vectors of the type concerned) for which the energy $\omega(\mathbf{k})$ has its minimum value. Here it is important, of course, that the electron speed is much greater than the phonon speed ($v_F \gg u$). It is for this reason that we cannot reduce the exponential in (81.3) by changing the length of the vector $\mathbf{k}$ by moving away from the Fermi surface. Although the phonon energy may decrease by an amount $\sim u\delta k$, the energy of the electron involved in the process would simultaneously increase by a much larger amount $\sim v_F \delta k$, thus reducing $\nu_U$ instead of increasing it. To find $\mathbf{k}_{\min}$, it is sufficient therefore to consider the Fermi surface as such, without taking into account the blurring of the distribution near it. The points important in practice are usually those near the closest approach of the Fermi surface to its replica in the adjacent cell.
+
+The solution (81.1) implies that there is a macroscopic flux of electrons in the absence of an electric field, i.e.~an infinite electrical conductivity. The exponentially small frequency of Umklapp processes causes an exponentially large electrical conductivity (R. E. Peierls).
+
+The thermal conductivity of a metal having a closed Fermi surface remains finite even when Umklapp processes are neglected. This is because, by (78.2), the ther%
+% Source PDF 354
+\origpage{345}%
+mal conductivity $\kappa$ defines the heat flux in the absence of an electric current, and the condition $\mathbf{j} = 0$ necessarily excludes the spurious solution (81.1). The inclusion of Umklapp processes can alter the value of $\kappa$ only if it is small. The same applies to the thermoelectric coefficient $\alpha$, which, by the definition (78.1), relates the temperature gradient and the electric field, again with the condition $\mathbf{j} = 0$; see \S{}82, Problem.
+
+The above remarks, however, do not apply to compensated metals having closed electron and hole Fermi surfaces, i.e.~to metals with equal numbers of electrons and holes, $N_e = N_h$ (see SP 2, \S{}61). The reason is that in this case the solution (81.1) is not dependent on the presence of an electric current. The current density corresponding to this solution is
+\[\begin{aligned}\mathbf{j} &= e \int \mathbf{v} \frac{\partial n_0}{\partial \epsilon} \mathbf{p} \cdot \delta \mathbf{V} \frac{2\dd^3 p}{(2\pi)^3} \\ &= e \int \frac{\partial n_0}{\partial \mathbf{p}} \mathbf{p} \cdot \delta \mathbf{V} \frac{2\dd^3 p}{(2\pi)^3} \\ &= e \int \frac{\partial n_0^{(e)}}{\partial \mathbf{p}} \mathbf{p} \cdot \delta \mathbf{V} \frac{2\dd^3 p}{(2\pi)^3} - e \int \frac{\partial n_0^{(h)}}{\partial \mathbf{p}} \mathbf{p} \cdot \delta \mathbf{V} \frac{2\dd^3 p}{(2\pi)^3}.\end{aligned}\]
+The two integrals are taken over the electron and hole cavities respectively of the Fermi surface; in the second, the hole distribution used is $n^{(h)} = 1 - n$. We can now integrate by parts; the resulting integrals over the surfaces of the cell faces are zero because of the rapid decrease of $n_0^{(e)}$ and $n_0^{(h)}$ away from the respective Fermi surfaces. The result is
+\[\mathbf{j} = e \delta \mathbf{V} (N_h - N_e). \tag{81.4}\]
+For a compensated metal, $\mathbf{j} = 0$.
+
+This means that the electrical conductivity of a compensated metal is finite even when Umklapp processes are not taken into account. The thermal conductivity and the thermoelectric coefficient, on the other hand, are governed by the Umklapp processes and would be infinite if these were ignored, since the condition $\mathbf{j} = 0$ then does not exclude the spurious solution (81.1).
+
+In the arguments and estimates in \S{}\S{}81 and 82, we are essentially implying the simplest assumptions as to the form of the Fermi surface, namely that it is either closed or open, with all its characteristic dimensions of the order of $1/d$. The Fermi surfaces of actual metals, however, in general have a complex form, and may consist of several different sheets; we shall not pause to analyse the resulting complications in the behaviour of the transport coefficients. For example, the sheets of open Fermi surfaces in different cells of the reciprocal lattice may be connected by narrow bridges (of width $\Delta p \ll p_F$). The presence of the small parameter $\Delta p/p_F$ in the problem may create new intermediate temperature ranges with a different temperature dependence of the transport coefficients. The sheets of closed Fermi surfaces may come ``anomalously'' near together, and this may move the exponential law (81.3) into the range of ``anomalously'' low temperatures.
+
+% Source PDF 355
+\origpage{346}%
+\section{Transport coefficients in metals. Low temperatures}
+
+In the quantitative study of transport phenomena at low temperatures, we shall have in mind the case of open Fermi surfaces, and therefore pay no special attention to Umklapp processes.
+
+First of all, we shall show that relaxation in the phonon system takes place (when $T \ll \Theta$) mainly by phonon-electron (not phonon-phonon) collisions.
+
+To estimate the phonon-electron collision integral (79.10), we note that at low temperatures $\omega \sim T$, $\epsilon - \mu \sim T$, and therefore $N_0 \sim n_0 \sim 1$, $\partial N_0 / \partial \omega \sim 1/T$. The integration over $\dd^3p$ is taken over the volume of a layer with thickness $\sim T/v_F$ along the Fermi surface. Since $k/p$ is small, the argument of the delta function can be expressed as
+\[\epsilon(\mathbf{p}) - \epsilon(\mathbf{p} - \mathbf{k}) - \omega(\mathbf{k}) \approx \mathbf{k} \cdot \partial \epsilon / \partial \mathbf{p} - \omega \approx \mathbf{v}_F \cdot \mathbf{k} - \omega.\tag{82.1}\]
+The delta function is removed by integration over the directions of $\mathbf{p}$ (or, equivalently, over those of $\mathbf{v}_F$) for a given $\mathbf{k}$, adding a factor $1/v_F k$ to the integrand. Lastly, $w$ is estimated by means of (79.18). The result is
+\[I_{\text{ph},e}(\chi) \sim -\chi(m^*/M)^{1/2} \sim -T(m^*/M)^{1/2} \delta n,\]
+so that the effective collision frequency is
+\[\nu_{\text{ph},e} \sim T \sqrt{(m^*/M)}.\tag{82.2}\]
+The effective frequency of phonon-phonon collisions at low temperatures is, according to the estimate (69.15),
+\[\nu_{\text{ph},\text{ph}} \sim T \sqrt{(m^*/M)}(T/\Theta)^4 \ll \nu_{\text{ph},e},\tag{82.3}\]
+and this proves the above statement.
+
+We shall henceforward neglect phonon-phonon collisions. The phonon transport equation is then
+\[\mathbf{u} \cdot \frac{\partial N_0}{\partial \mathbf{r}} = -\frac{\omega}{T} \frac{\partial N_0}{\partial \omega} \mathbf{u} \cdot \nabla T = I_{\text{ph},e}(\chi, \varphi).\tag{82.4}\]
+This equation can be solved explicitly for the phonon function $\chi$. Since $\mathbf{k}$ in this equation is given, $\chi_{\mathbf{k}}$ can be taken outside the integral, and we find
+\[\chi_{\mathbf{k}} = -\frac{\omega}{T \nu_{\text{ph},e}} \mathbf{u} \cdot \nabla T + \frac{1}{\nu_{\text{ph},e}} \int w(n'_0 - n_0) \delta(\epsilon - \epsilon' - \omega) (\varphi - \varphi') \frac{2\dd^3p}{(2\pi)^3} \equiv \chi_1 + \chi_2,\tag{82.5}\]
+where
+\[\nu_{\text{ph},e} = \int w(n'_0 - n_0) \delta(\epsilon - \epsilon' - \omega) \cdot 2\dd^3p / (2\pi)^3.\tag{82.6}\]
+% Source PDF 356
+\origpage{347}%
+It is easy to see that $\chi_2 \gg \chi_1$: from the definition of $\chi_2$, it follows that $\chi_2 \sim \varphi$ (the integrals in the numerator and denominator differ only by the factor $\varphi - \varphi'$ in the integrand), and the order of magnitude of $\varphi$ is governed by the electron transport equation,
+\[\mathbf v \cdot \nabla T \partial n_0 / \partial T = I_{e,ph}(\varphi) \sim -\nu_{e,ph} \delta \tilde{n} \sim -\nu_{e,ph} \varphi / T,\]
+whence
+\[\varphi \sim v_F |\nabla T| / \nu_{e,ph}.\]
+The effective electron-phonon collision frequency is estimated in the same way as $\nu_{ph,e}$ above, the only difference being that the integration over $\dd^3k$ in $I_{e,ph}$ is taken over a volume $\sim (T/u)^3$ in momentum space, instead of $\sim p_F^2 T / v_F$ in the integration over $\dd^3p$ in $I_{ph,e}$:
+\[\nu_{e,ph} \sim T^3 / \Theta^2.\tag{82.7}\]
+Finally, since $\chi_1 \sim |\nabla T| u / \nu_{ph,e}$, we have
+\[\chi_1 / \chi_2 \sim u \nu_{e,ph} / v_F  \nu_{ph,e} \sim T^2 / \Theta^2 \ll 1,\tag{82.8}\]
+as was to be proved.
+
+In calculating the electrical and thermal conductivities (but not the thermoelectric coefficient; see below) we can neglect the small quantity $\chi_1$. Substituting therefore $\chi \approx \chi_2$ from (82.5) in the linearized electron-phonon collision integral in the form (79.11), we find
+\[I_{e,ph}(\varphi, \chi) = I_{e,ph}^{(1)}(\varphi) + I_{e,ph,e}(\varphi),\tag{82.9}\]
+where $I_{e,ph,e}(\varphi)$ denotes the result of substituting $\chi_2$ in the integral $I_{e,ph}^{(2)}(\chi)$. The first term in (82.9) is the collision integral for electrons and equilibrium phonons; the second term may be called the collision integral between electrons via phonons.
+
+As in \S{}79, we take as independent variables in the function $\varphi(\mathbf p)$ the quantity $\eta = \epsilon - \mu$ and the vector $\mathbf p_F$ which has the direction of $\mathbf p$ and ends on the Fermi surface. Both terms in (82.9) have in their integrands the difference
+\[\varphi(\eta, \mathbf p_F) - \varphi(\eta', \mathbf p'_F),\tag{82.10}\]
+with
+\[\eta - \eta' = \pm \omega, \quad \mathbf p_F - \mathbf p'_F = \bm{\kappa},\]
+where $\bm{\kappa}$ is the projection of $\mathbf k$ on the tangent plane to the Fermi surface at the point $\mathbf p_F$.
+
+With regard to the variable $\mathbf p_F$, the function $\varphi(\eta, \mathbf p_F)$ varies considerably over ranges $\sim p_F$; the difference $\kappa \sim k \ll p_F$. In this sense, $\varphi$ varies slowly with $\mathbf p_F$, and in
+% Source PDF 357
+\origpage{348}%
+a first approximation we can take $\mathbf{p}'_F = \mathbf{p}_F$ in the difference (82.10), i.e.~replace it by
+\[\varphi(\eta, \mathbf{p}_F) - \varphi(\eta', \mathbf{p}_F).\tag{82.11}\]
+The dependence on $\eta$, however, is strong, in the sense that $|\eta - \eta'| = \omega \sim T$ is of the same order of magnitude as the range over which $\varphi$ varies considerably.
+
+Let $L_0$ be the operator obtained from $I_{e,ph}$ (82.9) on replacing (82.10) by (82.11); then
+\[I_{e,ph}(\varphi) = L_0(\varphi) + L_1(\varphi),\]
+and $L_0 \gg L_1$. The electron transport equation (in the presence of both an electric field and a temperature gradient) is
+\[-\left(e\mathbf{E} + \frac{\eta}{T} \nabla T\right) \cdot \mathbf{v} \frac{\partial n_0}{\partial \epsilon} = L_0(\varphi) + L_1(\varphi).\tag{82.12}\]
+The two terms on the right have quite different physical meanings: the first causes rapid energy relaxation, the second causes slow diffusive relaxation with respect to the direction of the quasi-momentum.
+
+There are two obvious properties of the operator $L_0$. First, it is zero for any function of $\mathbf{p}_F$ only, since the difference (82.11) is zero. Second, the integral
+\[\int L_0(\varphi) \dd \eta = 0;\tag{82.13}\]
+$L_0$ describes collisions in which only the energy changes, and (82.13) simply states the conservation of the number of electrons having a given direction of $\mathbf{p}$.
+
+We shall seek the solution of the transport equation in the form
+\[\varphi(\eta, \mathbf{p}_F) = a(\mathbf{p}_F) + b(\eta, \mathbf{p}_F),\tag{82.14}\]
+where $a(\mathbf{p}_F)$ is a function of $\mathbf{p}_F$ only, and $|a| \gg |b|$. The fact that $a$ (for which the part $L_0$ of the collision integral is zero) is large expresses the rapidity of the energy relaxation. Substituting (82.14) in (82.12) and neglecting the relatively small term $L_1(b)$, we find
+\[-\left(e\mathbf{E} + \frac{\eta}{T} \nabla T\right) \cdot \mathbf{v} \frac{\partial n_0}{\partial \epsilon} = L_0(b) + L_1(a).\tag{82.15}\]
+The two terms on the right are in general of the same order of magnitude. However, in the calculation of electrical or thermal conductivity, only one of these terms is important, as can be seen by means of the fact that the linearized electron-phonon operator $I_{e,ph}$ (and therefore $L_0$ and $L_1$) acting on the function $\varphi(\eta, \mathbf{p}_F)$ does not change its parity with respect to $\eta$\fn{This has been shown in \S{}79 for $I_{e,ph}^{(1)}$. We shall not pause to give the exactly similar proof for $I_{e,ph,e}$.}. We therefore divide $\varphi$ into
+% Source PDF 358
+\origpage{349}%
+parts $\varphi_g$ and $\varphi_u$ even and odd with respect to $\eta$:
+\[\varphi_g = a + b_g, \quad \varphi_u = b_u\]
+(the function $a$ independent of $\eta$ is obviously even). Substitution of $\varphi = \varphi_g + \varphi_u$ in (82.15), followed by separation of the terms odd and even in $\eta$, gives two equations:
+\[-\frac{\eta}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v}_F \cdot \nabla T = L_0(b_u),\tag{82.16}\]
+\[-\frac{\partial n_0}{\partial \epsilon} e \mathbf{E} \cdot \mathbf{v}_F = L_0(b_g) + L_1(a);\tag{82.17}\]
+on the left-hand sides, the velocity $\mathbf{v}$ has been replaced, with sufficient accuracy, by the velocity $\mathbf{v}_F$ on the Fermi surface, which is independent of $\eta$. Integration of the second equation with respect to $\eta$ gives
+\[e \mathbf{E} \cdot \mathbf{v}_F = \int L_1(a) \dd \eta,\tag{82.18}\]
+since by (82.13) the $L_0$ term disappears.
+
+The heat flux (for $\mathbf{E} = 0$) is entirely determined by the solution of equation (82.16), which contains only the operator $L_0$: as we should expect, it depends on the electron energy relaxation processes. It is calculated from that solution as the integral
+\[\mathbf{q}' = \int \mathbf{v} \eta \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi)^3 \approx - \int \mathbf{v}_F \eta \frac{\partial n_0}{\partial \eta} b_u \frac{2 \dd^3 p}{(2\pi)^3};\tag{82.19}\]
+the part of $\varphi$ that is even in $\eta$ makes no contribution, because the resulting integrand is an odd function.
+
+The operator $L_0$ is the principal part of the electron-phonon collision integral. The corresponding effective collision frequency is therefore $\nu_{eph}$ from (82.7); more precisely, this quantity is the effective collision frequency as regards energy exchange. The corresponding electron mean free path is $l \sim v_F / \nu_{eph}$. The thermal conductivity can be estimated from the formula (7.10) in the kinetic theory of gases: $\kappa \sim c \tilde{v} l N$. In the present case, $N$ is the number density of electrons, $c$ the electronic part of the specific heat (per conduction electron) and $\tilde{v} \sim v_F$. The quantities $N$ and $v_F$ are independent of the temperature; the specific heat of an electron Fermi liquid is proportional to $T$, and from (82.7) the mean free path $l \propto T^{-3}$. Since the heat flux thus calculated refers to $\mathbf{E} = 0$, the coefficient in it is not the thermal conductivity $\kappa$ itself but $\kappa' = \kappa + T \sigma \alpha^2$; see (78.3). Thus $\kappa' \propto T^{-2}$. The term $T \sigma \alpha^2$ is small in comparison with $\kappa'$ (see the next-but-one footnote), and so $\kappa \propto T^{-2}$. Putting, for a rough estimate, $c \sim m^* p_F T / N \hbar^3$ in ordinary units (SP 2. (1.15)), we find
+\[\kappa \sim (\epsilon_F p_F / \hbar^2) \Theta^2 / T^2.\tag{82.20}\]
+% Source PDF 359
+\origpage{350}%
+The electrical conductivity is obtained by solving the equation (82.18), which contains only the operator $L_1$: as is to be expected, the electric current depends on the processes of relaxation with respect to directions of the electron quasi-momentum. It has been noted at the beginning of \S{}81 that these processes are of the nature of diffusion along the Fermi surface. We shall show in \S{}83 how the transport equation (82.18) can in fact be put into the form of a diffusion equation. The temperature dependence of the electrical conductivity, however, can be ascertained from the following simple arguments.
+
+The movement along the Fermi surface takes place in small jumps $k \sim T/u$; this acts as the ``mean free path'' $l_p$ in momentum space, and the frequency of ``scattering events'' is the same as the electron-phonon collision frequency $\nu_{eph}$. The diffusion coefficient along the Fermi surface can be estimated by the formula $D \sim l\bar{v} \sim l^2 \nu$ from the kinetic theory of gases, with $l$ and $\nu$ replaced by $l_p$ and $\nu_{eph}$. We thus have (in ordinary units)
+\[D_p \sim (p_F^2 \Theta / \hbar) (T/\Theta)^5.\tag{82.21}\]
+From this we can find the relaxation time which is to appear in the estimate of the electrical conductivity according to (78.16): $\sigma \sim e^2 N v_F \tau / p_F$. It is the time in which the electron quasi-momentum changes by an amount of the order of itself. That is, in the time $\tau$ the electron must diffuse a distance $\sim p_F$ along the Fermi surface. In a diffusional motion, the mean square of the displacement is proportional to the time (and to the diffusion coefficient). We thus find $p_F^2 \sim D_p \tau$, and for the conductivity (in ordinary units)
+\[\sigma \sim (\hbar e^2 N / m^* \Theta) (\Theta / T)^5.\tag{82.22}\]
+At low temperatures, therefore, the conductivity is proportional to $T^{-5}$.\fn{This result was first derived by F. Bloch (1929).}
+
+Let us now consider the thermoelectric coefficient. Here the position is similar to that at high temperatures. If the current $\mathbf j$ is calculated from the function $b_u$, the solution of (82.16), then, since this is an odd function of $\eta$, the integral is zero in the first approximation, and a non-zero result is obtained only when we include the next term in $\eta / \epsilon_F$ in the expansion of the integrand. As when $T \gg \Theta$, this gives the thermoelectric coefficient (in ordinary units)
+\[\alpha^{\mathrm I} \sim T / e\epsilon_F,\tag{82.23}\]
+instead of the ``normal'' order of magnitude $\alpha \sim 1 / e$.\fn{From the estimates (82.20)--(82.23) we see that $T \alpha^2 \sigma / \kappa \sim (\Theta / \epsilon_F)^2 \ll 1$, and this justifies the approximation used in deriving (82.21).}
+
+Another contribution to the thermoelectric coefficient arises from the term $\chi_1$, neglected in (82.5), in the phonon function $\chi$: this contribution is due to the phonon drag acting on the electrons. If this term is retained, the collision integral (82.9)
+% Source PDF 360
+\origpage{351}%
+contains a further term
+\[I_{eph}^{(2)}(\chi_1) \sim \nu_{eph} \chi_1 \partial N_0 / \partial \omega \sim -\nu_{eph} u |\nabla T| / \nu_{ph,e} T\tag{82.24}\]
+which may then be taken to the left-hand side of the transport equation (82.12), where it is to be compared with the term
+\[-\frac{\partial n_0}{\partial T}\frac{\eta}{T} \mathbf{v} \cdot \nabla T.\tag{82.25}\]
+The term (82.24) is small in comparison with (82.25), in the ratio $T^2/\Theta^2$; the estimate is analogous to (82.8). The inclusion of it, however, gives a term proportional to $\nabla T$ in the solution $\varphi$ of the transport equation, and this is not an odd function of $\eta$. Hence, in calculating the relevant contribution to the current, there is no further small factor, and the thermoelectric coefficient contains a term
+\[\alpha^{\text{II}} \sim T^2/e \Theta^2\tag{82.26}\]
+(L. É. Gurevich, 1946).\fn{Here, the following comment is necessary. Since the phonon quasi-momentum is small, the law of conservation of energy gives $\epsilon(\mathbf{p}) - \epsilon(\mathbf{p} - \mathbf{k}) \approx \mathbf{v}_F \cdot \mathbf{k} \approx \pm \omega(\mathbf{k})$, from which we see that the angle $\theta$ between $\mathbf{v}_F$ and $\mathbf{k}$ is almost $\frac{1}{2}\pi$: $\cos \theta \sim \omega/v_F k \sim u/v_F \ll 1$. In the isotropic case the quasi-momentum $\mathbf{k}$ and the velocity $\mathbf u$ of the phonon are in the same direction, and so the product $\mathbf u \cdot \mathbf{v}_F$ is also small. A similar product occurs in the integral which gives the current in terms of the function $\varphi$ proportional to $\mathbf u \cdot \nabla T$; this would cause, in the isotropic case, an additional small factor in $\alpha^{\text{II}}$. In an anisotropic crystal, however, including those with cubic symmetry, there is in general no reason for such a small factor to occur.}
+
+As the temperature decreases, so does the electron-phonon collision frequency, and ultimately the collisions between electrons and impurity atoms become predominant in causing the electrical and thermal resistance. Because of the different temperature dependence, the transition to ``residual thermal resistance'' takes place later than that to residual electrical resistance.
+
+In very pure metals, there can exist a range of temperatures in which the transport properties of the metal are governed by collisions between electrons. The corresponding mean free path in the electron liquid in a metal, as in any Fermi liquid, varies with the temperature as $T^{-2}$, and the small expansion parameter is the ratio $T/\epsilon_F$ (see \S{}75). When $T \sim \epsilon_F$, this mean free path must become $\sim d$, and so
+\[l_{ee} \sim \dd (\epsilon_F/T)^2.\tag{82.27}\]
+The temperature dependence of the electrical and thermal conductivities is then
+\[\sigma \propto T^{-2}, \quad \kappa \propto T^{-1}\tag{82.28}\]
+(L. D. Landau and I. Ya. Pomeranchuk 1936). When the temperature falls, the effective electron-electron collision frequency $\nu_{ee}$ decreases more slowly than the electron-phonon collision frequency $\nu_{eph}$. However, since the small parameter in $\nu_{ee}$
+% Source PDF 361
+\origpage{352}%
+is $T/\epsilon_F$, and not $T/\Theta$ as in $\nu_{e,ph}$, electron-electron collisions can play a predominant role only at very low temperatures.
+
+Note also that the laws (82.28) can in principle relate to cases with either open or closed Fermi surfaces. Since the electron quasi-momenta are large, the necessary existence of Umklapp processes does not in general give rise to any additional small factor for closed Fermi surfaces.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Calculate the thermoelectric coefficient $\alpha$ for a metal with a closed Fermi surface at low temperatures, neglecting Umklapp processes.
+
+\solution The electron transport equation is
+\[-e\mathbf{E} \cdot \frac{\partial n_0}{\partial \mathbf{p}} - \frac{\epsilon - \mu}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v} \cdot \nabla T = C_{e,ph}(n).\tag{1}\]
+The phonon transport equation may be written
+\[-\frac{\omega}{T} \frac{\partial N_0}{\partial \mathbf{k}} \cdot \nabla T = C_{ph,e}(N),\tag{2}\]
+since
+\[\mathbf{u} \frac{\partial N_0}{\partial T} = -\frac{\omega}{T} \frac{\partial N_0}{\partial \omega} \mathbf{u} = -\frac{\omega}{T} \frac{\partial N_0}{\partial \mathbf{k}},\]
+Multiplying equations (1) and (2) by $\mathbf{p}$ and $\mathbf{k}$ respectively, and integrating them over $2\dd^3p/(2\pi)^3$ and $\dd^3k/(2\pi)^3$ respectively, we add them term by term: the right-hand side is zero, by the conservation of the total quasi-momentum of electrons and phonons in the absence of Umklapp processes. The result is
+\[\int e\mathbf{E} \cdot \frac{\partial n_0}{\partial \mathbf{p}} \mathbf{p} \frac{2\dd^3p}{(2\pi)^3} + \frac{1}{3} \nabla T \int \frac{\epsilon - \mu}{T} \frac{\partial n_0}{\partial \epsilon} \mathbf{v} \cdot \mathbf{p} \frac{2\dd^3p}{(2\pi)^3} + \frac{1}{3} \nabla T \int \frac{\omega}{T} \left( \frac{\partial N_0}{\partial \mathbf{k}} \cdot \mathbf{k} \right) \frac{\dd^3k}{(2\pi)^3} = 0;\tag{3}\]
+the second and third integrals are written on the assumption that the crystal has cubic symmetry.
+
+The first integral in (3) is transformed as in the derivation of (81.4), and gives $-e\mathbf{E}(N_e - N_h)$. The second integral is calculated as in the derivation of (78.12), and is $-AT\nabla T$, where
+\[A = \frac{\pi^2}{9} \left[ \frac{\partial}{\partial \epsilon} \int \mathbf{v} \cdot \mathbf{p} \frac{\dd S}{v(2\pi)^3} \right]_{\epsilon=\epsilon_F};\]
+the integral is taken over a surface of constant energy $\epsilon$. The third integral, after integration by parts, becomes
+\[-\frac{\nabla T}{3T} \int N_0(3\omega + \mathbf{k} \cdot \mathbf{u}) \frac{\dd^3k}{(2\pi)^3};\]
+the integral over the faces of the reciprocal lattice cell is zero, because of the rapid decrease of $N_0$ with increasing $\omega$ at low temperatures. For long-wavelength acoustic phonons (the only ones that are important at low temperatures), the velocity $\mathbf{u}$ and the ratio $\bm{\kappa} = \mathbf{k}/\omega$ depend only on the directions of $\mathbf{k}$, not on $\omega$. Using for the integral with respect to $\omega$ the usual expression, we find that the third integral in (3) is $-BT^3 \nabla T$, where
+\[B = \frac{\pi^4}{15} \sum \int (1 + \frac{1}{3} \bm{\kappa} \cdot \mathbf{u}) \kappa^2 \frac{\dd o_{\mathbf{k}}}{(2\pi)^3},\]
+and the summation is over the three acoustic branches of the phonon spectrum.
+
+Equation (3) thus becomes
+\[-e\mathbf{E}(N_e - N_h) = \nabla T (AT + BT^3).\]
+
+% Source PDF 362
+\origpage{353}%
+Comparison with (78.1) (for $\mathbf{j} = 0$) gives the thermoelectric coefficient
+\[\alpha = (AT + BT^3)/(N_h - N_e).\tag{4}\]
+The condition $\mathbf{j} = 0$ can be met by means of a suitably chosen term of the form (81.1) in the solution of the transport equation. In accordance with the discussion in \S{}81, the expression (4) is finite for an uncompensated metal, but becomes infinite when $N_e = N_h$.
+
+\section{Electron diffusion on the Fermi surface}
+
+In this section we shall show how the transport equation (82.17) for the problem of electrical conduction at low temperatures can be reduced to a diffusion equation.\fn{The proof given below is that of R. N. Gurzhi and A. I. Kopeliovich (1971).} Having only this problem in mind, we shall consider only the part of the function $\varphi$ that is independent of $\eta = \epsilon - \mu$, and denote it by $\varphi(\mathbf{p}_F)$ instead of $a(\mathbf{p}_F)$ as in \S{}82. We shall again have in mind the case of open Fermi surfaces.
+
+The function
+\[\frac{\delta \tilde{n}}{(2\pi)^3} = -\frac{\partial n_0}{\partial \epsilon} \frac{\varphi}{(2\pi)^3}\]
+is the non-equilibrium change in the electron distribution in momentum space. From this we can go to the distribution over the Fermi surface by writing the volume element $\dd^3p$ as $\dd \epsilon \dd S/v$ (74.19), integrating over $\dd \epsilon = \dd \eta$, and approximately replacing the area element $\dd S$ on the constant-energy surface, and the speed $v$, which depend on $\epsilon$, by their values $\dd S_F$ and $v_F$ on the Fermi surface. The function $\varphi$ is, by hypothesis, independent of $\epsilon$, and the integration of the factor $-\partial n_0/\partial \epsilon$ gives unity. The distribution density on the Fermi surface is then
+\[\varphi(\mathbf{p}_F)/(2\pi)^3 v_F.\tag{83.1}\]
+For clarity in the derivation, we first write the transport equation (82.17) with the partial derivative with respect to time on the left-hand side, as if the distribution were not stationary:
+\[-\frac{\partial n_0}{\partial \epsilon} \frac{\partial \varphi}{\partial t} - e\mathbf{E} \cdot \mathbf{v}_F \frac{\partial n_0}{\partial \epsilon} = L_1(\varphi).\]
+Here the term in $L_0$ is omitted which in any case disappears when the equation is integrated over $\dd \eta/v_F$:
+\[\frac{\partial}{\partial t} \frac{\varphi}{v_F} - \int L_1(\varphi) \frac{\dd \eta}{v_F} = -e\mathbf{E} \cdot \mathbf{v}_F/v_F.\tag{83.2}\]
+The first term on the left is the rate of change of the electron density on the Fermi surface. This equation must have the form of a continuity equation, i.e.~the second
+% Source PDF 363
+\origpage{354}%
+term on the left must be the divergence of the electron flux $\mathbf s$ on the Fermi surface, and the electric field term on the right acts as the source or sink density. Here we are concerned with a two-dimensional divergence on a curved surface, but it may be conveniently written in three-dimensional terms:
+\[-\int L_1(\varphi) \dd \eta / v_F = \{\nabla_p - \mathbf{u}_F(\mathbf{u}_F \cdot \nabla_p)\} \cdot\mathbf s,\tag{83.3}\]
+where $\nabla_p$ is the ordinary operator of differentiation with respect to Cartesian coordinates in p-space, and the operator in the braces is its projection on the tangent plane to the Fermi surface at any specified point ($\mathbf n_F$ being a unit vector along the normal).\fn{This operator appears in the two-dimensional analogue of Gauss's theorem,
+\[\oint \mathbf{e} \cdot\mathbf s \dd l = \int \{\nabla - \mathbf{n}(\mathbf{n} \cdot \nabla)\} \cdot\mathbf s \dd S.\]
+The integral on the left is taken round a closed contour on the surface in question ($\mathbf{e}$ being a unit vector along the outward normal to the contour in the tangent plane to the surface at the point considered); the integral on the right is taken over the part of the surface that is enclosed by the contour.} The vector $\mathbf s(\mathbf{p}_F)$ is specified on the Fermi surface, but in (83.3) it is formally regarded as being specified in all space (though depending only on the direction of $\mathbf{p}_F$). The transport equation, in which we now omit the time derivative, becomes
+\[\{\nabla_p - \mathbf{u}_F(\mathbf{n}_F \cdot \nabla_p)\}\mathbf s = -e\mathbf{E} \cdot \mathbf{v}_F / v_F.\tag{83.4}\]
+The problem is to find the flux $\mathbf s$ in terms of $\varphi$.
+
+We use Cartesian coordinates in p-space, with the origin on the Fermi surface at the point where $\mathbf s(\mathbf{p}_F)$ is being calculated, and the z-axis along the normal there. By definition, the flux component $s_x$ is the difference between the numbers of electrons per unit time crossing (as a result of collisions) a strip of unit width in the yz-plane from left to right (i.e.~in the positive x-direction) and from right to left.
+
+Let us consider the difference between the number of events in which a phonon with quasi-momentum $\mathbf{k}$ in a given range $\dd^3k$ is emitted by an electron with quasi-momentum in a range $\dd^3p$, and the number of inverse events in which such a phonon is absorbed. It is minus the first term in the integrand in (79.9):
+\[\dd^3p \frac{\dd^3k}{(2\pi)^3} \frac{\partial N_0}{\partial \omega} w(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega_k) (\varphi_{p'} - \varphi_p + \chi_k),\tag{83.5}\]
+with $\mathbf{p} = \mathbf{p}' + \mathbf{k}$.\fn{In the foregoing arguments we have omitted a factor $(2\pi)^{-3}$ in the definition of the surface density (83.1). A corresponding factor is accordingly omitted from (83.5) also.
+We have agreed, in the case of open Fermi surfaces, to include values of the electron quasi-momentum throughout the reciprocal lattice (see \S{}81); the law of conservation of quasi-momentum is therefore written without the $\mathbf{b}$ term.} The phonon function $\chi_k$ here is to be expressed in terms of $\varphi$ by
+% Source PDF 364
+\origpage{355}%
+(82.5):
+\[\chi_k = -\frac{1}{\nu_{\text{ph},e}} \int w(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega_k) (\varphi_{p'} - \varphi_p) \frac{2\dd^3 p}{(2\pi)^3},\tag{83.6}\]
+with $\nu_{\text{ph},e}$ from (82.6).
+
+If $k_x < 0$, the emission of the phonon will result in the passage through the strip (from left to right) of those electrons for which the x-component of the original quasi-momentum is in the range
+\[k_x < p_x < 0;\tag{83.7a}\]
+for such values of $\mathbf p$, (83.5) gives a positive contribution to the flux $s_x$. If $k_x > 0$, the emission of the phonon results in the passage through the strip (from right to left) of electrons with
+\[0 < p_x < k_x;\tag{83.7b}\]
+the corresponding contribution to $s_x$ is negative.
+
+It is now clear that to find $s_x$ we must (1) integrate the expression (83.5) over a unit range of $p_y$ and over the whole range of $p_z$ (because of the rapid convergence, the latter integration can be extended from $-\infty$ to $+\infty$); (2) integrate over the range (83.7) of $p_x$ (in view of the slow variation of all quantities with $p_x$ on the Fermi surface, this reduces simply to multiplication by the length of the range, i.e.~by $-k_x$ when we take account of the sign of the result in $s_x$); (3) integrate over $\dd^3k$.
+
+The flux component $s_y$ differs from $s_x$ only in that $k_x$ is replaced by $k_y$ in the integrand. The flux may therefore be written in the vector form
+\[\mathbf s(\mathbf{p}_F) = -\int \frac{\dd^3k}{(2\pi)^3} \int_{-\infty}^{\infty} \bm{\kappa} \left\{ \frac{\partial N_0}{\partial \omega} w(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega) (\varphi_{p'} - \varphi_p + \chi_k) \right\} \dd p_z,\tag{83.8}\]
+where $\bm{\kappa}$ is the projection of $\mathbf{k}$ on the tangent plane at the point $\mathbf{p}_F$.
+
+First of all, we write $\dd^3k = \dd k_z \dd^2\kappa$ and integrate with respect to $k_z$. Since $\mathbf{k}$ is small, we can transform the argument of the delta function in (83.8):
+\[\delta(\epsilon_p - \epsilon_{p'} - \omega_k) \approx \delta(\mathbf{k} \cdot \mathbf{v}_F - \omega) = \frac{1}{v_F} \delta(k_z - \omega/v_F);\]
+$\mathbf{v}_F$ is along the normal to the Fermi surface. The integration with respect to $k_z$ removes the delta function and replaces $k_z$ everywhere by $\omega/v_F$. Since $\omega/v_F \sim ku/v_F \ll k$, we can put simply $k_z = 0$, i.e.~make the change
+\[\mathbf{k} \rightarrow \bm{\kappa}.\tag{83.9}\]
+The integration over $\dd p_z = \dd \epsilon/v_z$ can also be carried out in a general form, since the only rapidly varying function of $\epsilon$ in the integrand is the difference
+\[n_0(\epsilon - \omega) - n_0(\epsilon) \approx -\omega \partial n_0 / \partial \epsilon;\]
+% Source PDF 365
+\origpage{356}%
+the integration with respect to $\epsilon$ converts this factor into $\omega$. The expression (83.8) now becomes
+\[\mathbf s(\mathbf{p}_F) = -\frac{1}{2\pi v_F^2} \int \bm{\kappa} \omega_\kappa \frac{\partial N_0(\omega_\kappa)}{\partial \omega_\kappa} w(\varphi_{\mathbf{p}'} - \varphi_{\mathbf{p}} + \chi_\kappa) \frac{\dd^2 \kappa}{(2\pi)^2}.\tag{83.10}\]
+To transform the integral further, we again use the smallness of $\mathbf{k}$ to write
+\[\varphi(\mathbf{p} - \mathbf{k}) - \varphi(\mathbf{p}) \approx -\mathbf{k} \cdot \partial \varphi / \partial \mathbf{p} \approx -\bm{\kappa} \cdot \partial \varphi / \partial \mathbf{p} = -\kappa \mathbf{t} \cdot \partial \varphi / \partial \mathbf{p},\]
+where $\mathbf{t} = \bm{\kappa}/\kappa$ is a unit vector tangential to the Fermi surface, in the direction of $\bm{\kappa}$. Since a similar difference occurs in the integral (83.6), we can put $\chi(\mathbf{k})$ in the form
+\[\chi(\mathbf{k}) = \bm{\kappa} \cdot \mathbf{a}(\mathbf{t}).\tag{83.11}\]
+Lastly, from (79.4),
+\[w = \kappa M(\mathbf{p}_F, \mathbf{t}).\tag{83.12}\]
+With this notation,
+\[\mathbf s = -\frac{1}{2\pi v_F^2} \int \mathbf{t} \kappa^3 \omega_\kappa \frac{\partial N_0}{\partial \omega_\kappa} M\left(\mathbf{t} \cdot \mathbf{a} - \mathbf{t} \cdot \frac{\partial \varphi}{\partial \mathbf{p}}\right) \frac{\kappa \dd \kappa \dd \phi}{(2\pi)^2},\tag{83.13}\]
+where $\phi$ is the polar angle of directions of $\bm{\kappa}$ in the tangent plane.
+
+The integration with respect to $\kappa$ in (83.13) reduces to the calculation of the integral
+\[J = \int_0^\infty \kappa^4 \omega_\kappa \frac{\partial N_0}{\partial \omega_\kappa} \dd \kappa;\]
+because of the rapid convergence, the integration may be extended to $\infty$. The energy of a phonon with a small quasi-momentum $\bm{\kappa} = \kappa \mathbf{t}$ is $\omega_\kappa = u(\mathbf{t})\kappa$. Hence
+\[\begin{aligned} J &= \frac{1}{u^3} \int_0^\infty \omega^5 \frac{\partial N_0}{\partial \omega} \dd \omega = -\frac{5}{u^3} \int_0^\infty N_0 \omega^4 \dd \omega = -\frac{5T^5}{u^3} \int_0^\infty \frac{x^4}{\e^x - 1} \dd x \\ &= -120\zeta(5)T^5/u^5; \end{aligned}\]
+the value of the zeta function is $\zeta(5) = 1.037$.
+
+We thus arrive at the following expression for the electron flux along the Fermi surface:
+\[\mathbf s = -\frac{30\zeta(5)T^5}{\pi^2 v_F^2} \left\langle \frac{M(\mathbf{t})}{u^5(\mathbf{t})} \mathbf{t} \left( \mathbf{t} \cdot \frac{\partial \varphi}{\partial \mathbf{p}} - \mathbf{t} \cdot \mathbf{a} \right) \right\rangle,\tag{83.14}\]
+where the angle brackets denote averaging over the directions of $\mathbf{t}$ in the tangent
+% Source PDF 366
+\origpage{357}%
+plane at a given point $\mathbf{p}_F$ on the Fermi surface. It remains for us to simplify as far as possible the expression for $\mathbf{a}$.
+
+With the definition (83.11), we have from (83.6)
+\[\mathbf{a} = \frac{\int M(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega) (\partial \varphi / \partial \mathbf{p}) \dd^3p}{\int M(n_0' - n_0) \delta(\epsilon - \epsilon' - \omega) \dd^3p},\]
+where common factors in the numerator and the denominator have been cancelled. The integration over $\dd^3p$ is replaced by one over $\dd S_F \dd \epsilon / v_F$ (see the beginning of this section). Only the factor $n_0(\epsilon - \omega) - n_0(\epsilon)$, which is the same in both integrals, depends on $\epsilon$; the result of the integration over $\dd \epsilon$ cancels in the numerator and denominator. The argument of the delta function may then be written in the form $\mathbf{k} \cdot \mathbf{v}_F - \omega \approx \mathbf{k} \cdot \mathbf{v}_F$, quantities of relative order $u / v_F$ being neglected. The final result is
+\[\mathbf{a} = \frac{\int v_F^{-2} M \delta(\mathbf{u} \cdot \mathbf{t}) (\partial \varphi / \partial \mathbf{p}) \dd S_F}{\int v_F^{-2} M \delta(\mathbf{u} \cdot \mathbf{t}) \dd S_F},\tag{83.15}\]
+$M$ being a function of the position $\mathbf{p}_F$ on the Fermi surface and of the direction $\mathbf{t}$, and $\mathbf{u}$ being the unit vector along the normal. As a consequence of the presence of the delta functions, the integrals are in fact taken only along a curve on the Fermi surface where the normal is perpendicular to the direction $\mathbf{t}$ of the phonon quasi-momentum.
+
+Formulae (83.4), (83.14) and (83.15) solve the problem of bringing the transport equation into the form of a diffusion equation. The result is an integro-differential equation. The flux (83.14) may be written as
+\[s_\alpha = -D_{\alpha\beta} (\partial \varphi / \partial p_\beta - a_\beta),\tag{83.16}\]
+where
+\[D_{\alpha\beta} = T^5 \frac{30 \zeta(5)}{\pi^2 v_F^2} \left\langle \frac{M(\mathbf{t})}{u^5(\mathbf{t})} t_\alpha t_\beta \right\rangle\tag{83.17}\]
+and $\alpha, \beta$ are two-dimensional vector suffixes. The first term has the usual differential form with the diffusion coefficient tensor $D_{\alpha\beta}$; it relates to electron scattering by equilibrium phonons. The second, integral, term is due to electron drag by non-equilibrium phonons.
+
+The current density is calculated from the functions $\varphi$ as the integral
+\[\mathbf{j} = -\frac{2e}{(2\pi)^3} \int \varphi \mathbf{u} \dd S_F.\]
+It is clear from (83.4), with $\mathbf{s}$ from (83.16) and (83.17), that $\varphi$ (and therefore the conductivity of the metal) varies with temperature as $T^{-5}$, in accordance with the
+% Source PDF 367
+\origpage{358}%
+result in \S{}82. Note that the electron drag by phonons does not affect this law, though it does affect the form of the transport equation.
+
+\section{Galvanomagnetic phenomena in strong fields. General theory}
+
+The characteristic dimensionless parameter governing the effect of a magnetic field on the electrical conductivity of a metal is the ratio $r_B/l$, where $r_B$ is the Larmor electron orbit radius and $l$ the mean free path.
+
+It is known (SP 2, \S{}57) that the motion of a conduction electron in a magnetic field is almost always quasi-classical, because the ratio $\hbar\omega_B/\epsilon_F$ (where $\omega_B$ is the Larmor frequency) is very small. The trajectory in momentum space is then the circumference of a cross-section of a constant-energy surface $\epsilon(\mathbf{p}) = \text{constant}$ by a plane $p_z = \text{constant}$, the $z$-axis being parallel to the field. Since the energy of the electrons is close to the limiting energy $\epsilon_F$, the constant-energy surfaces in question are close to the Fermi surface. Hence the size of the trajectory in momentum space is given by the linear dimension $p_F$ of the appropriate cross-section of the Fermi surface. The size of the trajectory in ordinary space is
+\[r_B \sim cp_F/eB,\]
+and is inversely proportional to the magnetic field. In galvanomagnetic phenomena, therefore, fields are to be regarded as weak for which $r_B \gg l$, and as strong for which
+\[r_B \ll l.\tag{84.1}\]
+For weak magnetic fields, the transport treatment does not (for a general electron dispersion relation) lead to anything beyond the results of the purely phenomenological theory. The nature of the magnetic field dependence of the conductivity tensor components $\sigma_{\alpha\beta}$ in this case corresponds simply to an expansion in powers of $B$, taking account of the requirements imposed by the principle of symmetry of the kinetic coefficients (see ECM, \S{}21).
+
+In strong magnetic fields, however, the transport treatment is needed in order to find this dependence. The condition (84.1) for a strong field is in practice satisfied only at low temperatures, where the mean free path $l$ is sufficiently long. The metal is then usually in the range of the residual resistance due to electron scattering by impurity atoms, and we shall have this case in mind. The interaction of the conduction electrons with an impurity atom takes place at distances of the order of the lattice constant $d$. If $r_B \ll l$ but $r_B \gg d$, the presence of the magnetic field does not affect this interaction, nor therefore the collision integral. Under these conditions, the magnetic field dependence of the conductivity tensor is not affected by the specific form of the collision integral. It does depend considerably, however, on the structure of the conduction electron energy spectrum, i.e.~on the form of the Fermi surface.\fn{The theory given below is due to I. M. Lifshitz, M. Ya. Azbel' and M. I. Kaganov (1956).}
+
+% Source PDF 368
+\origpage{359}%
+Let us now construct the transport equation describing galvanomagnetic phenomena.
+
+The distribution function is here suitably expressed not in terms of the Cartesian components of the quasi-momentum $\mathbf{p}$ but in terms of other variables related to the electron trajectory: the energy $\epsilon$, the quasi-momentum component $p_z$ along the magnetic field (the $z$-axis) and the ``time for the electron to move along the momentum trajectory'' from some fixed point to the point in question. This latter variable, which we denote by $\tau$, is brought in by means of the quasi-classical equation of motion of a conduction electron in a magnetic field,
+\[\dd \mathbf{p}/\dd \tau = -e\mathbf{v} \times \mathbf{B}/c, \quad \mathbf{v} = \partial\epsilon/\partial\mathbf{p};\]
+the $x$- and $y$-components of this are
+\[\dd p_x/\dd \tau = -ev_y B/c, \quad \dd p_y/\dd \tau = ev_x B/c.\tag{84.2}\]
+Taking the sum of the squares of these equations and using the element of length $\dd s$ on the momentum trajectory in the $xy$-plane ($\dd s^2 = \dd p_x^2 + \dd p_y^2$), we obtain
+\[\dd \tau = (c/eB) \dd s/v_\perp, \quad v_\perp^2 = v_x^2 + v_y^2;\tag{84.3}\]
+integration of this equation gives the new variable $\tau$ in terms of the old variables $p_x$, $p_y$, $p_z$.
+
+The left-hand side of the transport equation\fn{The use of the quasi-classical transport equation implies the neglect of effects due to quantization of energy levels in the magnetic field. These will be discussed in \S{}90.} is, in the new variables,
+\[\frac{\dd n}{\dd t} = \frac{\partial n}{\partial \epsilon} \dot{\epsilon} + \frac{\partial n}{\partial p_z} \dot{p}_z + \frac{\partial n}{\partial \tau} \dot{\tau}.\tag{84.4}\]
+The distribution function will, as usual, be sought in the form
+\[n = n_0(\epsilon) + \delta\tilde{n}(\epsilon, p_z, \tau).\tag{84.5}\]
+It has been shown at the end of \S{}74 that, in static electric and magnetic fields, the transport equation, linearized with respect to $\delta\tilde{n}$, for quasi-particles in a Fermi liquid has the same form as for particles in a Fermi gas. The derivatives $\dot{\epsilon}$, $\dot{p}_z$ and $\dot{\tau}$ are to be expressed by means of the equation of motion of an individual electron in an electromagnetic field:
+\[\dot{\mathbf p} = -e\mathbf{E} - e\mathbf{v} \times \mathbf{B}/c.\tag{84.6}\]
+Hence we have
+\[\dot{\epsilon} = (\partial\epsilon/\partial\mathbf{p}) \cdot \dot{\mathbf{p}} = -e\mathbf{v} \cdot \mathbf{E};\]
+% Source PDF 369
+\origpage{360}%
+the magnetic field does not appear, since it does no work on the charge. For a field $\mathbf{B}$ in the $z$-direction we have $\dot{p}_z = -eE_z$. Lastly, a comparison of (84.2) and (84.6) shows that the derivative $\dd \tau/\dd t$ differs from unity only because of the field $\mathbf{E}$; and this difference need not be taken into account.
+
+Since the equilibrium distribution function $n_0$ depends only on $\epsilon$, and $\epsilon$, $p_z$ and $\tau$ are independent variables, we have $\partial n_0 / \partial p_z = 0$, $\partial n_0 / \partial \tau = 0$. The electric field is regarded as being extremely weak, and in linearizing the transport equation the terms which contain both the small quantities $\delta \tilde{n}$ and $\mathbf{E}$ are to be omitted. The expression (84.4) then reduces to
+\[\frac{\dd n}{\dd t} \approx -\frac{\partial n_0}{\partial \epsilon} e \mathbf{v} \cdot \mathbf{E} + \frac{\partial \delta \tilde{n}}{\partial \tau}.\]
+We write
+\[\delta \tilde{n} = (\partial n_0 / \partial \epsilon) e \mathbf{E} \cdot \mathbf{g}, \quad \mathbf{g} = \mathbf{g}(\epsilon, p_z, \tau);\tag{84.7}\]
+cf.~(78.6). The left-hand side of the transport equation then becomes finally
+\[\frac{\dd n}{\dd t} = \frac{\partial n_0}{\partial \epsilon} e \mathbf{E} \cdot \left( -\mathbf{v} + \frac{\partial \mathbf{g}}{\partial \tau} \right).\tag{84.8}\]
+The collision integral on the right of the transport equation, after linearization, is written in the form
+\[C(n) = (\partial n_0 / \partial \epsilon) e \mathbf{E} \cdot I(\mathbf{g});\tag{84.9}\]
+in the collision integral for elastic scattering by impurity atoms, any factor in $\delta \tilde{n}$ that depends only on $\epsilon$ can be taken outside the integral. The specific form of the linear integral operator $I(\mathbf{g})$ need not be stated.
+
+Equating (84.8) and (84.9), we have finally the transport equation determining the function $\mathbf{g}$:
+\[\partial \mathbf{g} / \partial \tau - I(\mathbf{g}) = \mathbf{v}.\tag{84.10}\]
+The conductivity tensor is given by the integral (78.9):
+\[\sigma_{\alpha\beta} = -e^2 \int \frac{\partial n_0}{\partial \epsilon} v_\alpha g_\beta \frac{2\dd^3 p}{(2\pi\hbar)^3}.\]
+In this integral, the change to the new variables is made by the substitution $\dd^3 p \rightarrow |J| \dd \epsilon \dd p_z \dd \tau$, where
+\[J = \partial(p_x, p_y, p_z) / \partial(\tau, \epsilon, p_z)\]
+is the Jacobian of the transformation, which is easily found directly from the equations (84.2) which define the variable $\tau$. Writing both sides of the first equation
+% Source PDF 370
+\origpage{361}%
+(84.2), for instance, as Jacobians,
+\[\frac{\partial(p_x, \epsilon, p_z)}{\partial(\tau, \epsilon, p_z)} = - \frac{eB}{c} \frac{\partial(\epsilon, p_x, p_z)}{\partial(p_y, p_x, p_z)}\]
+and multiplying both sides by $\partial(p_y, p_x, p_z)/\partial(\epsilon, p_x, p_z)$, we find $|J| = eB/c$. Neglecting the thermal blurring of the distribution $n_0$, we put as usual $\partial n_0 / \partial \epsilon = -\delta(\epsilon - \epsilon_F)$, obtaining as the final expression
+\[\sigma_{\alpha\beta} = \frac{2e^3 B}{c(2\pi\hbar)^3} \int v_\alpha g_\beta \dd \tau \dd p_z,\tag{84.11}\]
+the integration being taken over the Fermi surface.
+
+According to the definition (84.3), $\tau$ is proportional to $1/B$. The term $\partial \mathbf{g} / \partial \tau$ in the linear equation (84.10) is therefore proportional to $B$, and is thus large compared with the other terms. This makes it possible to solve the equation by successive approximation as a series in powers of $1/B$:
+\[\mathbf{g} = \mathbf{g}^{(0)} + \mathbf{g}^{(1)} + \dots,\tag{84.12}\]
+where $\mathbf{g}^{(n)} \propto B^{-n}$.\fn{As in \S{}59 when calculating the transport coefficients of a plasma in a strong magnetic field.} The terms in this series satisfy the equations
+\[\left. \begin{aligned} \partial \mathbf{g}^{(0)} / \partial \tau &= 0, \\ \partial \mathbf{g}^{(1)} / \partial \tau &= I(\mathbf{g}^{(0)}) + \mathbf{v}, \\ \partial \mathbf{g}^{(2)} / \partial \tau &= I(\mathbf{g}^{(1)}), \dots \end{aligned} \right\}\tag{84.13}\]
+The solution of these equations is
+\[\left. \begin{aligned} \mathbf{g}^{(0)} &= \mathbf{C}^{(0)}, \\ \mathbf{g}^{(1)} &= \int_0^\tau [I(\mathbf{C}^{(0)}) + \mathbf{v}(\tau)] \dd \tau + \mathbf{C}^{(1)}, \\ \mathbf{g}^{(2)} &= \int_0^\tau I(\mathbf{g}^{(1)}) \dd \tau + \mathbf{C}^{(2)}, \dots, \end{aligned} \right\}\tag{84.14}\]
+where $\mathbf{C}^{(0)}, \mathbf{C}^{(1)}, \dots$ are functions of $\epsilon$ and $p_z$ only.
+
+The function $\mathbf{g}$ must satisfy certain conditions. If the electron momentum trajectories (i.e.~the perimeters of cross-sections of the Fermi surface by planes $p_z = \text{constant}$) are closed, the motion of the electrons is periodic; accordingly, the function $\mathbf{g}(\epsilon, p_z, \tau)$ must be periodic in $\tau$ (the period $T$ depending on $p_z$). If the trajectory is open, however, the motion in momentum space is infinite and $\mathbf{g}$ need only satisfy the condition of being finite.
+
+Let us now average equations (84.13) with respect to $\tau$. If the functions $\mathbf{g}$ are
+% Source PDF 371
+\origpage{362}%
+periodic, the mean value over the period,
+\[\overline{\frac{\partial \mathbf{g}}{\partial \tau}} = \frac{1}{T} \int_0^T \frac{\partial \mathbf{g}}{\partial \tau} \dd \tau = \frac{\mathbf{g}(T) - \mathbf{g}(0)}{T},\]
+is zero, since $\mathbf{g}(T) = \mathbf{g}(0)$. If they are not periodic, the averaging is over an infinite range of $\tau$, and the mean value is zero since $\mathbf{g}$ is finite. In all cases, therefore, averaging the equations gives
+\[\overline{I(\mathbf{g}^{(0)})} \equiv \overline{I(\mathbf{C}^{(0)})} = -\bar{\mathbf{v}}, \quad \overline{I(\mathbf{g}^{(1)})} = 0, \dots;\tag{84.15}\]
+these relations determine in principle the functions $\mathbf{C}^{(0)}$, $\mathbf{C}^{(0)}$, ...
+
+In going on to calculate the conductivity tensor, let us first recall some general properties of it which follow from the phenomenological theory (ECM, \S{}21).
+
+The principle of the symmetry of the kinetic coefficients gives
+\[\sigma_{\alpha\beta}(\mathbf{B}) = \sigma_{\beta\alpha}(-\mathbf{B}).\tag{84.16}\]
+The tensor $\sigma_{\alpha\beta}$ may be separated into symmetric and antisymmetric parts:
+\[\sigma_{\alpha\beta} = \sigma_{\alpha\beta}^{(s)} + \sigma_{\alpha\beta}^{(a)}.\tag{84.17}\]
+For these we have, with (84.16),
+\[\left. \begin{aligned} \sigma_{\alpha\beta}^{(s)}(\mathbf{B}) = \sigma_{\beta\alpha}^{(s)}(\mathbf{B}) = \sigma_{\alpha\beta}^{(s)}(-\mathbf{B}), \\ \sigma_{\alpha\beta}^{(a)}(\mathbf{B}) = -\sigma_{\beta\alpha}^{(a)}(\mathbf{B}) = -\sigma_{\alpha\beta}^{(a)}(-\mathbf{B}). \end{aligned} \right\}\tag{84.18}\]
+The components $\sigma_{\alpha\beta}^{(s)}$ and $\sigma_{\alpha\beta}^{(a)}$ are therefore even and odd functions of $\mathbf{B}$ respectively. Instead of the antisymmetric tensor $\sigma_{\alpha\beta}^{(a)}$, we can use its dual axial vector $\mathbf{a}$, defined by
+\[a_{xy} = a_z,\quad a_{zx} = a_y,\quad a_{yz} = a_x.\]
+The components of the current density vector are then
+\[j_\alpha = \sigma_{\alpha\beta} E_\beta = \sigma_{\alpha\beta}^{(s)} E_\beta + (\mathbf{E} \times \mathbf{a})_\alpha.\tag{84.19}\]
+The dissipation of energy when the current flows is determined only by the symmetric part of the conductivity tensor: $\mathbf{j} \cdot \mathbf{E} = \sigma_{\alpha\beta}^{(s)} E_\alpha E_\beta$. The inverse tensor $\rho_{\alpha\beta} = \sigma^{-1} \sigma_{\alpha\beta}$ can thus also be separated into symmetric and antisymmetric parts, the latter having a dual axial vector $\mathbf{b}$. Then $\mathbf{E}$ is expressed in terms of $\mathbf{j}$ by
+\[E_\alpha = \rho_{\alpha\beta}^{(s)} j_\beta + (\mathbf{j} \times \mathbf{b})_\alpha.\tag{84.20}\]
+The terms $\mathbf{E} \times \mathbf{a}$ in the current and $\mathbf{j} \times \mathbf{b}$ in the field represent the \emph{Hall effect}.
+
+% Source PDF 372
+\origpage{363}%
+\section{Galvanomagnetic phenomena in strong fields. Particular cases}
+
+\subsection*{Closed trajectories}
+
+Let us begin with cases where all the momentum trajectories of electrons (i.e.~for all $p_z$) with a given direction of $\mathbf{B}$ are closed. This is true for any direction of $\mathbf{B}$ if the Fermi surfaces are closed. With open Fermi surfaces, cases can occur where the trajectories are closed for any direction of $\mathbf{B}$, and where the cross-sections are closed only for certain directions (or certain ranges of directions) of the field.
+
+In movement in a closed trajectory (in the $xy$-plane), the mean values of the velocities in the plane are zero: $\bar{v}_x = \bar{v}_y = 0$, as is clear from the equations of motion (84.2) with allowance for the fact that $p_x$ and $p_y$ return to their initial values after a traversal of the whole trajectory. The value of $\bar{v}_z$ is always non-zero, because the motion in the direction of the field is infinite. The first equation (84.15) now gives
+\[\overline{I(C_x^{(0)})} = \overline{I(C_y^{(0)})} = 0,\]
+whence $C_x^{(0)} = C_y^{(0)} = 0$.\fn{There is no reason why the linear homogeneous equation $\overline{I(C)} = 0$ should have any solution other than the trivial $C = 0$.} The solution (84.14) then becomes
+\[\left. \begin{aligned} g_x &= (c/eB)p_y + C_x^{(1)} + g_x^{(2)} + \dots, \\ g_y &= -(c/eB)p_x + C_y^{(1)} + g_y^{(2)} + \dots, \\ g_z &= C_z^{(0)} + g_z^{(1)} + \dots ; \end{aligned} \right\}\tag{85.1}\]
+the integration of $\mathbf v(\tau)$ is carried out by means of equations (84.2).
+
+The components of the stress tensor are calculated from equation (84.11). For example,
+\[\sigma_{xx} = \frac{2e^2}{(2\pi\hbar)^3} \int \oint \frac{\dd p_y}{\dd \tau} \left[ \frac{c}{eB} p_y + C_x^{(1)} + g_x^{(2)} \right] \dd \tau \dd p_z,\]
+with $v_x$ again given by (84.2). Since $C_x^{(1)}$ is independent of $\tau$, the integration with respect to $\tau$ in the first two terms amounts to that of the derivatives $\dd p_y^2/\dd \tau$ and $\dd p_y/\dd \tau$, and gives zero. Thus the only contribution to the integral comes from the $g_x^{(2)}$ term, so that $\sigma_{xx} \propto B^2$.
+
+Next we calculate
+\[\sigma_{xy} = \frac{2e^2}{(2\pi\hbar)^3} \int \oint \frac{\dd p_y}{\dd \tau} \left[ -\frac{c}{eB} p_x + C_y^{(1)} \right] \dd \tau \dd p_z.\]
+Integration of the second term again gives zero, and in the first term
+\[\oint p_x \frac{\dd p_y}{\dd \tau} \dd \tau = \int p_x \dd p_y = \pm S(p_z),\]
+% Source PDF 373
+\origpage{364}%
+where $S(p_z)$ is the area of the cross-section of the Fermi surface by the plane $p_z = \text{constant}$. The plus and minus signs relate to cases where the perimeter encloses a region of smaller and larger energies respectively, i.e.~the closed trajectory is an electron and a hole trajectory respectively (see SP 2, \S{}61); we denote the area $S$ by $S_e$ and $S_h$ in these two cases. The difference in sign is due to a change in the direction of traversal of the trajectory. The integration of $S$ with respect to $p_z$ gives the volume $\Omega$ in momentum space within the Fermi surface; if the closed trajectories are on an open Fermi surface, then $\Omega$ is the volume between that surface and the faces of the reciprocal lattice cell. Thus
+\[\sigma_{xy} = \frac{ec}{B} \frac{2(\Omega_h - \Omega_e)}{(2\pi\hbar)^3} = \frac{ec}{B} (N_h - N_e),\tag{85.2}\]
+where $\Omega_e$ and $\Omega_h$ are the volumes of the electron and hole cavities of the Fermi surface. The quantities
+\[N_e = 2\Omega_e/(2\pi\hbar)^3, \quad N_h = 2\Omega_h/(2\pi\hbar)^3\]
+are respectively the numbers of electron-occupied states with energies $\epsilon < \epsilon_F$ and free states with $\epsilon > \epsilon_F$, per unit volume of the crystal. For closed Fermi surfaces these concepts have a quite definite meaning; $N_e$ and $N_h$ are characteristics of the electronic spectrum of the metal and independent of the direction of the field $\mathbf{B}$. For open surfaces, their meaning becomes more conventional, as they may depend on the direction of $\mathbf{B}$.
+
+The expression (85.2) is an odd function of $\mathbf{B}$ and therefore belongs to the antisymmetric part of the tensor $\sigma_{\alpha\beta}$.\fn{It is clear from the derivation of the transport equation that $B$ appears in it not as the magnitude of the vector $\mathbf{B}$ but as the component $B_z = B$. The change $\mathbf{B} \rightarrow -\mathbf{B}$ therefore requires also $B \rightarrow -B$ in the formulae given.} The component $\sigma_{xy}^{(s)}$ of the symmetric part is given by the next term in the expansion of $\sigma_{xy}$, which is proportional to $B^{-2}$.
+
+The dependence on $B$ of the remaining components $\sigma_{\alpha\beta}$ is found similarly. For example,
+\[\sigma_{zz} = \frac{2e^3 B}{(2\pi\hbar)^3 c} \int \oint v_z C_z^{(0)} \dd \tau \dd p_z.\]
+The integration with respect to $\tau$ brings in a factor $B^{-1}$, and $C_z^{(0)}$ is independent of $B$; hence $\sigma_{zz}$ also is independent of $B$.
+
+The result is
+\[\sigma_{zz}^{(s)} = \text{constant}, \quad \text{other } \sigma_{\alpha\beta}^{(s)} \propto B^{-2}, \quad \mathbf a \propto B^{-1}.\tag{85.3}\]
+All components $\sigma_{\alpha\beta}^{(s)}$ and $\mathbf a$ depend on the form of the collision integral, except
+\[a_z = (ec/B)(N_h - N_e).\]
+
+% Source PDF 374
+\origpage{365}%
+All the $\sigma_{\alpha\beta}$ except $\sigma_{zz}$ tend to zero as $B \rightarrow \infty$. The physical reason for this behaviour is the localization of electrons on orbits small compared with the mean free path; $\sigma_{zz}$ is finite because the motion of electrons along the magnetic field always remains infinite.
+
+The small parameter in the expansion is the ratio $r_B/l$. Hence the components $\sigma_{\alpha\beta}^{(s)}$ that are proportional to $B^{-2}$ may be estimated in order of magnitude as
+\[\sigma^{(s)} \sim \sigma_0(r_B/l)^2, \quad \sigma_0 \sim Ne^2 l/p_F.\]
+Note that $\sigma^{(s)} \propto 1/l$; this means that, as the mean free path increases, the transverse conductivity in the magnetic field tends to zero, not to infinity as when the field is absent.
+
+The components of the antisymmetric part of the tensor $\sigma_{\alpha\beta}$ are estimated as
+\[\sigma^{(a)} \sim \sigma_0 r_B/l \sim ecN/B.\]
+It must be emphasized, however, that the fact that this estimate is independent of $l$ does not mean that the exact values of the $\sigma_{\alpha\beta}^{(a)}$ (apart from $\sigma_{xy}^{(a)}$) are independent of the specific form of the collision integral; an exact calculation of the tensor $\sigma_{\alpha\beta}$ would require a complete determination of the functions $\mathbf C^{(1)}$ and $\mathbf g^{(2)}$ by solving the specific transport equation.
+
+From (85.3) we can find also the limiting dependences on $B$ for the components of the inverse tensor $\rho_{\alpha\beta} = \sigma^{-1}_{\alpha\beta}$.\fn{The inverse tensor must, of course, be calculated from $\sigma_{\alpha\beta} = \sigma_{\alpha\beta}^{(s)} + \sigma_{\alpha\beta}^{(a)}$, and only then be separated into symmetric and antisymmetric parts. We thus find
+\[\rho_{\alpha\beta}^{(s)} = \frac{1}{\sigma} \{ \sigma^{(s)-1}_{\alpha\beta} \sigma^{(s)} + a_\alpha a_\beta \}, \quad b_\alpha = -\frac{1}{\sigma} \sigma_{\alpha\beta}^{(s)} a_\beta,\]
+where $\sigma = \sigma^{(s)} + \sigma_{\alpha\beta}^{(s)} a_\alpha a_\beta$ is the determinant of $\sigma_{\alpha\beta}$, and $\sigma^{(s)}$ is the determinant of its symmetric part; see ECM, \S{}21, Problem.} Retaining only the terms of the lowest order in $1/B$, we find
+\[\rho_{\alpha\beta}^{(s)} = \text{constant}, \quad b_x, b_y = \text{constant}, \quad b_z \propto B,\tag{85.4}\]
+and all these quantities depend on the form of the collision integral, except for
+\[b_z \approx -1/a_z = B/ec(N_e - N_h).\tag{85.5}\]
+All the components $\rho_{\alpha\beta}^{(s)}$ tend to constant limits as $B \rightarrow \infty$.
+
+Compensated metals, in which $N_e = N_h$, need special treatment. The expression (85.2) is then zero, and the expansion of $\sigma_{xy}^{(a)}$ begins with the term proportional to $B^{-3}$. In this case, therefore,
+\[a_x, \quad a_y \propto B^{-1}, \quad a_z \propto B^{-3};\tag{85.6}\]
+
+% Source PDF 375
+\origpage{366}%
+the dependence of $\sigma_{\alpha\beta}^{(s)}$ on B is as before. For the inverse tensor, we now have
+\[\left. \begin{aligned} \rho_{zz}^{(s)} &= \text{constant}, & \rho_{yz}^{(s)}, \rho_{xz}^{(s)} &= \text{constant}, \\ \rho_{xy}^{(s)}, \rho_{xx}^{(s)}, \rho_{yy}^{(s)} &\propto B^2, &\mathbf{b} \propto B. \end{aligned} \right\}\tag{85.7}\]
+\subsection*{Open trajectories}
+
+For metals with open Fermi surfaces, which allow open trajectories, several cases are possible; we shall here consider only one of these, which illustrates the characteristic features of the situation.
+
+Let us take a Fermi surface of the corrugated-cylinder type, passing continuously from one reciprocal lattice cell to the next (Fig.~30). If the magnetic field is not perpendicular to the cylinder axis, all cross-sections are closed, and the asymptotic dependence of $\sigma_{\alpha\beta}$ on B is again given by (85.3).
+
+If, however, the magnetic field is perpendicular to the cylinder axis, there are open cross-sections. As usual, we take the z-axis parallel to the field and the x-axis here parallel to the cylinder axis; Fig.~31 shows a cut across the part of the Fermi surface in one cell. The trajectories are open when $|p_z| < |p_1|$, and are infinite in the direction of the $p_x$-axis. The mean velocity values are
+\[\overline{v_x} = (c/eB) \overline{\dd p_y/\dd \tau} = 0, \quad \overline{v_y} = -(c/eB) \overline{\dd p_x/\dd \tau} \neq 0,\]
+since $p_x$ varies without limit; as always, $\overline{v_z} \neq 0$. The non-zero components of $C^{(0)}$ in the solution of the transport equation are now $C_y^{(0)}$ and $C_z^{(0)}$; in (85.1), the second line is therefore replaced by
+\[g_y \approx C_y^{(0)} + g_y^{(1)} + \dots\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig030}
+  \caption{}\label{fig:30}
+\end{figure}
+
+% Source PDF 376
+\origpage{367}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig031}
+  \caption{}\label{fig:31}
+\end{figure}
+In the same manner as above, we now find
+\[\sigma_{xx}^{(s)} \propto B^{-2} \quad \text{other } \sigma_{\alpha\beta}^{(s)} \text{ constant, } a_x \propto B^{-3}, \quad a_y, a_z \propto B^{-1},\tag{85.8}\]
+Hence, for the inverse tensor,
+\[\rho_{xx}^{(s)} \propto B^2, \quad \text{other } \rho_{\alpha\beta}^{(s)} \text{ constant, } b_x \propto B^{-1}, \quad b_y, b_z \propto B.\tag{85.9}\]
+Thus there is a sharp anisotropy of the resistance in the plane perpendicular to the magnetic field: the resistance $\rho_{yy}$, along the y-axis tends to a constant, whereas that along the x-axis increases as the square of the field.\fn{The electron trajectory in the xy-plane of actual space differs from that in the $p_xp_y$-plane of momentum space only in scale and in a rotation through $90^\circ$ (SP 2, \S{}57). In the present case, therefore, the motion of the electron in actual space is infinite in the y-direction.}
+
+Another feature of the galvanomagnetic properties of metals with an open Fermi surface is their considerable dependence on the direction of a strong magnetic field. Here the change takes place as the direction of $\mathbf B$ approaches the plane perpendicular to the cylinder axis, and the relations (85.3) and (85.4) are replaced by (85.8) and (85.9). When $\mathbf B$ is at a small angle $\theta$ to that plane (Fig.~30), the momentum trajectory of the electron becomes large, with dimensions of the order of $p_F/\theta$, where $p_F$ is the transverse dimension of the cylindrical Fermi surface. Accordingly, the trajectories in actual space also become large, with dimensions of the order of $r_B/\theta$, where $r_B$ is the Larmor radius corresponding to the momentum $p_F$. For angles such that $r_B/\theta l \sim 1$, the expansion in powers of $r_B/l$ used above becomes inapplicable, and it is in this range of angles that the field dependence of the resistance changes.
+
+The whole of this discussion has related, of course, to single crystals. In polycrystalline materials there is an averaging of the anisotropic galvanomagnetic properties, depending on the directional distribution of the crystallites.
+
+% Source PDF 377
+\origpage{368}%
+The thermomagnetic phenomena in a metal in a strong magnetic field could be discussed similarly. In particular, the components of the electronic thermal conductivity tensor would be found to tend to zero as $B \rightarrow \infty$. Under these conditions, the transfer of heat by phonons becomes important, it is necessary to take account of the electron-phonon interaction, and the whole situation is greatly complicated.
+
+\section{Anomalous skin effect}
+
+It is known from macroscopic electrodynamics that an alternating electromagnetic field is damped within a conductor, and not only the field but also the resulting electric current is concentrated near the surface of the conductor. This is called the \emph{skin effect}. The following formulae have been given in \emph{ECM}, \S{}\S{}45 and 46.
+
+The quasi-steady electromagnetic field in the metal satisfies Maxwell's equations
+\[\nabla\times  \mathbf{E} = -(1/c)\partial\mathbf{B}/\partial t,\tag{86.1}\]
+\[\nabla\times  \mathbf{B} = 4\pi\mathbf{j}/c, \quad \nabla\cdot \mathbf{B} = 0;\tag{86.2}\]
+the metal is assumed non-magnetic, so that $\mathbf{H} = \mathbf{B}$ in it. Here, of course, we assume that the general condition for validity of the macroscopic equations is satisfied: the distances $\delta$ over which the field varies significantly are large in comparison with atomic dimensions. If moreover these distances are large in comparison with the conduction electron mean free path $l$, then the relation between the current density $\mathbf{j}$ and the field $\mathbf{E}$ is given by linear expressions connecting their values at one point in space: $j_\alpha = \sigma_{\alpha\beta}E_\beta$, where $\sigma_{\alpha\beta}$ is the conductivity tensor. The skin effect is then said to be \emph{normal}. In discussing this case, we shall assume the medium isotropic, or else a crystal with cubic symmetry; the tensor $\sigma_{\alpha\beta}$ then reduces to a scalar, and $\mathbf{j} = \sigma\mathbf{E}$.
+
+Let us take a simple geometry in which the metal occupies the half-space $x > 0$ bounded by the plane $x = 0$. A uniform external electric field is applied, parallel to the surface of the metal and varying in time with frequency $\omega$. Equations (86.1) and (86.2) become
+\[\nabla\times  \mathbf{E} = \ii \omega\mathbf{B}/c, \quad \nabla\times  \mathbf{B} = 4\pi\sigma\mathbf{E}/c, \quad \nabla\cdot \mathbf{B} = 0.\tag{86.3}\]
+The symmetry of the problem shows that the distributions of all quantities in the metal are functions of the coordinate $x$ only. The first equation (86.3) then shows that the magnetic field $\mathbf{B}$ is everywhere parallel to the boundary plane. We can satisfy all the equations by supposing that the electric field $\mathbf{E}$ is everywhere in that plane also. This also fulfils automatically the necessary boundary condition that the current component normal to the surface of the metal is zero: from $E_x = 0$, it follows that $j_x = 0$ everywhere.\fn{The situation is different in an anisotropic medium. To satisfy this condition there, an electric field normal to the surface would have to be present, as well as the tangential one.}
+
+% Source PDF 378
+\origpage{369}%
+Eliminating B from the first two equations (86.3), we find
+\[\nabla\times(\nabla\times\mathbf E)=\nabla(\nabla\cdot\mathbf E)-\nabla^2\mathbf E=4\pi\ii\omega\sigma\mathbf E/c^2.\]
+For the tangential field, which depends only on $x$, $\nabla\cdot \mathbf{E} = 0$, and this equation becomes
+\[\mathbf{E}'' = -4\pi \ii \omega\sigma \mathbf{E}/c^2,\tag{86.4}\]
+the prime denoting differentiation with respect to $x$. The solution which tends to zero as $x \rightarrow \infty$ is
+\[\mathbf E=\mathbf E_0\,\e^{-\ii\omega t}\e^{(\ii-1)x/\delta},\tag{86.5}\]
+where $\mathbf{E}_0$ is the field amplitude at the surface of the metal, and
+\[\delta = c/\sqrt{2\pi\sigma\omega}.\tag{86.6}\]
+The quantity $\delta$ is called the \emph{field penetration depth}; it decreases with increasing frequency of the field. The magnetic field in the metal decreases according to the same law; it follows from (86.3) that $\mathbf{E}$ and $\mathbf{B}$ are everywhere related by $\mathbf{E} = \zeta \mathbf{B} \times \mathbf{n}$, where $\mathbf{n}$ is a unit vector normal to the surface and into the metal, i.e.~in the positive $x$-direction, with
+\[\zeta = (1-i)\omega\delta/2c = (1-i)\sqrt{\omega/8\pi\sigma}.\tag{86.7}\]
+In particular, this relation exists between the values of the fields at the surface of the metal:
+\[\mathbf{E}_0 = \zeta \mathbf{B}_0 \times \mathbf{n}.\tag{86.8}\]
+The quantity $\zeta$ is called the \emph{surface impedance} of the metal. Its real part governs the field energy dissipation in the metal (ECM, \S{}67).
+
+In order that the relation $\mathbf{j} = \sigma \mathbf{E}$ should hold between the current and the field at the same point and the same time, the electron mean free path $l$ and mean free time $\tau \sim l/v_F$ must satisfy the conditions $l \ll \delta$ and $\tau\omega \ll 1$, i.e.~$l$ must be small in comparison with the characteristic distance $\delta$ over which the field varies, and $\tau$ small in comparison with the field period. When the first of these conditions is not satisfied, the relation between the field and the current is no longer local and there is a spatial dispersion of the conductivity. When the second condition is not satisfied, there is a frequency dispersion of the conductivity. The transport equation is then needed to determine the relation between the current and the field.
+
+The nature of the skin effect thus depends on the relative magnitude of the three characteristic dimensions $\delta$, $l$, and $v_F/\omega$. The normal skin effect described by (86.5)--(86.8) corresponds to the lowest range of frequencies, such that
+\[l \ll \delta, \quad l \ll v_F/\omega.\tag{86.9}\]
+% Source PDF 379
+\origpage{370}%
+As the field frequency increases, or the mean free path increases (with decreasing temperature of the metal), the penetration depth decreases. In metals, the condition $l \ll \delta$ is usually the first to be violated, and the current-field relation becomes non-local; the skin effect is then said to be \emph{anomalous}. In this section, we shall consider the limiting case where
+\[\delta \ll l, \quad \delta \ll v_F/\omega.\tag{86.10}\]
+There may be any relation between $l$ and $v_F/\omega$.\fn{The equality $\delta \sim l$ is reached when $\omega \sim c^2/\sigma l^2$, i.e.~(with the estimate $\sigma \sim l e^2 N/p_F$) when $\omega \sim c^2 p_F/e^2 l^3 N$. This is compatible with the inequality $\delta \sim l \ll v_F/\omega$ if $l \gg c/\Omega$, where $\Omega \sim (N e^2/m^*)^{1/2}$ is the plasma frequency of the metal ($m^* \sim p_F/v_F$ being the effective mass of the conduction electrons). For ordinary metals, $\Omega \sim 10^{15}$--$10^{16} \text{ s}^{-1}$.}
+
+The solution of the boundary problem of the skin effect begins from the auxiliary problem of the relation in an infinite metal between the current and the electric field
+\[\mathbf{E} = \mathbf{E}_0 \e^{\ii(\mathbf k \cdot \mathbf{r} - \omega t)}\]
+variable in time and space. The wave vector of the field is assumed to satisfy the inequalities
+\[1/k \ll l, \quad 1/k \ll v_F/\omega,\tag{86.11}\]
+corresponding to (86.10). The change $\delta n$ in the electron distribution varies in the same manner as the field.
+
+Since $v_F k \gg v_F/l \sim 1/\tau$, the collision integral $C(n) \sim \delta n/\tau$ in the transport equation may be neglected in comparison with the spatial derivative term $\mathbf{v} \cdot \partial n/\partial \mathbf{r} \sim v_F k \delta n$. Since $k v_F \gg \omega$, we can also neglect the time derivative $\partial n/\partial t \sim \omega \delta n$.
+
+With the latter approximation, the transport equation for the quasi-particles in an electron Fermi liquid again reduces to the equation for a gas when the distribution function is redefined, $\delta n$ being replaced by $\delta \tilde{n}$ from (74.13). In the present case, these approximations bring the transport equation to the simple form
+\[\mathbf{v} \cdot \partial \delta \tilde{n}/\partial \mathbf{r} - e \mathbf{E} \cdot \partial n_0/\partial \mathbf{p} = 0.\]
+Putting
+\[\partial \delta \tilde{n}/\partial \mathbf{r} = \ii\mathbf k \delta \tilde{n}, \quad \partial n_0/\partial \mathbf{p} = \mathbf{v} \partial n_0/\partial \epsilon,\]
+we then find
+\[\delta \tilde{n} = -\ii(e \mathbf{E} \cdot \mathbf{v}/\mathbf k \cdot \mathbf{v}) \partial n_0/\partial \epsilon.\tag{86.12}\]
+This expression has a pole at $\mathbf k \cdot \mathbf{v} = 0$. To calculate the current
+\[\mathbf{j} = -e \int \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2 \pi \hbar)^3,\]
+% Source PDF 380
+\origpage{371}%
+this pole must be avoided by writing $\mathbf k \cdot \mathbf v \rightarrow \mathbf k \cdot \mathbf v - \ii 0$:\fn{This corresponds to the usual $\omega \rightarrow \omega + \ii 0$ in $\omega - \mathbf k \cdot \mathbf v$.}
+\[\mathbf j = \ii e^2 \int \frac{\mathbf v(\mathbf E \cdot \mathbf v)}{\mathbf k \cdot \mathbf v - \ii 0} \frac{\partial n_0}{\partial \epsilon} \frac{2\dd^3p}{(2\pi\hbar)^3}.\tag{86.13}\]
+Neglecting as usual the thermal blurring of the equilibrium distribution function, we write $\partial n_0 / \partial \epsilon = -\delta(\epsilon - \epsilon_F)$ and transform the integral over $\dd^3p$ into one over the Fermi surface by (74.20). According to the usual formula of differential geometry, the area element is $\dd S = \dd o_\nu/K$, where $\dd o_\nu$ is a solid-angle element for the direction of the normal $\bm{\nu}$ to the surface and $K$ is the Gaussian curvature of the surface, i.e.~$K = 1/R_1R_2$, the reciprocal of the product of its principal radii of curvature at the point concerned. Noting also that the direction of the normal at any point on the Fermi surface is the same as that of the velocity $\mathbf v = \partial\epsilon/\partial \mathbf p$, we find
+\[\mathbf j = -\frac{2\ii e^2}{(2\pi\hbar)^3} \int \frac{\bm{\nu}(\mathbf E \cdot \bm{\nu})}{K(\bm{\nu})} \frac{\dd o_\nu}{\mathbf k \cdot \bm{\nu} - \ii 0}.\tag{86.14}\]
+If the direction of $\bm{\nu}$ is specified by the azimuthal and polar angles $\varphi$ and $\theta$ relative to the direction of $\mathbf k$ as polar axis, $\mathbf k \cdot \bm{\nu} = k \cos \theta$ and $\dd o_\nu = \sin \theta \dd \varphi \dd \theta$.
+
+The integration in (86.14) with respect to the variable $\mu = \cos \theta$ is taken over the segment $-1 \leq \mu \leq 1$ of the real axis, passing along a semicircle below the pole $\mu = 0$. It is easy to see that the integral along the straight segments (i.e.~the principal value) is then zero, leaving only the contribution from the semicircle. To prove this, we note that the function $\epsilon(\mathbf p)$ is even, and therefore the Fermi surface $\epsilon(\mathbf p) = \epsilon_F$ is unchanged when $\mathbf p \rightarrow -\mathbf p$; since a change in the sign of $\mathbf p$ changes the sign of the normal vector $\bm{\nu}$, it follows that $K(-\bm{\nu}) = K(\bm{\nu})$. The integral in (86.14) can therefore be written as
+\[\frac{1}{2} \left\{ \int \frac{\bm{\nu}(\mathbf E \cdot \bm{\nu}) \dd o_\nu}{K(\bm{\nu})(\mathbf k \cdot \bm{\nu} - \ii 0)} - \int \frac{\bm{\nu}(\mathbf E \cdot \bm{\nu}) \dd o_\nu}{K(\bm{\nu})(\mathbf k \cdot \bm{\nu} + \ii 0)} \right\},\]
+where the braces contain the sum of the integrals obtained from each other by the change of variable of integration $\bm{\nu} \rightarrow -\bm{\nu}$; the statement made above is then obvious.
+
+At the pole of the integrand, $\mathbf k \cdot \bm{\nu} = k \cos \theta = 0$, i.e.~the normal $\bm{\nu}$ is perpendicular to the given direction of the wave vector $\mathbf k$. The residue with respect to the variable $\cos \theta$ is therefore the integral
+\[\int \frac{\bm{\nu}(\mathbf E \cdot \bm{\nu})}{kK(\bm{\nu})} \dd \varphi\]
+taken along the geometric locus of points on the Fermi surface for which $\bm{\nu} \perp\mathbf k$.
+
+Thus we have finally the relation between the current and the field in the form
+\[j_\alpha = \sigma_{\alpha\beta}(\mathbf k) E_\beta,\tag{86.15}\]
+% Source PDF 381
+\origpage{372}%
+where
+\[\sigma_{\alpha\beta}(\mathbf k) = 2\pi e^2 A_{\alpha\beta} / (2\pi\hbar)^3 k, \quad A_{\alpha\beta} = \int_0^{2\pi} [\nu_\alpha \nu_\beta / K(\varphi)] \dd \varphi\tag{86.16}\]
+is a real tensor in the plane perpendicular to $\mathbf k$; if the direction of $\mathbf k$ is taken as the $x$-axis, $\alpha$ and $\beta$ take the values $y$ and $z$. The vector $\mathbf{j}$ lies in this plane, and is therefore transverse to $\mathbf k$.
+
+The contribution to the current comes only from electrons with $\mathbf v \cdot\mathbf k = 0$, i.e.~moving perpendicular to the wave vector. This is a natural consequence of an approximation in which the mean free path is regarded as indefinitely long: in motion at an angle to $\mathbf k$, the electron passes through a field oscillating in space, and these oscillations reduce to zero the overall action of the field on the electron. In the next approximation, when the finite value of $kl$ is taken into account, there is a contribution to the current from electrons moving in a small range of angles $\sim 1/kl$ to the plane perpendicular to $\mathbf k$.
+
+Let us now go on to the subject of field penetration in the anomalous skin effect. This is a half-space problem, to be solved with the boundary conditions at the surface of the metal. These conditions for the distribution function depend on the physical properties of the surface with respect to electrons incident on it. It is important, however, that in this case the current is due essentially only to electrons moving almost parallel to the metal surface. For these, the law of reflection is largely independent of the degree of perfection of the metal surface, and approximates to specular reflection, the electrons being reflected with reversed components of the velocity $\mathbf v$ normal to the surface but unchanged tangential components; in order not to interrupt the discussion, a more detailed treatment of this will be postponed to the end of the section.
+
+Specular reflection corresponds to the following boundary condition on the distribution function:
+\[\delta\tilde{n}(v_x, v_y, v_z) = \delta\tilde{n}(-v_x, v_y, v_z) \quad \text{for } x = 0.\tag{86.17}\]
+With this condition, the half-space problem is equivalent to that of an infinite medium in which the field distribution is symmetrical about the plane $x = 0$: $\mathbf{E}(t, x) = \mathbf{E}(t, -x)$. Electrons reflected from the boundary in the half-space ($x > 0$) problem correspond to electrons passing freely through the plane $x = 0$ from the side $x = 0$ in the infinite-medium problem.
+
+In the problem of the extreme anomalous skin effect, we can suppose that the field $\mathbf{E}$ (which depends only on the one coordinate $x$) is everywhere parallel to the plane $x = 0$. According to (86.15), the current vector $\mathbf{j}$ lies in the same plane, and so the condition of zero current component normal to the metal surface at all points on the surface is necessarily satisfied.\fn{In subsequent approximations, when the finiteness of the ratio $\delta/l$ is taken into account, there are components $\sigma_{ax}$ and $\sigma_{xx}$ of the conductivity tensor as well as $\sigma_{\alpha\beta}$. To satisfy the boundary condition $j_x = 0$, we must then include the field $E_x$ normal to the surface, as already noted in the first footnote to this section.}
+
+% Source PDF 382
+\origpage{373}%
+Without the assumption that $\mathbf{j} = \sigma \mathbf{E}$, we have for the two-dimensional vector $\mathbf{E}$, in place of (86.4),
+\[\mathbf{E}'' = -4\pi \ii \omega \mathbf{j}/c^2.\tag{86.18}\]
+We shall leave the time factor $\e^{-\ii \omega t}$ implicit in the subsequent formulae, so that $\mathbf{E}$, $\mathbf{j}$, etc., will be functions of $x$ only.
+
+The function $\mathbf{E}(x)$, continued symmetrically into the range $x < 0$, is continuous at $x = 0$, but the derivative $\mathbf{E}'(x)$, being an odd function of $x$, has a discontinuity there, changing sign as $x$ passes through zero. According to (86.1), these derivatives are related to the magnetic field by
+\[\mathbf{E}' = \ii \omega \mathbf{B} \times \mathbf{u}/c,\]
+where $\mathbf{u}$ is again a unit vector in the $x$-direction. In the half-space problem, the condition at $x = 0$ would therefore be $\mathbf{E}' = \ii \omega \mathbf{B}_0 \times \mathbf{u}/c$, where $\mathbf{B}_0$ is the field at the boundary of the metal. In the infinite-medium problem, this corresponds to
+\[\mathbf{E}'(+0) - \mathbf{E}'(-0) = 2\ii \omega \mathbf{B}_0 \times \mathbf{u}/c.\]
+We multiply both sides of (86.18) by $\e^{-\ii kx}$ and integrate with respect to $x$ from $-\infty$ to $\infty$.\fn{The subsequent calculations are formally identical with those in the problem of magnetic field penetration into a superconductor (SP 2, \S{}52).} On the left-hand side, we write
+\[\int_{-\infty}^{\infty} \mathbf{E}'' \e^{-\ii kx} \dd x = \int_{-\infty}^0 (\mathbf{E}' \e^{-\ii kx})' \dd x + \int_0^{\infty} (\mathbf{E}' \e^{-\ii kx})' \dd x + ik \int_{-\infty}^{\infty} \mathbf{E}' \e^{-\ii kx} \dd x.\]
+Since the field $\mathbf{E}(x)$ is zero at infinity, the first two integrals give just the difference $\mathbf{E}'(-0) - \mathbf{E}'(+0)$. In the last term we can simply integrate by parts, since $\mathbf{E}(x)$ itself is continuous. The result is
+\[2\ii \omega \mathbf{B}_0 \times \mathbf{u}/c + k^2 \mathbf{E}(k) = 4\pi \ii \omega \mathbf{j}(k)/c^2,\]
+where $\mathbf{E}(k)$ and $\mathbf{j}(k)$ are the Fourier transforms of $\mathbf{E}(x)$ and $\mathbf{j}(x)$.
+
+According to (86.15), these transforms are related by $j_\alpha(k) = \sigma_{\alpha\beta}(k) E_\beta(k)$. We then find the expression
+\[E_\alpha(k) = \zeta_{\alpha\beta}(k) (\mathbf{B}_0 \times \mathbf{u})_\beta,\tag{86.19}\]
+where $\zeta_{\alpha\beta}(k)$ is a two-dimensional tensor specified by means of its inverse:
+\[\zeta^{-1}_{\alpha\beta}(k) = -\frac{c}{2\ii \omega} \left[ k^2 \delta_{\alpha\beta} - \frac{4\pi \ii \omega}{c^2} \sigma_{\alpha\beta}(|k|) \right],\tag{86.20}\]
+The argument of $\sigma_{\alpha\beta}$ is written as $|k|$, as a reminder that it is the magnitude of the vector $\mathbf{k}$.
+
+% Source PDF 383
+\origpage{374}%
+The function $\mathbf E(x)$ itself is obtained from (86.19) on multiplying by $\e^{\ii kx}$ and integrating over $\dd k/2\pi$. Since $\zeta_{\alpha\beta}(k)$ is even, we have
+\[E_\alpha(x) = \frac{1}{\pi} \int_0^\infty \zeta_{\alpha\beta}(k) \cos kx \dd k\cdot(\mathbf B_0\times\mathbf u)_\beta.\tag{86.21}\]
+In particular, the field at the boundary of the metal is
+\[E_{0\alpha} = \zeta_{\alpha\beta}(\mathbf B_0 \times\mathbf n)_\beta, \quad \zeta_{\alpha\beta} = \frac{1}{\pi} \int_0^\infty \zeta_{\alpha\beta}(k) \dd k.\tag{86.22}\]
+For an actual calculation of the surface impedance, we take the principal axes of the symmetrical tensor $\sigma_{\alpha\beta}(k)$ as the $y$ and $z$ axes. The tensor $\zeta_{\alpha\beta}$ is brought to principal axes along with $\sigma_{\alpha\beta}$, and its principal values are
+\[\zeta^{(\alpha)} = -\frac{2\ii \omega}{\pi c} \int_0^\infty \frac{\dd k}{k^2 - \ii b^{(\alpha)}/k}, \quad b^{(\alpha)} = \frac{\omega e^2 A^{(\alpha)}}{\pi c^2 \hbar^3},\]
+where the $A^{(\alpha)}$ are the principal values of the tensor $A_{\alpha\beta}$. The integration gives\fn{The contour of integration (the right-hand half of the real axis) can be turned through $-\pi/6$ in the complex $k$-plane without crossing any poles of the integrand. Integration along the line $k = u\e^{-\ii\pi/6}$ gives
+\[I \equiv \int_0^\infty \frac{k \dd k}{k^3 - \ii b} = \e^{\ii\pi/6} \int_0^\infty \frac{u \dd u}{u^3 + b},\]
+and on substituting $u^3 + b = b/\xi$,
+\[\begin{aligned} I &= \frac{\e^{\ii\pi/6}}{3b^{1/3}} \int_0^1 \xi^{-2/3} (1 - \xi)^{-1/3} \dd \xi \\ &= \frac{\Gamma(1/3)\Gamma(2/3)}{3b^{1/3}\Gamma(1)} \e^{\ii\pi/6} \\ &= \frac{\pi(\sqrt 3+\ii)}{3^{3/2}b^{1/3}}. \end{aligned}\]}
+\[\zeta^{(\alpha)} = (1 - \ii\sqrt{3}) \frac{2\pi^{1/3}\hbar}{3^{3/2}} \left( \frac{\omega^2}{ce^2 A^{(\alpha)}} \right)^{1/3}.\tag{86.23}\]
+The quantities $A^{(\alpha)}$ depend only on the shape and size of the Fermi surface. The impedance (86.23) does not depend at all on the electron mean free path. For an order-of-magnitude estimate, we can assume that the radii of curvature of the Fermi surface are $\sim p_F$; then $A \sim p_F^2$, and
+\[\zeta \sim (\hbar^3 \omega^2 / ce^2 p_F^2)^{1/3}.\tag{86.24}\]
+The real part of the impedance determines the dissipation of the field energy in the metal. In the approximation concerned (where electron collisions are ignored) this dissipation is of the Landau-damping type.\fn{The phenomena which are the essence of the anomalous skin effect were first noted by H. London (1940). The qualitative theory of the effect is due to A. B. Pippard (1947), and the quantitative theory given here is due to G. E. H. Reuter and E. H. Sondheimer (1948).}
+
+% Source PDF 384
+\origpage{375}%
+The law of damping of the electric field within the metal in the anomalous skin effect is not exponential, and so the concept of the penetration depth has not the same literal significance as in (86.5). Since the integrand in (86.21) contains the oscillating factor $\cos kx$, the integral for any given $x$ is mainly governed by the range $k \sim 1/x$. A considerable decrease of the function $\mathbf E(x)$ occurs when these $k \gg b^{1/3}$.\fn{When $x \gg \delta$, the integral (86.21) is governed by $k \ll b^{1/3}$. Then $\zeta(k) \sim k$, and the field $\mathbf E(x)$ decreases as $x^{-2}$.} The penetration depth $\delta$ is therefore of the order of $b^{-1/3}$, or
+\[\delta \sim (c^2\hbar^3/\omega e^2 A)^{1/3} \sim (c^2\hbar^3/\omega e^2 p_F^2)^{1/3}.\tag{86.25}\]
+As the frequency increases, this depth continues to decrease, but more slowly than for the normal effect. The values given by (86.6) and (86.25), which we denote by $\delta_n$ and $\delta_a$, are comparable in order of magnitude when $\delta \sim l$. Since one of them decreases as $\omega^{-1/2}$ and the other as $\omega^{-1/3}$, it is clear that for a given value of $\omega$ we have $\delta_a^3 \sim \delta_n^2 l$.
+
+Lastly, some comments about the nature of electron reflection from the metal boundary. If the surface is ideal (free from defects) and coincides with a crystallographic plane, the configuration of atoms in it has the periodicity corresponding to the translational symmetry of the crystal lattice. In that case, the reflection of an electron conserves not only the energy but also the tangential components $p_y$ and $p_z$ of the electron quasi-momentum. The normal component $p'_x$ of the quasi-momentum of the reflected electron is determined from the value $p_x$ for the incident electron by means of the equation
+\[\epsilon(p'_x, p_y, p_z) = \epsilon(p_x, p_y, p_z),\tag{86.26}\]
+and we must have $v'_x = \partial\epsilon/\partial p'_x > 0$, the reflected electron moving away from the boundary (the velocity of the incident electron is $v_x = \partial\epsilon/\partial p_x < 0$). Equation (86.26) may have several such solutions, and in general $v'_x \neq -v_x$.
+
+For electrons at glancing incidence, however, these solutions always include one that corresponds to a small change in the quasi-momentum, with $v'_x = -v_x$ (i.e.~the reflection is literally specular): an electron moving almost parallel to the boundary has a small $v_x = \partial\epsilon/\partial p_x$, and this means that the electron corresponds to a point $P$ on the constant-energy surface in p-space that is near the extremum of $\epsilon$ as a function of $p_x$ (where $\partial\epsilon/\partial p_x = 0$). Near such a point, on the other side of the extremum, there is always a point $P'$ where the derivative $\partial\epsilon/\partial p_x$ differs only in sign from its value at $P$.
+
+It can be shown that the reflection of such an electron takes place, with very high probability, with this change of quasi-momentum. Moreover, the statement remains true for reflection from an imperfect surface having roughness of atomic dimensions, when there is, strictly speaking, no conservation of the tangential components of the quasi-momentum. An intuitive explanation is that the wave function
+% Source PDF 385
+\origpage{376}%
+of the electron varies slowly in the x-direction and so does not ``notice'' the atomic roughnesses of the surface.\fn{These statements are proved in the review article by A. F. Andreev, \emph{Soviet Physics Uspekhi} 14, 609, 1972.}
+
+It is noteworthy that the value of the surface impedance in the highly anomalous skin effect is in fact fairly insensitive to the nature of the electron reflection. For example, in diffuse reflection (when all directions of the reflected electron are equally probable, whatever the angle of incidence), the value of the impedance differs from (86.23) only by a factor 9/8. The boundary condition for diffuse reflection from a plane surface is $\delta n(v_x > 0, v_y, v_z) = 0$ for $x = 0$. Here, however, the Fourier method is unsuitable, and the problem has to be solved by what is called the Wiener--Hopf method.\fn{See G. E. H. Reuter and E. H. Sondheimer, \emph{Proceedings of the Royal Society A}, 195, 336, 1948.}
+
+\section{Skin effect in the infra-red range}
+
+We have now considered two limiting cases of the skin effect: the normal effect, when the mean free path $l$ is the smallest of the three characteristic distances $\delta$, $l$ and $v_F/\omega$; and the anomalous effect, when the penetration depth $\delta$ is the smallest. Let us now take a third case, in which the smallest is
+\[v_F/\omega \ll \delta, \quad v_F/\omega \ll l.\tag{87.1}\]
+This is reached in a natural way from the anomalous effect by further increasing the frequency; although the penetration depth then decreases, the product $\omega\delta$ increases as $\omega^{2/3}$. For ordinary metals, the conditions (87.1) are satisfied in the infra-red range.
+
+These conditions put a lower limit on the frequency. However, the validity of the results below, which are based on the theory of Fermi liquids, is also subject to an upper limit of frequency: $\hbar\omega \ll \epsilon_F$. If this is not satisfied, quasi-particles are excited from the depth of the Fermi distribution, and these have no meaning in the Fermi liquid theory.
+
+To determine the relation between the current and the electric field, we must again go back to the transport equation. Now, however, because of the condition $\omega \gg v_F/\delta$, the term containing the time derivative is large compared with the term containing spatial derivatives, and because of the condition $\omega \gg v_F/l$ it is also large compared with the collision integral. Neglecting these terms, we have the transport equation in the form
+\[\frac{\partial \delta n}{\partial t} - e \mathbf{E} \cdot \mathbf{v} \frac{\partial n_0}{\partial \epsilon} = 0.\]
+Putting $\partial \delta n / \partial t = -\ii \omega \delta n$, we obtain from this
+\[\delta n = -(\partial n_0 / \partial \epsilon) \psi, \quad \psi = e \mathbf{E} \cdot \mathbf{v} / \ii \omega.\tag{87.2}\]
+% Source PDF 386
+\origpage{377}%
+The absence of the term containing the coordinate derivatives means that there is no spatial dispersion. In this sense the skin effect is normal again. The presence of the time-derivative term, however, causes frequency dispersion of the conductivity. The situation here is similar to that in calculating the permittivity of a collisionless plasma. The only difference lies in the anisotropy of the metal and in the Fermi-liquid effects. The latter have the result that the current density is given by an integral that depends not only on the distribution function $\delta n$ but also on the interaction function $f(\mathbf{p}, \mathbf{p}')$ of the quasi-particles (the conduction electrons). It should be noted that, because of the presence of the term $\partial \delta n / \partial t$ in the transport equation, it is not possible here to eliminate the interaction of the quasi-particles by using the effective distribution function $\delta \tilde{n}$.
+
+According to (74.21) and (74.22), the current density is expressed in terms of the correction to the electron distribution function by
+\[\mathbf{j} = -e \int \bm{\nu} \left[ \psi(\mathbf{p}_F) + \int f(\mathbf{p}_F, \mathbf{p}_F') \psi(\mathbf{p}_F') \frac{\dd S_F'}{v_F'(2\pi\hbar)^3} \right] \frac{2\dd S_F}{(2\pi\hbar)^3}.\]
+where $\bm{\nu}$ is a unit vector in the direction of the velocity $\mathbf{v}_F$, which is the same as the normal vector to the Fermi surface. Substituting $\psi$ from (87.2), we find the relation between the current and the field in the form $j_\alpha = \sigma_{\alpha\beta}(\omega) E_\beta$, with the conductivity tensor
+\[\left. \begin{aligned} \sigma_{\alpha\beta} &= -(e^2/\ii \omega m) N_{\alpha\beta}^{(\mathrm{eff})}, \\ N_{\alpha\beta}^{(\mathrm{eff})} &= \int \nu_\alpha \left[ v_F \nu_\beta + \int f(\mathbf{p}_F, \mathbf{p}_F') \nu_\beta' \frac{\dd S_F'}{(2\pi\hbar)^3} \right] \frac{2\dd S_F}{(2\pi\hbar)^3} \end{aligned}\right\}\tag{87.3}\]
+The symmetry of the tensor $N_{\alpha\beta}^{(\mathrm{eff})}$ is determined by that of the crystal, and does not depend on the direction of the field as in (86.15). In a crystal with cubic symmetry, which we shall assume for the sake of simplicity, this tensor, and therefore $\sigma_{\alpha\beta}$, reduce to a scalar: $N_{\alpha\beta}^{(\mathrm{eff})} = N^{(\mathrm{eff})} \delta_{\alpha\beta}$, and
+\[\sigma(\omega) = -(e^2/im\omega) N^{(\mathrm{eff})}.\tag{87.4}\]
+The description of the properties of the metal by means of this conductivity can be replaced, in the usual manner, by a description in terms of the permittivity
+\[\epsilon(\omega) = 1 + \ii \cdot 4\pi\sigma(\omega)/\omega = 1 - 4\pi e^2 N^{(\mathrm{eff})}/m\omega^2.\tag{87.5}\]
+The notation $N^{(\mathrm{eff})}$ is used by analogy with the limiting expression (ECM, \S{}59) for the permittivity at very high frequencies: $\epsilon = 1 - 4\pi e^2 N/m\omega^2$, where $N$ is the total number of electrons per unit volume of the substance. Thus $N^{(\mathrm{eff})}$ in the infra-red optics of metals represents the effective number of electrons; it depends on the interaction function of the conduction electrons.
+
+Together with $N^{(\mathrm{eff})}$, it is useful to define also the effective plasma frequency
+\[\Omega = (4\pi e^2 N^{(\mathrm{eff})}/m)^{1/2}.\tag{87.6}\]
+% Source PDF 387
+\origpage{378}%
+The conductivity is then
+\[\sigma = \ii\Omega^2/4\pi\omega.\tag{87.7}\]
+The value of $\Omega$ is determined only by the parameters of the electron spectrum of the metal; as a rough estimate, therefore, it is equal to $\epsilon_F/\hbar$, the Fermi limiting energy. Since the present theory is restricted by the condition $\hbar\omega \ll \epsilon_F$, we have $\Omega \gg \omega$.
+
+The penetration of the field into the metal is described by equation (86.4), which, on substitution of $\sigma$ from (87.7), becomes
+\[\mathbf{E}'' - (\Omega^2/c^2)\mathbf{E} = 0.\]
+The solution which tends to zero as $x \rightarrow \infty$ is
+\[\mathbf{E} = \mathbf{E}_0 \e^{-x/\delta}, \quad \delta = c/\Omega;\tag{87.8}\]
+for typical metals, $c/\Omega \sim 10^{-5}$ cm. The field is therefore damped exponentially, the penetration depth being independent of the frequency. The relation between the electric and magnetic fields is now given (as is easily seen by means of the first equation (86.3)) by (86.8) with impedance
+\[\zeta = -\ii \omega\delta/c = -\ii \omega/\Omega.\tag{87.9}\]
+The purely imaginary impedance denotes total reflection of the electromagnetic wave from the surface of the metal, without dissipation. This is to be expected, since the approximation used has taken no account of collisions of electrons, which are the cause of dissipation.
+
+With (87.7), the basic conditions for this theory to be valid may be written
+\[\Omega \gg \omega \gg \Omega v_F/c.\tag{87.10}\]
+The left-hand inequality is usually compatible with $\hbar\omega \gg \Theta$, where $\Theta$ is the Debye temperature. The Fermi parameter $v_F$ and the function $f$ in (87.3) must then be taken not on the Fermi surface itself but for $|\epsilon - \epsilon_F| \gg \Theta$. It has been shown in SP 2, \S{}65, that the electron-phonon interaction has the result that $v_F$ in this range differs from that in the range $|\epsilon - \epsilon_F| \ll \Theta$ (which is important, for instance, as regards the static properties of the metal at low temperatures); the same is true of the quasi-particle interaction function $f$.
+
+\section{Helicon waves in metals}
+
+The fact that an external alternating magnetic field does not penetrate into a metal means that undamped electromagnetic waves with frequencies up to the plasma frequency ($\omega \sim \Omega$) cannot propagate in a metal.
+
+The position is quite different, however, in the presence of a static magnetic field B. This field alters the motion of the electrons and therefore greatly affects the
+% Source PDF 388
+\origpage{379}%
+electromagnetic properties of the metal. It is important that the motion becomes finite in the plane perpendicular to the field. In strong fields, when the Larmor radius $r_B \sim cp_F/eB$ of the orbit becomes small in comparison with the mean free path,
+\[r_B \ll l.\tag{88.1}\]
+or (equivalently) $\omega_B \tau \gg 1$, where $\omega_B \sim v_F/r_B \sim eB/m^*c$ is the Larmor frequency and $\tau \sim l/v_F$ the mean free time, the electrical conductivity in directions transverse to the field is greatly reduced, tending to zero as $B \rightarrow \infty$. We may say that in these directions the metal behaves like an insulator, and so the energy dissipation is reduced in waves whose electric field is polarized in the plane perpendicular to $\mathbf B$. The propagation of such waves without damping (in the first approximation) thus becomes possible. The permissible wave frequencies are limited by the condition
+\[\omega \ll \omega_B;\tag{88.2}\]
+only if this is satisfied can the electron trajectories undergo appreciable curvature during the period of the field, thus altering the electromagnetic properties of the metal with regard to these frequencies.
+
+The finite motion of the electron (in the plane perpendicular to $\mathbf B$) presupposes that its momentum trajectory, a cross-section of the Fermi surface, is also finite. The above discussion therefore applies to metals with closed Fermi surfaces for any direction of $\mathbf B$, but to those with open surfaces only for directions of $\mathbf B$ such that the cross-sections are closed. With open cross-sections, the electron motion remains infinite in the magnetic field, the conductivity does not decrease, and the propagation of electromagnetic waves in the directions concerned cannot occur.
+
+Undamped electromagnetic waves in a metal may be regarded as Bose branches of the energy spectrum of the electron Fermi liquid. The macroscopic nature of these waves is shown by the wavelength, which is large compared with the lattice constant. For this reason, the excitations correspond to only a very small relative phase volume, and their contribution to the thermodynamic quantities in the metal is negligible.
+
+We again write Maxwell's equations:
+\[\nabla\times  \tilde{\mathbf B} = 4\pi\mathbf j/c, \quad \nabla\times\mathbf E = -(1/c)\partial \tilde{\mathbf B}/\partial t,\tag{88.3}\]
+where $\tilde{\mathbf B}$ denotes the weak alternating magnetic field of the wave, in contrast to the constant $\mathbf B$. Elimination of $\tilde{\mathbf B}$ from these equations gives
+\[\nabla\times(\nabla\times\mathbf E)=\nabla(\nabla\cdot\mathbf E)-\nabla^2\mathbf E=-(4\pi/c^2)\partial\mathbf j/\partial t.\]
+For a monochromatic plane wave, this becomes
+\[(-k_\alpha k_\gamma+k^2\delta_{\alpha\gamma}) E_\gamma = 4\pi\ii\omega j_\alpha/c^2.\tag{88.4}\]
+% Source PDF 389
+\origpage{380}%
+The field $\mathbf{E}$ is expressed in terms of the current by $E_\alpha = \rho_{\alpha\beta} j_\beta$, where $\rho_{\alpha\beta} = \sigma^{-1}_{\alpha\beta}$ is the resistivity tensor. We then obtain a set of linear homogeneous equations,
+\[[k^2 \rho_{\alpha\beta} - k_\alpha k_\gamma \rho_{\gamma\beta} - 4\pi\ii\omega \delta_{\alpha\beta} / c^2] j_\beta = 0.\tag{88.5}\]
+The determinant of this yields the dispersion relation for the waves.
+
+In \S{}\S{}84 and 85 we have derived the conductivity tensor for a metal (in the residual resistance range) in a strong magnetic field, for the stationary case. Let us now see how the results must be modified in the non-stationary case.
+
+The periodicity of the electric field in time and space (and therefore that of the alternating part of the electron distribution function) causes the presence of terms
+\[\frac{\partial \delta n}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta \tilde{n}}{\partial \mathbf{r}} = -\ii \omega \delta n + \ii\mathbf k \cdot \mathbf{v} \delta \tilde{n}\]
+on the left of the transport equation; cf.~(74.25). Similarly to (84.7), we put $\delta n$ and $\delta \tilde{n}$ in the form
+\[\delta n = (\partial n_0 / \partial \epsilon) e \mathbf{E} \cdot \mathbf{h}, \quad \delta \tilde{n} = (\partial n_0 / \partial \epsilon) e \mathbf{E} \cdot \mathbf{g}.\]
+According to (74.21), the functions $\mathbf{h}$ and $\mathbf{g}$ are related by the linear integral expression
+\[\mathbf{g} = \mathbf{h} + \int f(\mathbf{p}, \mathbf{p}') \mathbf{h}' \dd S' / v' (2\pi \hbar)^3 \equiv \hat{L} \mathbf{h}.\]
+The transport equation then becomes
+\[\partial \mathbf{g} / \partial t - [I(\mathbf{g}) + \ii \omega \hat{L}^{-1} \mathbf{g} - \ii(\mathbf{k} \cdot \mathbf{v}) \mathbf{g}] = \mathbf{v}.\tag{88.6}\]
+It differs from (84.10) in that $I(\mathbf{g})$ is replaced by the expression in the square brackets, which depends not only on the nature of the electron scattering by impurity atoms but also on the interaction between the electrons.
+
+Because of the condition $r_B \ll l$, the term $I(\mathbf{g})$ in (88.6) is much less than $\partial \mathbf{g} / \partial \tau$, as it was in (84.10). Because of the condition $\omega \ll \omega_B$, the term $\ii \omega \hat{L}^{-1} \mathbf{g} \sim \ii \omega \mathbf{g}$ is also small. We shall impose also a condition on the wave number, $kv_F \ll \omega_B$, i.e.,
+\[kr_B \ll 1:\tag{88.7}\]
+the wavelength must be much greater than the Larmor radius. Then the last term in the square brackets in (88.6) is small also. The method of solving the transport equation by successive approximation (\S{}84) then remains valid, and therefore so do the results found there for the leading terms in the expansion of the conductivity tensor in powers of $1/B$. However, because of the presence of $\omega$ and $\mathbf{k}$ in (88.6), there will in general be frequency and spatial dispersion of the conductivity.
+
+The presence of several characteristic parameters of length and time, and the variety of geometrical properties of the Fermi surfaces, causes a multiplicity of
+% Source PDF 390
+\origpage{381}%
+phenomena relating to the propagation of electromagnetic waves in metals. We shall consider in \S{}\S{}88 and 89 only some typical cases.
+
+Let us take the case of an uncompensated metal with a closed Fermi surface. According to (85.4) and (85.5), the largest component of the resistivity tensor is
+\[\rho_{xy} = -\rho_{yx} = B/ec(N_e - N_h);\tag{88.8}\]
+this belongs to the non-dissipative (anti-Hermitian) part of the tensor. This component is entirely independent of the form of the collision integral, and therefore of the form of the expression in square brackets in (88.6). The formula (88.8) remains valid in the wave field, therefore.
+
+The description of the medium by means of the resistivity tensor $\rho_{\alpha\beta}$ (or the conductivity tensor $\sigma_{\alpha\beta}$) is equivalent to the use of the permittivity tensor
+\[\epsilon_{\alpha\beta} = 4\pi\ii \sigma_{\alpha\beta} / \omega, \quad \epsilon^{-1}_{\alpha\beta} = \omega \rho_{\alpha\beta} / 4\pi\ii.\]
+The tensor $\epsilon^{-1}_{\alpha\beta}$ here has only the components
+\[\epsilon^{-1}_{xy} = -\epsilon^{-1}_{yx} = \omega B / 4\pi\ii e(N_e - N_h).\]
+This is the same as that found in \S{}56 for waves in plasmas, except that the electron density $N_e$ is replaced by the difference $N_e - N_h$. The results of \S{}56 may therefore be applied immediately to these waves in metals, which are likewise called \emph{helicon waves}.\fn{The possibility of the propagation of such waves in metals was noted by O. V. Konstanlinov and V. I. Perel' (1960).}
+
+The dispersion relation for them is
+\[\omega = cB |\cos \theta| / 4\pi e |N_e - N_h|,\tag{88.9}\]
+where $\theta$ is the angle between $\mathbf k$ and $\mathbf B$. The electric field of the wave is elliptically polarized in the plane perpendicular to the magnetic field $\mathbf B$. Taking the direction of $\mathbf B$ as the $z$-axis (as in \S{}56), and the plane through $\mathbf k$ and $\mathbf B$ as the $xz$-plane, we find the electric field
+\[E_y = \pm\ii |\cos \theta| E_x,\tag{88.10}\]
+the upper and lower signs relating to the cases $N_e > N_h$ and $N_e < N_h$ respectively.
+
+\section{Magnetoplasma waves in metals}
+
+Let us now consider waves in a compensated ($N_e = N_h$) metal having a closed Fermi surface. In addition to the obligatory conditions (88.1) and (88.2), we shall
+% Source PDF 391
+\origpage{382}%
+assume that the inequalities
+\[\omega \gg v_F/l, \quad \omega \gg kv_F\tag{89.1}\]
+are also satisfied. The first of these implies that the collision integral $I(\mathbf{g})$ in the transport equation (88.6) is much less than the term $\ii \omega\hat{L}^{-1}\mathbf{g}$, and the second condition implies that the term $\ii(\mathbf{k} \cdot \mathbf{v})\mathbf{g}$ is also small. Neglecting these terms, we have the equation
+\[\partial \mathbf{g} / \partial \tau - \ii \omega\hat{L}^{-1}\mathbf{g} = \mathbf{v},\tag{89.2}\]
+which is obtained from (84.10) on replacing the term $I(\mathbf{g})$ by $\ii \omega\hat{L}^{-1}\mathbf{g}$.
+
+The results derived in \S{}85 for the resistivity tensor in the stationary case therefore remain valid, except that the small parameter in the expansion in powers of $1/B$ is not $r_B/l$ but $-\ii \omega/\omega_B$. There is no spatial dispersion of the conductivity, but there is frequency dispersion.
+
+According to (85.7), in the stationary case the leading terms in the expansion of the resistivity tensor for a compensated metal are
+\[\rho_{zz} = \text{constant}; \quad \rho_{xx}, \rho_{yy}, \rho_{xy} \propto B^2; \quad \rho_{xz}, \rho_{yz} \propto B.\tag{89.3}\]
+To bring out the parameter $r_B/l$ in this tensor, however, we must ascertain how not only $B$ but also $l$ occurs in its components. To do so, we write, for example, the estimate
+\[\rho_{xx} \sim \rho_0(l/r_B)^2 \sim (B/ecN)l/r_B.\]
+where $\rho_0 \sim p_F/Ne^2l$. Similarly
+\[\rho_{yz} \sim \rho_0 l/r_B \sim B/ecN, \quad \rho_{zz} \sim \rho_0 \sim (B/ecN)r_B/l.\]
+Now, with the above-mentioned change of expansion parameter, we find the tensor $\rho_{\alpha\beta}(\omega)$ as
+\[\rho_{\alpha\beta} = (B/ecN) \begin{bmatrix} (\omega_B/-\ii \omega)a_{xx} & (\omega_B/-\ii \omega)a_{xy} & a_{xz} \\ (\omega_B/-\ii \omega)a_{xy} & (\omega_B/-\ii \omega)a_{yy} & a_{yz} \\ -a_{xz} & -a_{yz} & (-\ii \omega/\omega_B)a_{zz} \end{bmatrix},\tag{89.4}\]
+where all the $a_{\alpha\beta} \sim 1$ are dimensionless real coefficients; the quantities $N$ and $m^*$ (in $\omega_B = eB/m^*c$) are to be regarded here as parameters chosen in some manner and having the correct order of magnitude. All the terms in (89.4) belong to the anti-Hermitian (i.e.~non-dissipative) part of the tensor. It is therefore evident that including only these terms will give undamped waves. In the general case where the directions of $\mathbf B$ and $\mathbf k$ are arbitrary, the wave dispersion relation is expressed by fairly lengthy formulae. We shall consider only a particular case which illustrates the fundamental properties of these waves.
+
+% Source PDF 392
+\origpage{383}%
+We shall suppose that the metal crystal lattice has an axis of symmetry with order higher than 2, and that the field $\mathbf{B}$ is along this axis (the z-axis). The quantities $a_{xx}$, $a_{yy}$ and $a_{xy} = a_{yx}$ form a two-dimensional symmetrical tensor in the xy-plane, which with the symmetry stated reduces to a scalar: $a_{xx} = a_{yy} \equiv a_1$, $a_{xy} = 0$. The quantities $a_{xz}$ and $a_{yz}$ form a two-dimensional vector in the same plane, and with the symmetry stated are zero. Thus there remain only the components
+\[\rho_{xx} = \rho_{yy} = (B/ecN)(\omega_B/-\ii \omega)a_1, \quad \rho_{zz} = (B/ecN)(-\ii \omega/\omega_B)a_2.\tag{89.5}\]
+We again take the xz-plane to contain the directions of $\mathbf{k}$ and $\mathbf{B}$. If $\rho_{zz}$, which is small compared with $\rho_{xx}$, is neglected, the dispersion relation separates into the two equations
+\[4\pi \ii \omega/c^2 - k^2\rho_{yy} = 0, \quad 4\pi \ii \omega/c^2 - k_z^2\rho_{xx} = 0;\]
+here we assume that the angle $\theta$ between $\mathbf{k}$ and $\mathbf{B}$ is not too close to $\frac{1}{2}\pi$, so that $k_z^2$ is not too small ($\cos \theta \gg \omega/\omega_B$). Hence we find as the dispersion relations for the two types of wave
+\[\left. \begin{aligned} \omega^{(1)} &= ku_A \sqrt{a_1}, \\ \omega^{(2)} &= ku_A |\cos \theta| \sqrt{a_1}, \end{aligned} \right\}\tag{89.6}\]
+where\fn{With the dispersion relations (89.6), (89.7), the condition $k v_F \ll \omega$ signifies that we must have $u_A \gg v_F$. In attainable fields $B$, this can in practice be satisfied only in semi-metals (such as bismuth) with a low carrier density.}
+\[u_A = B/(4\pi Nm^*)^{1/2}.\tag{89.7}\]
+These are called \emph{magnetoplasma waves}. The two types are respectively analogous to the fast magnetosonic waves and the Alfvén waves in plasmas.\fn{The possibility of such waves was noted by S. J. Buchsbaum and J. Golt (1961). The theory given here is due to É. A. Kaner and V. G. Skobov (1963).} Oscillations corresponding to the slow magnetosonic waves cannot have a speed $\omega/k$ that satisfies the second condition (89.1), and therefore cannot occur in metals.
+
+\section{Quantum oscillations of the conductivity of metals in a magnetic field}
+
+The theory of galvanomagnetic effects given in \S{}\S{}84 and 85 was quasi-classical, in the sense that quantum behaviour appeared only in the electron distribution function; the discreteness of the energy levels in the magnetic field (with closed electron trajectories) was not taken into account. This discreteness causes, however, a qualitatively new effect, namely oscillations of the conductivity as a function of the magnetic field, called the \emph{Shubnikov-de Haas effect}. This is analogous to the oscillations of the magnetic moment (the de Haas-van Alphen
+% Source PDF 393
+\origpage{384}%
+effect), but the theory of it is more complex because it is a transport effect and not a thermodynamic effect. We shall consider it in terms of a model of non-interacting electrons, leaving aside the question (which does not appear to have been investigated) of Fermi-liquid effects.
+
+As in \S{}84, the magnetic field will be assumed strong in the sense of the condition (84.1), which we write in the form
+\[\omega_B \tau \gg 1,\tag{90.1}\]
+where $\tau$ is the electron mean free time and
+\[\omega_B = eB/m^*c\tag{90.2}\]
+the Larmor frequency; $m^*$ is the cyclotron mass of the electrons.\fn{The definition (SP 2 (57.6)) is $m^* = (1/2\pi)\partial S/\partial\epsilon$, where $S(\epsilon, p_z)$ is the area of the cross-section of the constant-energy surface by a plane $p_z = \text{constant}$; this surface is here defined in $p$-space, not in $p/\hbar$-space as in SP 2.}
+
+At the same time, of course, the field must not be so strong as to violate the quasi-classicality condition
+\[\hbar\omega_B \ll \epsilon_F.\tag{90.3}\]
+There may be any relationship between $\hbar\omega_B$ and $T$.
+
+We shall examine only the quantum oscillations of the transverse (relative to the magnetic field, which is in the $z$-direction) conductivity, and assume in order to simplify the formulae, that the crystal has a symmetry axis (of order $>2$) parallel to the magnetic field. In such a crystal the symmetric (dissipative) part of the conductivity tensor has only the components $\sigma_{xx} = \sigma_{yy}$ and $\sigma_{zz}$. The comparative simplicity of the problem for the transverse components arises because for them the influence of collisions may (as we have seen in \S{}84) be regarded as a small perturbation in comparison with the influence of the magnetic field; this is not so for the longitudinal conductivity $\sigma_{zz}$.\fn{For the antisymmetric part of the conductivity tensor, the quantum oscillations occur only in the second approximation with respect to $1/\omega_B\tau$.}
+
+As in \S{}84, we consider a metal in the residual resistance range, so that we are concerned with collisions between electrons and impurity atoms. Since these collisions are elastic, electrons with different energies take part independently in producing the electric current.
+
+Let $g(\epsilon)$ be the number of quantum states of an electron per unit energy range. Then the spatial number density of electrons with energies in the range $\dd \epsilon$ is $n(\epsilon)g(\epsilon)\dd \epsilon$, where $n(\epsilon)$ denotes the state occupation numbers. Let $j_y(\epsilon)$ be the transverse current density generated by these electrons. When both an electric field and an electron density gradient are present, the current density is the sum
+\[j_y(\epsilon) = eD(\epsilon)g(\epsilon)\partial n/\partial y + \sigma_{yy}(\epsilon)E_y.\tag{90.4}\]
+% Source PDF 394
+\origpage{385}%
+The first term is the diffusive charge transfer; $D(\epsilon)$ is the diffusion coefficient (in actual space) for electrons with energy $\epsilon$. The current (90.4) must be zero for the distribution
+\[n_0(\epsilon - e\varphi) \approx n_0(\epsilon) - e\varphi \partial n_0 / \partial \epsilon,\]
+which corresponds to statistical equilibrium of the electron gas in a weak static electric field with potential $\varphi(\mathbf r)$ ($n_0$ being the Fermi distribution). Hence we have as the relation between $\sigma_{yy}(\epsilon)$ and $D(\epsilon)$
+\[\sigma_{yy}(\epsilon) = -e^2 g(\epsilon) D(\epsilon) \partial n_0 / \partial \epsilon.\]
+The total electrical conductivity, including the contributions from electrons of all energies, is
+\[\sigma_{yy} = -e^2 \int g(\epsilon) D(\epsilon) \frac{\partial n_0}{\partial \epsilon} \dd \epsilon = -e^2 \sum_s D(\epsilon_s) \frac{\partial n_0(\epsilon_s)}{\partial \epsilon}.\tag{90.5}\]
+The summation in the last expression is over all quantum states of the electron; $s$ conventionally denotes the set of all the state quantum numbers. This formula reduces the calculation of the conductivity to that of the electron diffusion coefficient in the absence of the electric field.
+
+The diffusion coefficient is in turn expressed in terms of the properties of the microscopic scattering events by a formula of the type (21.4):
+\[D = \sum (\Delta y)^2 / 2\delta t,\]
+where the summation is over the collisions undergone by an electron in the time $\delta t$, and $\Delta y$ is the change in the mean value of the electron coordinate $y$ in the collision (the electron motion is finite in the plane perpendicular to the field, and in the intuitive picture of quasi-classical orbits $\Delta y$ is the displacement of the orbit centre). Let
+\[N_{\mathrm{imp}} W_{s's} \delta(\epsilon_s - \epsilon_{s'})\]
+denote the probability of an electron transition from state $s$ to state $s'$ in scattering; the delta function expresses the fact that the scattering is elastic, and the factor $N_{\mathrm{imp}}$, the concentration of impurity atoms, expresses the fact that scattering by randomly distributed atoms takes place independently. The diffusion coefficient is then
+\[D(\epsilon_s) = \frac{1}{2} N_{\mathrm{imp}} \sum_{s'} (y_s - y_{s'})^2 W_{ss'} \delta(\epsilon_s - \epsilon_{s'}),\]
+where $y_s$ is the mean value of the coordinate in state $s$. Substituting this expression in (90.5), we find the conductivity
+% Source PDF 395
+\origpage{386}%
+\[\sigma_{yy} = -\frac{1}{2} e^2 N_{\mathrm{imp}} \sum_{s,s'} (y_s - y_{s'})^2 \frac{\partial n_0(\epsilon_s)}{\partial \epsilon} W_{s's} \delta(\epsilon_s - \epsilon_{s'})\tag{90.6}\]
+(\c S. \c Ti\c teica 1935, B. I. Davydov and I. Ya. Pomeranchuk 1939).\fn{In scattering by impurities, the Pauli principle does not affect the formulae; cf.~the collision integral (78.14), in which the products $nn'$ associated with this principle cancel.}
+
+In practical applications of this formula the significance of $s$ must be made explicit. Discrete quantization of conduction electron energy levels in a magnetic field occurs when there are closed quasi-classical trajectories in $p$-space (i.e.~closed cross-sections of the constant-energy surfaces), and we shall assume that this is so. The quantum states are defined by four numbers:
+\[s = (n, P_x, P_z = p_z, \sigma),\tag{90.7}\]
+where $n$ is a (large) positive integer; $\sigma = \pm 1$ denotes the value of the electron spin component; $P_x$ and $P_z$ are components of the generalized quasi-momentum $\mathbf{P} = \mathbf p - e\mathbf{A}/c$. The vector potential of the magnetic field is chosen in the gauge $A_x = -By$, $A_y = A_z = 0$. Because the coordinates $x$ and $z$ are cyclic, the generalized quasi-momentum components $P_x$ and $P_z$ are conserved; see SP 2, \S{}58. The energy levels depend on only the three quantum numbers $n$, $p_z$ and $\sigma$; they are given by
+\[\epsilon_{n\sigma}(p_z) = \epsilon(n, p_z) + \sigma \beta B \xi_n(p_z),\tag{90.8}\]
+the function $\epsilon(n, p_z)$ being the solution of the equation
+\[S(\epsilon, p_z) = 2\pi (e\hbar B/c) (n + \frac{1}{2}).\tag{90.9}\]
+In the second term in (90.8), $\beta = e\hbar/2mc$ is the Bohr magneton, and the factor $\xi_n(p_z)$ represents the change in the electron magnetic moment due to spin-orbit interaction in the lattice.
+
+The conductivity tensor considered in \S{}\S{}84 and 85 is actually the result of averaging the exact functions $\sigma_{\alpha\beta}(B)$ over small quantum oscillations. In particular, from (85.3), the transverse conductivity thus averaged is $\bar{\sigma}_{yy} \propto B^{-2}$. We shall show, first of all, that this result follows from (90.6), and ascertain the relation between the quantities $W_{s's}$ in this formula and the function $w(\mathbf p', \mathbf p)$ in the quasi-classical collision integral (78.14) for electrons and impurities.
+
+It has been noted in \S{}84 that the condition for quasi-classical motion of the electrons ensures also that the scattering process is independent of the magnetic field. The scattering probability in the absence of the field, with change of quasi-momentum from $\mathbf p$ to $\mathbf p'$, has been expressed in the collision integral (78.14) as
+\[w(\mathbf p', \mathbf p) \delta(\epsilon - \epsilon') \dd^3p' / (2\pi\hbar)^3.\tag{90.10}\]
+In order to put this in a form suitable also for scattering in a magnetic field, it need
+% Source PDF 396
+\origpage{387}%
+\S{}90 \emph{Quantum Oscillations of the Conductivity of Metals in a Magnetic Field} 387 
+    only be changed to variables which remain meaningful for motion in the field:
+\[w(P'_x, p'_z, \epsilon'; P_x, p_z, \epsilon) \delta(\epsilon - \epsilon') \dd P_x \dd p_z \dd \epsilon / (2\pi\hbar)^3 v_y;\tag{90.11}\]
+the derivative $v_y = \partial\epsilon/\partial p_y$ also is understood to be expressed in terms of the new variables. The y-coordinate in motion in a quasi-classical trajectory is related to the generalized quasi-momentum by $P_x = p_x + eBy/c$; hence the mean value over the trajectory is
+\[\bar{y} = (c/eB)[P_x - \bar{p}_x(\epsilon, p_z)] \equiv \kappa/B.\tag{90.12}\]
+The conductivity $\bar{\sigma}_{yy}$ averaged over the oscillations is found from (90.6) by replacing the summation over the discrete variable $s$ by integration over the continuous variable $\epsilon$. Using for brevity the notation
+\[a(\epsilon, p'_z, p_z) = \frac{1}{2} \int (\kappa - \kappa')^2 w \dd P_x \dd P'_x / v_y v'_y (2\pi\hbar)^4,\tag{90.13}\]
+we find
+\[\bar{\sigma}_{yy} = -\frac{e^2 N_{\mathrm{imp}}}{B^2} \int a \frac{\partial n_0}{\partial \epsilon} \delta(\epsilon - \epsilon') \dd \epsilon \dd \epsilon' \frac{2 \dd p_z \dd p'_z}{(2\pi\hbar)^2},\tag{90.14}\]
+the factor 2 comes from the two directions of the electron spin, and the scattering probability is assumed independent of the spin, so that the spin component is unchanged. The delta function is removed by the integration over $\epsilon'$; in that over $\epsilon$, we can regard the slowly varying factor $a$ as constant, and equal to its value for $\epsilon = \mu$, and integrate only the derivative $\partial n_0 / \partial \epsilon$. The result is
+\[\bar{\sigma}_{yy} = \frac{e^2 N_{\mathrm{imp}}}{B} \int a \frac{2 \dd p_z \dd p'_z}{(2\pi\hbar)^2} \equiv \frac{1}{B^2} \int b(p_z) \cdot 2 \dd p_z.\tag{90.15}\]
+Let us now take into account the discreteness of the levels. The integration in (90.14) over the continuous variable $\epsilon$ (with fixed $P_x$ and $p_z$) must then be replaced by a summation over $n$, with
+\[\int \dots \dd \epsilon \rightarrow \hbar\omega_B \sum_n \dots,\]
+where
+\[\hbar\omega_B = \partial\epsilon(n, p_z)/\partial n,\]
+as is clear from (90.9) and the definition of the cyclotron mass $m^*$. With the notation given above, we have
+\[\begin{gathered} \sigma_{yy} = -\frac{e^2 N_{\mathrm{imp}}}{B^2} \int \sum_{n, n', \sigma} a(\epsilon_{n\sigma}, p'_z, p_z) \frac{\partial n_0(\epsilon_{n\sigma})}{\partial \epsilon} \times \\ \times \delta(\epsilon_{n\sigma} - \epsilon_{n'\sigma}) \hbar\omega_B \hbar\omega_B' \frac{\dd p_z \dd p'_z}{(2\pi\hbar)^2}; \end{gathered}\tag{90.16}\]
+% Source PDF 397
+\origpage{388}%
+because of the integration over both variables $p_z$ and $p'_z$, the function $a$ may be regarded as symmetrical with respect to them.
+
+The oscillatory part $\tilde{\sigma}_{yy}$ of this expression is separated by means of the Poisson summation formula (cf.~SP 2, \S{}63):
+\[\frac{1}{2}F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) \dd x + 2 \operatorname{re} \sum_{l=1}^{\infty} \int_0^\infty F(x) \e^{2\pi\ii lx} \dd x,\tag{90.17}\]
+and arises from the sum over $l$ in this formula, whereas the averaged $\tilde{\sigma}_{yy}$ comes from the first (integral) term.
+
+We shall suppose that the oscillation amplitude is small in comparison with the averaged $\tilde{\sigma}_{yy}$; this imposes a certain condition on the magnetic field strength (see (90.26)). It is then sufficient to take account of the oscillatory part in only one of the sums over $n$ and $n'$ in (90.16). Using the symmetry of $a$ with respect to $p_z$ and $p'_z$, and defining $b$ by analogy with (90.15), we have
+\[\tilde{\sigma}_{yy} = \frac{4}{B^2} \operatorname{re} \sum_{l=1}^{\infty} \sum_{\sigma=\pm 1} \tilde{J}_{l\sigma},\tag{90.18}\]
+where $\tilde{J}_{l\sigma}$ is the oscillatory part of the integral
+\[J_{l\sigma} = -\int_0^\infty \dd n\int b(\epsilon_{n\sigma},p_z)\frac{\partial n_0(\epsilon_{n\sigma})}{\partial\epsilon}\frac{\partial\epsilon_{n\sigma}}{\partial n}\e^{2\pi\ii ln}\,\dd p_z.\]
+With $\epsilon(n, p_z)$ from (90.8) as a variable of integration in place of $n$, we integrate by parts with respect to $\epsilon$ (and can regard the slowly varying factor $b$ as a constant). The integrated term does not give an oscillatory dependence on the field (and is only a small correction to $\bar{\sigma}_{yy}$); omitting it, we have
+\[\tilde{J}_{l\sigma} = 2\pi\ii l \int_0^\infty \int \frac{b(\epsilon, p_z)}{\exp[(\epsilon - \mu_{\sigma})/T] + 1} \frac{\partial n}{\partial \epsilon} \dd p_z \dd \epsilon.\tag{90.19}\]
+Here $\mu_{\sigma} = \mu - \sigma\beta\xi B$, and
+\[n(\epsilon, p_z) = \frac{cS(\epsilon, p_z)}{2\pi e\hbar B} - \frac{1}{2}\tag{90.20}\]
+(cf.~(90.9)); in the argument of the function $b(\epsilon_{n\sigma}, p_z)$, the term $\beta\xi B$ has been neglected in comparison with the large quantity $\epsilon$.
+
+The integration over $p_z$ in (90.19) is carried out in exactly the same way as that which occurred in SP 2 (63.8) in the study of the de Haas-van Alphen effect. The integral is governed by the ranges near the points $p_z = p_{zex}(\epsilon)$ at which $n(\epsilon, p_z)$ (i.e.~the cross-sectional area $S$) has an extremum as a function of $p_z$. The result is
+\[\tilde{J}_{l\sigma} = \sum_{\mathrm{ex}} \int_0^{\infty} \frac{2\pi\ii \sqrt{l} \exp\{2\pi\ii l n_{\mathrm{ex}} \pm (1/4)\ii \pi\} b_{\mathrm{ex}}(\epsilon)}{\{\exp[(\epsilon - \mu_{\sigma})/T] + 1\} \cdot |\partial^2 n/\partial p_z^2|_{\mathrm{ex}}^{1/2}} \frac{\dd n_{\mathrm{ex}}}{\dd \epsilon} \dd \epsilon,\tag{90.21}\]
+% Source PDF 398
+\origpage{389}%
+where
+\[n_{\mathrm{ex}}(\epsilon) = n(\epsilon, p_{z,ex}(\epsilon)), \quad b_{\mathrm{ex}}(\epsilon) = b(\epsilon, p_{z,ex}(\epsilon)),\]
+and the $\pm$ signs in the exponent refer to the cases in which $p_{z,ex}$ is respectively a maximum or a minimum of $n(\epsilon, p_z)$; the summation is over all extrema.
+
+The integral (90.21) in turn is exactly analogous to the integral SP 2 (63.9), differing only in the slowly varying factors $b$ and $\dd n_{\mathrm{ex}}/\dd \epsilon = cm_{\mathrm{ex}}^*/e\hbar B$ in the integrand; these factors, and $|\partial^2 n/\partial p_z^2|_{\mathrm{ex}}^{-1/2}$, may be replaced by their values at $\epsilon = \mu$, i.e.~on the Fermi surface. The integration over $\epsilon$ and the summation over $\sigma$ then lead to the final result
+\[\left. \begin{aligned} \tilde{\sigma}_{yy} &= \sum_{\mathrm{ex}} \sum_{l=1}^{\infty} (-1)^l \sigma_{yy}^{(l)} \cos\left\{l \frac{c S_{\mathrm{ex}}}{e\hbar B} \pm \frac{1}{4} \pi\right\}, \\ \sigma_{yy}^{(l)} &= \frac{2^{5/2} \pi^{1/2} (e\hbar)^{1/2} b_{\mathrm{ex}}}{c^{1/2} B^{3/2} l^{1/2}} \left| \frac{\partial^2 S}{\partial p_z^2} \right|_{\mathrm{ex}}^{-1/2} \frac{\lambda_l}{\sinh \lambda_l} \cos(\pi l \xi_{\mathrm{ex}} m_{\mathrm{ex}}^*/m), \\ \lambda_l &= 2\pi^2 l T / \hbar \omega_B, \quad \omega_B = eB / m_{\mathrm{ex}}^* c, \end{aligned} \right\}\tag{90.22}\]
+where $S_{\mathrm{ex}}$, $\xi_{\mathrm{ex}}$, $m_{\mathrm{ex}}^*$ and $b_{\mathrm{ex}}$ are taken at $\epsilon = \mu$ on the Fermi surface.\fn{The oscillations of the conductivity were discussed by A. I. Akhiezer (1939) and by B. I. Davydov and I. Ya. Pomeranchuk (1939) for a quadratic electron dispersion relation, and by A. M. Kosevich and V. V. Andreev (1960) for any dispersion relation.}
+
+If for a given direction of $B$ there is only one extremal cross-section of the Fermi surface, there is proportionality between the oscillatory parts of the conductivity $\sigma_{yy}$ and the longitudinal magnetic susceptibility. Comparison of (90.22) with SP 2 (63.13) gives
+\[\tilde{\sigma}_{yy} = \frac{(2\pi)^4 \hbar^3 m_{\mathrm{ex}}^* b_{\mathrm{ex}}}{S_{\mathrm{ex}}^2} \frac{\partial \tilde{M}_z}{\partial B},\tag{90.23}\]
+The foregoing calculations presuppose that the oscillation amplitude of the conductivity is small in comparison with its averaged value. This requirement is indeed the condition for the whole theory in \S{}\S{}84 and 85 to be applicable; it is clear that the averaged values have real significance only if they form the major part of the conductivity tensor.
+
+When $\hbar \omega_B \sim T$, the oscillation amplitude is determined by the leading terms in the sum in (90.22), with $l \sim 1$, $\lambda_l \sim 1$. According to the definition in (90.15), the value of $b_{\mathrm{ex}}$ can be estimated as $b_{\mathrm{ex}} \sim \bar{\sigma} B^2 / p_F$. The derivative $\partial^2 S / \partial p_z^2 \sim 1$. Hence we have the following estimate of the oscillation amplitude:
+\[\tilde{\sigma} / \bar{\sigma} \sim (\hbar \omega_B / \epsilon_F)^{1/2}, \quad \hbar \omega_B \sim T.\tag{90.24}\]
+This ratio is small, because of the obligatory condition (90.3).
+
+If $T \ll \hbar \omega_B$, however, the estimate is changed. The oscillation amplitude is then determined by the sum of a large number of terms in (90.22), having $\lambda_l \sim 1$, i.e.~$l \sim \hbar \omega_B / T \gg 1$. The number of such terms is of the order of $l$ itself. In comparison with the previous estimate, we now have an additional factor $l^{-1/2} l \sim (\hbar \omega_B / T)^{1/2}$, so
+% Source PDF 399
+\origpage{390}%
+that
+\[\tilde{\sigma}/\bar{\sigma} \sim (\hbar\omega_B/\epsilon_F)^{1/2}(\hbar\omega_B/T)^{1/2}.\tag{90.25}\]
+The requirement that this ratio be small leads to the condition
+\[\hbar\omega_B \ll (\epsilon_F T)^{1/2}.\tag{90.26}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the transverse conductivity of an electron gas with a quadratic dispersion relation ($\epsilon = p^2/2m$). The electrons are scattered isotropically by impurity atoms, with a cross-section that is independent of the energy.
+
+\solution The problem amounts to the calculation of $b(p_z)$ in (90.15) and (90.23). With a quadratic dispersion relation, $\mathbf p = m\mathbf v$, and $\bar{\mathbf p} = 0$ since the mean velocity along a closed trajectory is $\bar{\mathbf v} = 0$; hence, by (90.12), $\kappa = cP_x/e$. According to the discussion in the text, when calculating the mean value of $(\kappa - \kappa')^2$ we can regard the scattering process as independent of the magnetic field. The difference between $\mathbf P$ and $\mathbf p$ is then unimportant; if the position of the scattering atom is taken as $\mathbf r = 0$, we have $\mathbf P = \mathbf p$.
+
+In the case under consideration, the scattering probability has the form $v\sigma_0\dd o'/4\pi$, where $\dd o'$ is the solid-angle element for directions of the momentum $p'$ after scattering, and $\sigma_0$ is the constant total scattering cross-section. This expression may be put in the equivalent form
+\[(\sigma_0/4\pi m) \dd p'_z \dd \varphi' \delta(\epsilon - \epsilon') \dd \epsilon',\]
+where $\varphi'$ is the azimuthal angle for the direction of $p'$ in the $xy$-plane, and it here replaces (90.11). Similarly, we write the volume element in $p$-space as $\dd^3p \rightarrow m \dd p_z \dd \varphi \dd \epsilon$, and
+\[p_x = (2m\epsilon - p_z^2)^{1/2} \cos \varphi.\]
+We then find
+\[a(\epsilon, p_z, p'_z) = \frac{c^2 \sigma_0}{8\pi e^2} \int (p_x - p'_x)^2 \frac{\dd \varphi \dd \varphi'}{2\pi\hbar} = \frac{\sigma_0 c^2}{8e^2\hbar} (4m\epsilon - p_z^2 - {p'_z}^2)\]
+and
+\[\begin{aligned} b(\epsilon, p_z) &= e^2 N_{\mathrm{imp}} \int_{-\sqrt{2m\epsilon}}^{\sqrt{2m\epsilon}} a \dd p_z'/(2\pi\hbar)^2 \\ &= \frac{c^2 \sqrt{2m\epsilon}}{16\pi^2\hbar^3 l} \left( \frac{10}{3} m\epsilon - p_z^2 \right), \end{aligned}\]
+where $l = 1/\sigma_0 N_{\mathrm{imp}}$ is the mean free path.
+
+The averaged conductivity is calculated from (90.15):
+\[\bar{\sigma}_{yy} = c^2 p_F N/B^2 l,\]
+where $N = p_F^3/3\pi^2\hbar^3$ is the number density of electrons. The cross-sectional area of the Fermi sphere is greatest at $p_z = 0$, and $S_{\mathrm{ex}} = \pi p_F^2$. Hence
+\[b_{\mathrm{ex}} = 5c^2 N/16l.\]
+The oscillatory part of the conductivity is, from (90.23),
+\[\tilde{\sigma}_{yy} = B^2 \bar{\sigma}_{yy} \frac{5}{6N\epsilon_F} \frac{\partial \tilde{M}_z}{\partial B}.\]
+That of the magnetization, $\tilde{M}_z$, for the model in question is given by SP 1 (60.6).

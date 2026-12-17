@@ -3,7 +3,7 @@
 \origpage{168}%
 \section{The Landau collision integral}
 
-THE study of the properties of plasmas, with collisions between particles taken into account, must start with the derivation of the transport equation for the electron and ion distribution functions.
+\lead{The} study of the properties of plasmas, with collisions between particles taken into account, must start with the derivation of the transport equation for the electron and ion distribution functions.
 
 The specific feature of this case is the slow decrease of the Coulomb interaction forces between charged particles. If the Boltzmann collision integral is used as it stands, the result is that the integrals diverge for large distances between the colliding particles. This means that distant encounters are important. At large distances, the particles are deflected with only a slight change in their momenta. The collision integral can consequently be put in a form similar to that which it has in the Fokker--Planck equation. In contrast to this, however, the collision integral is no longer linear in the required distribution functions. But the relative smallness of the changes of momentum in collisions certainly means that the process described by the collision integral may be treated as diffusion in momentum space. Accordingly, it may be written as
 \[C(f)=-\nabla_{\mathbf p}\cdot\mathbf s\equiv-\partial s_\alpha/\partial p_\alpha,\]
@@ -254,7 +254,7 @@ and finally
 
 Find the collisional part of the damping of electron plasma waves.
 
-\solution If the imaginary part of the permittivity is small, the contributions to it from Landau damping and from collisions are additive. Then $\epsilon$ is given by (44.9), and equating it to zero gives $\omega = \Omega_e - i\gamma$, where the damping ratio is
+\solution If the imaginary part of the permittivity is small, the contributions to it from Landau damping and from collisions are additive. Then $\epsilon$ is given by (44.9), and equating it to zero gives $\omega = \Omega_e - \ii\gamma$, where the damping ratio is
 \[\gamma = \frac{\nu_{ei}}{3\sqrt{(2\pi)}} = \frac{2\sqrt{(2\pi)}}{3} \frac{ze^4 L N_e}{m^{1/2} T_e^{3/2}}.\]
 
 % Source PDF 190
@@ -445,7 +445,7 @@ or, integrating by parts,
 \[L = \log(q_1 \rho_1 / \hbar) + 2 \int_0^\infty J_1(x) [J_0(x) - 1] \log x \, \dd x.\]
 Here we have used the fact that the parameter $\rho_1 q_1 / \hbar$ (which does not involve the auxiliary quantity $\chi_1$) is large; accordingly, the upper limit is replaced by infinity in the remaining integral, and in the first term we put $J_0(q_1 \rho_1 / \hbar) \approx 0$. With the values
 \[\begin{aligned} \int_0^\infty J_1(x) \log x \, \dd x &= -C + \log 2, \\ \int_0^\infty J_0(x) J_1(x) \log x \, \dd x &= \frac{1}{2}(\log 2 - C), \end{aligned}\]
-where $C = 0.577\dots$ is Euler's constant ($\gamma = e^C = 1.78\dots$), and with (46.20), we have finally
+where $C = 0.577\dots$ is Euler's constant ($\gamma = \e^C = 1.78\dots$), and with (46.20), we have finally
 \[L = \log \frac{\gamma |ee'|}{\hbar |\mathbf v - \mathbf v'|}\tag{46.22}\]
 The total result of these calculations is that in the quasi-classical case the collision integral without divergence may be expressed as
 \[C_{\mathrm{cl}}(f) = C_B(f) - C_L(f),\tag{46.23}\]
@@ -478,7 +478,7 @@ Substitution of (3) and (4) in (2) and an obvious change of variables gives
 where $F = F' + \ii F''$. The integration over $\dd \zeta$ is elementary; in substituting the limits, we must note that $\hbar^2/p_e^2 a_e^2 \ll 1$, and reject all terms $\sim \hbar^2/p_e^2 a_e^2$ and those of higher orders. The result is
 \[(\sigma_t)_i = (4\pi e^4/m^2 v_e^4) [\log(2mv_e a_e/\hbar + A)],\tag{5}\]
 where
-\[A = \frac{1}{\sqrt{\pi}} \int_0^\infty e^{-\xi^2} \left\{ \frac{2 + F'}{F''} \left[ \tan^{-1} \frac{2 + F'}{F''} - \frac{1}{2}\pi \right] - \frac{1}{2} \log[(2 + F')^2 + F^{\prime \prime 2}] \right\} \dd \xi.\]
+\[A = \frac{1}{\sqrt{\pi}} \int_0^\infty \e^{-\xi^2} \left\{ \frac{2 + F'}{F''} \left[ \tan^{-1} \frac{2 + F'}{F''} - \frac{1}{2}\pi \right] - \frac{1}{2} \log[(2 + F')^2 + F^{\prime \prime 2}] \right\} \dd \xi.\]
 Here we have used the fact that $F'$ and $F''$ are respectively even and odd functions. A numerical calculation gives $A = -0.69$.
 
 The averaging in (1) is carried out by means of the formulae
@@ -634,8 +634,8 @@ The quantity on the left is the reciprocal of the electron time of flight at a d
 \origpage{199}%
 quasi-classical case the effective emission at the frequencies (48.10) in a collision between an electron and an ion at rest is given by
 \[\kappa_\omega = (16z^2e^6/3v^2c^3m^2) \log(2mv^3/\gamma\omega ze^2),\tag{48.11}\]
-where $\gamma = e^C = 1.78 \dots$, and $C$ is Euler's constant; see \emph{Fields} (70.21). Substituting in (48.8) and carrying out the averaging we obtain\fn{Using the result that
-\[\int_0^\infty e^{-x} \log x \, \dd x = -C.\]}
+where $\gamma = \e^C = 1.78 \dots$, and $C$ is Euler's constant; see \emph{Fields} (70.21). Substituting in (48.8) and carrying out the averaging we obtain\fn{Using the result that
+\[\int_0^\infty \e^{-x} \log x \, \dd x = -C.\]}
 \[\epsilon'' = \frac{4\sqrt{(2\pi)}}{3} \frac{ze^4 N_e}{T^{3/2} m^{1/2}} \frac{\Omega_e^2}{\omega^3} \log \frac{2^{5/2} T^{3/2}}{\gamma^{5/2} \omega ze^2 m^{1/2}}.\tag{48.12}\]
 In the Born case, i.e.~when $ze^2/\hbar v \ll 1$, the effective emission at frequencies $\hbar\omega \ll T$ is given by\fn{See \emph{RQT} (92.16). In going from this formula to (48.14), we have also used the fact that when $\hbar\omega \ll T = mv_{Te}^2$ the electron loses only a small part of its energy by radiation.}
 \[\kappa_\omega = (16z^2e^6/3v^2c^3m^2) \log(2mv^2/\hbar\omega).\tag{48.13}\]

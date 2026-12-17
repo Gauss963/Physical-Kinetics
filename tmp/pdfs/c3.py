@@ -103,4 +103,11 @@ edit(174,(r'ik \cdot r',r'\ii\mathbf k \cdot\mathbf r'),(r'^{ik r k}',r'^{\ii kr
 page(174,lambda t:movenote(movenote(t,r'\epsilon_F$, formula','At $T').replace(r', formula\fn',r',\fn').replace('unimportant.}','unimportant.} formula'),'exponential.','The physical consequences'))
 lng(174);lng(175)
 edit(175,('e^{2ip',r'\e^{2\ii p'),('e^{-2p',r'\e^{-2p'),(r'r \hbar}',r'r/\hbar}'),(r'\xi \hbar}',r'\xi/\hbar}'),(r'y \hbar}',r'y/\hbar}'),('iy',r'\ii y'))
+s=re.sub(r'^(A CONSIDERABLE|A WIDE|THE|THIS|ACCORDING|FORMULAF) ',lambda m:r'\lead{'+m[1].replace('FORMULAF','FORMULAE').capitalize()+'} ',s,count=1,flags=re.M)
+for a,b in [('resenblance','resemblance'),('coilscrew','corkscrew'),('derivedfrom','derived from'),('vanhshing','vanishing'),('caucels','cancels'),('pheromena','phenomena'),('sum over (g)',r'sum over $(g)$')]:
+ s=s.replace(a,b)
+s=re.sub(r'(?<![\\a-zA-Z_])e\^(?!\{\\prime|[0-9])',r'\\e^',s)
+s=re.sub(r'(?<![\\a-zA-Z_])i(?=\\(?:delta|nu|sigma|epsilon|hbar|gamma|Omega|nabla|tau)\b)',r'\\ii',s)
+s=s.replace(r'\\ i \cdot 3',r'\\ \ii \cdot 3')
+
 Path('chapter3.tex').write_text(final(s))

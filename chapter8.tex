@@ -3,7 +3,7 @@
 \origpage{312}%
 \section{Transport equation for quasi-particles in a Fermi liquid}
 
-THE transport equation for quasi-particles in a normal Fermi liquid has already been discussed (SP 2, \S{}\S{}4 and 5) in connection with the propagation of oscillations in it; the collision integral in the equation was there unimportant. We shall now continue the discussion of the transport equation with a view to its application to dissipative processes relating specifically to collisions.
+\lead{The} transport equation for quasi-particles in a normal Fermi liquid has already been discussed (SP 2, \S{}\S{}4 and 5) in connection with the propagation of oscillations in it; the collision integral in the equation was there unimportant. We shall now continue the discussion of the transport equation with a view to its application to dissipative processes relating specifically to collisions.
 
 The quasi-particles in a Fermi liquid have a spin of $\frac{1}{2}$. Accordingly, their distribution function is in general a matrix with regard to the spin variables. However, there is a wide range of problems in which it is sufficient to consider a distribution independent of the spin variables, reducing to a scalar function $n(\mathbf{r}, \mathbf{p})$ normalized so that $n \dd^3p/(2\pi\hbar)^3$ is the number of quasi-particles per unit volume with momenta in the range $\dd^3p$ and a given spin component. This will be assumed in \S{}\S{}74--76.
 
@@ -20,10 +20,10 @@ The transport equation is
 Its characteristic feature is that in an inhomogeneous liquid the left-hand side of
 % Source PDF 322
 \origpage{313}%
-the equation contains a term involving the derivative $\partial\epsilon/\partial r$ even in the absence of an external field, because of the coordinate dependence of $\epsilon$ (74.3).
+the equation contains a term involving the derivative $\partial\epsilon/\partial\mathbf r$ even in the absence of an external field, because of the coordinate dependence of $\epsilon$ (74.3).
 
 The collision integral on the right of (74.4) has the form
-\[\begin{gathered} C(n) = \int w(\mathbf{p}, \mathbf{p}_1; \mathbf{p}', \mathbf{p}'_1) [n' n'_1 (1-n) (1-n_1) - n n_1 (1-n') (1-n'_1)] \times \\ \times \delta(\epsilon + \epsilon_1 - \epsilon' - \epsilon'_1) \dd^3 p_1 \dd^3 p'_1 / (2\pi\hbar)^6, \end{gathered}\tag{74.5}\]
+\[\begin{gathered} C(n) = \int w(\mathbf{p}, \mathbf{p}_1; \mathbf{p}', \mathbf{p}'_1) [n' n'_1 (1-n) (1-n_1) - n n_1 (1-n') (1-n'_1)] \times \\ \times \delta(\epsilon + \epsilon_1 - \epsilon' - \epsilon'_1) \dd^3 p_1 \dd^3 p' / (2\pi\hbar)^6, \end{gathered}\tag{74.5}\]
 where $n, n_1, n', n'_1$ are functions of the momenta $\mathbf{p}, \mathbf{p}_1, \mathbf{p}', \mathbf{p}'_1$ of the colliding quasi-particles. The law of conservation of momentum in collisions is assumed already taken into account, so that $\mathbf{p} + \mathbf{p}_1 = \mathbf{p}' + \mathbf{p}'_1$; the integration in (74.5) is therefore taken over only two momenta, not three. The conservation of energy is ensured by the explicitly written delta function. Lastly, $w$ is a function of the momenta which gives the collision probability. The two terms in the square brackets give respectively the numbers of quasi-particles entering and leaving a particular quantum state as a result of collisions. They differ from the corresponding terms in the Boltzmann gas collision integral by the factors $(1-n)$, etc. The presence of these factors is due to the Fermi statistics, whereby collisions can take quasi-particles only into unoccupied states.
 
 The Born approximation is in general not applicable to collisions of quasi-particles in a Fermi liquid. Nevertheless, the probabilities of direct and reverse scattering processes may be assumed to be the same. We are considering quantities already averaged over the directions of the quasi-particle spins. Under these conditions, the scattering probability depends only on the initial and final momenta of the colliding quasi-particles. This enables us to apply the same arguments as were used in \S{}2 when deriving the principle of detailed balancing in the form (2.8). Here it is important that in a Fermi liquid there is again invariance under spatial inversion. We thus arrive at the equation
@@ -60,10 +60,10 @@ Thus we have the equation of conservation of momentum in the form
 where the momentum flux tensor is
 \[\Pi_{\alpha\beta} = \langle p_\alpha v_\beta \rangle + \delta_{\alpha\beta} (\langle \epsilon \rangle - E).\tag{74.10}\]
 Finally, multiplying both sides of (74.4) by $\epsilon$ and integrating, we similarly obtain the equation of conservation of energy:
-\[\partial E / \partial t + \nabla\cdot q = 0,\]
+\[\partial E / \partial t + \nabla\cdot\mathbf q = 0,\]
 where the energy flux is
-\[q = \langle \epsilon v \rangle.\tag{74.11}\]
-In equilibrium, all the fluxes $i$, $q$ and $\Pi_{\alpha\beta}$ are zero. We can derive expressions for them that are linear in the small correction $\delta n$ in the perturbed distribution (74.1).
+\[\mathbf q = \langle \epsilon\mathbf v \rangle.\tag{74.11}\]
+In equilibrium, all the fluxes $\mathbf i$, $\mathbf q$ and $\Pi_{\alpha\beta}$ are zero. We can derive expressions for them that are linear in the small correction $\delta n$ in the perturbed distribution (74.1).
 
 The equilibrium function $n_0$ depends only on the energy of the quasi-particle, which in turn corresponds to the equilibrium distribution. Denoting this fact by the suffix zero to $\epsilon$, we write the definition (74.1) in the more precise form
 \[n(\mathbf{r}, \mathbf{p}) = n_0(\epsilon_0) + \delta n(\mathbf{r}, \mathbf{p}).\tag{74.12}\]
@@ -73,7 +73,7 @@ and the perturbed distribution function then becomes
 \[n(\mathbf{r}, \mathbf{p}) = n_0(\epsilon) + \delta \tilde{n}(\mathbf{r}, \mathbf{p}),\tag{74.13}\]
 \[\begin{aligned} \delta \tilde{n} &= \delta n - \delta \epsilon \cdot \partial n_0 / \partial \epsilon \\ &= \delta n - \frac{\partial n_0}{\partial \epsilon} \int f(\mathbf{p}, \mathbf{p}') \delta n(\mathbf{r}, \mathbf{p}') \dd^3 p' / (2\pi\hbar)^3. \end{aligned}\]
 Since, in the integrals (74.8)--(74.11), $\epsilon$ and $\mathbf{v} = \partial \epsilon / \partial \mathbf{p}$ are the actual energy and velocity of the quasi-particle, it is sufficient to substitute $n$ in them in the form (74.13), which gives immediately
-\[\left. \begin{aligned} i &= \int \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3, \\ q &= \int \epsilon \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3, \\ \Pi_{\alpha\beta} &= \int p_\alpha v_\beta \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3; \end{aligned} \right\}\tag{74.14}\]
+\[\left. \begin{aligned} \mathbf i &= \int \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3, \\ \mathbf q &= \int \epsilon \mathbf{v} \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3, \\ \Pi_{\alpha\beta} &= \int p_\alpha v_\beta \delta \tilde{n} \cdot 2 \dd^3 p / (2\pi\hbar)^3; \end{aligned} \right\}\tag{74.14}\]
 in the last expression, we have also used (74.9). Now, as the first-order terms in $\delta \tilde{n}$ have been separated, we can of course treat $\epsilon$ as $\epsilon_0(\mathbf{p})$ in the integrals (74.14).
 
 % Source PDF 325
@@ -81,13 +81,13 @@ in the last expression, we have also used (74.9). Now, as the first-order terms 
 As in previous cases, we express $\delta n$ as
 \[\delta n = -\psi \partial n_0 / \partial \epsilon.\tag{74.15}\]
 In this case, the separation of the factor $\partial n_0 / \partial \epsilon$ has a special significance. The perturbation $\delta n$ is concentrated in the blurred region of the Fermi distribution. The derivative $\partial n_0 / \partial \epsilon$ too is appreciably different from zero in just that region; when this factor has been separated, the remaining function $\psi$ is a slowly varying one. Together with (74.15), we shall write
-\[\begin{aligned} \delta \bar{n} &= -\varphi \partial n_0 / \partial \epsilon \\ &= n_0(1 - n_0)\varphi / T, \end{aligned}\tag{74.16}\]
+\[\begin{aligned} \delta \tilde{n} &= -\varphi \partial n_0 / \partial \epsilon \\ &= n_0(1 - n_0)\varphi / T, \end{aligned}\tag{74.16}\]
 where
 \[\varphi = \psi - \int f(\mathbf{p}, \mathbf{p}') \frac{\partial n_0(\epsilon')}{\partial \epsilon'} \psi(\mathbf{r}, \mathbf{p}') \frac{\dd^3 p'}{(2\pi\hbar)^3}.\tag{74.17}\]
 In the zero-order approximation with respect to the small ratio $T/\epsilon_F$, the function $n_0(\epsilon)$ may be replaced by a step function cut off at the limiting energy $\epsilon_F$. Then
 \[\partial n_0 / \partial \epsilon = -\delta(\epsilon - \epsilon_F),\tag{74.18}\]
 and the integration over $\dd^3 p$ reduces to an integration over the Fermi surface $\epsilon = \epsilon_F$. The volume element between two infinitely close constant-energy surfaces in momentum space is
-\[\dd S \dd \epsilon / |\partial \epsilon / \partial p|,\tag{74.19}\]
+\[\dd S \dd \epsilon / |\partial \epsilon / \partial\mathbf p|,\tag{74.19}\]
 where $\dd S$ is an area element on the constant-energy surface. The integration over $\dd^3 p$ thus becomes one over the Fermi surface according to the formula
 \[\int \dots \delta(\epsilon - \epsilon_F) \dd^3 p = \int \dots \dd S_F / v_F,\tag{74.20}\]
 where $v_F$ is the velocity on the Fermi surface. This formula does not assume that the Fermi surface is spherical; on a sphere, $\dd S_F = p_F^2 \dd o$ with constant $p_F$.
@@ -95,26 +95,26 @@ where $v_F$ is the velocity on the Fermi surface. This formula does not assume t
 After this transformation, the definition (74.17) becomes
 \[\varphi(\mathbf{r}, \mathbf{p}) = \psi(\mathbf{r}, \mathbf{p}) + \int f(\mathbf{p}, \mathbf{p}'_F) \psi(\mathbf{r}, \mathbf{p}'_F) \dd S'_F / v'_F (2\pi\hbar)^3,\tag{74.21}\]
 where $\mathbf{p}_F$ denotes the momentum (with variable direction) on the Fermi surface. The particle flux is
-\[i = \int (\mathbf{v}_F / v_F) \varphi \cdot 2 \dd S_F / (2\pi\hbar)^3\tag{74.22}\]
+\[\mathbf i = \int (\mathbf{v}_F / v_F) \varphi \cdot 2 \dd S_F / (2\pi\hbar)^3\tag{74.22}\]
 % Source PDF 326
 \origpage{317}%
-and the momentum flux is given by a similar expression. In the energy flux, the approximation (74.18) is certainly inadequate: it would reduce $q$ simply to the convective energy transfer $\epsilon_F i$, the first term in the expression
-\[q = \epsilon_F i - \int \mathbf{v}(\epsilon - \epsilon_F) \frac{\partial n_0}{\partial \epsilon} \varphi \frac{2\dd^3 p}{(2\pi\hbar)^3}.\tag{74.23}\]
+and the momentum flux is given by a similar expression. In the energy flux, the approximation (74.18) is certainly inadequate: it would reduce $\mathbf q$ simply to the convective energy transfer $\epsilon_F\mathbf i$, the first term in the expression
+\[\mathbf q = \epsilon_F\mathbf i - \int \mathbf{v}(\epsilon - \epsilon_F) \frac{\partial n_0}{\partial \epsilon} \varphi \frac{2\dd^3 p}{(2\pi\hbar)^3}.\tag{74.23}\]
 To linearize the collision integral, it must be noted that the equilibrium distribution $n_0(\epsilon)$ as a function of the actual energy $\epsilon$ makes the collision integral zero.\fn{This is a general remark, which applies to any collision integral involving Fermi quasi-particles, not only to (74.5).} The linearization is thus carried out by substituting $n$ in the form (74.13) and (74.16). The calculations are similar to those in going from (67.6) to (67.17). The expression in the square brackets in (74.5) is written in the form
-\[(1 - n)(1 - n_1)(1 - n')(1 - n'_1) \left[ \frac{n'}{1 - n'} \frac{n'_1}{1 - n'_1} - \frac{n}{1 - n} \frac{n_1}{1 - n_1} \right],\]
+\[(1 - n)(1 - n_1)(1 - n')(1 - n'_{01}) \left[ \frac{n'}{1 - n'} \frac{n'_1}{1 - n'_1} - \frac{n}{1 - n} \frac{n_1}{1 - n_1} \right],\]
 and we use the fact that
 \[\delta \frac{n}{1 - n} = \frac{n_0}{1 - n_0} \frac{\varphi}{T}.\]
 The result is
-\[\begin{aligned} C(n) &\equiv I(\varphi) \\ &= \frac{1}{T} \int w n_0 \int_{n_0 i} (1 - n'_0) (1 - n'_1) (\varphi' + \varphi'_1 - \varphi - \varphi_1) \times \\ &\quad \times \delta(\epsilon' + \epsilon'_1 - \epsilon - \epsilon_1) \dd^3 p_1 \dd^3 p' / (2\pi\hbar)^6. \end{aligned}\tag{74.24}\]
-Note that the required perturbation of the distribution function (to be found by solving the transport equation) occurs in the collision integral as the same $\delta\bar{n}$ that appears in the fluxes (74.14). If the terms in $\delta n$ can be omitted on the left of the transport equation (as in calculating the thermal conductivity and the viscosity; see \S{}75), then the quasi-particle distribution function $f(\mathbf{p}, \mathbf{p}')$ does not occur explicitly in the resulting equations: the equations with $f$ for the unknown $\delta\bar{n}$ are the same as those with $f \equiv 0$ for the unknown $\delta n$. In such problems, therefore, the Fermi-liquid effects do not appear, and the situation is formally identical with that for a Fermi gas.
+\[\begin{aligned} C(n) &\equiv I(\varphi) \\ &= \frac{1}{T} \int w n_0 n_{01} (1 - n'_0) (1 - n'_{01}) (\varphi' + \varphi'_1 - \varphi - \varphi_1) \times \\ &\quad \times \delta(\epsilon' + \epsilon'_1 - \epsilon - \epsilon_1) \dd^3 p_1 \dd^3 p' / (2\pi\hbar)^6. \end{aligned}\tag{74.24}\]
+Note that the required perturbation of the distribution function (to be found by solving the transport equation) occurs in the collision integral as the same $\delta\tilde{n}$ that appears in the fluxes (74.14). If the terms in $\delta n$ can be omitted on the left of the transport equation (as in calculating the thermal conductivity and the viscosity; see \S{}75), then the quasi-particle distribution function $f(\mathbf{p}, \mathbf{p}')$ does not occur explicitly in the resulting equations: the equations with $f$ for the unknown $\delta\tilde{n}$ are the same as those with $f \equiv 0$ for the unknown $\delta n$. In such problems, therefore, the Fermi-liquid effects do not appear, and the situation is formally identical with that for a Fermi gas.
 
 We shall show that a similar case occurs in a particular class of problems where the first-order terms in $\delta n$ have to be retained on the left-hand side of the transport equation. If the function $n_0$ is independent of the coordinates, these terms are
 \[\begin{aligned} &\frac{\partial \delta n}{\partial t} + \frac{\partial \delta n}{\partial \mathbf{r}} \cdot \frac{\partial \epsilon_0}{\partial \mathbf{p}} - \frac{\partial n_0}{\partial \mathbf{p}} \cdot \frac{\partial \delta \epsilon}{\partial \mathbf{r}} \\ &= \frac{\partial \delta n}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta n}{\partial \mathbf{r}} - \mathbf{v} \frac{\partial n_0}{\partial \epsilon} \cdot \frac{\partial}{\partial \mathbf{r}} \int f(\mathbf{p}, \mathbf{p}') \delta n(\mathbf{r}, \mathbf{p}') \frac{\dd^3 p'}{(2\pi\hbar)^3}. \end{aligned}\]
 % Source PDF 327
 \origpage{318}%
-With $\delta\bar{n}$ from (74.13), they become
-\[\frac{\partial \delta n}{\partial t} - \mathbf{v} \cdot \frac{\partial \delta \bar{n}}{\partial \mathbf{r}}.\tag{74.25}\]
-If the time derivative may be neglected, again only $\delta\bar{n}$ occurs here.
+With $\delta\tilde{n}$ from (74.13), they become
+\[\frac{\partial \delta n}{\partial t} - \mathbf{v} \cdot \frac{\partial \delta \tilde{n}}{\partial \mathbf{r}}.\tag{74.25}\]
+If the time derivative may be neglected, again only $\delta\tilde{n}$ occurs here.
 
 These statements remain valid not only for an electrically neutral Fermi liquid, discussed here, but also for the electron liquid in metals, which will be considered in Chapter IX. For this reason and in order not to have to return to the topic, some additional comments will be made here.
 
@@ -123,8 +123,8 @@ If the quasi-particles carry an electric charge $-e$, then in the presence of an
 The electric field is generally assumed to be weak, and in the term $-e\mathbf{E} \cdot \partial n / \partial \mathbf{p}$ it is sufficient to put $n = n_0$. The magnetic field term is identically zero for a function $n_0(\epsilon)$ that depends only on $\epsilon$. If the field is strong, however, it may be necessary to retain also the first-order terms in $\delta n$. These are
 \[-\frac{e}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta n}{\partial \mathbf{p}} - \frac{e}{c} \frac{\partial \delta \epsilon}{\partial \mathbf{p}} \times \mathbf{B} \cdot \frac{\partial n_0}{\partial \mathbf{p}} = -\frac{e}{c} \mathbf{v} \times \mathbf{B} \cdot \left\{ \frac{\partial \delta n}{\partial \mathbf{p}} - \frac{\partial n_0}{\partial \epsilon} \frac{\partial \delta \epsilon}{\partial \mathbf{p}} \right\},\]
 where $\mathbf{v} = \partial \epsilon_0 / \partial \mathbf{p}$. The factor $\partial n_0 / \partial \epsilon$ which depends only on $\epsilon$ can be taken under $\partial / \partial \mathbf{p}$ in the braces; its derivative is parallel to $\mathbf{v}$ and gives zero on multiplication by $\mathbf{v} \times \mathbf{B}$. These terms are thus brought to the form
-\[-\frac{e}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta \bar{n}}{\partial \mathbf{p}}.\tag{74.26}\]
-which again contains $\delta\bar{n}$ only.
+\[-\frac{e}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta \tilde{n}}{\partial \mathbf{p}}.\tag{74.26}\]
+which again contains $\delta\tilde{n}$ only.
 
 \section{Thermal conductivity and viscosity of a Fermi liquid}
 
@@ -141,12 +141,12 @@ For an exact determination of $\eta$ and $\kappa$, we have to use the transport 
 
 The left-hand side of the transport equation (74.4) is transformed in a similar way to the procedure in \S{}7 for the thermal conductivity of a classical gas.
 
-Let there be a temperature gradient in the liquid, which is macroscopically at rest. The latter condition implies that the pressure is constant throughout the liquid, and the temperature distribution is steady. On the left of (74.4), we substitute for $n$ and $\epsilon$ their local equilibrium values with a temperature varying through the liquid. Then $\partial\epsilon/\partial r = 0$, and only the term $v \cdot \partial n_0/\partial r$ remains (we omit the suffix 0 to $\epsilon$ and $v$). The function $n$ involves only the combination $(\epsilon - \mu)/T$, and since we shall seek only the limiting forms as $T \rightarrow 0$, the chemical potential $\mu(T)$ may be taken to have its value at $T = 0$ (which is the same as the limiting energy $\epsilon_f$). Then
-\[\begin{aligned} v \cdot \partial n_0/\partial r &= (\partial n_0/\partial T)v \cdot \nabla T \\ &= \frac{n_0(1 - n_0)}{T} \cdot \frac{\epsilon - \mu}{T} v \cdot \nabla T, \end{aligned}\]
+Let there be a temperature gradient in the liquid, which is macroscopically at rest. The latter condition implies that the pressure is constant throughout the liquid, and the temperature distribution is steady. On the left of (74.4), we substitute for $n$ and $\epsilon$ their local equilibrium values with a temperature varying through the liquid. Then $\partial\epsilon/\partial\mathbf r = 0$, and only the term $\mathbf v \cdot \partial n_0/\partial\mathbf r$ remains (we omit the suffix 0 to $\epsilon$ and $v$). The function $n$ involves only the combination $(\epsilon - \mu)/T$, and since we shall seek only the limiting forms as $T \rightarrow 0$, the chemical potential $\mu(T)$ may be taken to have its value at $T = 0$ (which is the same as the limiting energy $\epsilon_F$). Then
+\[\begin{aligned} \mathbf v \cdot \partial n_0/\partial\mathbf r &= (\partial n_0/\partial T)\mathbf v \cdot \nabla T \\ &= \frac{n_0(1 - n_0)}{T} \cdot \frac{\epsilon - \mu}{T} \mathbf v \cdot \nabla T, \end{aligned}\]
 and the transport equation becomes
-\[n_0(1 - n_0) \frac{\epsilon - \mu}{T^2} v \cdot \nabla T = I(\varphi),\tag{75.3}\]
+\[n_0(1 - n_0) \frac{\epsilon - \mu}{T^2} \mathbf v \cdot \nabla T = I(\varphi),\tag{75.3}\]
 with $I(\varphi)$ from (74.24). The solution of this equation must be subjected to a further condition which expresses the absence of any macroscopic mass transfer:
-\[\int v \varphi \frac{\partial n_0}{\partial \epsilon} \frac{\dd^3p}{(2\pi\hbar)^3} = 0.\tag{75.4}\]
+\[\int\mathbf v \varphi \frac{\partial n_0}{\partial \epsilon} \frac{\dd^3p}{(2\pi\hbar)^3} = 0.\tag{75.4}\]
 Because of this condition, only the second term remains in the energy flux (74.23).
 
 As already noted in \S{}74, equations (75.3) and (75.4) do not explicitly contain the quasi-particle interaction function, so that the problem of thermal conduction in a Fermi liquid (and the same applies to the viscosity problem) is formally identical with that for a Fermi gas.
@@ -155,8 +155,8 @@ As already noted in \S{}74, equations (75.3) and (75.4) do not explicitly contai
 \origpage{320}%
 In all the integrals, the most important region is that where $\epsilon - \mu \sim T$ and the Fermi distribution is blurred; the quasi-particle momenta are close to the radius $p_F$ of the Fermi sphere, and in this range $\epsilon - \mu = v_F(p - p_F)$. Wherever the momenta occur other than as the difference $p - p_F$, we can put $p = p_F$, and the speed can everywhere be equated to $v_F$. In particular, this can be done in $w$, which then becomes a function only of the angles which describe the relative orientation of the vectors $\mathbf{p}$, $\mathbf{p}_1$, $\mathbf{p}'$, $\mathbf{p}'_1$. For given $\mathbf{p}$ and $\mathbf{p}_1$, the law of conservation of momentum fixes the angle between the vectors $\mathbf{p}'$ and $\mathbf{p}'_1 = \mathbf{p} + \mathbf{p}_1 - \mathbf{p}'$; the integration with respect to this angle removes the delta function from the collision integral. There remain integrations over the magnitudes $p_1$ and $p'$ (and over the other angle variables). The integration over these magnitudes is replaced by one over $T^2 \dd u_1 \dd u'$, where $u = (\epsilon - \mu)/T = v_F(p - p_F)/T$ are variables on which the distribution functions $n_0$ depend; in view of the rapid convergence, these integrations can be taken from $-\infty$ to $\infty$. We then find that the whole integral $I(\varphi)$ is proportional to $T$, and the solution of (75.3) is
 \[\varphi = -T^{-2}g(u)\mathbf{v} \cdot \nabla T.\]
-When this is substituted in (74.23), integration over the directions of $\mathbf{v}$ puts the heat flux in the form $q = -\kappa \nabla T$, with
-\[\kappa = \frac{8\pi v_F p_F^2}{3T} \int_x^\infty u g(u) \left| \frac{\partial n_0}{\partial u} \right| \dd u.\]
+When this is substituted in (74.23), integration over the directions of $\mathbf{v}$ puts the heat flux in the form $\mathbf q = -\kappa \nabla T$, with
+\[\kappa = \frac{8\pi v_F p_F^2}{3T} \int_{-\infty}^\infty u g(u) \left| \frac{\partial n_0}{\partial u} \right| \dd u.\]
 Hence we see again that $\kappa \propto T^{-1}$.
 
 The above simplifications of the collision integral are sufficient to solve the transport equation exactly (and the same is true of the viscosity problem). The formulae obtained for $\kappa$ and $\eta$ express them in terms of the parameters $p_F$ and $v_F$ and the function $w$ suitably averaged over directions.\fn{See G. A. Brooker and J. Sykes, \emph{Physical Review Letters} 21, 279, 1968.}
@@ -170,13 +170,13 @@ When $\omega\tau \ll 1$, we have ordinary hydrodynamic sound waves. The frequenc
 % Source PDF 330
 \origpage{321}%
 This result can be more formally derived by noting that the absorption is described by the first correction term (with respect to the small parameter) in the sound dispersion relation:
-\[k = (\omega/u)(1 + i\alpha\omega\tau),\tag{76.2}\]
+\[k = (\omega/u)(1 + \ii\alpha\omega\tau),\tag{76.2}\]
 where $\alpha$ is a constant. The imaginary part of this expression (for a real frequency) gives $\gamma$; since $\tau \propto T^{-2}$, we return to (76.1).
 
 When $\omega\tau \sim 1$ the absorption becomes very strong, and the propagation of sound waves cannot occur.
 
 When $\omega\tau \gg 1$ the propagation of weakly damped waves (\emph{zero sound}) again becomes possible. The absorption is described by a correction term in the dispersion relation, in this case involving the small parameter $1/\ii \omega\tau$:
-\[k = \frac{\omega}{u_0} \left( 1 + \frac{i\alpha}{\omega\tau} \right),\tag{76.3}\]
+\[k = \frac{\omega}{u_0} \left( 1 + \frac{\ii\alpha}{\omega\tau} \right),\tag{76.3}\]
 where $u_0$ is the speed of propagation of zero sound. The absorption coefficient is accordingly proportional to the collision frequency: $\gamma \propto 1/\tau$, and the latter is in turn proportional to the squared width of the blurred region of the quasi-particle distribution. When $\hbar\omega \ll T$, this width is governed by the temperature, so that $1/\tau \propto T^2$, and the absorption coefficient is
 \[\gamma = aT^2, \quad T \gg \hbar\omega \gg \hbar/\tau.\tag{76.4}\]
 If, however, $\hbar\omega \gg T$ (but still $\hbar\omega \ll \epsilon_F$ as the necessary condition for the whole theory to be applicable), the distribution is blurred in a region of width $\sim \hbar\omega$. The absorption of zero sound is then
@@ -191,29 +191,29 @@ According to the basic ideas of normal Fermi liquid theory, a quasi-particle in 
 space. According to the general rules of quantum mechanics, a collision of two quasi-particles in such a field is accompanied by a change in their total energy and momentum by $\hbar\omega$ and $\hbar\mathbf{k}$ respectively; we may say that in the collision a ``zero sound quantum'' is emitted or absorbed.\fn{Such emission or absorption by one quasi-particle is impossible, since the speed of zero sound exceeds the Fermi speed $v_F$.} The overall effect of such collisions is to reduce the total number of sound quanta; the sound absorption coefficient is proportional to the rate of this decrease.
 
 With this approach, the absorption coefficient of zero sound is
-\[\begin{aligned} \gamma = \int & W\{n_1n_2(1-n_1')(1-n_2')-n_1'n_2'(1-n_1)(1-n_2)\} \times \\ & \times \delta(\epsilon_1' + \epsilon_2' - \epsilon_1 - \epsilon_2 - \hbar\omega)\delta(p_1' + p_2' - p_1 - p_2 - \hbar\mathbf{k}) \times \\ & \times \dd^3p_1 \dd^3p_2 \dd^3p_1' \dd^3p_2'/(2\pi\hbar)^2. \end{aligned}\tag{76.6}\]
-In the integrand, the delta functions which provide for the conservation of energy and momentum in collisions are shown explicitly. The first term in the braces corresponds to collisions $p_1, p_2 \rightarrow p_1', p_2'$ with absorption of a quantum, the second to $p_1', p_2' \rightarrow p_1, p_2$ with emission of a quantum. The function $W$, which is related to the probability of ``radiative'' collisions, is determined by the properties of the zero sound wave; this wave itself may be regarded as propagating at $T=0$ (see SP 2, \S{}4), and $W$ is then independent of the temperature.\fn{To avoid misunderstanding, it should be emphasized that $W$ is not the same as $w$ in the collision integral (74.5).}
+\[\begin{aligned} \gamma = \int & W\{n_1n_2(1-n_1')(1-n_2')-n_1'n_2'(1-n_1)(1-n_2)\} \times \\ & \times \delta(\epsilon_1' + \epsilon_2' - \epsilon_1 - \epsilon_2 - \hbar\omega)\delta(\mathbf p_1' + \mathbf p_2' - \mathbf p_1 - \mathbf p_2 - \hbar\mathbf{k}) \times \\ & \times \dd^3p_1 \dd^3p_2 \dd^3p_1' \dd^3p_2'/(2\pi\hbar)^{12}. \end{aligned}\tag{76.6}\]
+In the integrand, the delta functions which provide for the conservation of energy and momentum in collisions are shown explicitly. The first term in the braces corresponds to collisions $\mathbf p_1, \mathbf p_2 \rightarrow \mathbf p_1', \mathbf p_2'$ with absorption of a quantum, the second to $\mathbf p_1', \mathbf p_2' \rightarrow \mathbf p_1, \mathbf p_2$ with emission of a quantum. The function $W$, which is related to the probability of ``radiative'' collisions, is determined by the properties of the zero sound wave; this wave itself may be regarded as propagating at $T=0$ (see SP 2, \S{}4), and $W$ is then independent of the temperature.\fn{To avoid misunderstanding, it should be emphasized that $W$ is not the same as $w$ in the collision integral (74.5).}
 
 It is, however, not necessary to know the function $W$ if we seek only to express the absorption coefficient in terms of its value in the limiting case $\hbar\omega \ll T$. To do so, we note that in the integral (76.6) the only important values of the quasi-particle energies are those in the region of blurring of the Fermi distribution. In this region, the only factors in the integrand which vary rapidly are those containing the functions $n(\epsilon)$. Moreover, the angle integrals in (76.6) are almost unchanged when we go from $\hbar\omega \ll T$ to $\hbar\omega \gg T$. It is therefore sufficient to calculate the integral
 \[\begin{aligned} J = \int & \{n_1n_2(1-n_1')(1-n_2')-n_1'n_2'(1-n_1)(1-n_2)\} \times \\ & \times \delta(\epsilon_1' + \epsilon_2' - \epsilon_1 - \epsilon_2 - \hbar\omega) \dd \epsilon_1 \dd \epsilon_2 \dd \epsilon_1' \dd \epsilon_2', \end{aligned}\tag{76.7}\]
 taken only with respect to the energies. The proportionality factor between $\gamma$ and $J$ depends only on $\omega$, not on $T$, so that it can be found from the limiting value of $\gamma$ when $\hbar\omega/T \ll 1$.
 
 In the integral (76.7) we can, of course, neglect the slight distortion of the distribution function in the wave, putting
-\[n(\epsilon) = [e^{(\epsilon-\mu)T} + 1]^{-1}.\]
+\[n(\epsilon) = [\e^{(\epsilon-\mu)/T} + 1]^{-1}.\]
 With the notation
 \[x = (\epsilon - \mu)/T, \quad \xi = \hbar\omega/T,\]
 % Source PDF 332
 \origpage{323}%
 we have
-\[J = T^3 \int_{-\infty}^{\infty} \frac{(1 - e^{-\xi})\delta(x'_1 + x'_2 - x_1 - x_2 - \xi) \dd x_1 \dd x_2 \dd x'_1 \dd x'_2}{(e^{x_1} + 1)(e^{x_2} + 1)(1 + e^{-x_1})(1 + e^{-x_2})}.\]
+\[J = T^3 \int_{-\infty}^{\infty} \frac{(1 - \e^{-\xi})\delta(x'_1 + x'_2 - x_1 - x_2 - \xi) \dd x_1 \dd x_2 \dd x'_1 \dd x'_2}{(\e^{x_1} + 1)(\e^{x_2} + 1)(1 + \e^{-x'_1})(1 + \e^{-x'_2})}.\]
 Because of the rapid convergence of the integral, the range of integration can be extended from $-\infty$ to $\infty$.
 
-To carry out the integration, we change to variables $y_1, y_2, u_1, u_2$, where $y = x - x'$, $u = e^x$. The integration with respect to $u_1$ and $u_2$ is elementary, and gives
-\[\begin{aligned} T^{-3}J &= (1 - e^{-\xi}) \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_0^{\infty} \int_0^{\infty} \frac{\delta(y_1 + y_2 + \xi) \dd u_1 \dd u_2 \dd y_1 \dd y_2}{(u_1 + 1)(u_2 + 1)(u_1 + e^{y_1})(u_2 + e^{y_2})} \\ &= (1 - e^{-\xi}) \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \frac{y_1 y_2 \delta(y_1 + y_2 + \xi)}{(1 - e^{y_1})(1 - e^{y_2})} \dd y_1 \dd y_2 \\ &= \int_{-\infty}^{\infty} y(\xi + y) \left\{ \frac{1}{e^y - 1} - \frac{1}{e^{y+\xi} - 1} \right\} \dd y. \end{aligned}\]
+To carry out the integration, we change to variables $y_1, y_2, u_1, u_2$, where $y = x - x'$, $u = \e^x$. The integration with respect to $u_1$ and $u_2$ is elementary, and gives
+\[\begin{aligned} T^{-3}J &= (1 - \e^{-\xi}) \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_0^{\infty} \int_0^{\infty} \frac{\delta(y_1 + y_2 + \xi) \dd u_1 \dd u_2 \dd y_1 \dd y_2}{(u_1 + 1)(u_2 + 1)(u_1 + \e^{y_1})(u_2 + \e^{y_2})} \\ &= (1 - \e^{-\xi}) \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \frac{y_1 y_2 \delta(y_1 + y_2 + \xi)}{(1 - \e^{y_1})(1 - \e^{y_2})} \dd y_1 \dd y_2 \\ &= \int_{-\infty}^{\infty} y(\xi + y) \left\{ \frac{1}{\e^y - 1} - \frac{1}{\e^{y+\xi} - 1} \right\} \dd y. \end{aligned}\]
 To calculate this difference of two divergent integrals, we first put in a finite lower limit $-\Lambda$, writing
-\[\begin{aligned} T^{-3}J &= \int_{-\Lambda}^{\infty} \frac{y(\xi + y)}{e^y - 1} \dd y - \int_{-\Lambda+\xi}^{\infty} \frac{y(y - \xi)}{e^y - 1} \dd y \\ &= 2\xi \int_{-\Lambda}^{\infty} \frac{y}{e^y - 1} \dd y - \int_{-\Lambda+\xi}^{-\Lambda} \frac{y(y - \xi)}{e^y - 1} \dd y. \end{aligned}\]
-Intending to take the limit $\Lambda \rightarrow \infty$, we neglect $e^y$ in the denominator of the second integral. The first integral is transformed as follows:
-\[\begin{aligned} \int_{-\Lambda}^{\infty} \frac{y}{e^y - 1} \dd y &= \int_0^{\infty} \frac{y}{e^y - 1} \dd y + \int_{-\Lambda}^0 \frac{y}{e^y - 1} \dd y \\ &= \frac{1}{6}\pi^2 + \int_{-\Lambda}^0 \left( \frac{y}{1 - e^{-y}} - y \right) \dd y \\ &= \frac{1}{6}\pi^2 + \int_0^{\Lambda} \frac{y}{e^y - 1} \dd y + \frac{1}{2}\Lambda^2. \end{aligned}\]
+\[\begin{aligned} T^{-3}J &= \int_{-\Lambda}^{\infty} \frac{y(\xi + y)}{\e^y - 1} \dd y - \int_{-\Lambda+\xi}^{\infty} \frac{y(y - \xi)}{\e^y - 1} \dd y \\ &= 2\xi \int_{-\Lambda}^{\infty} \frac{y}{\e^y - 1} \dd y - \int_{-\Lambda+\xi}^{-\Lambda} \frac{y(y - \xi)}{\e^y - 1} \dd y. \end{aligned}\]
+Intending to take the limit $\Lambda \rightarrow \infty$, we neglect $\e^y$ in the denominator of the second integral. The first integral is transformed as follows:
+\[\begin{aligned} \int_{-\Lambda}^{\infty} \frac{y}{\e^y - 1} \dd y &= \int_0^{\infty} \frac{y}{\e^y - 1} \dd y + \int_{-\Lambda}^0 \frac{y}{\e^y - 1} \dd y \\ &= \frac{1}{6}\pi^2 + \int_{-\Lambda}^0 \left( \frac{y}{1 - \e^{-y}} - y \right) \dd y \\ &= \frac{1}{6}\pi^2 + \int_0^{\Lambda} \frac{y}{\e^y - 1} \dd y + \frac{1}{2}\Lambda^2. \end{aligned}\]
 Cancelling terms and then taking the limit $\Lambda \rightarrow \infty$, we have finally
 \[J = \frac{2}{3}\pi^2 \xi T^3 (1 + \xi^2/4\pi^2).\]
 The proportionality factor between $\gamma$ and $J$ is found, as already mentioned, from the condition that when $\xi \ll 1$ we have $\gamma = aT^2$ from (76.4). This gives
@@ -228,17 +228,17 @@ which establishes the relation between the coefficients in (76.4) and (76.5).
 
 If the mean free path of quasi-particles in a Bose superfluid is small in comparison with the characteristic dimensions of the problem, the motion of the liquid is described by the Landau equations of two-velocity hydrodynamics (see \emph{FM}, Chapter XVI). The dissipative terms in these equations contain several transport coefficients (the thermal conductivity and four viscosity coefficients). Their calculation requires a detailed discussion of various scattering processes, the multiplicity of which is due to the existence of two types of quasi-particles (phonons and rotons). Actually, in liquid helium, the situation is further complicated by the instability of the initial part of the phonon spectrum. Such topics will not be discussed here.
 
-The mean free paths of the quasi-particles increase as the temperature falls, if only because of the decrease in their number density. Hence, at sufficiently low temperatures, there can easily be a considerable disequilibrium of the quasi-particle system. Under these conditions, the equations of two-velocity hydrodynamics are not applicable. The concepts of the temperature and of the normal velocity $v_n$ also cease to be meaningful (they can be defined only in terms of an equilibrium distribution of quasi-particles), and along with $v_n$ so does the separation of the liquid density into superfluid and normal parts. The total density $\rho$ and the superfluid velocity $v_s$, however, retain their meaning, and in this respect are essentially mechanical variables. The whole set of equations describing a superfluid must then consist of the transport equation for the quasi-particle distribution function $n(t, \mathbf{r}, \mathbf{p})$, the continuity equation for the density $\rho$, and the equation for the velocity $v_s$.
+The mean free paths of the quasi-particles increase as the temperature falls, if only because of the decrease in their number density. Hence, at sufficiently low temperatures, there can easily be a considerable disequilibrium of the quasi-particle system. Under these conditions, the equations of two-velocity hydrodynamics are not applicable. The concepts of the temperature and of the normal velocity $\mathbf v_n$ also cease to be meaningful (they can be defined only in terms of an equilibrium distribution of quasi-particles), and along with $\mathbf v_n$ so does the separation of the liquid density into superfluid and normal parts. The total density $\rho$ and the superfluid velocity $\mathbf v_s$, however, retain their meaning, and in this respect are essentially mechanical variables. The whole set of equations describing a superfluid must then consist of the transport equation for the quasi-particle distribution function $n(t, \mathbf{r}, \mathbf{p})$, the continuity equation for the density $\rho$, and the equation for the velocity $\mathbf v_s$.
 
 The transport equation has the usual form\fn{It is, of course, assumed that the quasi-classicality condition is satisfied: all quantities vary only slightly over distances of the order of the quasi-particle wavelength $\hbar/p$.}
-\[\frac{\partial n}{\partial t} + \frac{\partial n}{\partial \mathbf{r}} \cdot \frac{\partial \bar{\epsilon}}{\partial \mathbf{p}} - \frac{\partial n}{\partial \mathbf{p}} \cdot \frac{\partial \bar{\epsilon}}{\partial \mathbf{r}} = C(n),\tag{77.1}\]
-where $\bar{\epsilon}$ is the quasi-particle energy, depending on the superfluid velocity $v_s$ as a parameter; the symbol $\epsilon$ is retained for the quasi-particle energy in a fluid at rest. The relation between $\epsilon$ and $\bar{\epsilon}$ is established as follows.
+\[\frac{\partial n}{\partial t} + \frac{\partial n}{\partial \mathbf{r}} \cdot \frac{\partial \tilde{\epsilon}}{\partial \mathbf{p}} - \frac{\partial n}{\partial \mathbf{p}} \cdot \frac{\partial \tilde{\epsilon}}{\partial \mathbf{r}} = C(n),\tag{77.1}\]
+where $\tilde{\epsilon}$ is the quasi-particle energy, depending on the superfluid velocity $\mathbf v_s$ as a parameter; the symbol $\epsilon$ is retained for the quasi-particle energy in a fluid at rest. The relation between $\epsilon$ and $\tilde{\epsilon}$ is established as follows.
 
-By definition, $\epsilon(p)$ is the dispersion relation for quasi-particles in a frame of reference $K_0$ such that $v_s = 0$. That is, in the presence of only one quasi-particle the energy of the liquid (relative to that at $T = 0$) is $\epsilon(p)$, and its momentum is equal to the momentum $\mathbf{p}$ of the quasi-particle. We make a Galilean transformation to a
+By definition, $\epsilon(p)$ is the dispersion relation for quasi-particles in a frame of reference $K_0$ such that $\mathbf v_s = 0$. That is, in the presence of only one quasi-particle the energy of the liquid (relative to that at $T = 0$) is $\epsilon(p)$, and its momentum is equal to the momentum $\mathbf{p}$ of the quasi-particle. We make a Galilean transformation to a
 % Source PDF 334
 \origpage{325}%
 frame of reference $K$ at rest, in which the superfluid velocity is $\mathbf{v}_s$. In this frame, the energy and momentum of a mass $M$ of the liquid are
-\[E = \epsilon(p) + \mathbf{p} \cdot \mathbf{v}_s + \frac{1}{2} M \mathbf{v}_s^2, \quad \mathbf{P} = \mathbf{p} + M \mathbf{v}_s.\tag{77.2}\]
+\[E = \epsilon(p) + \mathbf{p} \cdot \mathbf{v}_s + \frac{1}{2} M v_s^2, \quad \mathbf{P} = \mathbf{p} + M \mathbf{v}_s.\tag{77.2}\]
 From this we see that, in a liquid in superfluid motion, the energy of a quasi-particle is
 \[\tilde{\epsilon}(\mathbf{p}) = \epsilon(p) + \mathbf{p} \cdot \mathbf{v}_s;\tag{77.3}\]
 cf.~the arguments in the derivation of the superfluidity condition (SP 2, \S{}23).
@@ -257,14 +257,14 @@ It remains to derive an equation for the superfluid velocity. To do so, we start
 \[\frac{\partial i_\alpha}{\partial t} + \frac{\partial \Pi_{\alpha\beta}}{\partial x_\beta} = 0,\tag{77.8}\]
 % Source PDF 335
 \origpage{326}%
-where $\mathbf{i}$ is given by (77.7) and $\Pi_{\alpha\beta}$ is the momentum flux tensor. Let $\Pi_{\alpha\beta}^{(0)}$ be the value of this tensor in the frame of reference $K_0$. Transformation to the frame $K$ yields\fn{The Galilean transformation formula for $\Pi_{\alpha\beta}$ is easily found by considering a classical system of particles, for which $\Pi_{\alpha\beta} = \sum \rho_{\alpha} v_{\beta} = \sum m v_{\alpha} v_{\beta}$, where the summation is over all the particles in unit volume.}
-\[\begin{aligned}\Pi_{\alpha\beta} &= \Pi_{\alpha\beta}^{(0)} + \rho v_{s\alpha} v_{s\beta} + v_{s\alpha} \dot{\mathbf{i}}_{\beta}^{(0)} + v_{s\beta} \dot{\mathbf{i}}_{\alpha}^{(0)} \\ &= \Pi_{\alpha\beta}^{(0)} + \rho v_{s\alpha} v_{s\beta} + v_{s\alpha} \langle p_{\beta} \rangle + v_{s\beta} \langle p_{\alpha} \rangle;\end{aligned}\tag{77.9}\]
-$\dot{\mathbf{i}}^{(0)} = \langle \mathbf{p} \rangle$ is the momentum per unit volume of the liquid in the frame $K_0$. This determines the dependence of the tensor $\Pi_{\alpha\beta}$ on the velocity $\mathbf{v}_s$.
+where $\mathbf{i}$ is given by (77.7) and $\Pi_{\alpha\beta}$ is the momentum flux tensor. Let $\Pi_{\alpha\beta}^{(0)}$ be the value of this tensor in the frame of reference $K_0$. Transformation to the frame $K$ yields\fn{The Galilean transformation formula for $\Pi_{\alpha\beta}$ is easily found by considering a classical system of particles, for which $\Pi_{\alpha\beta} = \sum p_{\alpha} v_{\beta} = \sum m v_{\alpha} v_{\beta}$, where the summation is over all the particles in unit volume.}
+\[\begin{aligned}\Pi_{\alpha\beta} &= \Pi_{\alpha\beta}^{(0)} + \rho v_{s\alpha} v_{s\beta} + v_{s\alpha} i_{\beta}^{(0)} + v_{s\beta} i_{\alpha}^{(0)} \\ &= \Pi_{\alpha\beta}^{(0)} + \rho v_{s\alpha} v_{s\beta} + v_{s\alpha} \langle p_{\beta} \rangle + v_{s\beta} \langle p_{\alpha} \rangle;\end{aligned}\tag{77.9}\]
+$\mathbf i^{(0)} = \langle \mathbf{p} \rangle$ is the momentum per unit volume of the liquid in the frame $K_0$. This determines the dependence of the tensor $\Pi_{\alpha\beta}$ on the velocity $\mathbf{v}_s$.
 
 For a further transformation of equation (77.8), we go back to the transport equation (77.1), multiply it by $p_{\alpha}$, and integrate over $\dd^3p/(2\pi\hbar)^3$. Because the total momentum of the quasi-particles is conserved in collisions, the right-hand side of the equation becomes zero. The integral on the left-hand side is transformed exactly as in the derivation of (74.10), giving
-\[\frac{\partial}{\partial t} \langle p_{\alpha} \rangle + \frac{\partial}{\partial x_{\beta}} \left\langle p_{\alpha} \frac{\partial \bar{\epsilon}}{\partial p_{\beta}} \right\rangle + \left\langle \frac{\partial \bar{\epsilon}}{\partial x_{\alpha}} \right\rangle = 0.\tag{77.10}\]
-We now substitute in (77.8) the expressions (77.7) and (77.9) for $\mathbf{i}$ and $\Pi_{\alpha\beta}$, and then eliminate $\partial p/\partial t$ and $\partial \langle \mathbf{p} \rangle/\partial t$ by means of (77.6) and (77.10). The result is
-\[\frac{\partial v_{s\alpha}}{\partial t} + \frac{\partial}{\partial x_{\alpha}} \frac{v_s^2}{2} + \frac{1}{\rho} \frac{\partial \Pi_{\alpha\beta}^{(0)}}{\partial x_{\beta}} - \frac{1}{\rho} \left\langle \frac{\partial \epsilon}{\partial \rho} \right\rangle \frac{\partial \rho}{\partial x_{\alpha}} - \frac{1}{\rho} \frac{\partial}{\partial x_{\alpha}} \left\langle p_{\alpha} \frac{\partial \epsilon}{\partial p_{\beta}} \right\rangle = 0.\]
+\[\frac{\partial}{\partial t} \langle p_{\alpha} \rangle + \frac{\partial}{\partial x_{\beta}} \left\langle p_{\alpha} \frac{\partial \tilde{\epsilon}}{\partial p_{\beta}} \right\rangle + \left\langle \frac{\partial \tilde{\epsilon}}{\partial x_{\alpha}} \right\rangle = 0.\tag{77.10}\]
+We now substitute in (77.8) the expressions (77.7) and (77.9) for $\mathbf{i}$ and $\Pi_{\alpha\beta}$, and then eliminate $\partial\rho/\partial t$ and $\partial \langle \mathbf{p} \rangle/\partial t$ by means of (77.6) and (77.10). The result is
+\[\frac{\partial v_{s\alpha}}{\partial t} + \frac{\partial}{\partial x_{\alpha}} \frac{v_s^2}{2} + \frac{1}{\rho} \frac{\partial \Pi_{\alpha\beta}^{(0)}}{\partial x_{\beta}} - \frac{1}{\rho} \left\langle \frac{\partial \epsilon}{\partial \rho} \right\rangle \frac{\partial \rho}{\partial x_{\alpha}} - \frac{1}{\rho} \frac{\partial}{\partial x_{\beta}} \left\langle p_{\alpha} \frac{\partial \epsilon}{\partial p_{\beta}} \right\rangle = 0.\]
 From the condition $\nabla\times  \mathbf{v}_s = 0$ (which has already been used in the second term) it follows that the sum of the last three terms must be the gradient of some function. Moreover, the tensor $\Pi_{\alpha\beta}^{(0)}$ in the absence of quasi-particles must be equal to $P_0 \delta_{\alpha\beta}$, where $P_0(\rho)$ is the pressure of the liquid at $T = 0$. These arguments give as the only possible form of $\Pi_{\alpha\beta}^{(0)}$
 \[\Pi_{\alpha\beta}^{(0)} = \langle p_{\alpha} \partial \epsilon / \partial p_{\beta} \rangle + \delta_{\alpha\beta} [P_0 + \rho \langle \partial \epsilon / \partial \rho \rangle].\tag{77.11}\]
 The equation for $\mathbf{v}_s$ now becomes
@@ -277,38 +277,38 @@ For completeness, let us also consider the law of conservation of energy. This i
 \[\partial E / \partial t + \nabla\cdot \mathbf{q} = 0,\tag{77.13}\]
 % Source PDF 336
 \origpage{327}%
-where $q$ is the energy flux in the liquid. According to (77.2),
-\[E = E_0(\rho) + \langle \epsilon \rangle + v_s \cdot \langle \mathbf{p} \rangle + \frac{1}{2}\rho v_s^2,\tag{77.14}\]
+where $\mathbf q$ is the energy flux in the liquid. According to (77.2),
+\[E = E_0(\rho) + \langle \epsilon \rangle + \mathbf v_s \cdot \langle \mathbf{p} \rangle + \frac{1}{2}\rho v_s^2,\tag{77.14}\]
 where $E_0(\rho)$ is the energy at $T = 0$, related to the chemical potential by $\dd E_0 = \mu_0 \dd \rho/m$. By differentiating (77.14) with respect to time and using the equations already available for the various quantities, the energy flux can be found. Passing over the calculations, we shall give the final result:
-\[q = (\langle \mathbf{p} \rangle + \rho v_s) \left[ \frac{\mu_0}{m} + \left\langle \frac{\partial \epsilon}{\partial \rho} \right\rangle + \frac{1}{2} v_s^2 \right] + \left\langle (\epsilon + \mathbf{p} \cdot v_s) \left( \frac{\partial \epsilon}{\partial \mathbf{p}} + v_s \right) \right\rangle.\tag{77.15}\]
-The equilibrium quasi-particle distribution function in a frame of reference where the ``quasi-particle gas'' is at rest as a whole (i.e.~the normal velocity $v_n = 0$) is the ordinary Bose distribution with the quasi-particle energy $\bar{\epsilon}$ given by (77.3). The distribution in a frame where the normal velocity is not zero is obtained on replacing $\bar{\epsilon}$ by $\bar{\epsilon} - \mathbf{p} \cdot v_n$. Thus the equilibrium distribution of quasi-particles when both motions are present is
-\[n(\mathbf{p}) = \left[ \exp \frac{\epsilon + (v_s - v_n) \cdot \mathbf{p}}{T} - 1 \right]^{-1}\tag{77.16}\]
+\[\mathbf q = (\langle \mathbf{p} \rangle + \rho \mathbf v_s) \left[ \frac{\mu_0}{m} + \left\langle \frac{\partial \epsilon}{\partial \rho} \right\rangle + \frac{1}{2} v_s^2 \right] + \left\langle (\epsilon + \mathbf{p} \cdot \mathbf v_s) \left( \frac{\partial \epsilon}{\partial \mathbf{p}} + \mathbf v_s \right) \right\rangle.\tag{77.15}\]
+The equilibrium quasi-particle distribution function in a frame of reference where the ``quasi-particle gas'' is at rest as a whole (i.e.~the normal velocity $\mathbf v_n = 0$) is the ordinary Bose distribution with the quasi-particle energy $\tilde{\epsilon}$ given by (77.3). The distribution in a frame where the normal velocity is not zero is obtained on replacing $\tilde{\epsilon}$ by $\tilde{\epsilon} - \mathbf{p} \cdot \mathbf v_n$. Thus the equilibrium distribution of quasi-particles when both motions are present is
+\[n(\mathbf{p}) = \left[ \exp \frac{\epsilon + (\mathbf v_s - \mathbf v_n) \cdot \mathbf{p}}{T} - 1 \right]^{-1}\tag{77.16}\]
 By averaging the above equations over this distribution, the equations of two-velocity hydrodynamics (without the dissipative terms, in this approximation) can be derived, but we shall not pause to do so here.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
 Determine the sound absorption coefficient in a Bose liquid at frequencies $\omega \gg \nu$, where $\nu$ is the quasi-particle collision frequency. The temperature is assumed so low that almost all the quasi-particles are phonons (A. F. Andreev and I. M. Khalatnikov 1963).
 
-\solution Under the conditions stated, we can neglect the collision integral in (77.1). We put $\rho = \rho_0 + \delta\rho$, $n = n_0 + \delta n$ (where $\delta\rho$ and $\delta n$ are small corrections to the equilibrium density of the liquid and the equilibrium phonon distribution function), and linearize equations (77.1), (77.6) and (77.12) with respect to the small quantities $\delta\rho$, $\delta n$ and $v_n$. Assuming all these proportional to $\exp(-\ii \omega t + \ii \mathbf{k} \cdot \mathbf{r})$, we find
-\[(\mathbf{k} \cdot \mathbf{v} - \omega) \delta n = \frac{\partial n}{\partial \epsilon} \mathbf{v} \cdot \mathbf{k} \left( \frac{\partial \epsilon}{\partial \rho} \delta\rho + \mathbf{p} \cdot \mathbf{v} \right),\tag{1}\]
-\[\omega \delta\rho - \mathbf{k} \cdot \mathbf{v} \cdot \rho = \int \mathbf{k} \cdot \mathbf{p} \delta n \dd^3 \rho / (2\pi\hbar)^3\tag{2}\]
-\[\omega v_n - \mathbf{k} u_0^2 \delta\rho / \rho = \mathbf{k} \int \{ n(\partial^2 \epsilon / \partial \rho^2) \delta\rho + (\partial \epsilon / \partial \rho) \delta n \} \dd^3 \rho / (2\pi\hbar)^3.\tag{3}\]
+\solution Under the conditions stated, we can neglect the collision integral in (77.1). We put $\rho = \rho_0 + \delta\rho$, $n = n_0 + \delta n$ (where $\delta\rho$ and $\delta n$ are small corrections to the equilibrium density of the liquid and the equilibrium phonon distribution function), and linearize equations (77.1), (77.6) and (77.12) with respect to the small quantities $\delta\rho$, $\delta n$ and $\mathbf v_s$. Assuming all these proportional to $\exp(-\ii \omega t + \ii \mathbf{k} \cdot \mathbf{r})$, we find
+\[(\mathbf{k} \cdot \mathbf{v} - \omega) \delta n = \frac{\partial n}{\partial \epsilon} \mathbf{v} \cdot \mathbf{k} \left( \frac{\partial \epsilon}{\partial \rho} \delta\rho + \mathbf{p} \cdot \mathbf{v}_s \right),\tag{1}\]
+\[\omega \delta\rho - \mathbf{k} \cdot \mathbf{v}_s \rho = \int \mathbf{k} \cdot \mathbf{p} \delta n \dd^3 p / (2\pi\hbar)^3\tag{2}\]
+\[\omega \mathbf v_s - \mathbf{k} u_0^2 \delta\rho / \rho = \mathbf{k} \int \{ n(\partial^2 \epsilon / \partial \rho^2) \delta\rho + (\partial \epsilon / \partial \rho) \delta n \} \dd^3 p / (2\pi\hbar)^3.\tag{3}\]
 Here we have used the thermodynamic relations
 \[\dd (\mu_0/m) = \dd P_0/\rho = u_0^2 \dd \rho/\rho,\]
 where $u_0$ is the speed of sound at $T = 0$; the subscript 0 to $\rho$ and $n$ is omitted here and henceforward.
 
 Since the number of phonons is small at temperatures near zero, the expressions on the right of equations (1)--(3) are small corrections. Omitting them altogether, we have from (2) and (3)
-\[\omega = u_0 \mathbf{k}, \quad v_n = u_0 (\delta\rho/\rho) \mathbf{k}/k.\tag{4}\]
+\[\omega = u_0 k, \quad \mathbf v_s = u_0 (\delta\rho/\rho) \mathbf{k}/k.\tag{4}\]
 % Source PDF 337
 \origpage{328}%
 In the next approximation we substitute these on the right of (1):
-\[\delta n = \frac{\partial n}{\partial \epsilon} \frac{v \cos \theta}{v \cos \theta - \omega/k} \left( \frac{\partial \epsilon}{\partial \rho} + \frac{\rho u_0}{\rho} \cos \theta \right) \delta \rho,\tag{5}\]
-where $\theta$ is the angle between $p$ and $k$. The phonon dispersion relation is written
+\[\delta n = \frac{\partial n}{\partial \epsilon} \frac{v \cos \theta}{v \cos \theta - \omega/k} \left( \frac{\partial \epsilon}{\partial \rho} + \frac{p u_0}{\rho} \cos \theta \right) \delta \rho,\tag{5}\]
+where $\theta$ is the angle between $\mathbf p$ and $\mathbf k$. The phonon dispersion relation is written
 \[\epsilon(p) = u_0 p (1 + \alpha p^2), \quad v = \partial \epsilon / \partial p = u_0 (1 + 3\alpha p^2),\]
 including the next term after the linear one in the expansion; for liquid helium at ordinary pressures, $\alpha > 0$, which means that the phonons are unstable with respect to spontaneous decay.
 
-The presence of a ``resonance'' denominator in (5) leads (see below) to a large logarithmic factor in the integration. We use only logarithmic accuracy and neglect on the right of (3) the term in $\delta \rho$, which does not have such a denominator. Then, eliminating $v$, from (2) and (3), we finally arrive at the dispersion relation
-\[\frac{\omega^2}{k^2} - u_0^2 = A \frac{u_0^2}{\rho} \int \frac{p^2}{\cos \theta - 1 + 3\alpha p^2 - i0} \frac{\partial n}{\partial \epsilon} \frac{\dd^3 p}{(2\pi\hbar)^3},\tag{6}\]
+The presence of a ``resonance'' denominator in (5) leads (see below) to a large logarithmic factor in the integration. We use only logarithmic accuracy and neglect on the right of (3) the term in $\delta \rho$, which does not have such a denominator. Then, eliminating $\mathbf v_s$ from (2) and (3), we finally arrive at the dispersion relation
+\[\frac{\omega^2}{k^2} - u_0^2 = A \frac{u_0^2}{\rho} \int \frac{p^2}{\cos \theta - 1 + 3\alpha p^2 - \ii 0} \frac{\partial n}{\partial \epsilon} \frac{\dd^3 p}{(2\pi\hbar)^3},\tag{6}\]
 where
 \[A = \left( 1 + \frac{\rho}{u_0} \frac{\dd u_0}{\dd \rho} \right)^2.\]
 The imaginary part of the integral with respect to $\cos \theta$ is determined by passing round the pole (which is in the range of integration $\alpha > 0$). The real part is calculated with logarithmic accuracy by cutting off the integration at the lower limit $1 - \cos \theta \sim \alpha p^2 \sim \alpha T^2/u_0^2$ and at the upper limit $1 - \cos \theta \sim 1$. The left-hand side of equation (6) is written as $2u_0(\delta u - u_0\gamma/\omega)$, where $\gamma$ is the absorption coefficient and $\delta u$ the correction to the speed of sound ($u = u_0 + \delta u$). Calculation of the integral gives

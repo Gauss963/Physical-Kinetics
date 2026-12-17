@@ -48,4 +48,10 @@ edit(122,('bezE',r'bez\mathbf E'),('T_a(','T a('),('_{rel}',r'_{\mathrm{rel}}'),
 line(516,r'\[\mathbf v_k=\frac{\delta\rho_k}{\eta}\frac{k^2\mathbf E-\mathbf k(\mathbf k\cdot\mathbf E)}{k^4}.\tag{26.27}\]')
 edit(123,('$r = 0$',r'$\mathbf r = 0$'),('_{el-ph}',r'_{\text{el-ph}}'))
 for u in range(116,123):page(u,lambda t:t.replace(r'\Delta_a',r'\nabla_a^2').replace(r'\Delta',r'\nabla^2'))
+s=re.sub(r'^(A CONSIDERABLE|A WIDE|THE|THIS|ACCORDING|FORMULAF) ',lambda m:r'\lead{'+m[1].replace('FORMULAF','FORMULAE').capitalize()+'} ',s,count=1,flags=re.M)
+for a,b in [('resenblance','resemblance'),('coilscrew','corkscrew'),('derivedfrom','derived from'),('vanhshing','vanishing'),('caucels','cancels'),('pheromena','phenomena'),('sum over (g)',r'sum over $(g)$')]:
+ s=s.replace(a,b)
+s=re.sub(r'(?<![\\a-zA-Z_])e\^(?!\{\\prime|[0-9])',r'\\e^',s)
+s=re.sub(r'(?<![\\a-zA-Z_])i(?=\\(?:delta|nu|sigma|epsilon|hbar|gamma|Omega|nabla|tau)\b)',r'\\ii',s)
+
 Path('chapter2.tex').write_text(final(s))

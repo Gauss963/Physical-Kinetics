@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(7.46,0) node[below] {$k$};
+\draw[axisline] (0,0)--(0,5.13) node[left] {$\omega$};
+\draw[FieldTeal,dashed] (0,0)--(6.9,3.864) node[below,sloped,pos=.53,black] {$\omega/k=v_F$};
+\draw[track,domain=0:6.9,samples=90] plot (\x,{.56*\x+1.75*exp(-.32*\x-.043*\x^2)});
+\node[left] at (0,1.75) {$\Omega_e$};
+\end{tikzpicture}

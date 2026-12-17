@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,thin] (0,4.91)--(0,0) node[below] {$\theta=0$}--(7,0)node[below] {$\theta=\pi/2$}--(7,4.91);
+\draw[track] (0,3.65) node[left,black] {$\max(\Omega_e,\omega_{Be})$}
+ ..controls (2.3,3.47) and (4.6,3.56)..(7,4.16) node[right,black] {$\omega_{1h}$} node[pos=.41,above] {$\omega_1$};
+\draw[FieldTeal,thick] (0,2.94)node[left,black] {$\min(\Omega_e,\omega_{Be})$}
+ ..controls (2.4,3.03) and (4.7,2.93)..(7,1.57)node[right,black] {$\omega_{2h}$} node[pos=.41,below] {$\omega_2$};
+\draw[ForceRed,thick] (0,.94)node[left,black] {$\omega_{Bi}$}
+ ..controls (2,.99) and (4.84,1.27)..(6,1.1)node[pos=.54,below] {$\omega_3$}
+ ..controls (6.58,1.015) and (6.89,.83)..(7,0);
+\end{tikzpicture}

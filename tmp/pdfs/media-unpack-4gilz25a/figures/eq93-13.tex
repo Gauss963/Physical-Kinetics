@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s in {0/-,3.6/+}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0) arc(180:0:.63);
+ \draw[green] (0,0)--(-.72,0)node[below,vertex]{$-$};
+ \draw[green] (1.26,0)node[below,vertex]{$\s$}--(0,0)node[below,vertex]{$\s$};
+ \draw[green] (1.98,0)node[below,vertex]{$-$}--(1.26,0);
+ \end{scope}}
+\foreach \x/\s in {7.73/-,10.79/+}{
+ \begin{scope}[xshift=\x cm]
+ \draw[pair] (0,0)node[below,vertex]{$\s$}--(0,.92)node[left,vertex]{$\s$};
+ \draw[green] (0,.92)..controls (-1,2.21) and (1,2.21)..(0,.92);
+ \draw[green] (0,0)--(-1,0)node[below,vertex]{$-$};
+ \draw[green] (1,0)node[below,vertex]{$-$}--(0,0);
+ \end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,5 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-3.94,-1.91)rectangle(3.94,1.91) (0,-1.91)--(0,1.91);
+\foreach \x in {-1.97,1.97} \draw[track,fill=BodyBlue!6] (\x,0) ellipse (1.2 and .63);
+\draw[vec] (-.77,0)--({1.97-1.2*cos(45)},{.63*sin(45)}) node[below=1pt,pos=.22] {$\mathbf k$};
+\end{tikzpicture}

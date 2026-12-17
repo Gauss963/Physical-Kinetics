@@ -1,0 +1,20 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (A) at (0,0);
+\coordinate (O) at (5,0);
+\coordinate (P) at (4.42,2.37);
+\draw[track] (-1.53,0)--(6.52,0) (-1.53,4.2)--(6.52,4.2);
+\foreach \x in {0,5}{
+ \draw[Guide,thin] (\x,4.2)--(\x,5.06);
+ \draw[guide] (\x,0)--(\x,2.2);
+ \foreach \s in {-1,1} \draw[BodyBlue,dashed] (\x,0)..controls(\x+\s*.85,1.32) and (\x+\s*.85,2.88)..(\x,4.2);
+}
+\draw[dim] (0,4.78)--node[above] {$z$} (5,4.78);
+\draw[FieldTeal,thick,dashed] (A)--(P);
+\draw[ForceRed,thick] (O)--node[pos=.32,left=9pt] {$r$} (P);
+\draw[angle arc] (28.196:.61) arc(28.196:90:.61);
+\node[AngleInk] at (48:1.19) {$\vartheta$};
+\draw[angle arc] (5,1.41) arc(90:103.75:1.41);
+\node[AngleInk,fill=white,inner sep=.8pt] at (4.79,1.77) {$\varphi$};
+\foreach \p/\lab/\loc in {A/A/below,O/O/below,P/A'/above left}
+ \fill[BodyBlue] (\p) circle(1.4pt) node[\loc,inner sep=3.4pt] {$\lab$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[mechanics]
+\tikzset{hit/.style={Guide,thin,densely dashed},one/.style={track,->},two/.style={alt},three/.style={vec}}
+\foreach \x/\lab in {0/a,4.67/b,9.34/c}{
+ \begin{scope}[shift={(\x,0)}]
+ \foreach \i in {1,2,3} \node at ({1.28*(\i-2)},-.32) {$\i$};
+ \node at (0,-.92) {(\lab)};
+ \end{scope}
+}
+\draw[one] (-1.28,0)--(-.24,3)--(-1.01,4) node[above] {$1$};
+\draw[two] (0,0)--(0,3)--(.47,4) node[above] {$2$};
+\draw[three] (1.28,0)--(.24,3)--(1.03,4) node[above] {$3$};
+\draw[hit] (0,3) ellipse (.52 and .32);
+\begin{scope}[xshift=4.67cm]
+\draw[one] (-1.28,0)--(-.3,1.49)--(-.15,3.38)--(-.68,4) node[above] {$1$};
+\draw[two] (0,0)--(-.21,1.49)--(.67,2.54)--(.04,3.38)--(.52,4) node[above] {$2$};
+\draw[three] (1.28,0)--(.84,2.54)--(1.57,4) node[above] {$3$};
+\foreach \p in {(-.25,1.49),(.75,2.54),(-.06,3.38)} \draw[hit] \p ellipse (.36 and .28);
+\end{scope}
+\begin{scope}[xshift=9.34cm]
+\draw[one] (-1.28,0)--(-.11,3.29)--(-.34,4) node[above] {$1$};
+\draw[two] (0,0)--(.56,2.42)--(.11,3.29)--(.61,4) node[above] {$2$};
+\draw[three] (1.28,0)--(.71,2.42)--(1.75,4) node[above] {$3$};
+\draw[ForceRed,dashed] (-.53,0)--(-.99,.55)--(.71,2.42);
+\foreach \p in {(-1.03,.55),(.63,2.42),(0,3.29)} \draw[hit] \p ellipse (.35 and .26);
+\end{scope}
+\end{tikzpicture}

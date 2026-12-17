@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\bot/\top in {0/-1/2.63,-4.4/-2.4/1.04}{
+ \draw[axisline] (0,\y)--(7.5,\y) node[below] {$x$};
+ \draw[axisline] (0,\y+\bot)--(0,\y+\top) node[left] {$U(x)$};
+}
+\draw[track,domain=.28:5.88,samples=101] plot (\x,{1.29*sin(180*(\x-.28)/5.6)^2});
+\node at (3.65,-1.32) {(a)};
+\draw[track,domain=0:6.2,samples=101] plot (\x,{-4.4-1.75*sin(180*\x/6.2)^2});
+\draw[dashed,FieldTeal] (0,-5.275) node[left,black] {$\varepsilon$}--(7.37,-5.275);
+\foreach \x/\k/\pos in {1.55/1/left,4.65/2/right} \fill[ForceRed] (\x,-5.275) circle(1.25pt) node[below \pos,black] {$x_{\k}$};
+\node at (3.65,-6.96) {(b)};
+\end{tikzpicture}

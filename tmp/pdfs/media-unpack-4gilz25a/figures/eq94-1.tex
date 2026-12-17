@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics,x=.91cm]
+\draw[exactgreen] (1,0)node[below,vertex]{$-$}--(0,0)node[below,vertex]{$-$};
+\node at (1.42,0) {$=$};
+\draw[green] (2.85,0)node[below,vertex]{$-$}--(1.85,0)node[below,vertex]{$-$};
+\foreach \x/\a/\b in {3.85/-/-,6.64/+/+,9.43/+/- ,12.22/-/+}{
+ \begin{scope}[xshift=\x cm]
+ \node at (-.53,0) {$+$};
+ \draw[green] (.62,0)node[below,vertex]{$\a$}--(0,0)node[below,vertex]{$-$};
+ \draw[FieldTeal] (1.07,0)ellipse(.45 and .35);
+ \node at (1.07,0) {$\a\b$};
+ \draw[exactgreen] (2.14,0)node[below,vertex]{$-$}--(1.52,0)node[below,vertex]{$\b$};
+ \end{scope}}
+\end{tikzpicture}

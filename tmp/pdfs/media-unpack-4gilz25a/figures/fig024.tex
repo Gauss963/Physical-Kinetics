@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-4,0)--(4.96,0) node[below] {$k$};
+\draw[axisline] (0,-3.08)--(0,4.56) node[left] {$\omega$};
+\draw[guide] (0,3)node[left] {$\omega_{Bi}$}--(4.3,3);
+\draw[track,domain=-4:4.1,samples=163] plot (\x,{3*(1-exp(-.86*abs(\x)))});
+\draw[thick,FieldTeal] (0,-2.72) node[left] {$-\omega_{Be}$}--(3.53,4.34);
+\draw[ForceRed,thick,dashed] (1.84,{3*(1-exp(-.86*1.84))})
+ ..controls +( .34,.18) and +(.20,.40)..(2.14,1.56)
+ (3.13,3.54)..controls +(-.22,-.44) and +(-.5,-.056)..(3.71,{3*(1-exp(-.86*3.71))});
+\end{tikzpicture}

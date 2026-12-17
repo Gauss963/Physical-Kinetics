@@ -1,0 +1,24 @@
+% Roots of (y-v1*x)(y-v2*x)=epsilon in the four sign cases of (64.6).
+\begin{tikzpicture}[mechanics]
+\foreach \a/\b/\name/\s/\t in {0/0/A/4/.26,7/0/B/2.55/-.42,0/-6.67/C/4/.4,7/-6.67/D/2.2/-.3}{
+\begin{scope}[shift={(\a,\b)}]
+ \draw[Guide,thin] (-2.68,0)--(2.68,0) node[below right,xshift=-8pt] {$k-k_0$};
+ \draw[Guide,thin] (0,-2.58)--(0,2.58) node[above] {$\omega-\omega_0$};
+ \node at (0,-2.96) {(\name)};
+ \draw[guide] (-2.41,{-2.41*\t})--(2.41,{2.41*\t})
+   ({-2.4/\s},-2.4)--({2.4/\s},2.4);
+ \begin{scope}
+ \clip (-2.41,-2.35) rectangle (2.41,2.35);
+ \foreach \r/\col in {0/BodyBlue,180/FieldTeal}{
+  \begin{scope}[rotate=\r]
+  \ifdim\b pt=0pt
+   \draw[\col,thick,domain=-2.42:1.3,samples=95]
+    plot (\x,{.5*(\s+\t)*\x+sqrt((.5*(\s-\t)*\x)^2+1.42)});
+  \else
+   \draw[\col,thick,domain=-2.23:2.23,samples=147]
+    plot ({1.48*cosh(\x)/(\s-\t)},{.74*((\s+\t)*cosh(\x)/(\s-\t)+sinh(\x))});
+  \fi
+  \end{scope}}
+ \end{scope}
+\end{scope}}
+\end{tikzpicture}
