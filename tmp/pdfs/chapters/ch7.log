@@ -1063,23 +1063,9 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10> on input line 33.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 33.
-) [9] [10] [11] [12] [13] [14] [15] [16] [17] [18]
-Overfull \hbox (110.68608pt too wide) detected at line 434
-[] \OT1/lmr/m/n/10.95 = [] [] [] \OML/lmm/m/it/10.95 w\OT1/lmr/m/n/10.95 (\OT1/
-lmr/bx/n/10.95 k[]\OML/lmm/m/it/10.95 ; \OT1/lmr/bx/n/10.95 k[]\OT1/lmr/m/n/10.
-95 ; \OT1/lmr/bx/n/10.95 k[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 ^^N\OT1/lmr
-/m/n/10.95 (\OML/lmm/m/it/10.95 ![] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95
- ![] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 ![]\OT1/lmr/m/n/10.95 ) [] [] 
-\OMS/lmsy/m/n/10.95 ^^B \OT1/lmr/m/n/10.95 [(\OML/lmm/m/it/10.95 N[] \OT1/lmr/m
-/n/10.95 + 1)\OML/lmm/m/it/10.95 N[]N[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/1
-0.95 N[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 N[] \OT1/lmr/m/n/10.95 + 1)(\OM
-L/lmm/m/it/10.95 N[] \OT1/lmr/m/n/10.95 + 1)][][]\OML/lmm/m/it/10.95 k[][][]k[]
-=\OT1/lmr/m/n/10.95 (2\OML/lmm/m/it/10.95 ^^Y\OT1/lmr/m/n/10.95 )[]\OML/lmm/m/i
-t/10.95 :
- []
-
-[19] [20] [21]) [22] (ch7.aux)
+) [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20]
+[21]) [22] (ch7.aux)
 Package rerunfilecheck Info: File `ch7.out' has not changed.
 (rerunfilecheck)             Checksum: 6CFA85919C2D67EB2FC0533B332E4CE3;2251.
  )
-Output written on ch7.xdv (22 pages, 638560 bytes).
+Output written on ch7.xdv (22 pages, 638616 bytes).

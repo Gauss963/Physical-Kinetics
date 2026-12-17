@@ -1,11 +1,6 @@
 note: Running TeX ...
-note: Rerunning TeX because "ch1.out" changed ...
+note: Rerunning TeX because "ch1.aux" changed ...
 note: Running xdvipdfmx ...
-note: Writing `tmp/pdfs/chapters/ch1.log` (36.58203125 KiB)
-note: Writing `tmp/pdfs/chapters/ch1.pdf` (461.458984375 KiB)
+note: Writing `tmp/pdfs/chapters/ch1.pdf` (463.4208984375 KiB)
+note: Writing `tmp/pdfs/chapters/ch1.log` (35.994140625 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
-warning: chapter1:1383: Overfull \hbox (13.77751pt too wide) detected at line 1383
-warning: chapter1:1468: Overfull \hbox (21.5299pt too wide) detected at line 1468
-warning: chapter1:1383: Overfull \hbox (13.77751pt too wide) detected at line 1383
-warning: chapter1:1468: Overfull \hbox (21.5299pt too wide) detected at line 1468
-warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

@@ -17,4 +17,5 @@ def line(n,v):
  raw=(root/'chapter5.tex').read_text().splitlines()[n-1]
  if raw not in s or s.count(raw)!=1:print('bad line',n,raw[:44]);return
  s=s.replace(raw,v(raw) if callable(v) else v)
+s=re.sub(r'\n∥(.*?)\}\n\n(ELECTRICAL CONDUCTIVITY)(.*?)∥',r'}\n\n\\subsection*{Electrical conductivity}\3\\fn{\1}',s,flags=re.S)
 Path('chapter5.tex').write_text(final(s))

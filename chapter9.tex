@@ -145,7 +145,7 @@ This is conveniently transformed further by means of the equation
 which is easily verified by direct calculation. We then find
 \[(n_0 - n'_0) \frac{N_0(1 + N_0)}{T} (\varphi' - \varphi + \chi) = - \frac{\partial N_0}{\partial \omega} (n_0 - n'_0) (\varphi' - \varphi + \chi).\]
 The other terms are transformed similarly, leading to the following linearized collision integrals:
-\[C_{e,ph}(n) = I_{e,ph}(\varphi, \chi) = - \int \frac{\partial N_0}{\partial \omega} w(n'_0 - n_0) \{(\varphi_{p'} - \varphi_p + \chi_k) \delta(\epsilon_p - \epsilon_{p'} - \omega_k) - (\varphi_{p'} - \varphi_p - \chi_k) \delta(\epsilon_p - \epsilon_{p'} + \omega_k)\} \dd^3k / (2\pi)^3,\tag{79.9}\]
+\[\begin{aligned} {}&C_{e,ph}(n) = I_{e,ph}(\varphi, \chi) = - \int \frac{\partial N_0}{\partial \omega} w(n'_0 - n_0)\\&\quad\times\bigl\{(\varphi_{p'} - \varphi_p + \chi_k) \delta(\epsilon_p - \epsilon_{p'} - \omega_k) - (\varphi_{p'} - \varphi_p - \chi_k) \delta(\epsilon_p - \epsilon_{p'} + \omega_k)\bigr\} \dd^3k / (2\pi)^3,\end{aligned}\tag{79.9}\]
 \[C_{ph,e}(N) = I_{ph,e}(\chi, \varphi) = \frac{\partial N_0}{\partial \omega} \int w(n'_0 - n_0) (\varphi_p - \varphi_p + \chi_k) \delta(\epsilon_p - \epsilon_{p'} - \omega_k) \cdot 2\dd^3p / (2\pi)^3;\tag{79.10}\]
 in both integrals, $p = p' + k + b$.
 
@@ -923,7 +923,7 @@ The absence of the term containing the coordinate derivatives means that there i
 According to (74.21) and (74.22), the current density is expressed in terms of the correction to the electron distribution function by
 \[\mathbf{j} = -e \int \nu \left[ \psi(\mathbf{p}_F) + \int f(\mathbf{p}_F, \mathbf{p}_F') \psi(\mathbf{p}_F') \frac{\dd S_F'}{v_F'(2\pi\hbar)^3} \right] \frac{2\dd S_F'}{(2\pi\hbar)^3}.\]
 where $\nu$ is a unit vector in the direction of the velocity $\mathbf{v}_F$, which is the same as the normal vector to the Fermi surface. Substituting $\psi$ from (87.2), we find the relation between the current and the field in the form $\mathbf{j}_\alpha = \sigma_{\alpha\beta}(\omega) E_\beta$, with the conductivity tensor
-\[\left. \begin{aligned} \sigma_{\alpha\beta} &= -(e^2/\ii \omega m) N_{\alpha\beta}^{(eff)}, \\ N_{\alpha\beta}^{(eff)} &= \int \nu_\alpha \left[ v_F \nu_\beta + \int f(\mathbf{p}_F, \mathbf{p}_F') \nu_\beta' \frac{\dd S_F'}{(2\pi\hbar)^3} \right] \frac{2\dd S_F'}{(2\pi\hbar)^3} \right\} \end{aligned}\tag{87.3}\]
+\[\left. \begin{aligned} \sigma_{\alpha\beta} &= -(e^2/\ii \omega m) N_{\alpha\beta}^{(eff)}, \\ N_{\alpha\beta}^{(eff)} &= \int \nu_\alpha \left[ v_F \nu_\beta + \int f(\mathbf{p}_F, \mathbf{p}_F') \nu_\beta' \frac{\dd S_F'}{(2\pi\hbar)^3} \right] \frac{2\dd S_F'}{(2\pi\hbar)^3} \end{aligned}\right\}\tag{87.3}\]
 The symmetry of the tensor $N_{\alpha\beta}^{(eff)}$ is determined by that of the crystal, and does not depend on the direction of the field as in (86.15). In a crystal with cubic symmetry, which we shall assume for the sake of simplicity, this tensor, and therefore $\sigma_{\alpha\beta}$, reduce to a scalar: $N_{\alpha\beta}^{(eff)} = N^{(eff)} \delta_{\alpha\beta}$, and
 \[\sigma(\omega) = -(e^2/im\omega) N^{(eff)}.\tag{87.4}\]
 The description of the properties of the metal by means of this conductivity can be replaced, in the usual manner, by a description in terms of the permittivity

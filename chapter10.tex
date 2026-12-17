@@ -1,0 +1,419 @@
+% Source PDF 400
+\chapter{The Diagram Technique for Non-equilibrium Systems}
+\origpage{391}%
+\section{The Matsubara susceptibility}
+
+THE study of the behaviour of various systems in a weak alternating external field usually amounts to the calculation of the appropriate generalized susceptibilities. In this section we shall derive expressions relating the generalized susceptibility to an auxiliary quantity which may be calculated by means of the Matsubara diagram technique; this opens the way to the use of such a technique to study the transport properties of various systems (A. A. Abrikosov, I. E. Dzyaloshinskiĭ and L. P. Gor'kov, 1962).
+
+The generalized susceptibility $\alpha(\omega)$ is defined as follows (SP 1, \S{}123). Let the external action on the system be described by the inclusion in the Hamiltonian of a perturbing operator
+\[\dot{V}(t) = -\hat{x}f(t),\tag{91.1}\]
+where $\hat{x}$ is the Schrödinger (time-independent) operator of some physical quantity describing the system, and the perturbing generalized force $f(t)$ is a given function of time; we assume that the mean value of $x$ is zero in the absence of the external action. Then, in the first approximation with respect to $f$, there is a linear relation between the Fourier components of the mean value $\bar{x}(t)$ and the force $f(t)$, and the generalized susceptibility is the coefficient in this relation:
+\[\bar{x}_\omega = \alpha(\omega)f_\omega.\tag{91.2}\]
+According to the Kubo formula (SP 1, \S{}126), the function $\alpha(\omega)$ can be expressed in the operator form
+\[\alpha(\omega) = i \int_0^\infty \e^{\ii \omega t} (\hat{x}_0(t)\hat{x}_0(0) - \hat{x}_0(0)\hat{x}_0(t)) \dd t,\tag{91.3}\]
+where $\hat{x}_0(t)$ is the Heisenberg operator defined in terms of the unperturbed Hamiltonian of the system (indicated by the subscript 0), and the averaging is over the specified unperturbed stationary state of the system, or over the Gibbs distribution with the unperturbed Hamiltonian.\fn{Throughout this chapter we take $\hbar = 1$.}
+
+% Source PDF 401
+\origpage{392}%
+Let us now consider, purely formally, a system obeying the ``Matsubara'' equations of motion, which differ from the actual equations by the change of the time $t \rightarrow -i\tau$; the new variable $\tau$ takes values in the finite range
+\[-i/T \leq \tau \leq i/T.\tag{91.4}\]
+Let this system be subjected to a perturbation
+\[\dot{V}(\tau) = -\dot{x}f(\tau).\tag{91.5}\]
+The mean value $\bar{x}$ will then also be a function of $\tau$. We expand the function $f(\tau)$ in Fourier series on the range (91.4):
+\[f(\tau) = \sum_{s=-\infty}^{\infty} f_s \e^{-i\zeta_s \tau}, \quad \zeta_s = 2\pi sT,\tag{91.6}\]
+and the function $\bar{x}(\tau)$ similarly.\fn{For $x$, which has a classical limit, we must use the technique corresponding to Bose statistics; the expansion (91.6) is then made in terms of ``even frequencies'' $\zeta_s$.} The \emph{Matsubara susceptibility} is defined as the coefficient of proportionality between the components of the two expansions:
+\[\bar{x}_x = \alpha_M(\zeta_s)f_s.\tag{91.7}\]
+Our aim is now, firstly, to obtain for $\alpha_M(\zeta_s)$ a formula analogous to (91.3) and, secondly, to find a relation between $\alpha_M(\zeta_s)$ and the function $\alpha(\omega)$ which is sought.
+
+For the first task, let $\hat{H}$ be the unperturbed Hamiltonian of the system. The ``exact'' Matsubara operator of $x$ is calculated as\fn{All the concepts and formulae used below may be found in SP 2, \S{}38.}
+\[\hat{x}^M(\tau) = \hat{\sigma}^{-1}(\tau, 0)\hat{x}_0^M(\tau)\hat{\sigma}(\tau, 0),\tag{91.8}\]
+where $\hat{\sigma}$ is the Matsubara S-matrix:
+\[\hat{\sigma}(\tau, 0) = T_\tau \exp \left\{ - \int_0^\tau \hat{V}_0^M(\tau') \dd \tau' \right\},\tag{91.9}\]
+and the subscript 0 denotes operators in the Matsubara ``interaction representation'':\fn{Formula (91.8) is valid even when the initial operator $\dot{V}(\tau)$ depends explicitly on $\tau$, although this has not been implied in the derivation given in SP 2, \S{}38.}
+\[\hat{x}_0^M(\tau) = \exp(\tau\hat{H}_0)\hat{x} \exp(-\tau\hat{H}_0)\tag{91.10}\]
+and similarly for $\hat{V}_0^M(\tau)$. In first-order perturbation theory, the expression (91.9) reduces to
+\[\hat{\sigma}(\tau, 0) \approx 1 - \int_0^\tau \hat{V}_0^M(\tau') \dd \tau'.\tag{91.11}\]
+% Source PDF 402
+\origpage{393}%
+The value averaged over the Gibbs distribution is
+\[\bar{x}(\tau) = \text{tr}\{e^{\dot{H}T} \hat{x}^M(\tau)\}.\tag{91.12}\]
+According to SP 2 (38.6), we have
+\[\begin{aligned} e^{-\dot{H}T} &= e^{-\dot{H}_0 T} \hat{\sigma}(1/T, 0) \\ &\approx e^{-\dot{H}_0 T} \left( 1 - \int_0^{WT} \hat{V}_0^M(\tau') \dd \tau' \right), \end{aligned}\]
+and by (91.8) and (91.11)
+\[\hat{x}^M(\tau) \approx \hat{x}_0^M(\tau) - \int_0^T \{\hat{x}_0^M(\tau) \hat{V}_0^M(\tau') - \hat{V}_0^M(\tau') \hat{x}_0^M(\tau)\} \dd \tau'.\]
+Substitution of these expressions in (91.12) gives with the same accuracy
+\[\begin{aligned} \bar{x}(\tau) &= \text{tr} \left\{ e^{-\dot{H}_0 T} \left[ \int_0^T [\hat{V}_0^M(\tau') \hat{x}_0^M(\tau) - \hat{x}_0^M(\tau) \hat{V}_0^M(\tau')] \dd \tau' \right. \right. \\ &\quad \left. \left. - \int_0^{WT} \hat{V}_0^M(\tau') \hat{x}_0(\tau) \dd \tau' \right] \right\}. \end{aligned}\]
+In the first integral, the variable $\tau' < \tau$; in the second, we divide the range of integration into those from 0 to $\tau$ and from $\tau$ to $1/T$. After cancelling, and substituting for $\hat{V}_0(\tau)$ from (91.5), we see that the result may be written
+\[\bar{x}(\tau) = \int_0^{WT} f(\tau') \langle T, \hat{x}_0^M(\tau) \hat{x}_0^M(\tau') \rangle \dd \tau';\tag{91.13}\]
+the operator $T$, of chronological ordering with respect to $\tau$ places the factors in order of increasing $\tau$ from right to left, without changing the sign of the product. The averaging in (91.13) is over the Gibbs distribution with the Hamiltonian $\hat{H}_0$. The result of the averaging depends only on the difference $\tau - \tau'$. Finally, putting $f(\tau')$ in the form of the Fourier expansion (91.6), we obtain the required formula for the Matsubara susceptibility:
+\[\alpha_M(\xi_s) = \int_0^{WT} \e^{i\xi_s \tau} \langle T, \hat{x}_0^M(\tau) \hat{x}_0^M(0) \rangle \dd \tau.\tag{91.14}\]
+We see that $\alpha_M(\xi_s)$ is expressed in terms of the Fourier component of the Matsubara Green's function constructed from the operators $\hat{x}$; cf.~the definition in SP 2 (37.2). Note the difference from formula (91.3) for $\alpha(\omega)$, which contains the retarded (with respect to the time $t$) commutator, not the chronological product.
+
+To deal with the second part of the problem, that is, to find the relation between the functions $\alpha(\omega)$ and $\alpha_M(\xi_s)$, we must start from (91.3) and (91.1), and express these functions in terms of the matrix elements of the operator $\hat{x}$. We shall not give the relevant calculations here, since they are practically identical with earlier similar
+% Source PDF 403
+\origpage{394}%
+ones (SP 1, \S{}126; SP 2, \S{}\S{}36, 37), but simply give the result:
+\[\alpha(\omega) = \sum_{m,n} e^{-E_m/T} \frac{|x_{mn}|^2}{\omega - \omega_{mn} + i0} (1 - e^{-\omega_{mn}/T}),\tag{91.15}\]
+\[\alpha_M(\zeta_s) = \sum_{m,n} e^{-E_m/T} \frac{|x_{mn}|^2}{i\zeta_s - \omega_{mn}} (1 - e^{-\omega_{mn}/T}).\tag{91.16}\]
+Here the $x_{mn}$ are the matrix elements of the Schrödinger operator $\hat{x}$ with respect to the stationary states of the system, and $\omega_{mn} = E_m - E_n$. Comparison of the two expressions shows that
+\[\alpha_M(\zeta_s) = \alpha(i\zeta_s), \quad \zeta_s > 0.\tag{91.17}\]
+Since the generalized susceptibility $\alpha(\omega)$ is real on the positive half of the imaginary $\omega$-axis, the function $\alpha_M(\zeta_s)$ is real when $\zeta_s > 0$. It is seen from (91.16) that $\alpha_M(-\zeta_s) = \alpha_M^*(\zeta_s)$. Thus $\alpha_M(\zeta_s)$ is a real even function of $\zeta_s$, expressed in terms of $\alpha(\omega)$ by
+\[\alpha_M(\zeta_v) = \alpha(i|\zeta_s|).\tag{91.18}\]
+This gives the required relation. To determine $\alpha(\omega)$, we must construct a function that is analytic in the upper half of the $\omega$-plane, whose values at discrete points $\omega = i\zeta_s$ on the positive half of the imaginary axis are equal to $\alpha_M(\zeta_s)$; this will give the required generalized susceptibility.
+
+In the next chapter, the above method will be applied to the transport properties of superconductors.
+
+To conclude, we shall show that from $\alpha(\omega)$ we can find the relaxation formula for the quantity $x$ reaching its equilibrium value $x = 0$. To do so, we shall suppose that the initial non-equilibrium value of $x$ is produced by a generalized force $f(t)$ acting when $t < 0$ but not thereafter. The value of $x(t)$ at a time $t$ is determined by the values of $f$ throughout the preceding time:
+\[x(t) = \int_{-\infty}^t \alpha(t-t')f(t') \dd t',\]
+the function $\alpha(t)$ being related to the generalized susceptibility by the inverse Fourier transformation
+\[\alpha(t) = \int_{-\infty}^{\infty} \alpha(\omega) e^{-\omega t} \dd \omega / 2\pi;\]
+cf.~SP 1, \S{}123. If $f = 0$ when $t > 0$, then
+\[x(t) = \int_{-\infty}^0 \alpha(t-t')f(t') \dd t'\]
+The behaviour of $x(t)$ for large $t$ is determined by the asymptotic form of $\alpha(t)$ as $t \rightarrow \infty$. The latter in turn is determined by the singularity of $\alpha(\omega)$ that is in the lower
+% Source PDF 404
+\origpage{395}%
+half-plane and closest to the real axis. In particular, the relaxation of $x$ by a simple exponential law $x \propto e^{-t/\tau}$ with relaxation time $\tau$ corresponds to a simple pole of $\alpha(\omega)$ at $\omega = -i/\tau$.
+
+\section{Green's functions for a non-equilibrium system}
+
+Problems in physical kinetics always involve the consideration of non-equilibrium states. Nevertheless, the application of the method described in \S{}91 allows, in some cases, the calculation of kinetic quantities to be reduced to that of Green's functions for systems in thermodynamic equilibrium, and this shows the possibility of using a diagram technique (e.g.~the Matsubara) which is essentially applicable to equilibrium states. Of course, this possibility is always limited to physical problems relating to states not far from equilibrium.
+
+We will now proceed to set up a diagram technique that is in principle suitable for calculating the Green's functions of systems in any non-equilibrium states. The equations then obtained for the Green's functions are similar to the transport equations as regards their significance. As applied to equilibrium systems, however, the same technique makes it possible to obtain the Green's functions and the generalized susceptibilities (at non-zero temperatures) as functions of continuous real frequencies directly, without any need for analytical continuation; for this reason it may prove, in complex cases, more useful than the Matsubara technique.\fn{This technique is due to L. V. Keldysh (1964). In some respects it resembles that developed by R. Mills (1962) for equilibrium states.}
+
+Green's function for a non-equilibrium system is defined in the same way as in the equilibrium case:
+\[\begin{aligned} iG_{\sigma_1\sigma_2}(X_1, X_2) &= \langle n | T\hat{\Psi}_{\sigma_1}(X_1)\hat{\Psi}_{\sigma_2}^+(X_2) | n \rangle \\ &= \left\{ \langle n | \hat{\Psi}_{\sigma_1}(X_1)\hat{\Psi}_{\sigma_2}^+(X_2) | n \rangle, \quad t_1 > t_2; \right\} \\ &\quad t_1 < t_2. \end{aligned}\tag{92.1}\]
+The only difference is that the averaging (denoted by $\langle n | \dots | n \rangle$) is now taken over any quantum state of the system, and not necessarily over the stationary state as in the equilibrium case.\fn{The definition of $G$ in SP 2, \S{}36, for an equilibrium system with $T \neq 0$ also involved averaging over the Gibbs distribution. Let us here mention once more that, according to the fundamental principles of statistical physics, the result of a statistical averaging for an equilibrium system is independent of whether it is carried out with respect to the exact wave function of the stationary state of a closed system or by means of the Gibbs distribution for a system in a ``thermostat''. The only difference is that in the first case the result of the averaging is expressed in terms of the energy and number of particles in the system, and in the second case in terms of the temperature and the chemical potential.} The upper sign here and below refers to Fermi statistics, and the lower sign to Bose statistics; in the latter case (for a system of spinless particles) the spin suffixes $\sigma_1, \sigma_2$ must of course be omitted. In the case of Bose statistics it is assumed that there is no condensation. i.e.~that the systems concerned either do not have a conserved number of particles (phonons or photons), or are at temperatures above the point at which condensation begins. In an inhomogeneous non-equilibrium system, the function (92.1) depends on the pairs of
+% Source PDF 405
+\origpage{396}%
+variables $X_1 = (t_1, r_1)$ and $X_2 = (t_2, r_2)$ separately, and not only on their difference $X_1 - X_2$ as in the equilibrium case.
+
+The diagram technique should enable us to express the Green's function of a system of interacting particles in terms of the functions for an ideal gas. There is, however, a necessity to introduce other functions besides $G$. In order not to interrupt the subsequent analysis, the definitions and some properties of these functions will now be given.
+
+For reasons which will appear in \S{}93, it is appropriate to denote the function (92.1) by $G^-$: thus we write this definition in the form\fn{To lighten the notation, we shall regard the spin suffixes as included in the variables $X = (t, r, \sigma)$. Where no misunderstanding is possible, we shall also simplify by using suffixes to represent the arguments $X$: $\Psi_1 \equiv \Psi(X_1)$, $G_{12} \equiv G(X_1, X_2)$, etc. Lastly, the averaging will be denoted by $\langle \dots \rangle$ simply, not by $\langle n | \dots | n \rangle$.}
+\[\begin{aligned} iG_{12}^- &= \langle T \hat{\Psi}_1 \hat{\Psi}_2^+ \rangle \\ &= \begin{cases} \langle \hat{\Psi}_1 \hat{\Psi}_2^+ \rangle, & t_1 > t_2; \\ \mp \langle \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle, & t_1 < t_2. \end{cases} \end{aligned}\tag{92.2}\]
+The definition
+\[\begin{aligned} iG_{12}^+ &= \langle \tilde{T} \hat{\Psi}_1 \hat{\Psi}_2^+ \rangle \\ &= \begin{cases} \mp \langle \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle, & t_1 > t_2; \\ \langle \hat{\Psi}_1 \hat{\Psi}_2^+ \rangle, & t_1 < t_2 \end{cases} \end{aligned}\tag{92.3}\]
+differs from (92.2) in that $T$ is replaced by $\tilde{T}$, which signifies that the operator factors are arranged in the reverse of chronological order, with decreasing time from right to left.
+
+Two further functions are defined as the mean values of the products of $\Psi$-operators not in chronological order:
+\[iG_{12}^{\downarrow} = \langle \hat{\Psi}_1 \hat{\Psi}_2^+ \rangle, \quad iG_{12}^- = \mp \langle \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle.\tag{92.4}\]
+The difference in the signs in these definitions for Fermi systems is due to the general rule that there must be a change of sign when $\Psi$-operators are interchanged.
+
+The second function (92.4) with $t_1 = t_2 \equiv t$ is the same as the one-particle density matrix; written in full,
+\[\mp iG^{-+}(t, r_1; t, r_2) = \mathcal{N}\rho(t, r_1, r_2)\tag{92.5}\]
+(cf.~SP 2 (7.17), (31.4)). Here it does not matter from which side $t_2$ tends to the limit $t_1$, since $G^{-+}$ is continuous when $t_2 = t_1$. The value of $iG^{+-}$ with $t_1 = t_2$ is related to that of $iG^{-+}$ by
+\[i\{G^{+-}(t, r_1; t, r_2) - G^{-+}(t, r_1; t, r_2)\} = \delta(r_1 - r_2),\tag{92.6}\]
+which follows from the commutation rule for Fermi or Bose $\Psi$-operators.
+
+% Source PDF 406
+\origpage{397}%
+The four $G$ functions thus defined are not independent. They are linearly related in a way that is obvious from their definitions:
+\[G^{-+} + G^{++} = G^{-+} + G^{+-}\tag{92.7}\]
+The functions $G^{--}$ and $G^{++}$ are also connected by the relation of ``anti-Hermitian conjugacy'' when their arguments are interchanged:
+\[G_{12}^{--}=-G_{21}^{++*}.\tag{92.8}\]
+The functions $G^{-+}$ and $G^{+-}$ are themselves anti-Hermitian:
+\[G_{12}^{-+}=-G_{21}^{-+*},\quad G_{12}^{+-}=-G_{21}^{+-*}.\tag{92.9}\]
+The relation between these functions and the retarded or advanced Green's functions will be important in the following discussions. These latter functions are defined similarly to those in the equilibrium case (cf.~SP 2, \S{}36):
+\[\left. \begin{aligned} \ii G_{12}^R &= \left\{ \begin{array}{cc} \langle \hat{\Psi}_1 \hat{\Psi}_2^+ \pm \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle, & t_1 > t_2, \\ 0, & t_1 < t_2; \end{array} \right. \\ \ii G_{12}^A &= \left\{ \begin{array}{cc} 0, & t_1 > t_2, \\ -\langle \hat{\Psi}_1 \hat{\Psi}_2^+ \pm \hat{\Psi}_2^+ \hat{\Psi}_1 \rangle, & t_1 < t_2. \end{array} \right. \end{aligned}\right\}\tag{92.10}\]
+These two are Hermitian conjugates:
+\[G_{12}^A = G_{21}^R.\tag{92.11}\]
+Direct comparison of the definitions (92.2)--(92.4) and (92.10) gives
+\[\left. \begin{aligned} G^R &= G^{+-} - G^{-+} = G^{+-} - G^{++}, \\ G^A &= G^{--} - G^{++} = G^{-+} - G^{++}. \end{aligned} \right\}\tag{92.12}\]
+In the steady state with spatial homogeneity, when all functions depend only on the differences $t = t_1 - t_2$ and $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, they can be Fourier-expanded with respect to these variables. From (92.8) and (92.11) the Fourier components satisfy the equations
+\[G^{--}(\omega, \mathbf{p}) = -[G^{++}(\omega, \mathbf{p})]^*, \quad G^A(\omega, \mathbf{p}) = [G^R(\omega, \mathbf{p})]^*,\tag{92.13}\]
+and it follows from (92.9) that the Fourier components $G^+(\omega, \mathbf{p})$ and $G^{-+}(\omega, \mathbf{p})$ are imaginary.
+
+For a system of non-interacting particles the function $G^{--}$ satisfies the equation
+\[\hat{G}_{01}^{-+} G_{12}^{0--} = \delta(X_1 - X_2),\tag{92.14}\]
+% Source PDF 407
+\origpage{398}%
+where $\hat{G}_0^{-1}$ denotes the differential operator
+\[\hat{G}_0^{-1} = i \frac{\partial}{\partial t} - \epsilon(-i \nabla) + \mu = i \frac{\partial}{\partial t} + \frac{\Delta}{2m} + \mu,\tag{92.15}\]
+$\epsilon(\mathbf{p}) = \mathbf{p}^2/2m$, and
+\[\delta(X_1 - X_2) = \delta_{\sigma_1 \sigma_2} \delta(t_1 - t_2) \delta(\mathbf{r}_1 - \mathbf{r}_2);\tag{92.16}\]
+the superscript (0) to $G$ indicates that this function pertains to an ideal gas, and the suffix 1 to $\hat{G}_0^{-1}$ indicates that the differentiation is with respect to the variables $t_1$ and $\mathbf{r}_1$. The delta function on the right of (92.14) arises from the discontinuity of the function $G^{--}$ at $t_1 = t_2$.\fn{See SP 2, \S{}9. The derivation given there does not depend on the assumed averaging over the ground state of the system, and remains valid for averaging over any quantum state.} The functions $G^R$ and $G^A$ have a similar discontinuity, and therefore $G^{(0)R}$ and $G^{(0)A}$ satisfy a similar equation. The function $G^{++}$ has a discontinuity of the opposite sign at $t_1 = t_2$, and therefore
+\[\hat{G}_{01}^{-1} G_{12}^{(0)++} = -\delta(X_1 - X_2).\tag{92.17}\]
+Lastly, the functions $G^{+-}$ and $G^{-+}$ are continuous at $t_1 = t_2$, and so, for an ideal gas, they satisfy the equations\fn{If the differentiation is with respect to the second, not the first, variables in the $G$ functions, the sign of $i\partial/\partial t$ must be changed, i.e.~the operator $\hat{G}_0^{-1}$ must be replaced by $\hat{G}_0^{-1} *$:
+\[\hat{G}_{02}^{-1} * G_{12}^{(0)--} = \delta(X_1 - X_2),\tag{92.14a}\]
+and so on.}
+\[\hat{G}_{01}^{-1} G_{12}^{(0)+-} = 0, \quad \hat{G}_{01}^{-1} G_{12}^{(0)-+} = 0.\tag{92.18}\]
+We shall calculate all $G$ functions for a stationary homogeneous state of an ideal gas, with some (not necessarily the equilibrium) momentum distribution $n_p$ of the particles. To simplify the formulae, we shall suppose that this distribution is independent of the spin. The spin dependence of the $G$ functions (in Fermi statistics) then separates as a factor $\delta_{\sigma_1 \sigma_2}$, and we shall omit this factor together with the spin suffixes.
+
+The $\Psi$-operators for an ideal gas are written as ordinary expansions
+\[\hat{\Psi}_0(t, \mathbf{r}) = \frac{1}{\sqrt{\gamma}} \sum_p \hat{a}_p \exp\{i[\mathbf{p} \cdot \mathbf{r} - \epsilon(\mathbf{p})t + \mu t]\},\tag{92.19}\]
+and similarly for $\hat{\Psi}_0^+$; see SP 2 (9.3). When these expressions are substituted in the definitions of the $G$ functions, it must be remembered that the only non-zero diagonal matrix elements are those of products of particle annihilation and creation operators with the same $\mathbf{p}$:
+\[\langle \hat{a}_p^+ \hat{a}_p \rangle = n_p, \quad \langle \hat{a}_p \hat{a}_p^+ \rangle = 1 \mp n_p.\]
+
+% Source PDF 408
+\origpage{399}%
+Thus we find, for example,
+\[G^{(0)-+}(t, \mathbf{r}) = \pm \frac{\ii}{\vol} \int n_p \exp\{\ii \mathbf{p} \cdot \mathbf{r} - \ii\epsilon(\mathbf{p})t + \ii\mu t\} \frac{\vol \dd^3p}{(2\pi)^3},\]
+where $t = t_1 - t_2$, $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. With an identical transformation of this expression into
+\[G^{(0)-+}(t, \mathbf{r}) = \pm 2\pi i \int n_p \exp(\ii \mathbf{p} \cdot \mathbf{r} - \ii \omega t) \delta(\omega - \epsilon + \mu) \dd \omega \dd^3p / (2\pi)^4,\]
+we see that
+\[G^{(0)-+}(\omega, \mathbf{p}) = \pm 2\pi i n_p \delta(\omega - \epsilon + \mu),\tag{92.20}\]
+Similarly,
+\[G^{(0)+-}(\omega, \mathbf{p}) = -2\pi i (1 \mp n_p) \delta(\omega - \epsilon + \mu).\tag{92.21}\]
+To calculate $G^R$, it is most convenient to start directly from the equation
+\[\left[ i \frac{\partial}{\partial t} - \epsilon(-i\nabla) + \mu \right] G^{(0)R}(t, \mathbf{r}) = \delta(t) \delta(\mathbf{r}),\]
+solve it by the Fourier method, and use the fact that $G^R(\omega,\mathbf p)$ cannot have a singularity in the upper half of the $\omega$-plane. This gives immediately
+\[G^{(0)R}(\omega,\mathbf p)=[\omega-\epsilon(\mathbf p)+\mu+\ii 0]^{-1};\tag{92.22}\]
+the function $G^{(0)A}(\omega,\mathbf p)$ is found from this, in accordance with (92.13), by simply taking the complex conjugate.
+
+Lastly, (92.12) then gives
+\[\begin{aligned}
+ G^{(0)--}(\omega,\mathbf p)&=[\omega-\epsilon(\mathbf p)+\mu+\ii 0]^{-1}\pm 2\pi\ii n_p\delta(\omega-\epsilon+\mu)\\
+ &=\mathrm P\,\frac{1}{\omega-\epsilon+\mu}+\ii\pi(\pm 2n_p-1)\delta(\omega-\epsilon+\mu).
+\end{aligned}\tag{92.23}\]
+Note that (92.22) is independent of the properties of the state (i.e.~of the distribution $n_p$) over which the averaging is carried out. This property of $G^{(0)R}$ (and of $G^{(0)A}$) is not in fact dependent on the homogeneity and stationarity of the state of the system, which were assumed in the derivation of (92.22): the function $G^{(0)R}(X_1,X_2)$ is necessarily dependent only on the difference $X_1-X_2$.
+
+For an equilibrium system, $n_p$ in (92.21)--(92.23) is to be taken as the Fermi or Bose distribution function. The $G$ functions are then expressed in terms of $T$ and $\mu$; this achieves the change from averaging over a given stationary quantum state to averaging over the Gibbs distribution.
+
+% Source PDF 409
+\origpage{400}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find Green's functions for a homogeneous stationary state of a phonon gas in a liquid.
+
+\solution Similarly to the definitions (92.4), we have for the phonon field
+\[iD_1^{(1)} = \langle \hat{\rho} \hat{l} \hat{\rho} \hat{z} \rangle, \quad iD_{12}^{(1)} = \langle \hat{\rho} \hat{l} \hat{\rho} \hat{z} \rangle,\tag{1}\]
+where $\hat{\rho}' = \hat{\rho}''$ is the operator of the variable part of the density of the medium. Since this operator is self-conjugate, the functions (1) are related by
+\[D_{12}^{(1)} = D_{21}^{(1)}.\tag{2}\]
+and they of course again have the property (92.9).
+
+For a gas of non-interacting phonons (see SP 2 (24.10)),
+\[\hat{\rho}' = \hat{\rho}'' = \sum_k i \left( \frac{\rho_0 k}{2u} \right)^{1/2} (\dot{\epsilon}_k \e^{i(k \cdot r - uk)} - \dot{\epsilon}_k' \e^{-i(k \cdot r - uk)}),\tag{3}\]
+where $\rho_0$ is the unperturbed density and $u$ the speed of sound. Substituting (3) in (1) and changing from summation to integration, we have
+\[\begin{gathered} iD^{(0)} \cdot (t, r) = \frac{\rho_0}{2u} \int \{ \langle \dot{\epsilon}_k \cdot \dot{\epsilon}_k \rangle \e^{i(k \cdot r - uk)} \\ + \langle \dot{\epsilon}_k \dot{\epsilon}_k \rangle \e^{-i(k \cdot r - uk)} \} \frac{kd^3 k}{(2\pi)^3}, \end{gathered}\]
+or, replacing the variable of integration $k$ by $-k$ in the second term and expressing the mean values in terms of the occupation numbers $N_k$ of the phonon states,
+\[iD^{(0)} \cdot (t, r) = \int \frac{\rho_0 k}{2u} \{ N_k e^{-uk} + (1 + N_k) e^{uk} \} \e^{i(k \cdot r - uk)} \frac{\dd^3 k}{(2\pi)^3}.\]
+The integrand (without the factor $\e^{i(k \cdot r)}$) is the Fourier component with respect to the coordinates. Expansion with respect to time, also, gives
+\[iD^{(0)+} \cdot (\omega, k) = \frac{1}{u} \pi \rho_0 k \{ N_k \delta(\omega - uk) + (1 + N_k) \delta(\omega + uk) \}.\tag{4}\]
+For the function $D^{(0)+}$ we have, according to (2),
+\[D^{(0)+} \cdot (\omega, k) = D^{(0)-} \cdot (-\omega, -k).\tag{5}\]
+Two further Green's functions are defined by
+\[iD_{12} = \langle T \hat{\rho} \hat{l} \hat{\rho}_2 \rangle, \quad iD_{12}^* = \langle T \hat{\rho} \hat{l} \hat{\rho}_2^* \rangle,\tag{6}\]
+with
+\[D_{\bar{1}\bar{2}} = D_{2\bar{1}}, \quad D_{\bar{1}\bar{2}}^* = D_{2\bar{1}}^*.\tag{7}\]
+For non-interacting phonons, a similar calculation gives (cf.~SP 2, \S{}31, Problem)
+\[\begin{gathered} D^{(0)-} \cdot (\omega, k) = -[D^{(0)+} \cdot (\omega, k)]^* \\ = \frac{\rho_0 k}{2u} \left\{ \left[ \frac{1}{\omega - uk + i0} - \frac{1}{\omega + uk - i0} \right] - 2\pi i [N_k \delta(\omega - uk) + N_{-k} \delta(\omega + uk)] \right\}. \end{gathered}\tag{8}\]
+In accordance with (7), $D^{(0)-} \cdot (\omega, k) = D^{(0)+} \cdot (-\omega, -k)$.
+
+It follows from (8) that in the coordinate representation the function $D^{(0)-} \cdot (t, r)$ satisfies the equation
+\[\left( \frac{\partial^2}{\partial t^2} - u^2 \Delta \right) D^{(0)-} \cdot (t, r) = \rho_0 \delta(t) \Delta \delta(r),\tag{9}\]
+which replaces (92.14) for the Green's functions of ordinary particles.
+
+% Source PDF 410
+\origpage{401}%
+\section{The diagram technique for non-equilibrium systems}
+
+The whole of the diagram technique is based on separating in the Hamiltonian of the system the interaction operator: $\hat{H} = \hat{H}_0 + \hat{V}$, where $\hat{H}_0$ is the Hamiltonian for a system of non-interacting particles. The diagram technique is a perturbation theory with respect to $\hat{V}$.
+
+For a non-equilibrium system, the technique is constructed in the same way as in the equilibrium case with $T = 0$.\fn{The following discussion is essentially based on that in SP 2, \S{}\S{}12 and 13.} The Green's function $G \equiv G^-$ is expressed in terms of the $\Psi$-operators in the interaction representation (i.e.~for an ideal gas) by
+\[iG_{12} = \langle \hat{S}^{-1} T [\hat{\Psi}_{01} \hat{\Psi}_{02} \hat{S}] \rangle,\tag{93.1}\]
+where
+\[\hat{S} \equiv \hat{S}(\infty, -\infty) = T \exp \left( -i \int_{-\infty}^{\infty} \hat{V}_0(t) \dd t \right),\tag{93.2}\]
+and $\hat{V}_0(t)$ is the operator $\hat{V}$ in the interaction representation. The averaging in (93.1) is over some state of the system of non-interacting particles. It will be convenient to assume that this is a stationary homogeneous state but not the ground state; we shall see later that the initial state can be eliminated, and the theory formulated so that the equations are independent of it. There is a difference here from the case $T = 0$, where the averaging is over the ground state. This difference is very important: the averaging is over the ground state. This difference is very important: the averaging of the operator $\hat{S}^{-1}$ cannot be separated from that of the other factors as in the derivation of SP 2 (12.14) from (12.12), because a non-ground state is not transformed into itself by the operator $\hat{S}^{-1}$, but into a superposition of other excited states, which may be intuitively regarded as the result of all possible processes of mutual scattering of quasi-particles.\fn{For the same reason, the diagram technique given in SP 2, \S{}\S{}12 and 13, is not in general applicable, even when $T = 0$, for the case where alternating external fields are present (i.e.~when $\hat{V}$ depends explicitly on the time even in the Schrödinger representation): the alternating fields excite the ground state of the system. It must be emphasized, however, that the technique described here is valid even when an alternating field is present.}
+
+The expression (93.1) is to be expanded in powers of $\hat{V}$. It is convenient first to transform $\hat{S}^{-1}$, using the unitarity of $\hat{S}$ and the fact that the operator $\hat{V}$ is Hermitian:
+\[\hat{S}^{-1} = \hat{S}^+ = \hat{T} \exp \left( i \int_{-\infty}^{\infty} \hat{V}(t) \dd t \right);\tag{93.3}\]
+the symbol $\hat{T}$, which denotes anti-chronological ordering, has been defined in \S{}92.
+
+Expanding $\hat{S}$ and $\hat{S}^{-1}$ in series and substituting in (93.1), we obtain a sum of various terms, in each of which an averaging is to be performed by means of Wick's theorem, and a diagram is associated with each way of contracting the $\Psi$-operators in pairs.\fn{In the macroscopic limit, the validity of Wick's theorem does not depend on the homogeneous stationary state over which the averaging is carried out; see SP 2, \S{}13, end.}
+
+% Source PDF 411
+\origpage{402}%
+First of all, as in the ``ordinary'' diagram technique with $T = 0$, only the connected diagrams (not containing separate vacuum loops) need be considered. The vacuum loops cancel out, as is easily seen by examining the first few diagrams, which show the general principle involved.
+
+If all the contractions that yield a connected diagram are made in the factor $T\hat{\Psi}_1\hat{\Psi}_2^+\hat{S}$ in (93.1), we obtain terms represented by the ordinary diagrams described in SP 2, \S{}13, though of course with a different specific form for the functions corresponding to the continuous lines. These are diagrams in the coordinate representation; the change to the momentum representation is unsuitable for non-equilibrium states (when the $G$ functions depend on the variables $X_1$ and $X_2$ separately). Other terms arise from contractions involving also $\Psi$-operators from $\hat{S}^{-1} = \hat{S}^+$. In each order of perturbation theory, they are obtained from the ordinary terms on replacing any factor $\hat{V}$ from $\hat{S}$ by a factor from $\hat{S}^+$. Such terms are represented by diagrams of the same graphical form but with a somewhat different rule for reading them. The changes result from three causes: (1) in $\hat{S}^+$ the interaction operators appear as $+i\hat{V}$, not $-i\hat{V}$ as in $\hat{S}$; (2) all the $\Psi$-operators in $\hat{S}^+$ are always to the left of the operators in the product $T\hat{\Psi}_1\hat{\Psi}_2^+\hat{S}$; (3) within the factor $\hat{S}^+$, the operators are ordered as a $\tilde{T}$ (not $T$) product.
+
+Let us now consider how these changes affect the construction of the diagram technique in the simple case of a system of particles (fermions, say) in an external field $U(t, r) \equiv U(X)$.
+
+The first-order terms in the expansion of the expression (93.1) are
+\[\left\langle T\hat{\Psi}_1\hat{\Psi}_2^+\left(-i \int \hat{\Psi}_3^+U_3\hat{\Psi}_3 \dd^4X_3\right)\right\rangle + \left\langle \tilde{T}i \int \hat{\Psi}_3^+U_3\hat{\Psi}_3 \dd^4X_3, T\hat{\Psi}_1\hat{\Psi}_2^+\right\rangle.\]
+The second term in this sum is characteristic of the situation in question; on averaging over the ground state, only the first term would have to be considered. In the first term, all four $\Psi$-operators are in the $T$ product; their contractions in pairs according to
+\[\vcenter{\hbox{\input{figures/eq93-4}}}\tag{93.4}\]
+give factors $G_{3/2}^{0--}$ and $G_{13}^{0--}$. In the second term, the $\Psi$-operators contracted are not inutually ordered by $T$ or $\tilde{T}$:
+\[\vcenter{\hbox{\input{figures/eq93-5}}}\tag{93.5}\]
+their contractions give factors $G_{3/2}^{0+-}$ and $G_{13}^{0+-}$; $+iU_3$ replaces $-iU_3$.
+
+The graphical elements differ from those occurring in the ordinary diagram technique by having additional symbols $+$ or $-$ at the ends of the lines. Broken lines with $+$ or $-$ at one end (a vertex of the diagram) denote factors $+iU(X)$ or $-iU(X)$:
+\[\vcenter{\hbox{\input{figures/eq93-6}}}\tag{93.6}\]
+% Source PDF 412
+\origpage{403}%
+(cf.~SP 2, \S{}19). Continuous lines with + or - at each end are associated with the various $G$ functions:
+\[\vcenter{\hbox{\input{figures/eq93-7}}}\tag{93.7}\]
+The numbers at the ends of the lines show the arguments of the functions (the variables $X_1$ and $X_2$).
+
+The two terms (93.4) and (93.5) are then represented by the diagrams
+\[\vcenter{\hbox{\input{figures/eq93-8}}}\tag{93.8}\]
+
+The two outer ends of the continuous lines are marked $-$, these being corrections to the functions $G^{--}$. Integration is implied with respect to the variables corresponding to the vertex of the diagram.\fn{More precisely, integration over $\dd t \dd^3x$ and summation over a pair of like spin suffixes. The latter will be regarded here as included in the integration over $\dd^4 X$.} In analytical form,
+\[iG_{12}^{(0)--} = \int \{iG_{13}^{(0)--} iG_{32}^{(0)--} (-iU_3) + iG_{13}^{(0)+} iG_{32}^{(0)+} iU_3\} \dd^4 X_3.\tag{93.9}\]
+In the next (second) order of perturbation theory, the correction to the functions $G$ is given by four diagrams:
+\[\vcenter{\hbox{\input{figures/eq93-10}}}\tag{93.10}\]
+
+(the numerals are omitted). The signs $+$ or $-$ at each vertex of the diagram relate to the ends of all three of the lines that meet there.
+
+Similarly, the correction terms in the other $G$ functions are represented by diagrams with other signs at the two outer ends of the continuous lines. For example, in the first order the function $G^{-+}$ has two diagrams:
+\[\vcenter{\hbox{\input{figures/eq93-11}}}\tag{93.11}\]
+% Source PDF 413
+\origpage{404}%
+Thus the diagrams in the Keldysh technique are obtained from those in the ordinary technique by assigning additional indices + or - in all possible ways to their vertices and free ends. This rule remains valid in the diagram technique for other types of interaction.
+
+For a system with a pair interaction between particles, in the ordinary diagram technique the interaction potential of two particles is associated with an internal broken line. We now assign to the ends of such a line a further pair of like signs + or -:
+\[\vcenter{\hbox{\input{figures/eq93-12}}}\tag{93.12}\]
+For example, the first-order correction to the functions $G^-$ for a system with pair interaction is represented by a sum of four diagrams:
+\[\vcenter{\hbox{\input{figures/eq93-13}}}\tag{93.13}\]
+
+instead of the two diagrams SP 2 (13.13) in the ordinary technique. The continuous line forming a closed loop is again associated with a factor $N_0(\mu, T)$ (the ideal gas density) for either sign of the vertex.
+
+It has already been mentioned that the Keldysh diagram technique is applicable also to equilibrium systems with $T \neq 0$. Let us suppose that there is no external field, and change from the coordinate to the momentum representation, expanding all $G$ functions as Fourier integrals. Then each line in the diagrams is, as usual, assigned a definite 4-momentum, and the functions $U(Q)$ and $G^{(0)}(P)$ in the momentum representation are associated with these lines by the same rules.
+
+When $T = 0$, the Fermi distribution function is
+\[\begin{aligned} n_p &= 1 \quad \text{for } p < p_F, \\ &= 0 \quad \text{for } p > p_F. \end{aligned}\]
+Hence, from (92.20) and (92.21), we have for a Fermi system with $T = 0$
+\[G^{(0)+}(P) = 0 \quad \text{for } p > p_F, \quad G^{(0)+-}(P) = 0 \quad \text{for } p < p_F,\]
+and all the diagrams for $G^-$ that contain ``plus'' vertices are identically zero. Thus the Keldysh diagram technique, as applied to equilibrium systems, becomes the ordinary diagram technique directly when $T = 0$, unlike the Matsubara technique.
+
+\section{Self-energy functions}
+
+Like any ``reasonable'' diagram technique, the Keldysh technique allows the diagrams to be summed in ``blocks''. The most important of these are the self-energy functions.
+
+% Source PDF 414
+\origpage{405}%
+This concept arises (SP 2, \S{}14) in considering Green's function diagrams that cannot be divided into two parts joined only by one continuous line. We can separate the factors $iG^{(0)}$ corresponding to the two end lines of such a diagram and express it (in the coordinate representation as a function of the two arguments $X_1$ and $X_2$) in the form
+\[\int iG_{13}^{(0)}(-i\Sigma_{14})iG_{42}^{(0)} \dd^4X_3 \dd^4X_4.\]
+The function $-i\Sigma_{14}$, which stands for the whole of the inner part of the diagram, is called a \emph{self-energy function}. The exact self-energy function, denoted by $-i\Sigma$, is the sum of all possible diagrams of this type. In accordance with the fact that in this technique each vertex in the diagram has to be given the sign + or -, there are four exact self-energy functions, corresponding to the signs of their ``exit'' and ``entry'' vertices; they are denoted by $\Sigma$, $\Sigma^{++}$, $\Sigma^{--}$ and $\Sigma^{+-}$.
+
+The exact $G$ functions are expressed in terms of the exact $\Sigma$ functions by identities which may be written graphically for $G$ as
+\[\vcenter{\hbox{\input{figures/eq94-1}}}\tag{94.1}\]
+
+and similarly for the other functions; the thick lines are exact $G$ functions and the ovals $\Sigma$ functions (cf.~SP 2 (14.4)). In analytical form.
+\[G_{12}^{--} = G_{12}^{(0)-} + \int \{G_{14}^{(0)-} \Sigma_{43} G_{32}^{--} + G_{14}^{(0)-+} \Sigma_{43} G_{32}^{+-}\} \dd^4X_3 \dd^4X_4\tag{94.2}\]
+with three more equations for the other $G$ functions. These equations may be compactly written by means of the matrices
+\[G = \begin{pmatrix} G^- & G^{-+} \\ G^{+-} & G^{++} \end{pmatrix}, \quad \Sigma = \begin{pmatrix} \Sigma^{--} & \Sigma^{-+} \\ \Sigma^{+-} & \Sigma^{++} \end{pmatrix}.\tag{94.3}\]
+Then the four equations such as (94.2) can be written jointly as one matrix equation
+\[G_{12} = G_{12}^{(0)} + \int G_{14}^{(0)} \Sigma_{43} G_{32} \dd^4X_3 \dd^4X_4,\tag{94.4}\]
+the factors in the integrand being combined by the rule of matrix multiplication.
+
+The equations (92.14)--(92.18) satisfied by the ideal-gas $G$ functions are similarly written jointly as
+\[\hat{G}_{01}^{-1} G_{12}^{(0)} = \sigma_z \delta(X_1 - X_2),\tag{94.5}\]
+% Source PDF 415
+\origpage{406}%
+where\fn{The symbol $\sigma_z$, taken from the standard notation for the Pauli matrices, has of course no reference to spin here.}
+\[\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}.\]
+Let us now return to (94.4) and apply the operator $\hat{G}_{01}^{-1}$ to each side. Using (94.5), we obtain a set of four integro-differential equations written jointly as one matrix equation:
+\[\hat{G}_{01}^{-1}G_{12} = \sigma_z\delta(X_1 - X_2) + \int \sigma_z\Sigma_{13}G_{32} \dd^4X_3.\tag{94.6}\]
+This equation may be written in an equivalent alternative way, by noting that in the diagram form (94.1) the thick lines may just as well be on the left instead of on the right. In (94.2), therefore, the factors in each term of the integrand may be written in the order $G_{14}\Sigma_{45}G_{32}^{(0)}$. By applying the operator $\hat{G}_{02}^{-1}*$ (see the last footnote to \S{}92) to the resulting equations, we find
+\[\hat{G}_{02}^{-1}*G_{12} = \sigma_z\delta(X_1 - X_2) + \int G_{13}\Sigma_{32}\sigma_z \dd^4X_3.\tag{94.7}\]
+The self-energy functions themselves can be expressed as a series of skeleton diagrams whose graphical elements are thick continuous lines corresponding to exact $G$ functions. For example, in a system of particles with pair interaction,
+\[\vcenter{\hbox{\input{figures/eq94-8}}}\tag{94.8}\]
+\[\vcenter{\hbox{\input{figures/eq94-9}}}\tag{94.9}\]
+
+and similarly for $\Sigma^{++}$ and $\Sigma^{+-}$; the further terms of the series contain diagrams with a larger number of broken lines.\fn{Cf. SP 2 (14.9), (14.10); all the diagrams of the first or second order listed there are among the skeleton diagrams (94.8).} Thus the equation (94.4) or (94.7) constitutes a complete (though very complicated) set of equations for the exact $G$ functions.
+
+Equations (94.6) do not involve the functions $G^{(0)}$ which depend on the choice of the ``zero'' state of a system of non-interacting particles. Thus there is no depend%
+% Source PDF 416
+\origpage{407}%
+ence on that choice.\fn{An important comment is needed here. When there is no external field, the functions $G_0$ depend only on the difference $X_1 - X_2$, and the functions $G$ given by a series expansion in terms of the $G_0$ would have this property also. After the elimination of $G_0$, however, we can also consider solutions of (94.6) that depend on $X_1$ and $X_2$ separately.} But the occurrence of differential operators in the equations makes their solutions indefinite. This is manifested by the presence of the functions $G^{(0)}$ in the integral equations (94.4).
+
+The set of equations (94.6) has, however, the disadvantage that it does not explicitly take account of the linear dependence of the $G$ functions shown by (92.7). To avoid this disadvantage we must make a linear transformation of the matrix $G$ in such a way that we can use (92.7) to reduce one of its elements to zero. This is done by means of the formula
+\[G' = R^{-1}GR,\tag{94.10}\]
+where
+\[R = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}, \quad R^{-1} = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}.\]
+It is easily seen that the transformed matrix is
+\[G' = \begin{pmatrix} 0 & G^A \\ G^R & F \end{pmatrix},\tag{94.11}\]
+where
+\[F = G^{++} + G^{--} = G^{++} + G^{-+}.\tag{94.12}\]
+When the matrices $G^{(0)}$ and $\Sigma$ are transformed in this way, equation (94.4) remains invariant.
+
+The transformed matrix $\Sigma$ is
+\[\Sigma' = R^{-1}\Sigma R = \begin{pmatrix} \Omega & \Sigma^R \\ \Sigma^A & 0 \end{pmatrix},\tag{94.13}\]
+with the notation
+\[\Omega = \Sigma^{--} + \Sigma^{++}, \quad \Sigma^R = \Sigma^{--} + \Sigma^{-+}, \quad \Sigma^A = \Sigma^{--} + \Sigma^{+-}\tag{94.14}\]
+This may be proved by direct calculation, using the equation
+\[\Sigma^{++} + \Sigma^{--} = -(\Sigma^{+-} + \Sigma^{-+}),\tag{94.15}\]
+which follows from (92.7) and is easily derived by equating to zero the expression $\hat{G}_{01}^{-1}(G^{--} + G^{++} - G^{-+} - G^{--})$ formed by means of equations (94.6).
+
+% Source PDF 417
+\origpage{408}%
+Now expanding the transformed matrix equation (94.4), we obtain three equations. One of them is
+\[G_{12}^A = G_{12}^{(0)A} + \int G_{14}^{(0)A} \Sigma_4^A G_{12}^A \dd^4 X_1 \dd^4 X_4.\tag{94.16}\]
+The corresponding equation for $G^R$ gives nothing new, since it is simply the Hermitian conjugate of (94.16). That equation, although it contains the function $G^{(0)A}$ pertaining to an ideal gas, does not depend on the ``zero'' state, since $G^{(0)A}$ does not do so, as noted in \S{}92.
+
+Lastly, the third equation derived from (94.4), for the function $F$, contains terms involving the function $F^{(0)}$, which does depend on the ``zero'' state. These, however, are reduced to zero by the differential operator $\hat{G}_{01}^1$, since $\hat{G}_{01}^1 F^{(0)} = 0$. The resulting equation is
+\[\hat{G}_{01}^1 F_{12} = \int \{\Omega_{13} G_{02}^A + \Sigma_{13}^R F_{12}\} \dd^4 X_3.\tag{94.17}\]
+Equations (94.16) and (94.17) constitute a complete description in principle of the behaviour of a non-equilibrium system. The second of them is an integro-differential equation, and forms a generalization of the Boltzmann equation; here it should be remembered that by (92.5) and (92.6) the functions $G^+$ and $G^+$, and therefore $F$, are directly related to the particle distribution function in the system. The solution of (94.17) is arbitrary to the same extent as that of the transport equation. However, (94.16) is a purely integral equation and therefore brings no further arbitrariness into the solution.
+
+There is nevertheless a fundamental feature of equations (94.16) and (94.17) by which they differ in general from the ordinary transport equation: they contain not one but two time variables, $t_1$ and $t_2$. We shall show in \S{}95 how this difference is removed in the quasi-classical case.
+
+\section{The transport equation in the diagram technique}
+
+We shall use a simple example to show how the passage is made from equations of the type (94.16), (94.17) to the ordinary quasi-classical transport equation. Let us consider a slightly non-ideal Fermi gas at temperatures $T \sim \epsilon_F$, assuming the quasi-classicality conditions to be satisfied: the time intervals $\tau$ and distances $L$ over which all quantities vary significantly satisfy the inequalities
+\[\tau \epsilon_F \gg 1, \quad L p_F \gg 1;\tag{95.1}\]
+cf.~\S{}40. Although no new result is obtained in this case, of course, the analysis has some instructive features that will be useful in more complicated cases.
+
+The quantized transport equation must determine the one-particle density matrix $\rho(t, \mathbf{r}_1, \mathbf{r}_2)$.\fn{As in \S{}40, we assume that the electron distribution is independent of the spin, and omit the spin factor $\delta_{m,n}$ from $\rho$.} To go to the quasi-classical case, it is appropriate to use the mixed
+% Source PDF 418
+\origpage{409}%
+coordinate-momentum representation, taking a Fourier expansion with respect to $\bm{\xi} = \mathbf{r}_1 - \mathbf{r}_2$ but retaining the coordinate dependence on $\mathbf{r} = \frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2)$. Here $\mathbf{r}_1 = \mathbf{r} + \frac{1}{2}\bm{\xi}$, $\mathbf{r}_2 = \mathbf{r} - \frac{1}{2}\bm{\xi}$, so that the Fourier transform is
+\[\frac{1}{N} n(t, \mathbf{r}, \mathbf{p}) = \int \e^{-\ii \mathbf{p} \cdot \bm{\xi}} \rho(t, \mathbf{r} + \frac{1}{2}\bm{\xi}, \mathbf{r} - \frac{1}{2}\bm{\xi}) \dd^3\bm{\xi}.\tag{95.2}\]
+The inverse transform is
+\[\rho(t, \mathbf{r}_1, \mathbf{r}_2) = \frac{1}{N} \int \e^{\ii \mathbf{p} \cdot (\mathbf{r}_1 - \mathbf{r}_2)} n(t, \frac{1}{2}(\mathbf{r}_1 + \mathbf{r}_2), \mathbf{p}) \frac{\dd^3p}{(2\pi)^3}.\tag{95.3}\]
+The integration of $n(t, \mathbf{r}, \mathbf{p})$ with respect to the coordinates gives the particle momentum distribution function, as is seen from the expression for this integral in terms of the original density matrix:
+\[N_{\mathbf{p}} = \int n(t, \mathbf{r}, \mathbf{p}) \dd^3x = N \int \e^{-\ii \mathbf{p} \cdot (\mathbf{r}_1 - \mathbf{r}_2)} \rho(t, \mathbf{r}_1, \mathbf{r}_2) \dd^3x_1 \dd^3x_2.\tag{95.4}\]
+The integration with respect to momenta gives the coordinate distribution, i.e.~the spatial number density of particles, as we again see from the expression in terms of the density matrix:
+\[N(t, \mathbf{r}) = \int n(t, \mathbf{r}, \mathbf{p}) \dd^3p = N \rho(t, \mathbf{r}, \mathbf{r}).\tag{95.5}\]
+The function $n(t, \mathbf{r}, \mathbf{p})$ itself, in the general quantum case, cannot be regarded as the coordinate and momentum distribution function simultaneously; this would contradict the fundamental principles of quantum mechanics, and in any case the function $n(t, \mathbf{r}, \mathbf{p})$ defined by (95.2) is in general not even positive.
+
+The function $n(t, \mathbf{r}, \mathbf{p})$ does, however, have the literal sense of a distribution function in the quasi-classical approximation. To see this, let us consider the operator of some physical quantity pertaining to an individual particle and depending on $\mathbf{r}$ and $\mathbf{p}$: $\hat{f} = f(\mathbf{r}, \hat{\mathbf{p}}) = f(\mathbf{r}, -i\nabla)$.\fn{We shall take the particular case where all the operators $\nabla$ are to the right of $\mathbf{r}$. In the quasi-classical approximation, this is not an important point.} By definition of the density matrix, the mean value of $f$ is
+\[\bar{f} = \int [\hat{f}_1 \rho(t, \mathbf{r}_1, \mathbf{r}_2)]_{\mathbf{r}_1 = \mathbf{r}_2 = \mathbf{r}} \dd^3x,\]
+where $\hat{f}_1$ acts on the variable $\mathbf{r}_1$. We substitute $\rho$ in the form (95.3), and use the fact that with the conditions (95.1) $n$ is a more slowly varying function of $\mathbf{r}_1$ than the factor $\exp(\ii \mathbf{p} \cdot \mathbf{r}_1)$. It is therefore sufficient to differentiate only the latter, which amounts to the change $-i\nabla_1 \rightarrow \mathbf{p}$. The expression for $\bar{f}$ then becomes
+\[\bar{f} = \frac{1}{N} \int f(\mathbf{r}, \mathbf{p}) n(t, \mathbf{r}, \mathbf{p}) \dd^3x \frac{\dd^3p}{(2\pi)^3}.\tag{95.6}\]
+% Source PDF 419
+\origpage{410}%
+which (since $f$ is arbitrary) corresponds exactly to the definition of the classical distribution function.
+
+We will now obtain the equations for the Green's function $G^{-+}(X_1, X_2)$ which is, by (92.5), most closely related to the density matrix. We use for this function the ``four-dimensional'' mixed representation
+\[G^{-+}(X, P) = \int \e^{\ii P\Xi} G^{-+}(X + \frac{1}{2}\Xi, X - \frac{1}{2}\Xi) \dd^4\Xi,\tag{95.7}\]
+where $P = (\omega, \mathbf{p})$, $X = (t, \mathbf{r})$, $\Xi = (\xi_0, \bm{\xi})$, $t = \frac{1}{2}(t_1 + t_2)$, $\xi_0 = t_1 - t_2$. Then
+\[n(t,\mathbf r,\mathbf p)=-\ii\int G^{-+}(X,P)\,\dd\omega/2\pi;\tag{95.8}\]
+the integration over $\dd \omega/2\pi$ is equivalent to putting $t_1 = t_2$.
+
+After these preliminary definitions, let us derive the transport equation. We take the $-$ + component of equations (94.6) and (94.7), and subtract term by term:
+\[(\hat{G}_{02}^{-1} - \hat{G}_{01}^{-1})G_{12}^{-1} = - \int (\Sigma_{13}^{-1} G_{32}^{-1} + \Sigma_{13}^{-1} G_{32}^{-1} + G_{13}^{-1} \Sigma_{32}^{-1} + G_{13}^{-1} \Sigma_{32}^{-1}) \dd^4 X_3.\tag{95.9}\]
+The operator acting on the function $G_{12}^{-1}$ on the left is
+\[\begin{aligned} \hat{G}_{02}^{-1} - \hat{G}_{01}^{-1} &= -i \left( \frac{\partial}{\partial t_1} + \frac{\partial}{\partial t_2} \right) - \frac{1}{2m} (\Delta_1 - \Delta_2) \\ &= -i \left( \frac{\partial}{\partial t} - \frac{i}{m} \nabla_r \cdot \nabla_\xi \right). \end{aligned}\]
+We now take Fourier components (95.7) on each side of (95.9) and put $t_1 = t_2$ (or, equivalently, integrate over $\dd \omega/2\pi$). Using (95.8), we find that the left-hand side of (95.9) becomes
+\[\frac{\partial n}{\partial t} + \frac{\mathbf{p}}{m} \cdot \frac{\partial n}{\partial \mathbf{r}},\]
+which is the required form of the left-hand side of the transport equation for the distribution function $n(t, \mathbf{r}, \mathbf{p})$. The right-hand side of (95.9), after Fourier transformation, must therefore give the collision integral $C(n)$.
+
+The change to Fourier components on the right-hand side must take account of the quasi-classicality conditions. The integral in (95.9) is a sum of terms of the form
+\[\int \Sigma(X_1, X_3) G(X_3, X_2) \dd^4 X_3.\]
+We express the factors $\Sigma$ and $G$ as functions of the differences and averages of the ``4-coordinates'':
+\[\int \Sigma(X_1 - X_3, \frac{1}{2}(X_1 + X_3)) G(X_3 - X_2, \frac{1}{2}(X_3 + X_2)) \dd^4 X_3.\]
+
+% Source PDF 420
+\origpage{411}%
+In the change to Fourier components with respect to the first arguments, the important ranges are $|r_1 - r_3|$, $|r_3 - r_2| \sim 1/p$ for the coordinate differences, and $|t_1 - t_3|$, $|t_3 - t_2| \sim 1/\epsilon$ for the time differences. According to the conditions (95.1), $\Sigma$ and $G$ as functions of their second arguments vary only slightly in these ranges. We can therefore approximately replace those arguments by $X = \frac{1}{2}(X_1 + X_2)$:
+\[- - \frac{X_1}{2} \int \Sigma(X_1 - X_3, X) G(X_3 - X_2, X) \dd^4 X_3,\]
+and can then take the Fourier representation for a given value of $X$. The right-hand side of (95.9) then becomes
+\[\begin{aligned} C(n) &= - \int \{\Sigma^+(G^- + G^{++}) + (\Sigma^- + \Sigma^{++})G^{-+}\} \dd \omega/2\pi \\ &= \int \{-\Sigma^- G^{+-} + \Sigma^+ G^{-+}\} \dd \omega/2\pi, \end{aligned}\tag{95.10}\]
+where all the functions in the integrand have the same arguments $(X, P) \equiv (t, r; \omega, p)$; in the second expression, we have used the relations (92.7) and (94.15).
+
+Let us apply formula (95.10) to the model of an almost ideal Fermi gas discussed previously (SP 2, \S{}\S{}6 and 21). As there, we shall arbitrarily suppose that the potential $U(r_1 - r_2)$ of the interaction between particles satisfies the condition for perturbation theory to be applicable; in the change to the real interaction (which does not satisfy this condition) it is sufficient to express the result in terms of the scattering amplitude.
+
+Having in view the determination of the collision integral in the first non-vanishing approximation of perturbation theory with regard to the particle interaction, we may suppose that the exact $G$ functions in (95.10) are related to the distribution function $n$ by the same formulae (92.20), (92.21) as in an ideal gas; this implies the neglect of small corrections, due to the interaction, in the gas particle energy $\epsilon = p^2/2m$.\fn{This approximation enables us to neglect the remaining components of (94.6), i.e.~to regard them as satisfied identically in the relevant approximation.} The expressions (92.20) and (92.21) relate, strictly speaking, to the homogeneous steady state of the gas, but, in the quasi-classical case, because of the slow variation of $n$ with coordinates and time, we can use the same expressions with $n_p$ regarded as a function $n(t, r, p)$, with $t$ and $r$ as parameters. The integration with respect to $\omega$ removes the delta functions, leaving
+\[\begin{aligned} C(n) &= i\Sigma^-(\epsilon - \mu, p; t, r)[1 - n(t, r, p)] \\ &+ i\Sigma^{+-}(\epsilon - \mu, p; t, r)n(t, r, p). \end{aligned}\tag{95.11}\]
+It is clear from the form of this expression that the first term describes the ``gain'' of particles, possible only when $1 - n \neq 0$; the second describes the ``loss'', which is proportional to $n$. It remains to calculate the self-energy functions $\Sigma^-$ and $\Sigma^+$
+% Source PDF 421
+\origpage{412}%
+The first non-vanhshing contribution to these comes from the second-order diagrams (cf.~(94.9)); for example,
+\[\vcenter{\hbox{\input{figures/eq95-12}}}\tag{95.12}\]
+
+where $P'_1 = P + P_1 - P'$. When $U$ is replaced by $U_0$ (see below), the contributions to $\Sigma$ from these two diagrams are related by $\Sigma_a = -2\Sigma_b$ (the minus sign comes from the closed loop in diagram (a), and the factor 2 from the spin summation in that loop; compare the analogous calculations in SP 2, \S{}2l). Expanding diagram (b) in analytical form, we find
+\[i\Sigma^{-+}(P) = \int G^{-+}(P')G^{+-}(P_1)G^{-+}(P_1')U^2(\mathbf{p}_1 - \mathbf{p}') \dd^4P_1 \dd^4P'/(2\pi)^8.\]
+In a degenerate gas, the particle wavelength ($\sim 1/p$) is necessarily large in comparison with the range of the interaction forces, because of the condition for the gas to be rarefied (see SP 2, \S{}6); this enables us to replace $U(\mathbf{p}_1 - \mathbf{p}')$ by its value for $\mathbf{p}_1 - \mathbf{p}' = 0$:
+\[U_0 \equiv \int U(r) \dd^3x.\]
+Substituting the expressions (92.20) and (92.21) for $G^{-+}$ and $G^{+-}$, and eliminating the two delta functions by integration with respect to the ``time'' components of the 4-vectors $P_1$ and $P'$, we see that the first term in (95.11) in fact coincides with the ``gain'' term in the collision integral (74.5) ($w = 2\pi U_0^2$). The calculation of $\Sigma^{+-}$ is similar, and the second term in (95.11) coincides with the ``loss'' term in the same collision integral.

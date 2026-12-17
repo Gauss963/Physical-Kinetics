@@ -1,20 +1,6 @@
 note: Running TeX ...
 note: Rerunning TeX because "ch5.out" changed ...
 note: Running xdvipdfmx ...
-note: Writing `tmp/pdfs/chapters/ch5.log` (35.8046875 KiB)
-note: Writing `tmp/pdfs/chapters/ch5.pdf` (304.4072265625 KiB)
+note: Writing `tmp/pdfs/chapters/ch5.pdf` (305.6630859375 KiB)
+note: Writing `tmp/pdfs/chapters/ch5.log` (35.6259765625 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
-warning: chapter5:590: 
-Missing character: There is no ��� (U+2225) in font [lmroman9-regular]:mapping=tex-text;!
-warning: could not represent character "∥" (0x2225) in font "[lmroman9-regular]:mapping=tex-text;"
-warning:   you may need to load the `fontspec` package and use (e.g.) \setmainfont to
-warning:   choose a different font that covers the unrepresentable character(s)
-warning: chapter5:596: Missing character: There is no ��� (U+2225) in font [lmroman10-regular]:mapping=tex-text;!
-warning: could not represent character "∥" (0x2225) in font "[lmroman10-regular]:mapping=tex-text;"
-warning: chapter5:590: 
-Missing character: There is no ��� (U+2225) in font [lmroman9-regular]:mapping=tex-text;!
-warning: could not represent character "∥" (0x2225) in font "[lmroman9-regular]:mapping=tex-text;"
-warning:   you may need to load the `fontspec` package and use (e.g.) \setmainfont to
-warning:   choose a different font that covers the unrepresentable character(s)
-warning: chapter5:596: Missing character: There is no ��� (U+2225) in font [lmroman10-regular]:mapping=tex-text;!
-warning: could not represent character "∥" (0x2225) in font "[lmroman10-regular]:mapping=tex-text;"

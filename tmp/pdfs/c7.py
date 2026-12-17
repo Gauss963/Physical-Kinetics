@@ -17,4 +17,5 @@ def line(n,v):
  raw=(root/'chapter7.tex').read_text().splitlines()[n-1]
  if raw not in s or s.count(raw)!=1:print('bad line',n,raw[:44]);return
  s=s.replace(raw,v(raw) if callable(v) else v)
+line(434,lambda t:t.replace(r'\[',r'\[\begin{aligned} {}&').replace(r' \times',r'\\&\quad\times').replace(r'\]',r'\end{aligned}\]'))
 Path('chapter7.tex').write_text(final(s))

@@ -1058,21 +1058,15 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 72.
  [3] [4] [5] [6] [7] [8] [9] [10]
-[11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23] [24] [25]
-[26] [27] [28] (figures/fig013
+[11] [12] [13] (figures/eq46-2
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 2.
+(Font)              <10> on input line 3.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 2.
-) [29] [30] [31]
-Overfull \hbox (201.42497pt too wide) detected at line 806
-\OML/lmm/m/it/10.95 B[] \OT1/lmr/m/n/10.95 = 2\OML/lmm/m/it/10.95 ^^Y\OT1/lmr/m
-/n/10.95 (\OML/lmm/m/it/10.95 ee[]\OT1/lmr/m/n/10.95 )[]\OML/lmm/m/it/10.95 L[]
- \OMS/lmsy/m/n/10.95 ^^B [] \OML/lmm/m/it/10.95 ;
- []
-
-[32] [33] [34] [35] [36] (figures/fig014) [37] [38]) [39] (ch4.aux)
+(Font)              <7> on input line 3.
+) [14] [15] [16] [17] [18] [19] [20] [21]
+[22] [23] [24] [25] [26] [27] [28] (figures/fig013) [29] [30] [31] [32]
+[33] [34] [35] [36] (figures/fig014) [37] [38]) [39] [40] (ch4.aux)
 Package rerunfilecheck Info: File `ch4.out' has not changed.
 (rerunfilecheck)             Checksum: DB90EFD393B649AA84A40528E825F911;2628.
  )
-Output written on ch4.xdv (39 pages, 995024 bytes).
+Output written on ch4.xdv (40 pages, 1000488 bytes).

@@ -335,26 +335,27 @@ THE BORN CASE
 The first case occurs when
 \[|ee'|/\hbar\bar{v}_{rel} \ll 1.\tag{46.1}\]
 The influence of the dielectric medium on particle scattering is most clearly expressed in the language of the diagram technique. In the Born approximation, the scattering of two particles is described (in the non-relativistic case) by the diagram\fn{As in \S{}41, the unprimed and primed quantities refer to the two colliding particles (which may be of the same or different types).}
+\[\vcenter{\hbox{\input{figures/eq46-2}}}\tag{46.2}\]
 
 % Source PDF 194
 \origpage{185}%
-in which the broken line corresponds to the function $4\pi/q^2$, the Fourier component of the Coulomb potential of a unit charge ($q$ being the momentum transferred in scattering). The only effect of the medium is to replace this function by the potential component in the medium, $4\pi/q_a q_\beta \epsilon_{n\beta}$, where $\epsilon_{n\beta}(\omega, q/\hbar)$ is the permittivity tensor of the medium, and $\hbar\omega$ is the energy transferred; cf.~SP 2, \S{}85. The scattering amplitude correspondingly contains an extra factor $q^2/q_a q_\beta \epsilon_{n\beta}$, and the cross-section contains the squared modulus of this. Thus
-\[\dd \sigma = \dd \sigma_{Ru} q^4 ||\epsilon_{n\beta} q_a q_\beta||^2.\tag{46.3}\]
-For simplicity, we shall henceforward assume the plasma to be isotropic. Then the tensor $\epsilon_{n\beta}$ reduces to two scalars $\epsilon_i$ and $\epsilon_i$, and the product $\epsilon_{n\beta} q_a q_\beta = \epsilon_i q^2$ involves only one of these; we shall omit the suffix $l$, and denote by $\epsilon$ the longitudinal permittivity.
+in which the broken line corresponds to the function $4\pi/q^2$, the Fourier component of the Coulomb potential of a unit charge ($\mathbf q$ being the momentum transferred in scattering). The only effect of the medium is to replace this function by the potential component in the medium, $4\pi/q_\alpha q_\beta \epsilon_{\alpha\beta}$, where $\epsilon_{\alpha\beta}(\omega, q/\hbar)$ is the permittivity tensor of the medium, and $\hbar\omega$ is the energy transferred; cf.~SP 2, \S{}85. The scattering amplitude correspondingly contains an extra factor $q^2/q_\alpha q_\beta \epsilon_{\alpha\beta}$, and the cross-section contains the squared modulus of this. Thus
+\[\dd \sigma = \dd \sigma_{\mathrm{Ru}} q^4/|\epsilon_{\alpha\beta} q_\alpha q_\beta|^2.\tag{46.3}\]
+For simplicity, we shall henceforward assume the plasma to be isotropic. Then the tensor $\epsilon_{\alpha\beta}$ reduces to two scalars $\epsilon_t$ and $\epsilon_l$, and the product $\epsilon_{\alpha\beta} q_\alpha q_\beta = \epsilon_l q^2$ involves only one of these; we shall omit the suffix $l$, and denote by $\epsilon$ the longitudinal permittivity.
 
 Thus the scattering cross-section becomes
-\[\dd \sigma = \dd \sigma_{Ru} ||\epsilon(\omega, q/\hbar)||^2,\tag{46.4}\]
-where $\dd \sigma_{Ru}$ is the ordinary Rutherford cross-section for scattering in a vacuum.\fn{In the scattering of identical particles (through angles that are not small), $\dd \sigma_{Ru}$ is to be taken as the Coulomb scattering cross-section with exchange effects (see QM, \S{}137).} Note also that the energy transferred in a collision is related to the momentum transfer by
-\[\hbar\omega = q \cdot V,\tag{46.5}\]
-where $V$ is the velocity of the centre of mass of the colliding particles.\fn{This is easily shown by expressing the velocities $v$ and $v'$ of the particles in terms of $V$ and the velocity $v - v'$ of their relative motion, and using the fact that $V$ and $|v - v'|$ are unchanged in scattering.} The magnitude of the vector $q$ is related to the scattering angle $\chi$ in the centre-of-mass system by the usual formula
-\[q = 2\mu |v - v'| \sin \frac{1}{2}\chi,\tag{46.6}\]
+\[\dd \sigma = \dd \sigma_{\mathrm{Ru}}/|\epsilon(\omega, q/\hbar)|^2,\tag{46.4}\]
+where $\dd \sigma_{\mathrm{Ru}}$ is the ordinary Rutherford cross-section for scattering in a vacuum.\fn{In the scattering of identical particles (through angles that are not small), $\dd \sigma_{\mathrm{Ru}}$ is to be taken as the Coulomb scattering cross-section with exchange effects (see QM, \S{}137).} Note also that the energy transferred in a collision is related to the momentum transfer by
+\[\hbar\omega = \mathbf q \cdot \mathbf V,\tag{46.5}\]
+where $\mathbf V$ is the velocity of the centre of mass of the colliding particles.\fn{This is easily shown by expressing the velocities $\mathbf v$ and $\mathbf v'$ of the particles in terms of $\mathbf V$ and the velocity $\mathbf v - \mathbf v'$ of their relative motion, and using the fact that $\mathbf V$ and $|\mathbf v - \mathbf v'|$ are unchanged in scattering.} The magnitude of the vector $\mathbf q$ is related to the scattering angle $\chi$ in the centre-of-mass system by the usual formula
+\[q = 2\mu |\mathbf v - \mathbf v'| \sin \frac{1}{2}\chi,\tag{46.6}\]
 where $\mu = mm'/(m + m')$.
 
 The collision integral which automatically gives a correct treatment of large and small scattering angles, and is free from divergence, is obtained by substituting (46.4) in the usual Boltzmann integral (cf.~(3.9)):
-\[C(f) = \sum \int \{f(p + q)f'(p' - q) - f(p)f'(p')\} \frac{|v - v'| \dd \sigma_{Ru}}{|\epsilon(\omega, q/\hbar)|^2} \dd^3p';\tag{46.7}\]
+\[C(f) = \sum \int \{f(\mathbf p + \mathbf q)f'(\mathbf p' - \mathbf q) - f(\mathbf p)f'(\mathbf p')\} \frac{|\mathbf v - \mathbf v'| \dd \sigma_{\mathrm{Ru}}}{|\epsilon(\omega, q/\hbar)|^2} \dd^3p';\tag{46.7}\]
 the summation is over all types of particle to which the primed quantities refer.
 
-The transport equation with the collision integral (46.7) is very complicated, not only because the integrand cannot be expanded in powers of $q$, but because the permittivity of the plasma is itself defined in terms of the distribution functions sought. An important simplification is attainable only in the case of a slight departure from equilibrium, when the transport equation can be linearized. Then the permittivity is to be calculated with the equilibrium distribution functions, and so is independent of the corrections sought.
+The transport equation with the collision integral (46.7) is very complicated, not only because the integrand cannot be expanded in powers of $\mathbf q$, but because the permittivity of the plasma is itself defined in terms of the distribution functions sought. An important simplification is attainable only in the case of a slight departure from equilibrium, when the transport equation can be linearized. Then the permittivity is to be calculated with the equilibrium distribution functions, and so is independent of the corrections sought.
 
 % Source PDF 195
 \origpage{186}%
@@ -803,7 +804,7 @@ where $\alpha$, $\beta$ and $\delta$ are scalars. Determining these from the con
 % Source PDF 217
 \origpage{208}%
 Lastly, taking the space part of this 4-tensor in an arbitrary frame of reference, we have the following final expression for the quantities $B_{\alpha\beta}$ in the collision integral:
-\[B_{\alpha\beta} = 2\pi(ee')^2 L \frac{\gamma\gamma'(1-v\cdot v'/c^2)^2}{c[\gamma^2\gamma''(1-v\cdot v'/c^2)^2-1]^{3/2}} \times \left\{ \left( \gamma^2\gamma^{\prime 2} \left( 1 - \frac{v\cdot v'}{c^2} \right)^2 - 1 \right) \delta_{\alpha\beta} - \frac{\gamma^2}{c^2} v_\alpha v_\beta - \frac{\gamma^{\prime 2}}{c^2} v'_\alpha v'_\beta + \frac{\gamma^2\gamma^{\prime 2}}{c^2} \left( 1 - \frac{v\cdot v'}{c^2} \right) (v_\alpha v'_\beta + v'_\alpha v_\beta) \right\},\tag{50.11}\]
+\[\begin{aligned} {}&B_{\alpha\beta} = 2\pi(ee')^2 L \frac{\gamma\gamma'(1-\mathbf v\cdot\mathbf v'/c^2)^2}{c[\gamma^2\gamma^{\prime 2}(1-\mathbf v\cdot\mathbf v'/c^2)^2-1]^{3/2}}\\&\quad\times \left\{ \left( \gamma^2\gamma^{\prime 2} \left( 1 - \frac{\mathbf v\cdot\mathbf v'}{c^2} \right)^2 - 1 \right) \delta_{\alpha\beta} - \frac{\gamma^2}{c^2} v_\alpha v_\beta - \frac{\gamma^{\prime 2}}{c^2} v'_\alpha v'_\beta\right.\\&\qquad\left. + \frac{\gamma^2\gamma^{\prime 2}}{c^2} \left( 1 - \frac{\mathbf v\cdot\mathbf v'}{c^2} \right) (v_\alpha v'_\beta + v'_\alpha v_\beta) \right\},\end{aligned}\tag{50.11}\]
 where
 \[\gamma = \epsilon/mc^2 = (1 - v^2/c^2)^{-1/2},\]
 \[\gamma' = \epsilon'/m'c^2 = (1 - v^{\prime 2}/c^2)^{-1/2},\]

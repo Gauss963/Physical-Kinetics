@@ -95,11 +95,11 @@ Let us express $\psi(t, x)$ as a one-sided Fourier expansion with respect to the
 We shall have to consider perturbations which increase as $t \rightarrow \infty$. We shall assume, what is in fact true, that this increase is not more rapid than an exponential $\exp(\sigma_0 t)$. Then the integral (62.1) can be made to converge by regarding $\omega$ as a complex quantity with $\text{im } \omega = \sigma > \sigma_0$. In this region, $\varphi(\omega, x)$ has no singularity as a function of the complex variable $\omega$. In the region $\text{im } \omega < \sigma_0$, however, $\varphi(\omega, x)$ is to be treated as an analytical continuation, and here it has singularities, of course.
 
 The inverse expression for $\psi(t, x)$ in terms of its Fourier transform is
-\[\psi(t, x) = \int_{x+\ii \omega t}^{x+\ii \omega t} \e^{-\ii \omega t} \varphi(\omega, x) \frac{\dd \omega}{2\pi},\tag{62.2}\]
+\[\psi(t, x) = \int_{-\infty+\ii\sigma}^{\infty+\ii\sigma} \e^{-\ii \omega t} \varphi(\omega, x) \frac{\dd \omega}{2\pi},\tag{62.2}\]
 with $\sigma > \sigma_0$, so that the contour of integration (which we shall call the $\omega$-contour) passes above all singularities of $\varphi(\omega, x)$ in the upper half-plane of $\omega$.
 
 The function $\varphi(\omega, x)$ in turn can be expanded as a Fourier integral with respect to the coordinate $x$:
-\[\varphi(\omega, x) = \int_{-\infty}^{\infty} \psi_{\omega k}^{(+)} e^{\ii kx} \frac{\dd k}{2\pi}; \quad ((2.3))\]
+\[\varphi(\omega, x) = \int_{-\infty}^{\infty} \psi_{\omega k}^{(+)} \e^{\ii kx} \frac{\dd k}{2\pi};\tag{62.3}\]
 for brevity, the suffix in $k_x$ is omitted.
 
 The function $\psi_{\omega k}^{(+)}$ is obtained in each specific case by solving the linearized ``equations of motion'' of the system concerned:

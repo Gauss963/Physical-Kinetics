@@ -1068,13 +1068,13 @@ where $\mathbf n=\mathbf r/r$; the additive constant in $\mathbf v$ is omitted, 
 their values are
 \[a = b/R^2 = -3\kappa_2 R\mu/2(\kappa_1 + 2\kappa_2).\]
 The force on the sphere is
-\[F = 8\pi a \eta A = -12\pi\eta\mu R\kappa_2 \nabla T / (\kappa_1 + 2\kappa_2).\]
+\[\mathbf F = 8\pi a \eta\mathbf A = -12\pi\eta\mu R\kappa_2 \nabla T / (\kappa_1 + 2\kappa_2).\]
 For the surface effects considered in these Problems to be in fact small compared with the volume effects, the temperature must vary only slightly over the radius of the tube in Problems 1 and 2, and over the radius of the sphere in Problem 3.
 
 \problem Two vessels joined by a long tube contain gas at the same temperature and at pressures $P_1$ and $P_2$. Determine the heat flux between the vessels which accompanies Poiseuille flow in the tube (the \emph{mechano-caloric effect}).
 
 \solution According to (14.14) and (14.16), the heat flux along the walls of the tube is
-\[q' = 2\pi R q'_{\text{wat}} = 2\pi R T \eta \mu \dd V/\dd r.\]
+\[q' = 2\pi R q'_{\text{surf}} = 2\pi R T \eta \mu \dd V/\dd r.\]
 From the condition of mechanical equilibrium of the liquid in a steady flow, we have
 \[2\pi R \eta \dd V/\dd r = \pi R^2 \dd P/\dd x = \pi R^2 (P_2 - P_1)/L.\]
 Hence, finally,
@@ -1086,48 +1086,48 @@ The phenomena discussed in \S{}14 are no more than correction effects associated
 In the general case of any $l/L$, it is in principle necessary to solve the transport equation with specified boundary conditions on solid surfaces in contact with the gas. These conditions depend on the interaction between the gas molecules and the surface, and relate the distribution function for particles incident on the surface to that for particles leaving it. If this interaction amounts to scattering of molecules without chemical transformation, ionization, or absorption by the surface, it is described by the probability $w(\Gamma', \Gamma) \dd \Gamma'$ that a molecule with given values of $\Gamma$ strikes the surface and is reflected into a given range $\dd \Gamma'$; the function $w$ is normalized by the condition
 \[\int w(\Gamma', \Gamma) \dd \Gamma' = 1.\tag{15.1}\]
 With this function, the boundary condition for the distribution function $f(\Gamma)$ becomes
-\[\int_{n \cdot v < 0} w(\Gamma', \Gamma) n \cdot v f(\Gamma) \dd \Gamma = -n \cdot v' f(\Gamma') \quad \text{with} \quad n \cdot v' > 0.\tag{15.2}\]
+\[\int_{\mathbf n\cdot\mathbf v < 0} w(\Gamma', \Gamma) \mathbf n\cdot\mathbf v f(\Gamma) \dd \Gamma = -\mathbf n\cdot\mathbf v' f(\Gamma') \quad \text{with} \quad \mathbf n\cdot\mathbf v' > 0.\tag{15.2}\]
 % Source PDF 66
 \origpage{57}%
 The integral on the left multiplied by $\dd \Gamma'$ is the number of molecules incident on unit area of the surface per unit time and scattered into a given range $\dd \Gamma'$; the integration is taken over the range of values of $\Gamma$ that corresponds to molecules moving towards the surface ($\mathbf{n}$ being a unit vector along the outward normal to the surface of the body). The expression on the right of (15.2) is the number of molecules leaving unit area of the surface per unit time. The values of $\Gamma'$ on each side of the equation must correspond to molecules moving away from the surface.
 
 In equilibrium, when the temperature of the gas is the same as that of the body, the distribution function must have the Boltzmann form for both the incident and the reflected particles. Hence it follows that the function $w$ must satisfy identically the equation
-\[\int_{\mathbf{n} \cdot \mathbf{v} = 0} w(\Gamma', \Gamma) \mathbf{n} \cdot \mathbf{v} e^{-\epsilon/T_1} \dd \Gamma = -\mathbf{n} \cdot \mathbf{v}' e^{-\epsilon/T_1},\tag{15.3}\]
+\[\int_{\mathbf{n} \cdot \mathbf{v} < 0} w(\Gamma', \Gamma) \mathbf{n} \cdot \mathbf{v} \e^{-\epsilon/T_1} \dd \Gamma = -\mathbf{n} \cdot \mathbf{v}' \e^{-\epsilon'/T_1},\tag{15.3}\]
 which is obtained by substituting in (15.2) $f(\Gamma) = \text{constant} \times \exp(-\epsilon/T_1)$, with $T_1$ the temperature of the body.
 
 In the general formulation described, the solution of the problem of highly rarefied gas flow is of course very difficult. The problem can, however, be more simply stated in the limiting case where the gas is so highly rarefied that $l/L \gg 1$.
 
 A large class of such problems relate to situations where a considerable mass of gas occupies a volume large compared with the dimensions $L$ of solid bodies immersed in the gas, and also compared with the mean free path $l$. Then collisions of molecules with solid surfaces are comparatively rare, and are unimportant relative to collisions between molecules. If the gas itself is in equilibrium, with temperature $T_2$, we can assume under these conditions that the equilibrium is not destroyed by the immersed body. There may be any temperature difference between the gas and the body. The same is true of the macroscopic velocities.
 
-Let $\tau = T_2 - T_1$ be the difference between the temperature of the gas and that of some part $\dd f$ of the surface of the body, and $\mathbf{V}$ the velocity of the gas relative to the body. For non-zero $\tau$ and $\mathbf{V}$ there is heat exchange between the gas and the body, and a force is exerted on the body by the gas. Let $q$ be the dissipative heat flux from the gas to the body, and let $\mathbf{F} - \mathbf{P}_n$ denote the force per unit area acting along the outward normal $\mathbf{n}$ at each point on the surface of the body. The second term here is the ordinary gas pressure; $\mathbf{F}$ is the additional force under consideration, due to $\tau$ and $\mathbf{V}$. The quantities $q$ and $\mathbf{F}$ are functions of $\tau$ and $\mathbf{V}$, and are zero when these are zero.
+Let $\tau = T_2 - T_1$ be the difference between the temperature of the gas and that of some part $\dd f$ of the surface of the body, and $\mathbf{V}$ the velocity of the gas relative to the body. For non-zero $\tau$ and $\mathbf{V}$ there is heat exchange between the gas and the body, and a force is exerted on the body by the gas. Let $q$ be the dissipative heat flux from the gas to the body, and let $\mathbf{F} - P\mathbf n$ denote the force per unit area acting along the outward normal $\mathbf{n}$ at each point on the surface of the body. The second term here is the ordinary gas pressure; $\mathbf{F}$ is the additional force under consideration, due to $\tau$ and $\mathbf{V}$. The quantities $q$ and $\mathbf{F}$ are functions of $\tau$ and $\mathbf{V}$, and are zero when these are zero.
 
-If $\tau$ and $\mathbf{V}$ are sufficiently small ($\tau$ with respect to the temperatures themselves of the gas and the solid, $\mathbf{V}$ with respect to the thermal velocity of the gas molecules), then $q$ and $\mathbf{F}$ can be expanded in powers of $\tau$ and $\mathbf{V}$ as far as the linear terms. Let $F_n$ and $V_n$ denote the components of $\mathbf{F}$ and $\mathbf{V}$ along the normal $\mathbf{n}$; $F_r$ and $\mathbf{u}_r$ their tangential parts, which are vectors having two independent components. Then the expansions mentioned are
-\[q = \alpha\tau + \beta V_n, \quad F_n = \gamma\tau + \delta V_n, \quad F_r = \theta V_r,\tag{15.4}\]
+If $\tau$ and $\mathbf{V}$ are sufficiently small ($\tau$ with respect to the temperatures themselves of the gas and the solid, $\mathbf{V}$ with respect to the thermal velocity of the gas molecules), then $q$ and $\mathbf{F}$ can be expanded in powers of $\tau$ and $\mathbf{V}$ as far as the linear terms. Let $F_n$ and $V_n$ denote the components of $\mathbf{F}$ and $\mathbf{V}$ along the normal $\mathbf{n}$; $\mathbf F_t$ and $\mathbf u_t$ their tangential parts, which are vectors having two independent components. Then the expansions mentioned are
+\[q = \alpha\tau + \beta V_n, \quad F_n = \gamma\tau + \delta V_n, \quad \mathbf F_t = \theta \mathbf V_t,\tag{15.4}\]
 where $\alpha, \beta, \gamma, \delta, \theta$ are constants (or rather functions of temperature and pressure), characteristic of any given gas and solid material. The ``scalar'' quantities $q$ and $F_n$
 % Source PDF 67
 \origpage{58}%
-cannot, by symmetry, contain terms linear in the vector $V_r$. For the same reason, the expansion of the vector $F_r$ does not contain terms linear in the ``scalars'' $\tau$ and $V_n$.
+cannot, by symmetry, contain terms linear in the vector $\mathbf V_t$. For the same reason, the expansion of the vector $\mathbf F_t$ does not contain terms linear in the ``scalars'' $\tau$ and $V_n$.
 
-The quantities $\alpha, \delta$ and $\theta$ are positive. For example, if the gas temperature exceeds the body temperature ($\tau > 0$), heat will pass from the gas to the body, and the corresponding part of the flux $q$ will be positive; hence $\alpha > 0$. Next, the forces $F_n$ and $F_r$ due to the gas flow relative to the body must be in the same direction as $V_n$ and $V_r$; hence $\delta > 0$ and $\theta > 0$. The sign of the coefficients $\beta$ and $\gamma$ does not follow from general thermodynamic considerations, although in practice they seem to be usually positive. There is a simple relation between them which is a consequence of the symmetry of the kinetic coefficients.
+The quantities $\alpha, \delta$ and $\theta$ are positive. For example, if the gas temperature exceeds the body temperature ($\tau > 0$), heat will pass from the gas to the body, and the corresponding part of the flux $q$ will be positive; hence $\alpha > 0$. Next, the forces $F_n$ and $\mathbf F_t$ due to the gas flow relative to the body must be in the same direction as $V_n$ and $\mathbf V_t$; hence $\delta > 0$ and $\theta > 0$. The sign of the coefficients $\beta$ and $\gamma$ does not follow from general thermodynamic considerations, although in practice they seem to be usually positive. There is a simple relation between them which is a consequence of the symmetry of the kinetic coefficients.
 
 To derive this relation, we calculate the time derivative of the total entropy of the system comprising the gas and the body in it. A quantity of heat $q \dd f$ is gained by the body from the gas in unit time through each surface element $\dd f$. The increment in the entropy $S_1$ of the body is
 \[\dot{S}_1 = \oint (q/T_1) \dd f,\]
 where the integration is over the whole surface of the body.
 
-To calculate the increase in the entropy of the gas, we take coordinates such that the gas is at rest at the position of the body; then the velocity of each point on the surface is $-V$. In order to demonstrate the required relation, we shall suppose that the shape of the body may vary during its motion; then the velocities $V$ of various points on its surface are arbitrary independent variables. From the thermodynamic relation $\dd E = T \dd S - P \dd V$, the change in the entropy of the gas per unit time is
-\[\dot{S}_2 = (\dot{E}_2 + P_2 \dot{V}_2)/T_2,\]
-quantities with the suffix 2 relating to the gas. The derivative $\dot{E}_2$ is, by the conservation of the total energy of the system, minus the change in the energy of the body. This change is made up of the quantity of heat $\oint q \dd f$ and the work $\oint -V \cdot (F - Pn) \dd f$ done on the body. Thus we find as the change in the energy of the gas
-\[\dot{E}_2 = \oint (-q + F_n V_n + F_r \cdot V_r - P_2 V_n) \dd f.\]
+To calculate the increase in the entropy of the gas, we take coordinates such that the gas is at rest at the position of the body; then the velocity of each point on the surface is $-\mathbf V$. In order to demonstrate the required relation, we shall suppose that the shape of the body may vary during its motion; then the velocities $\mathbf V$ of various points on its surface are arbitrary independent variables. From the thermodynamic relation $\dd E = T \dd S - P \dd V$, the change in the entropy of the gas per unit time is
+\[\dot{S}_2 = (\dot{E}_2 + P_2 \dot{\vol}_2)/T_2,\]
+quantities with the suffix 2 relating to the gas. The derivative $\dot{E}_2$ is, by the conservation of the total energy of the system, minus the change in the energy of the body. This change is made up of the quantity of heat $\oint q \dd f$ and the work $\oint -\mathbf V \cdot (\mathbf F - P\mathbf n) \dd f$ done on the body. Thus we find as the change in the energy of the gas
+\[\dot{E}_2 = \oint (-q + F_n V_n + \mathbf F_t \cdot \mathbf V_t - P_2 V_n) \dd f.\]
 The change in the gas volume is equal to minus the change in the volume of the body:
-\[\dot{V}_2 = \oint V_n \dd f.\]
+\[\dot{\vol}_2 = \oint V_n \dd f.\]
 The change in the entropy of the gas is therefore
-\[\dot{S}_2 = \frac{1}{T_2} \oint (-q + F_n V_n + F_r \cdot V_r) \dd f.\]
+\[\dot{S}_2 = \frac{1}{T_2} \oint (-q + F_n V_n + \mathbf F_t \cdot \mathbf V_t) \dd f.\]
 
 % Source PDF 68
 \origpage{59}%
 Adding the derivatives of $S_1$ and $S_2$, and then putting (for small $\tau$) $T_1 \approx T_2 \equiv T$, we finally have as the rate of change of the total entropy of the system
-\[\dot{S} = \int \left[ \frac{q\tau}{T^2} + \frac{F_n V_n}{T} + \frac{F_t \cdot V_t}{T} \right] \dd f.\tag{15.5}\]
-We take as the quantities $\dot{x}_1, \dot{x}_2, \dot{x}_3, \dot{x}_4$ in the general formulation of Onsager's principle (\S{}9) respectively $q, F_n$ and the two components of the vector $F_t$ at any given point on the surface of the body. To find the corresponding quantities $X_a$, we compare (15.5) with the general expression (9.3) for the rate of change of the entropy, and see that $X_1, X_2, X_3, X_4$ are respectively $-\tau/T^2, -V_n/T$ and the two components of the vector $-V_d/T$ at the same point. The kinetic coefficients (i.e.~those in the relations (9.1)) are
+\[\dot{S} = \int \left[ \frac{q\tau}{T^2} + \frac{F_n V_n}{T} + \frac{\mathbf F_t \cdot \mathbf V_t}{T} \right] \dd f.\tag{15.5}\]
+We take as the quantities $\dot{x}_1, \dot{x}_2, \dot{x}_3, \dot{x}_4$ in the general formulation of Onsager's principle (\S{}9) respectively $q, F_n$ and the two components of the vector $\mathbf F_t$ at any given point on the surface of the body. To find the corresponding quantities $X_a$, we compare (15.5) with the general expression (9.3) for the rate of change of the entropy, and see that $X_1, X_2, X_3, X_4$ are respectively $-\tau/T^2, -V_n/T$ and the two components of the vector $-\mathbf V_t/T$ at the same point. The kinetic coefficients (i.e.~those in the relations (9.1)) are
 \[\begin{aligned} \gamma_{11} &= \alpha T^2, \quad \gamma_{22} = \delta T, \quad \gamma_{33} = \gamma_{44} = \theta T, \\ \gamma_{12} &= \beta T, \quad \gamma_{21} = \gamma T^2. \end{aligned}\]
 The symmetry $\gamma_{12} = \gamma_{21}$ thus gives the required relation:
 \[\beta = \gamma T.\tag{15.6}\]
@@ -1139,14 +1139,14 @@ The energy flux from the gas to the body is given by the integral
 \[q = \int (\epsilon - \epsilon') |v_x| w(\Gamma', \Gamma) f(\Gamma) \dd \Gamma \dd \Gamma',\tag{15.7}\]
 taken over the ranges $v_x < 0, v'_x > 0$, since an amount of energy $\epsilon - \epsilon'$ is transferred to the wall at each collision of a molecule with the wall.
 
-Let us transform this expression by means of the principle of detailed balancing, according to which, in equilibrium, the number of transitions $\Gamma \rightarrow \Gamma'$ in the scattering of molecules by the wall is equal to the number of transitions $\Gamma'' \rightarrow \Gamma'$. This means that
-\[w(\Gamma', \Gamma) |v_x| \exp\left(\frac{\mu - \epsilon}{T_1}\right) = w(\Gamma'', \Gamma'') |v'_x| \exp\left(\frac{\mu - \epsilon'}{T_1}\right);\tag{15.8}\]
+Let us transform this expression by means of the principle of detailed balancing, according to which, in equilibrium, the number of transitions $\Gamma \rightarrow \Gamma'$ in the scattering of molecules by the wall is equal to the number of transitions $\Gamma^{\prime T} \rightarrow \Gamma^T$. This means that
+\[w(\Gamma', \Gamma) |v_x| \exp\left(\frac{\mu - \epsilon}{T_1}\right) = w(\Gamma^T, \Gamma^{\prime T}) |v'_x| \exp\left(\frac{\mu - \epsilon'}{T_1}\right);\tag{15.8}\]
 in equilibrium, the temperatures of the gas and the wall are equal.
 
 % Source PDF 69
 \origpage{60}%
 In (15.7) we rename the variables of integration: $\Gamma \rightarrow \Gamma^{\prime T}$, $\Gamma' \rightarrow \Gamma^T$. Half the sum of the two resulting expressions gives
-\[q = \frac{1}{2} \int (\epsilon - \epsilon') e^{\mu/T_2} [w(\Gamma', \Gamma) |v_x| e^{-d/T_2} - w(\Gamma^T, \Gamma^{\prime T}) |v'_x| e^{-\epsilon'/T_2}] \dd \Gamma \dd \Gamma'.\]
+\[q = \frac{1}{2} \int (\epsilon - \epsilon') \e^{\mu/T_2} [w(\Gamma', \Gamma) |v_x| \e^{-\epsilon/T_2} - w(\Gamma^T, \Gamma^{\prime T}) |v'_x| \e^{-\epsilon'/T_2}] \dd \Gamma \dd \Gamma'.\]
 Lastly, substituting $w(\Gamma^T, \Gamma^{\prime T})$ from (15.8) and then expanding the integrand in powers of the small difference $\tau = T_2 - T_1$, we find that $q = \alpha\tau$, where
 \[\alpha = \frac{1}{2T^2} \int (\epsilon - \epsilon')^2 |v_x| w(\Gamma', \Gamma) \exp\left(\frac{\mu - \epsilon(\Gamma)}{T}\right) \dd \Gamma \dd \Gamma' \quad (v_x < 0, \quad v'_x > 0);\tag{15.9}\]
 the subscript is omitted from the temperature $T_1 \approx T_2$.
@@ -1161,7 +1161,7 @@ From this, there follow the inequalities
 \origpage{61}%
 Let us consider the outflow of a highly rarefied gas from a small orifice with linear dimensions $L$. In the limit $l/L \gg 1$, this process is a very simple one. The molecules will leave the vessel independently, forming a molecular beam in which each molecule moves at the speed with which it reached the orifice. The number of molecules leaving the orifice per unit time is equal to the number of collisions per unit time between molecules and a surface with area $s$ equal to that of the orifice. The number of collisions per unit wall area is $P/(2\pi mT)^{1/2}$, where $P$ is the gas pressure and $m$ the mass of a molecule; see SP 1, \S{}39. Thus the mass of gas leaving per unit time is
 \[Q = sP\sqrt{(m/2\pi T)}.\tag{15.11}\]
-If two vessels containing gas are joined by an orifice, for $l \ll L$ in mechanical equilibrium the pressures $P_1$ and $P_2$ of the gases in the two vessels are equal, whatever their temperatures $T_1$ and $T_2$. If $l \gg L$, the condition of $n$-echanical equilibrium is that the numbers of molecules passing through the orifice in each direction are equal. By (15.11), this gives
+If two vessels containing gas are joined by an orifice, for $l \ll L$ in mechanical equilibrium the pressures $P_1$ and $P_2$ of the gases in the two vessels are equal, whatever their temperatures $T_1$ and $T_2$. If $l \gg L$, the condition of mechanical equilibrium is that the numbers of molecules passing through the orifice in each direction are equal. By (15.11), this gives
 \[P_1/\sqrt{T_1} = P_2/\sqrt{T_2}.\tag{15.12}\]
 Thus the pressures of rarefied gases in two communicating vessels will be different, and proportional to the square roots of the temperatures (the \emph{Knudsen effect}).
 
@@ -1185,19 +1185,19 @@ i.e.~the viscosity of a rarefied gas is likewise proportional to the pressure.
 \problem At the initial instant $t = 0$, a gas occupies the half-space $x < 0$. Neglecting collisions, determine the density distribution at subsequent instants.
 
 \solution If collisions are neglected, the transport equation reduces to
-\[\partial f / \partial t + v \cdot \partial f / \partial r = 0,\]
-the general solution being $f = f(r - vt, v)$. With the given initial condition, we have
-\[f_0 = f_0(v) \quad \text{for } v_x > x/l, \quad f = 0 \quad \text{for } v_x < x/l,\]
+\[\partial f / \partial t + \mathbf v \cdot \partial f / \partial\mathbf r = 0,\]
+the general solution being $f = f(\mathbf r - \mathbf v t,\mathbf v)$. With the given initial condition, we have
+\[f_0 = f_0(v) \quad \text{for } v_x > x/t, \quad f = 0 \quad \text{for } v_x < x/t,\]
 where $f_0$ is the Maxwellian distribution. The gas density is
-\[\begin{aligned} N(t, x) &= \int_{-\infty}^{\infty} \int_{-\infty}^x \int_{x/l}^x f_0(v) m^3 \dd v_x \dd v_y \dd v_z \\ &= \frac{1}{2} N_0 \left[ 1 - \Phi \left( \frac{x}{l} \sqrt{\frac{m}{2T}} \right) \right], \end{aligned}\]
+\[\begin{aligned} N(t, x) &= \int_{-\infty}^{\infty} \int_{-\infty}^\infty \int_{x/t}^\infty f_0(v) m^3 \dd v_x \dd v_y \dd v_z \\ &= \frac{1}{2} N_0 \left[ 1 - \Phi \left( \frac{x}{t} \sqrt{\frac{m}{2T}} \right) \right], \end{aligned}\]
 where
-\[\Phi(\xi) = \frac{2}{\sqrt{\pi}} \int_0^t e^{-y^2} \dd y,\]
+\[\Phi(\xi) = \frac{2}{\sqrt{\pi}} \int_0^t \e^{-y^2} \dd y,\]
 and $N_0$ is the initial density. Since collisions have been neglected, these formulae are actually valid only in the range $|x| \ll l$.
 
-\problem Determine the force acting on a sphere of radius $R$ moving in a rarefied gas with velocity $V$.
+\problem Determine the force acting on a sphere of radius $R$ moving in a rarefied gas with velocity $\mathbf V$.
 
 \solution The total resistance to the motion of the sphere is
-\[F = -(4\pi/3)VR^2(\delta + 2\theta).\]
+\[\mathbf F = -(4\pi/3)\mathbf V R^2(\delta + 2\theta).\]
 \problem Determine the speed of movement, in a rarefied gas, of a light plane disc whose sides are heated to different temperatures $T_1$ and $T_2$.
 
 \solution The speed $V$ of the disc (in the direction perpendicular to its plane) is found from the condition that the total forces acting on the two sides of zero. It moves with the cooler side forwards at a speed given (when $T_2 > T_1$) by
@@ -1225,14 +1225,14 @@ For $\beta$, in accordance with (15.6), $\beta_0 = P/4$.
 
 \problem The same as Problem 4, but for the coefficients $\delta$ and $\theta$.
 
-\solution We take coordinates in which the body is at rest and the gas moves with velocity $V$. The $x$-axis being normal to the surface and the $y$-plane containing $V$. The distribution function in these coordinates is
+\solution We take coordinates in which the body is at rest and the gas moves with velocity $\mathbf V$. The $x$-axis being normal to the surface and the $xy$-plane containing $\mathbf V$. The distribution function in these coordinates is
 \[f = \text{constant} \times \exp\left\{-\frac{\epsilon_{\text{int}}}{T} - \frac{m}{2T} [(v_x - V_x)^2 + (v_y - V_y)^2 + v_z^2]\right\}.\]
-With complete accommodation, the reflected molecules have a distribution function with $V = 0$; $\tau$ is assumed to be zero.
+With complete accommodation, the reflected molecules have a distribution function with $\mathbf V = 0$; $\tau$ is assumed to be zero.
 
 To calculate the tangential force $F_y$, we put $V_x = 0$. The total $y$-component of momentum contributed by molecules reaching the surface of the body is
-\[\int m v_y v_x \dd \Gamma = m V_y \int v_x \dd \Gamma = m V_y v_x\]
-the integration over $v_x$ being always from 0 to $\infty$. The $y$-component of momentum carried away by these molecules is zero. Thus $F_y = m v V_y$, and so
-\[\theta_0 = v m = P \sqrt{(m/2\pi T)}.\]
+\[\int m v_y v_x f \dd \Gamma = m V_y \int v_x f \dd \Gamma = m V_y \nu,\]
+the integration over $v_x$ being always from 0 to $\infty$. The $y$-component of momentum carried away by these molecules is zero. Thus $F_y = m \nu V_y$, and so
+\[\theta_0 = \nu m = P \sqrt{(m/2\pi T)}.\]
 Now let $V_x \neq 0$, $V_y = 0$. As far as the first order in $V_x$ we have
 \[f = f_0 + V_x (m v_x / T) f_0.\]
 
@@ -1248,15 +1248,15 @@ The normal force additional to the pressure is $F_x = \delta_0 V_x$, where
 \[\delta_0 = P \sqrt{\frac{m}{2\pi T}} (2 + \frac{1}{2}\pi) = \frac{1}{2}\theta_0(4 + \pi).\]
 \problem Assuming complete accommodation, determine the temperature of a plate moving in its own plane with speed $V$ in a rarefied gas.
 
-\solution Proceeding as in Problem 4, we have for the energy contributed $\nu(c_1 T_2 + \frac{1}{2}T_2 + \frac{1}{2}mV^2)$, and for that carried away $\nu T_1(c_1 + \frac{1}{2})$. Equating these gives
-\[T_1 - T_2 = mV^2/(2c_e + 1).\]
+\solution Proceeding as in Problem 4, we have for the energy contributed $\nu(c_v T_2 + \frac{1}{2}T_2 + \frac{1}{2}mV^2)$, and for that carried away $\nu T_1(c_v + \frac{1}{2})$. Equating these gives
+\[T_1 - T_2 = mV^2/(2c_v + 1).\]
 \problem Determine the quantity of gas flowing per unit time through the cross-section of a cylindrical tube of radius $R$ as a result of pressure and temperature gradients. The gas is so rarefied that the mean free path $l \gg R$.\fn{Gas flow of this type is called \emph{free-molecular flow}.} There is complete accommodation in collisions of molecules with the tube walls.
 
-\solution The speed distribution of the molecules reflected from the wall with complete accommodation is $v_x f \dd^3p$, where $f$ is the Maxwellian distribution function and the x-axis is perpendicular to the surface. If $\vartheta$ is the angle between the velocity of a molecule and the x-axis, we find that the distribution of the reflected molecules with respect to their directions of motion (whatever their speed) is
-\[(v/\pi) \cos \vartheta \dd o,\]
+\solution The speed distribution of the molecules reflected from the wall with complete accommodation is $v_x f \dd^3p$, where $f$ is the Maxwellian distribution function and the $x$-axis is perpendicular to the surface. If $\vartheta$ is the angle between the velocity of a molecule and the $x$-axis, we find that the distribution of the reflected molecules with respect to their directions of motion (whatever their speed) is
+\[(\nu/\pi) \cos \vartheta \dd o,\]
 this function being normalized so as to give $\nu$ on integration over all solid angles on one side of the plane.
 
-We take the z-axis along the axis of the tube, and the origin in the cross-section considered. Molecules last reflected from various parts of the tube surface pass through this cross-section. Of those scattered by an element $\dd f$ of the wall surface at a distance $z$, the ones that pass through the cross-section concerned are those reflected in directions lying in the solid angle subtended by this cross-section at the relevant point on the surface of the tube; their number is thus $\dd f \cdot \nu \int \cos \vartheta \dd o/\pi$, with integration over the angle range mentioned.
+We take the $z$-axis along the axis of the tube, and the origin in the cross-section considered. Molecules last reflected from various parts of the tube surface pass through this cross-section. Of those scattered by an element $\dd f$ of the wall surface at a distance $z$, the ones that pass through the cross-section concerned are those reflected in directions lying in the solid angle subtended by this cross-section at the relevant point on the surface of the tube; their number is thus $\dd f \cdot \nu \int \cos \vartheta \dd o/\pi$, with integration over the angle range mentioned.
 
 This integral is evidently the same for all points lying at the same distance from the cross-section concerned. The total number of molecules passing through this cross-section per unit time is therefore obtained by replacing $\dd f$ by the annular surface element $2\pi R \dd z$ and integrating along the whole length of the tube; multiplying also by the mass $m$ of a molecule, we get the mass flow rate of the gas through a cross-section of the tube:
 \[Q = 2mR \int \nu \left( \int \cos \vartheta \dd o \right) \dd z.\]
@@ -1265,8 +1265,8 @@ The number $\nu$, being a function of pressure and temperature, varies along the
 
 % Source PDF 74
 \origpage{65}%
-The integral containing $v(0)$ is evidently zero, and so
-\[Q = 2\pi R[\dd v/\dd z]_{z=0} \iint z \cos \vartheta \, \dd o \, \dd z.\]
+The integral containing $\nu(0)$ is evidently zero, and so
+\[Q = 2\pi R[\dd \nu/\dd z]_{z=0} \iint z \cos \vartheta \, \dd o \, \dd z.\]
 To carry out the integration, we take coordinates $r$ and $\varphi$ in the plane of the cross-section considered, $r$ being the distance of a variable point $A'$ from a fixed point $O$ on the circumference of the cross-section, and $\varphi$ the angle between $OA'$ and the radius of the cross-section (Fig.~3). A molecule
 \begin{figure}[htbp]
   \centering\input{figures/fig003}
@@ -1277,8 +1277,8 @@ reflected from the wall at a point $A$ on the same generator as $O$ and then pas
 The solid-angle element may be written
 \[\dd o = \frac{r \, \dd r \, \dd \varphi}{r^2 + z^2} \frac{z}{\sqrt{(r^2 + z^2)}},\]
 the area $r \, \dd r \, \dd \varphi$ is projected on the plane perpendicular to the line $AA'$, and the result is divided by the square of the length of that line. The integration is carried over the region $-\frac{1}{2}\pi \leq \varphi \leq \frac{1}{2}\pi$, $0 \leq r \leq 2R \cos \varphi$, $-\infty \leq z \leq \infty$, and the result is
-\[Q = (8\pi R^3/3) \dd v/\dd z.\]
-Finally, putting $v = P/\sqrt{(2\pi mT)}$, we obtain
+\[Q = (8\pi R^3/3) \dd \nu/\dd z.\]
+Finally, putting $\nu = P/\sqrt{(2\pi mT)}$, we obtain
 \[Q = \frac{4\pi R^3}{3L} \sqrt{(2\pi m)} \left( \frac{P_2}{\sqrt{T_2}} - \frac{P_1}{\sqrt{T_1}} \right),\]
 where the difference in parentheses is between the values of $P/\sqrt{T}$ over a length $L$ of the tube; the replacement of the derivative by the difference is allowable because $Q$, and therefore this derivative, are constant along the tube.
 
@@ -1286,13 +1286,13 @@ where the difference in parentheses is between the values of $P/\sqrt{T}$ over a
 
 \solution Let plane 1 (at temperature $T_1$) be at rest, and plane 2 be moving at speed $V$ in the $x$-direction, and let the $y$-direction be from plane 1 to plane 2. Molecules with speeds $v_y > 0$ and $v_y < 0$ are reflected from planes 1 and 2 respectively; with complete accommodation, their distribution functions are
 \[f = \frac{2N_1}{(2\pi mT_1)^{3/2}} \exp\left(-\frac{mv^2}{2T_1}\right) \quad \text{for } v_y > 0,\]
-\[f = \frac{2N_2}{(2\pi mT_2)^{3/2}} \exp\left(-\frac{m(v-V)^2}{2T_2}\right) \quad \text{for } v_y < 0,\]
+\[f = \frac{2N_2}{(2\pi mT_2)^{3/2}} \exp\left(-\frac{m(\mathbf v-\mathbf V)^2}{2T_2}\right) \quad \text{for } v_y < 0,\]
 % Source PDF 75
 \origpage{66}%
 where $N_1$ and $N_2$ are the corresponding number densities of particles; the total density $N = N_1 + N_2$. The condition of zero total flux in the y-direction gives
 \[N_1 \sqrt{T_1} = N_2 \sqrt{T_2}.\]
 A pressure $P = N_1 T_1 + N_2 T_2$ acts on each plane, and the frictional force per unit area is
-\[\begin{aligned} F_2 &= -F_1 = mV \int_{v_y > 0} v f \dd^3p \\ &= V N_2 \sqrt{2mT_2/\pi} \\ &= V N \sqrt{2m/\pi} (T_1 T_2)^{1/2} / (T_1^{1/2} + T_2^{1/2}). \end{aligned}\]
+\[\begin{aligned} F_2 &= -F_1 = mV \int_{v_y > 0} v_y f \dd^3p \\ &= V N_2 \sqrt{2mT_2/\pi} \\ &= V N \sqrt{2m/\pi} (T_1 T_2)^{1/2} / (T_1^{1/2} + T_2^{1/2}). \end{aligned}\]
 If $T_1 = T_2 \equiv T$, then
 \[F_2 = -F_1 = VP \sqrt{m/2\pi T}.\]
 in agreement with (15.15) and (15.16).
@@ -1303,14 +1303,14 @@ in agreement with (15.15) and (15.16).
 \[\kappa = \alpha_0 L = \frac{PL}{\sqrt{2\pi m T}} (c_v + \frac{1}{2}),\]
 in accordance with the estimate (15.14).
 
-\problem Determine the gas density on the axis behind a circular disc of radius $R \ll l$, moving in a gas with a velocity $-V$ much greater than the mean thermal speed $v_T$ of the atoms.
+\problem Determine the gas density on the axis behind a circular disc of radius $R \ll l$, moving in a gas with a velocity $-\mathbf V$ much greater than the mean thermal speed $v_T$ of the atoms.
 
-\solution When $V \gg v_T$, the particles reflected from the rear surface of the disc are unimportant (except for a narrow region near that surface; see below). The problem is a matter of the ``shadow'' of the disc in the incident flow. In coordinates for which the disc is at rest (and the gas is moving with velocity $V$), in the absence of the disc the distribution function would be
-\[f_0(v) = \frac{N_0}{(2\pi m T)^{1/2}} \exp \left\{ -\frac{m(v-V)^2}{2T} \right\}.\]
-In the presence of the disc, the number density of gas particles on the z-axis (Fig.~4) is
-\[N(z) = 2\pi \int_0^\infty \int_{\delta_0}^\pi f_0(v) p^2 \sin \vartheta d\vartheta \dd p.\]
-where $\vartheta$ is the angle between $v$ and the z-axis, and $\delta_0$ the angle subtended by the radius of the disc at the point of observation on the z-axis ($\tan \delta_0 = R/z$; particles with $\vartheta < \delta_0$ are cut off by the disc). Integration, with the condition $V \gg v_T$, gives
-\[\begin{aligned} N(z) &= \frac{N_0}{V} \left( \frac{m}{2\pi T} \right)^{1/2} \int_0^\infty \exp \left\{ -\frac{m}{2T} [(v - V \cos \vartheta_0)^2 + V^2 \sin^2 \theta_0] \right\} v \dd v \\ &\approx N_0 \cos \vartheta_0 \exp \left\{ -\frac{mV^2}{2T} \sin^2 \vartheta_0 \right\} \\ &= N_0 \frac{z}{\sqrt{(R^2 + z^2)}} \exp \left\{ -\frac{mV^2}{2T} \frac{R^2}{R^2 + z^2} \right\}, \end{aligned}\]
+\solution When $V \gg v_T$, the particles reflected from the rear surface of the disc are unimportant (except for a narrow region near that surface; see below). The problem is a matter of the ``shadow'' of the disc in the incident flow. In coordinates for which the disc is at rest (and the gas is moving with velocity $\mathbf V$), in the absence of the disc the distribution function would be
+\[f_0(\mathbf v) = \frac{N_0}{(2\pi m T)^{1/2}} \exp \left\{ -\frac{m(\mathbf v-\mathbf V)^2}{2T} \right\}.\]
+In the presence of the disc, the number density of gas particles on the $z$-axis (Fig.~4) is
+\[N(z) = 2\pi \int_0^\infty \int_{\vartheta_0}^\pi f_0(\mathbf v) p^2 \sin \vartheta \dd\vartheta \dd p.\]
+where $\vartheta$ is the angle between $\mathbf v$ and the $z$-axis, and $\vartheta_0$ the angle subtended by the radius of the disc at the point of observation on the $z$-axis ($\tan \vartheta_0 = R/z$; particles with $\vartheta < \vartheta_0$ are cut off by the disc). Integration, with the condition $V \gg v_T$, gives
+\[\begin{aligned} N(z) &= \frac{N_0}{V} \left( \frac{m}{2\pi T} \right)^{1/2} \int_0^\infty \exp \left\{ -\frac{m}{2T} [(v - V \cos \vartheta_0)^2 + V^2 \sin^2 \vartheta_0] \right\} v \dd v \\ &\approx N_0 \cos \vartheta_0 \exp \left\{ -\frac{mV^2}{2T} \sin^2 \vartheta_0 \right\} \\ &= N_0 \frac{z}{\sqrt{(R^2 + z^2)}} \exp \left\{ -\frac{mV^2}{2T} \frac{R^2}{R^2 + z^2} \right\}, \end{aligned}\]
 where $N_0$ is the gas density far from the disc. The integration over $\dd p$ is carried out with the assumption that $\cos \vartheta_0 \gg v_T/V$; it can be shown that this inequality is also the condition for particles reflected from the rear face to be negligible.
 
 % Source PDF 76
@@ -1323,46 +1323,46 @@ where $N_0$ is the gas density far from the disc. The integration over $\dd p$ i
 
 Although the derivation of the transport equation given in \S{}3 is satisfactory from the physical point of view, there is considerable interest in ascertaining how the equation can be derived analytically from the mathematical formalism of the theory, i.e.~from the equations of motion of the gas particles. Such a derivation has been given by N. N. Bogolyubov (1946). The value of the method lies also in the fact that it affords a regular procedure for deriving in principle not only the Boltzmann equation but also the corrections to it, i.e.~the terms of higher orders in the small ``gaseousness parameter''---the ratio $(d/\bar{r})^3$, where $d$ is the molecular dimension (range of action of molecular forces) and $\bar{r}$ the mean distance between the molecules. The derivation given below relates to a monatomic gas in purely classical terms, i.e.~on the assumption that not only free motion but also collisions of the gas particles are describable by classical mechanics.
 
-We start from Liouville's theorem regarding the distribution function for the gas as a whole, as a system of $\mathcal{N}$ particles. This function, in 6.V-dimensional phase space, is denoted by $f^{(N)}(t, \tau_1, \tau_2, \dots, \tau_N)$, where $\tau_a$ is the set of coordinates and momentum components for the $a$th particle: $\tau_a = (\mathbf{r}_a, \mathbf{p}_a)$. The function is assumed normalized to unity:
-\[\int f^{(N)}(t, \tau_1, \tau_2, \dots, \tau_N) \dd \tau_1 \dots \dd \tau_N = 1, \quad \dd \tau_a = \dd^3 x_a \dd^3 p_a\]
-The ``one-particle'' distribution function which appears in the Boltzmann equation is obtained by integrating $f^{(N)}$ over all $\dd \tau_a$ but one:
-\[f^{(0)}(t, \tau_1) = \int f^{(N)} \dd \tau_2 \dots \dd \tau_N;\tag{16.1}\]
-the function $f^{(0)}$ also is normalized to unity, and we shall retain the notation $f$ (without superscript) for the distribution function normalized to the total number of particles: $f = \mathcal{N}f^{(0)}$.
+We start from Liouville's theorem regarding the distribution function for the gas as a whole, as a system of $\mathcal{N}$ particles. This function, in $6\mathcal N$-dimensional phase space, is denoted by $f^{(\mathcal N)}(t, \tau_1, \tau_2, \dots, \tau_{\mathcal N})$, where $\tau_a$ is the set of coordinates and momentum components for the $a$th particle: $\tau_a = (\mathbf{r}_a, \mathbf{p}_a)$. The function is assumed normalized to unity:
+\[\int f^{(\mathcal N)}(t, \tau_1, \tau_2, \dots, \tau_{\mathcal N}) \dd \tau_1 \dots \dd \tau_{\mathcal N} = 1, \quad \dd \tau_a = \dd^3 x_a \dd^3 p_a\]
+The ``one-particle'' distribution function which appears in the Boltzmann equation is obtained by integrating $f^{(\mathcal N)}$ over all $\dd \tau_a$ but one:
+\[f^{(1)}(t, \tau_1) = \int f^{(\mathcal N)} \dd \tau_2 \dots \dd \tau_{\mathcal N};\tag{16.1}\]
+the function $f^{(1)}$ also is normalized to unity, and we shall retain the notation $f$ (without superscript) for the distribution function normalized to the total number of particles: $f = \mathcal{N}f^{(1)}$.
 
 It has been noted in SP 1, \S{}3, that Liouville's theorem arises as a consequence of the equation of continuity in phase space which must be satisfied by the distribution function for a closed system:
-\[\frac{\partial f^{(N)}}{\partial t} + \sum_{a=1}^N \left\{ \frac{\partial}{\partial \mathbf{r}_a} (f^{(N)} \dot{\mathbf{r}}_a) + \frac{\partial}{\partial \mathbf{p}_a} (f^{(N)} \dot{\mathbf{p}}_a) \right\} = 0.\tag{16.2}\]
+\[\frac{\partial f^{(\mathcal N)}}{\partial t} + \sum_{a=1}^{\mathcal N} \left\{ \frac{\partial}{\partial \mathbf{r}_a} (f^{(\mathcal N)} \dot{\mathbf{r}}_a) + \frac{\partial}{\partial \mathbf{p}_a} (f^{(\mathcal N)} \dot{\mathbf{p}}_a) \right\} = 0.\tag{16.2}\]
 % Source PDF 77
 \origpage{68}%
 With Hamilton's equations
 \[\dot{\mathbf{r}}_a = \partial H / \partial \mathbf{p}_a, \quad \dot{\mathbf{p}}_a = -\partial H / \partial \mathbf{r}_a,\tag{16.3}\]
 this gives
-\[\frac{\partial f^{(N)}}{\partial t} + \sum_{a=1}^N \left\{ \frac{\partial f^{(N)}}{\partial \mathbf{r}_a} \cdot \dot{\mathbf{r}}_a + \frac{\partial f^{(N)}}{\partial \mathbf{p}_a} \cdot \dot{\mathbf{p}}_a \right\} = \frac{\dd f^{(N)}}{\dd t} = 0,\tag{16.4}\]
+\[\frac{\partial f^{(\mathcal N)}}{\partial t} + \sum_{a=1}^{\mathcal N} \left\{ \frac{\partial f^{(\mathcal N)}}{\partial \mathbf{r}_a} \cdot \dot{\mathbf{r}}_a + \frac{\partial f^{(\mathcal N)}}{\partial \mathbf{p}_a} \cdot \dot{\mathbf{p}}_a \right\} = \frac{\dd f^{(\mathcal N)}}{\dd t} = 0,\tag{16.4}\]
 where the $\dot{\mathbf{r}}_a \equiv \mathbf{v}_a$ and $\dot{\mathbf{p}}_a$ are assumed to be expressed in terms of $\tau_1, \tau_2, \dots$ by means of equations (16.3). Equation (16.4) expresses the content of Liouville's theorem.
 
 We write the Hamiltonian function for a monatomic gas in the form
-\[H = \sum_{a \leq N} \frac{p_a^L}{2m} + \sum_{b < a \leq N} U(|\mathbf{r}_a - \mathbf{r}_b|).\tag{16.5}\]
+\[H = \sum_{a \leq \mathcal N} \frac{p_a^2}{2m} + \sum_{b < a \leq \mathcal N} U(|\mathbf{r}_a - \mathbf{r}_b|).\tag{16.5}\]
 Here it is assumed that there is no external field, and that the interaction between the gas particles reduces to the sum of their pair interactions.\fn{The latter assumption constitutes a model, but it does not affect the result in the first approximation (which corresponds to the Boltzmann equation): in this approximation, only pair collisions of particles occur, in which other (non-pair) interactions play no part.} Equation (16.4) then becomes
-\[\frac{\partial f^{(N)}}{\partial t} + \sum_{a=1}^N \left\{ \frac{\partial f^{(N)}}{\partial \mathbf{r}_a} \cdot \mathbf{v}_a - \frac{\partial f^{(N)}}{\partial \mathbf{p}_a} \cdot \sum_{b < a} \frac{\partial U_{ab}}{\partial \mathbf{r}_a} \right\} = 0,\tag{16.6}\]
+\[\frac{\partial f^{(\mathcal N)}}{\partial t} + \sum_{a=1}^{\mathcal N} \left\{ \frac{\partial f^{(\mathcal N)}}{\partial \mathbf{r}_a} \cdot \mathbf{v}_a - \frac{\partial f^{(\mathcal N)}}{\partial \mathbf{p}_a} \cdot \sum_{b < a} \frac{\partial U_{ab}}{\partial \mathbf{r}_a} \right\} = 0,\tag{16.6}\]
 where $U_{ab}$ ($a \neq b$) denotes $U(|\mathbf{r}_a - \mathbf{r}_b|)$.
 
-Let us now integrate this equation over $\dd \tau_2 \dots \dd \tau_v$. Then, of all the terms in the sum in (16.6), only those remain which involve differentiation with respect to $\mathbf{p}_1$ or $\mathbf{r}_1$; the integrals of the other terms are transformed into integrals over infinite surfaces in momentum or coordinate space, and are zero. Thus we have
+Let us now integrate this equation over $\dd \tau_2 \dots \dd \tau_{\mathcal N}$. Then, of all the terms in the sum in (16.6), only those remain which involve differentiation with respect to $\mathbf{p}_1$ or $\mathbf{r}_1$; the integrals of the other terms are transformed into integrals over infinite surfaces in momentum or coordinate space, and are zero. Thus we have
 \[\frac{\partial f^{(1)}(t, \tau_1)}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f^{(1)}(t, \tau_1)}{\partial \mathbf{r}_1} = \mathcal{N} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial f^{(2)}(t, \tau_1, \tau_2)}{\partial \mathbf{p}_1} \dd \tau_2,\tag{16.7}\]
 where $f^{(2)}$ is the two-particle distribution function normalized to unity, i.e.~the integral
-\[f^{(2)}(t, \tau_1, \tau_2) = \int f^{(N)} \dd \tau_3 \dots \dd \tau_v;\tag{16.8}\]
+\[f^{(2)}(t, \tau_1, \tau_2) = \int f^{(\mathcal N)} \dd \tau_3 \dots \dd \tau_{\mathcal N};\tag{16.8}\]
 the factor $\mathcal{N}$ in (16.7) takes account of terms that differ only in the nomenclature of the variables of integration; strictly speaking, the number of such terms is $\mathcal{N} - 1$, but this is very large and may be replaced by $\mathcal{N}$.
 
-Similarly, integrating (16.6) over $\dd \tau_3 \dots \dd \tau_N$, we obtain
-\[\begin{aligned} \frac{\partial f^{(2)}}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f^{(2)}}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial f^{(2)}}{\partial \mathbf{r}_2} - \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial f^{(2)}}{\partial \mathbf{p}_1} - \frac{\partial U_{13}}{\partial \mathbf{r}_2} \cdot \frac{\partial f^{(2)}}{\partial \mathbf{p}_2} \\ = \mathcal{N} \int \left[ \frac{\partial f^{(3)}}{\partial \mathbf{p}_1} \cdot \frac{\partial U_{13}}{\partial \mathbf{r}_1} + \frac{\partial f^{(3)}}{\partial \mathbf{p}_2} \cdot \frac{\partial U_{23}}{\partial \mathbf{r}_2} \right] \dd \tau_3, \end{aligned}\tag{16.9}\]
+Similarly, integrating (16.6) over $\dd \tau_3 \dots \dd \tau_{\mathcal N}$, we obtain
+\[\begin{aligned} \frac{\partial f^{(2)}}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f^{(2)}}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial f^{(2)}}{\partial \mathbf{r}_2} - \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial f^{(2)}}{\partial \mathbf{p}_1} - \frac{\partial U_{12}}{\partial \mathbf{r}_2} \cdot \frac{\partial f^{(2)}}{\partial \mathbf{p}_2} \\ = \mathcal{N} \int \left[ \frac{\partial f^{(3)}}{\partial \mathbf{p}_1} \cdot \frac{\partial U_{13}}{\partial \mathbf{r}_1} + \frac{\partial f^{(3)}}{\partial \mathbf{p}_2} \cdot \frac{\partial U_{23}}{\partial \mathbf{r}_2} \right] \dd \tau_3, \end{aligned}\tag{16.9}\]
 where $f^{(3)}(t, \tau_1, \tau_2, \tau_3)$ is the three-particle distribution function.
 
 % Source PDF 78
 \origpage{69}%
 Continuing in this way, we should obtain an almost infinite ($\mathcal{N}$ being very large) sequence of equations, each expressing $f^{(n)}$ in terms of $f^{(n+1)}$. All these equations are exact in the sense that no assumption has been made in them as to the rarefaction of the gas. To obtain a closed set of equations, the series has to be terminated in some way by making use of the condition that the gas is rarefied. In particular, the first approximation in this method corresponds to terminating the series already at the first equation, (16.7), in which the two-particle function $f^{(2)}$ is expressed approximately in terms of $f^{(1)}$. This is done by using the rarefaction of the gas, by means of equation (16.9).
 
-Returning to this equation, we shall first of all show that the integral on the right-hand side is small. The function $U(r)$ is noticeably different from zero only within the range of action of the forces, i.e.~when $r \leq d$. Hence, in both parts of the integral in (16.9), the integrations over coordinates are in practice only over the region $|r_3 - r_1| \leq d$ or $|r_3 - r_2| \leq d$, i.e.~over a volume $\sim \dd^3$. Since in an integration over the whole volume of the gas, $\mathcal{V} \sim \mathcal{N}r^3$, we should have $\int f^{(3)} \dd \tau_3 = f^{(2)}$, we obtain the estimate
-\[\mathcal{N} \int \frac{\partial f^{(3)}}{\partial p_1} \cdot \frac{\partial U_{13}}{\partial r_1} \dd \tau_3 \sim \frac{\partial U(r)}{\partial r} \frac{\partial f^{(2)}}{\partial p_1} \frac{\dd^3}{r^3}.\]
-From this we see that the right-hand side of (16.9) is small in the ratio $(d/\bar{r})^3$ relative to the terms containing $\partial U/\partial r$ on the left-hand side, and may therefore be neglected. The terms on the left constitute the total derivative $\dd f^{(2)}/\dd t$, in which $r_1, r_2, p_1, p_2$ are regarded as functions of time which satisfy the equations of motion (16.3) with the two-body Hamiltonian
-\[H = \frac{p_1^2}{2m} + \frac{p_2^2}{2m} + U(|r_1 - r_2|).\]
+Returning to this equation, we shall first of all show that the integral on the right-hand side is small. The function $U(r)$ is noticeably different from zero only within the range of action of the forces, i.e.~when $r \leq d$. Hence, in both parts of the integral in (16.9), the integrations over coordinates are in practice only over the region $|\mathbf r_3 - \mathbf r_1| \leq d$ or $|\mathbf r_3 - \mathbf r_2| \leq d$, i.e.~over a volume $\sim d^3$. Since in an integration over the whole volume of the gas, $\vol \sim \mathcal{N}\bar r^3$, we should have $\int f^{(3)} \dd \tau_3 = f^{(2)}$, we obtain the estimate
+\[\mathcal{N} \int \frac{\partial f^{(3)}}{\partial\mathbf p_1} \cdot \frac{\partial U_{13}}{\partial \mathbf r_1} \dd \tau_3 \sim \frac{\partial U(r)}{\partial r} \frac{\partial f^{(2)}}{\partial\mathbf p_1} \frac{d^3}{\bar r^3}.\]
+From this we see that the right-hand side of (16.9) is small in the ratio $(d/\bar{r})^3$ relative to the terms containing $\partial U/\partial r$ on the left-hand side, and may therefore be neglected. The terms on the left constitute the total derivative $\dd f^{(2)}/\dd t$, in which $\mathbf r_1, \mathbf r_2, \mathbf p_1, \mathbf p_2$ are regarded as functions of time which satisfy the equations of motion (16.3) with the two-body Hamiltonian
+\[H = \frac{p_1^2}{2m} + \frac{p_2^2}{2m} + U(|\mathbf r_1 - \mathbf r_2|).\]
 Thus we have
 \[\dd f^{(2)}(t, \tau_1, \tau_2)/\dd t = 0. \tag{16.10}\]
 So far, all the transformations of the equations have been purely mechanical ones. To derive the transport equation, of course, some statistical assumption is also necessary. This may be formulated as the statistical independence of each pair of colliding particles, which has essentially been assumed in deriving the transport equation in \S{}3 (where the collision probability was written in the form (2.1), proportional to the product $ff_1$). In the method under consideration, this statement acts as the initial condition for the differential equation (16.10). It creates the asymmetry in relation to the two directions of time, and as a result the irreversible transport equation is derived from the equations of mechanics invariant under time reversal. The correlation between the positions and the momenta of the gas particles arises only as a result of their collisions and extends to distances $\sim d$. Thus the assumption of the statistical independence of colliding particles is also the source of the fundamental limitations as regards the distances and time intervals allowed by the transport equation, already discussed in \S{}3.
@@ -1380,7 +1380,7 @@ where
 Only the range $|\mathbf{r}_2 - \mathbf{r}_1| \sim d$, i.e.~the region in which the collision occurs, is important in the integral (16.12). In this range, however, we can neglect (in the first approximation, which is being considered here) the coordinate dependence of $f$, which varies appreciably only over distances $L$, the characteristic dimensions of the problem, which are certainly large in comparison with $d$. The final form of the collision integral will therefore be unaltered if, in order to simplify somewhat the analysis and the formulae, we take the case of spatial homogeneity, i.e.~assume that $f$ is independent of the coordinates. It may be noted immediately that the explicit time dependence through $\mathbf{r}_{10}(t)$ and $\mathbf{r}_{20}(t)$ then disappears from the functions $f(t_0, \mathbf{p}_{10})$ and $f(t_0, \mathbf{p}_{20})$.
 
 We can transform the integrand in (16.12) by using the fact that the expression in the braces is an integral of the motion (and appeared as such in (16.11)); independently of this, it is obvious that $\mathbf{p}_{10}$ and $\mathbf{p}_{20}$, the values of the momenta at a fixed instant $t_0$, are by definition integrals of the motion. Using also the fact mentioned above that they contain no explicit dependence on the time $t$, we have
-\[\frac{\dd }{\dd t} f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20}) = \left( \mathbf{v}_1 \cdot \frac{\partial}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial}{\partial \mathbf{r}_2} - \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} - \frac{\partial U_{12}}{\partial \mathbf{r}_2} \cdot \frac{\partial}{\partial \mathbf{p}_2} \right) f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20}) = 0.\tag{16.13}\]
+\[\begin{aligned}&\frac{\dd }{\dd t} f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20})\\&\quad = \left( \mathbf{v}_1 \cdot \frac{\partial}{\partial \mathbf{r}_1} + \mathbf{v}_2 \cdot \frac{\partial}{\partial \mathbf{r}_2}\right.\\&\qquad\left. - \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} - \frac{\partial U_{12}}{\partial \mathbf{r}_2} \cdot \frac{\partial}{\partial \mathbf{p}_2} \right) f(t_0, \mathbf{p}_{10})f(t_0, \mathbf{p}_{20}) = 0.\end{aligned}\tag{16.13}\]
 % Source PDF 80
 \origpage{71}%
 From this, we express the derivative with respect to $\mathbf{p}_1$ in terms of those with respect to $\mathbf{r}_1, \mathbf{r}_2$ and $\mathbf{p}_2$, and substitute in (16.12). The term containing the derivative $\partial/\partial\mathbf{p}_2$ disappears when the integral is transformed to a surface integral in momentum space. We then find
@@ -1408,9 +1408,9 @@ To find the first correction terms to the Boltzmann equation, we must go back to
 
 In the first approximation, the sequence of equations was terminated at the second equation, which relates $f^{(2)}$ and $f^{(3)}$. In the second approximation, we must go to the third equation, which relates $f^{(3)}$ and $f^{(4)}$, omitting the $f^{(4)}$ terms in the same way as the $f^{(3)}$ terms were omitted in (16.9) in the first approximation. The equation then becomes
 \[\dd f^{(3)}(t, \tau_1, \tau_2, \tau_3)/\dd t = 0,\tag{17.1}\]
-corresponding to the earlier equation (16.10) for $f^{(2)}$; the variables $\tau_1, \tau_2, \tau_3$ in (17.1) are assumed to vary with time according to the equations of motion in the three-body problem; a pair interaction between particles is again assumed.\fn{In contrast to the first approximation (cf.~the first footnote to \S{}16), this assumption now places some limitations on the generality of the treatment, since in three-body collisions there could be an effect of three-body interactions, i.e.~terms of the form $U(r_2 - r_1, r_3 - r_1)$ in the Hamiltonian, which do not reduce to pair interactions.} With the statistical independence of the particles before the collision, the solution of (17.1) is
+corresponding to the earlier equation (16.10) for $f^{(2)}$; the variables $\tau_1, \tau_2, \tau_3$ in (17.1) are assumed to vary with time according to the equations of motion in the three-body problem; a pair interaction between particles is again assumed.\fn{In contrast to the first approximation (cf.~the first footnote to \S{}16), this assumption now places some limitations on the generality of the treatment, since in three-body collisions there could be an effect of three-body interactions, i.e.~terms of the form $U(\mathbf r_2 - \mathbf r_1, \mathbf r_3 - \mathbf r_1)$ in the Hamiltonian, which do not reduce to pair interactions.} With the statistical independence of the particles before the collision, the solution of (17.1) is
 \[f^{(3)}(t, \tau_1, \tau_2, \tau_3) = f^{(1)}(t_0, \tau_{10})f^{(1)}(t_0, \tau_{20})f^{(1)}(t_0, \tau_{30}).\tag{17.2}\]
-The quantities $t_0, \tau_{a0}$ ($a = 1, 2, 3$) here have the same sense as in (16.11); $\tau_{a0} = \tau_{a0}(t, t_0, \tau_1, \tau_2, \tau_3)$ are the values of the coordinates and momenta which the particles must have at the instant $t_0$ in order to reach the specified points $\tau_1, \tau_2, \tau_3$ in phase space at the instant $t$. The only difference from (16.11) is that $\tau_{a0} = (r_{a0}, \mathbf{p}_{a0})$ are now
+The quantities $t_0, \tau_{a0}$ ($a = 1, 2, 3$) here have the same sense as in (16.11); $\tau_{a0} = \tau_{a0}(t, t_0, \tau_1, \tau_2, \tau_3)$ are the values of the coordinates and momenta which the particles must have at the instant $t_0$ in order to reach the specified points $\tau_1, \tau_2, \tau_3$ in phase space at the instant $t$. The only difference from (16.11) is that $\tau_{a0} = (\mathbf r_{a0}, \mathbf{p}_{a0})$ are now
 % Source PDF 82
 \origpage{73}%
 the initial coordinates and momenta in a \emph{three-body} problem, which will be supposed solved in principle.\fn{In practice, of course, an analytical solution of the three-body problem can be given only in a few cases such as that of hard spheres.}
@@ -1432,14 +1432,14 @@ The two-particle distribution $f^{(2)}$ is obtained by integrating the function 
 \[f^{(1)}(t, \tau_1) = \int f^{(3)}(t, \tau_1, \tau_2, \tau_3) \dd \tau_2 \dd \tau_3.\tag{17.8}\]
 % Source PDF 83
 \origpage{74}%
-The object of the subsequent calculation is to eliminate $\tilde{f}^{(1)}$ from these two equations, with $f^{(3)}$ from (17.5), and so express $f^{(2)}$ with the necessary accuracy in terms of $f^{(1)}$. Then, substituting this expression in (16.7), which is itself exact, we arrive at the transport equation sought.
+The object of the subsequent calculation is to eliminate $\bar{f}^{(1)}$ from these two equations, with $f^{(3)}$ from (17.5), and so express $f^{(2)}$ with the necessary accuracy in terms of $f^{(1)}$. Then, substituting this expression in (16.7), which is itself exact, we arrive at the transport equation sought.
 
 To carry out this programme, we first of all transform the integral (17.8), expressing the operator $\hat{S}_{123}$ in (17.5) in terms of $\hat{G}_{123}$ by (17.4). With the equations
-\[\begin{aligned} \int \tilde{f}^{(1)}(t, t_0, \tau) \dd \tau &= \int f^{(1)}(t_0, \tau) \dd \tau = 1, \\ \int \hat{S}_{12} \tilde{f}^{(1)}(t, t_0, \tau_1) \tilde{f}^{(1)}(t, t_0, \tau_2) \dd \tau_1 \dd \tau_2 &= 1, \end{aligned}\]
+\[\begin{aligned} \int \bar{f}^{(1)}(t, t_0, \tau) \dd \tau &= \int f^{(1)}(t_0, \tau) \dd \tau = 1, \\ \int \hat{S}_{12} \bar{f}^{(1)}(t, t_0, \tau_1) \bar{f}^{(1)}(t, t_0, \tau_2) \dd \tau_1 \dd \tau_2 &= 1, \end{aligned}\]
 which are obvious from the conservation of the total number of molecules, we obtain
-\[\begin{aligned} f^{(1)}(t, \tau_1) &= \tilde{f}^{(1)}(t, t_0, \tau_1) + 2 \int \{(\hat{S}_{12} - 1) \tilde{f}^{(1)}(t, t_0, \tau_1) \tilde{f}^{(1)}(t, t_0, \tau_2)\} \dd \tau_2 \\ &\quad + \int \{\hat{G}_{123} \tilde{f}^{(1)}(t, t_0, \tau_1) \tilde{f}^{(1)}(t, t_0, \tau_2) \tilde{f}^{(1)}(t, t_0, \tau_3)\} \dd \tau_2 \dd \tau_3. \end{aligned}\tag{17.9}\]
-This equation can be solved for $\tilde{f}^{(1)}$ by successive approximation, bearing in mind that $\hat{S}_{12} \sim 1$ is of the first order of smallness, and $\hat{G}_{123}$ of the second order; compare the estimate of the right-hand side of (16.9). In the zero-order approximation, $\tilde{f}^{(1)}(t, t_0, \tau_1) = f^{(1)}(t, \tau_1)$. In the next two approximations,
-\[\begin{aligned} \tilde{f}^{(1)}(t, t_0, \tau_1) &= f^{(1)}(t, \tau_1) - 2 \int \{(\hat{S}_{12} - 1) f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2)\} \dd \tau_2 \\ &\quad - \int \{\hat{G}_{123} - 4(\hat{S}_{12} - 1)(\hat{S}_{13} + \hat{S}_{23} - 2) f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) f^{(1)}(t, \tau_3)\} \dd \tau_2 \dd \tau_3. \end{aligned}\]
+\[\begin{aligned} f^{(1)}(t, \tau_1) &= \bar{f}^{(1)}(t, t_0, \tau_1) + 2 \int \{(\hat{S}_{12} - 1) \bar{f}^{(1)}(t, t_0, \tau_1) \bar{f}^{(1)}(t, t_0, \tau_2)\} \dd \tau_2 \\ &\quad + \int \{\hat{G}_{123} \bar{f}^{(1)}(t, t_0, \tau_1) \bar{f}^{(1)}(t, t_0, \tau_2) \bar{f}^{(1)}(t, t_0, \tau_3)\} \dd \tau_2 \dd \tau_3. \end{aligned}\tag{17.9}\]
+This equation can be solved for $\bar{f}^{(1)}$ by successive approximation, bearing in mind that $\hat{S}_{12} - 1$ is of the first order of smallness, and $\hat{G}_{123}$ of the second order; compare the estimate of the right-hand side of (16.9). In the zero-order approximation, $\bar{f}^{(1)}(t, t_0, \tau_1) = f^{(1)}(t, \tau_1)$. In the next two approximations,
+\[\begin{aligned} \bar{f}^{(1)}(t, t_0, \tau_1) &= f^{(1)}(t, \tau_1) - 2 \int \{(\hat{S}_{12} - 1) f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2)\} \dd \tau_2 \\ &\quad - \int \{\hat{G}_{123} - 4(\hat{S}_{12} - 1)(\hat{S}_{13} + \hat{S}_{23} - 2) f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) f^{(1)}(t, \tau_3)\} \dd \tau_2 \dd \tau_3. \end{aligned}\]
 It now remains to substitute this expression in (17.5) and then in (17.7), retaining only the terms that are not above the second order of smallness, $\sim (\hat{S}_{12} - 1)^2$ or $\sim \hat{G}_{123}$. The final result is
 \[f^{(2)}(t, \tau_1, \tau_2) = \hat{S}_{12} f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) + \int \{\hat{R}_{123} f^{(1)}(t, \tau_1) f^{(1)}(t, \tau_2) f^{(1)}(t, \tau_3)\} \dd \tau_3,\tag{17.10}\]
 where
@@ -1448,7 +1448,7 @@ It should be emphasized that the order of the $S$ operators in their products is
 
 % Source PDF 84
 \origpage{75}%
-Next, substituting (17.10) in (16.7) and changing everywhere from the functions $f^{(i)}$ to $f = \mathcal{N}f^{(i)}$, we have the transport equation in the form\fn{The way to derive the correction terms to the Boltzmann equation was pointed out by N. N. Bogolyubov (1946). These terms were first brought to their final form by M. S. Green (1956).}
+Next, substituting (17.10) in (16.7) and changing everywhere from the functions $f^{(1)}$ to $f = \mathcal{N}f^{(1)}$, we have the transport equation in the form\fn{The way to derive the correction terms to the Boltzmann equation was pointed out by N. N. Bogolyubov (1946). These terms were first brought to their final form by M. S. Green (1956).}
 \[\frac{\partial f(t, \tau_1)}{\partial t} + \mathbf{v}_1 \cdot \frac{\partial f(t, \tau_1)}{\partial \mathbf{r}_1} = C^{(2)}(f) + C^{(3)}(f),\tag{17.12}\]
 where
 \[C^{(2)}(f(t, \tau_1)) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{\hat{S}_{12}f(t, \tau_1)f(t, \tau_2)\} \dd \tau_2,\tag{17.13}\]
@@ -1465,15 +1465,15 @@ in powers of $\mathbf{r}_2 - \mathbf{r}_1$ as far as the first-order terms, we o
 \[C^{(2)}(f) = C_0^{(2)}(f) + C_1^{(2)}(f),\tag{17.15}\]
 where
 \[C_0^{(2)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{f(t, \mathbf{r}_1, \mathbf{p}_{10})f(t, \mathbf{r}_2, \mathbf{p}_{20})\} \dd \tau_2,\tag{17.16}\]
-\[\begin{aligned} C_1^{(2)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) &= \frac{1}{2} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \left\{ (\mathbf{r}_2 - \mathbf{r}_1) \cdot \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{10}) f(t, \mathbf{r}_2, \mathbf{p}_{20}) \right. \\ &\quad \left. + \left[ f(t, \mathbf{r}_1, \mathbf{p}_{10}) \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{20}) - f(t, \mathbf{r}_1, \mathbf{p}_{20}) \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{10}) \right] \cdot \hat{S}_{12}(\mathbf{r}_2 - \mathbf{r}_1) \right\} \dd \tau_2; \end{aligned}\tag{17.17}\]
+\[\begin{aligned} &C_1^{(2)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) \\&\quad= \frac{1}{2} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \left\{ (\mathbf{r}_2 - \mathbf{r}_1) \cdot \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{10}) f(t, \mathbf{r}_2, \mathbf{p}_{20}) \right. \\&\quad \left. + \left[ f(t, \mathbf{r}_1, \mathbf{p}_{10}) \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{20})\right.\right.\\&\qquad\left.\left. - f(t, \mathbf{r}_1, \mathbf{p}_{20}) \frac{\partial}{\partial \mathbf{r}_1} f(t, \mathbf{r}_1, \mathbf{p}_{10}) \right] \cdot \hat{S}_{12}(\mathbf{r}_2 - \mathbf{r}_1) \right\} \dd \tau_2; \end{aligned}\tag{17.17}\]
 the differentiation with respect to $\mathbf{r}_1$ is taken at constant $\mathbf{p}_{10}$ or $\mathbf{p}_{20}$.
 
 % Source PDF 85
 \origpage{76}%
-The integral (17.16) is the same as (16.12);\fn{It differs in that $\mathbf{l}_0$ is replaced by $\mathbf{l}$ in the arguments of the functions $f$, but the right-hand equation (16.13) is then still valid, since the dependences on $\mathbf{r}_1, \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2$ enter only through $\mathbf{p}_{10}$ and $\mathbf{p}_{20}$, which are integrals of the motion.} it has been shown in \S{}16 how this integral is reducible to the ordinary Boltzmann form by carrying out one of the three integrations with respect to spatial coordinates.
+The integral (17.16) is the same as (16.12);\fn{It differs in that $t_0$ is replaced by $t$ in the arguments of the functions $f$, but the right-hand equation (16.13) is then still valid, since the dependences on $\mathbf{r}_1, \mathbf{r}_2, \mathbf{p}_1, \mathbf{p}_2$ enter only through $\mathbf{p}_{10}$ and $\mathbf{p}_{20}$, which are integrals of the motion.} it has been shown in \S{}16 how this integral is reducible to the ordinary Boltzmann form by carrying out one of the three integrations with respect to spatial coordinates.
 
 Let us now consider the three-body collision integral (17.14). To include ``non-localness'' in this integral would be to go beyond the assumed accuracy, since the integral itself is a small correction. Hence, in the arguments of the three functions $f$, all the radius vectors $\mathbf{r}_1, \mathbf{r}_2, \mathbf{r}_3$ are to be taken as the same $\mathbf{r}_1$, and moreover we must assume that the operator $\hat{R}_{123}$ does not act on these variables at all:\fn{It should be stressed, to avoid misunderstanding, that these simplifications do not imply that the integrand no longer depends on $\mathbf{r}_2$ and $\mathbf{r}_3$; a dependence on these variables still occurs through the $S$ operators, which transform the momenta $\mathbf{p}_a$ into functions $\tilde{\mathbf{p}}_a(\mathbf{r}_1, \mathbf{r}_2, \mathbf{r}_3, \mathbf{p}_1, \mathbf{p}_2, \mathbf{p}_3)$.}
-\[C^{(3)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) = \frac{1}{N} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{ \hat{R}_{123} f(t, \mathbf{r}_1, \mathbf{p}_1) f(t, \mathbf{r}_1, \mathbf{p}_2) f(t, \mathbf{r}_1, \mathbf{p}_3) \} \dd \tau_2 \dd \tau_3.\tag{17.18}\]
+\[C^{(3)}(f(t, \mathbf{r}_1, \mathbf{p}_1)) = \frac{1}{\mathcal N} \int \frac{\partial U_{12}}{\partial \mathbf{r}_1} \cdot \frac{\partial}{\partial \mathbf{p}_1} \{ \hat{R}_{123} f(t, \mathbf{r}_1, \mathbf{p}_1) f(t, \mathbf{r}_1, \mathbf{p}_2) f(t, \mathbf{r}_1, \mathbf{p}_3) \} \dd \tau_2 \dd \tau_3.\tag{17.18}\]
 Let us next examine in somewhat more detail the structure of the operator $\hat{R}_{123}$, in order to elucidate the nature of the collision processes covered by the integral (17.18).
 
 First of all, the operator $\hat{R}_{123}$, like $\hat{G}_{123}$ in (17.4), is zero if any one of the three particles does not interact with the others. However, the processes for which $\hat{R}_{123} \neq 0$ include not only three-body collisions in the literal sense, but also combinations of several pair collisions.
@@ -1486,17 +1486,17 @@ In genuine three-body collisions, three particles come simultaneously into the `
 
 % Source PDF 86
 \origpage{77}%
-where the collision 1-3 would occur only if the path of particle 3 were unaffected by its collision with particle 2;\fn{Having regard to the sense of action of the S operators, we must follow the paths of the particles backwards in time.} for this process, $\hat{S}_{12} = \hat{S}_{12}\hat{S}_{23}$ but $\hat{S}_{13} \neq 1$, so that $\hat{R}_{12} = -\hat{S}_{12}\hat{S}_{13} + \hat{S}_{12}$.
+where the collision 1-3 would occur only if the path of particle 3 were unaffected by its collision with particle 2;\fn{Having regard to the sense of action of the S operators, we must follow the paths of the particles backwards in time.} for this process, $\hat{S}_{123} = \hat{S}_{12}\hat{S}_{23}$ but $\hat{S}_{13} \neq 1$, so that $\hat{R}_{123} = -\hat{S}_{12}\hat{S}_{13} + \hat{S}_{12}$.
 
 In the same kind of way as the integral $C_0^{(2)}$ was transformed in \S{}16, one of the six integrations with respect to coordinates in the three-body collision integral can be carried out; the interaction potential $U_{12}$ then no longer appears explicitly in the formulae.\fn{The transformation is carried out in a paper by M. S. Green (Physical Review 136, A905, 1964).}
 
 \section{The virial expansion of the kinetic coefficients}
 
-It was shown in \S{}\S{}7 and 8 that the thermal conductivity and the viscosity were independent of the gas density (or pressure) because only pair collisions of molecules were taken into account. For such collisions, the collision frequency, i.e.~the number of collisions undergone by a given molecule per unit time, is proportional to the density $N$, the mean free path $l \propto l/N$, and since $\eta$ and $\kappa$ are proportional to $Nl$ they are independent of $N$. The values $\eta_0$ and $\kappa_0$ thus obtained are, of course, only the first terms in expansions of these quantities in powers of the density, called \emph{virial expansions}. In the next approximation, there is already a density dependence in the form
+It was shown in \S{}\S{}7 and 8 that the thermal conductivity and the viscosity were independent of the gas density (or pressure) because only pair collisions of molecules were taken into account. For such collisions, the collision frequency, i.e.~the number of collisions undergone by a given molecule per unit time, is proportional to the density $N$, the mean free path $l \propto 1/N$, and since $\eta$ and $\kappa$ are proportional to $Nl$ they are independent of $N$. The values $\eta_0$ and $\kappa_0$ thus obtained are, of course, only the first terms in expansions of these quantities in powers of the density, called \emph{virial expansions}. In the next approximation, there is already a density dependence in the form
 \[\kappa = \kappa_0(1 + \alpha Nd^3), \quad \eta = \eta_0(1 + \beta Nd^3),\tag{18.1}\]
-where $d$ is a parameter of the order of molecular dimensions, and $\alpha$ and $\beta$ are dimensionless constants. These first corrections have a twofold origin reflected in the correction terms $C^{(3)}$ and $C_1^{(2)}$ in the transport equation. Three-body collisions (whose frequency is proportional to $N^3$) decrease the mean free path. The non-localness of the pair collisions makes possible a transfer of momentum and energy across a certain surface without its actually being crossed by the colliding particles: the particles approach to a distance $\sim d$ and then separate, remaining on opposite sides of the surface. This effect increases the momentum and energy fluxes.
+where $d$ is a parameter of the order of molecular dimensions, and $\alpha$ and $\beta$ are dimensionless constants. These first corrections have a twofold origin reflected in the correction terms $C^{(3)}$ and $C_1^{(2)}$ in the transport equation. Three-body collisions (whose frequency is proportional to $N^2$) decrease the mean free path. The non-localness of the pair collisions makes possible a transfer of momentum and energy across a certain surface without its actually being crossed by the colliding particles: the particles approach to a distance $\sim d$ and then separate, remaining on opposite sides of the surface. This effect increases the momentum and energy fluxes.
 
-The solution of the problem of thermal conduction or viscosity with the more accurate transport equation (17.12) is to be based on the procedure as already described in \S{}\S{}6-8. We seek the distribution function in the form $f = f_0(l + \chi/T)$, where $f_0$ is the local-equilibrium function, and $\chi/T \sim l/L$ is a small correction. The three-body collision integral $C^{(3)}$, like $C_0^{(2)}$, is zero for the function $f_0$. We must therefore retain the $\chi$ term in it, and so the integral $C^{(3)}$ is, relative to the Boltzmann integral $C^{(2)}$, a correction of relative order $\sim (d/\bar{r})^3$. In the integral $C_1^{(2)}$, however, which contains spatial derivatives of the distribution function, it is sufficient to take $f = f_0$, and in this sense the term $C_1^{(2)}$ should be taken to the left-hand side of the equation, where it gives a correction of the same relative order $\sim (d/\bar{r})^3$. Thus the two additional terms $C^{(3)}$ and $C_1^{(2)}$ in the transport equation give contributions of the same order.\fn{This argument clears up any misapprehension which might arise because the integral $C_1^{(2)}$ contains derivatives $\partial f / \partial r \sim f L$, which are not found in $C^{(3)}$, as a result of which the two terms might appear to give corrections of different orders of magnitude.}
+The solution of the problem of thermal conduction or viscosity with the more accurate transport equation (17.12) is to be based on the procedure as already described in \S{}\S{}6-8. We seek the distribution function in the form $f = f_0(1 + \chi/T)$, where $f_0$ is the local-equilibrium function, and $\chi/T \sim l/L$ is a small correction. The three-body collision integral $C^{(3)}$, like $C_0^{(2)}$, is zero for the function $f_0$. We must therefore retain the $\chi$ term in it, and so the integral $C^{(3)}$ is, relative to the Boltzmann integral $C_0^{(2)}$, a correction of relative order $\sim (d/\bar{r})^3$. In the integral $C_1^{(2)}$, however, which contains spatial derivatives of the distribution function, it is sufficient to take $f = f_0$, and in this sense the term $C_1^{(2)}$ should be taken to the left-hand side of the equation, where it gives a correction of the same relative order $\sim (d/\bar{r})^3$. Thus the two additional terms $C^{(3)}$ and $C_1^{(2)}$ in the transport equation give contributions of the same order.\fn{This argument clears up any misapprehension which might arise because the integral $C_1^{(2)}$ contains derivatives $\partial f / \partial r \sim f/L$, which are not found in $C^{(3)}$, as a result of which the two terms might appear to give corrections of different orders of magnitude.}
 
 % Source PDF 87
 \origpage{78}%
@@ -1508,11 +1508,11 @@ By making further corrections to the transport equation (arising from four-body 
 
 We take first the integral in (17.10), which determines the contribution of three-body collisions to the two-particle distribution function. The type of convergence of the integral is different for the different kinds of collision process covered by the operator $\hat{R}_{123}$. Let us use as an example the process as in Fig.~5b.
 
-The integration is over the phase volume $\dd \tau_3$ with given phase points $\tau_1$ and $\tau_2$. As the variable in the last integration we leave the distance $r_3$ of particle 3 (at time $t$) from the point where the collision 2--3 occurred. Before this last integration, the integrand will contain the following factors: (1) the volume element $r_3^2 \dd r_3$ for the variable $r_3$; (2) if we follow the motion of particle 3 backwards in time, it will be clear that the direction of its momentum $p_3$ must lie in a certain solid-angle element for the collision 3--2 to occur, namely the angle subtended by the region of collision at the distance $r_3$, giving a factor $\dd^2/r_3^2$; (3) another such factor arises from the further limitation on the possible directions of the momentum $p_3$ imposed by the condition that the ``recoiling'' particle 2 enters the sphere of collision with particle 1. Thus we get an integral of the form $\int \dd r_3/r_3^2$, which is to be taken from $r_3 \sim d$ to $\infty$, and we see that it converges. Similarly, it can be shown that for collision processes of other types the convergence of the integral is even more rapid.
+The integration is over the phase volume $\dd \tau_3$ with given phase points $\tau_1$ and $\tau_2$. As the variable in the last integration we leave the distance $r_3$ of particle 3 (at time $t$) from the point where the collision 2--3 occurred. Before this last integration, the integrand will contain the following factors: (1) the volume element $r_3^2 \dd r_3$ for the variable $r_3$; (2) if we follow the motion of particle 3 backwards in time, it will be clear that the direction of its momentum $\mathbf p_3$ must lie in a certain solid-angle element for the collision 3--2 to occur, namely the angle subtended by the region of collision at the distance $r_3$, giving a factor $d^2/r_3^2$; (3) another such factor arises from the further limitation on the possible directions of the momentum $\mathbf p_3$ imposed by the condition that the ``recoiling'' particle 2 enters the sphere of collision with particle 1. Thus we get an integral of the form $\int \dd r_3/r_3^2$, which is to be taken from $r_3 \sim d$ to $\infty$, and we see that it converges. Similarly, it can be shown that for collision processes of other types the convergence of the integral is even more rapid.
 
 The contribution of four-body collisions would be expressed in (17.10) by an integral of similar form, taken over the phase space of particles 3 and 4, again for given $\tau_1$ and $\tau_2$.
 
-Let us consider a four-body collision of the kind shown in Fig.~6. We leave as the last variable of integration the distance $r_4$ from particle 4 (at time $t$) to the 4--3 collision point. The difference from the preceding estimate arises because the phase point $\tau_3$ (at time $t$) is not specified, unlike the point $\tau_2$ in the integral corresponding to Fig.~5b. The position of the collision 4--3 is therefore also not fixed; it may occur anywhere in a cylindrical region with diameter $\sim d$ and axis along $p_3$ (shown by the broken lines in Fig.~6). Accordingly, the solid angle subtended by this region at a distance $r_4$ is $\sim d/r_4$, instead of $\dd^2/r_3^2$ as in the previous case. The integral is therefore of the form $\int \dd r_4/r_4$, and so diverges logarithmically at the upper limit. Cutting off the integral at some distance $\Lambda$, we obtain a contribution to the function
+Let us consider a four-body collision of the kind shown in Fig.~6. We leave as the last variable of integration the distance $r_4$ from particle 4 (at time $t$) to the 4--3 collision point. The difference from the preceding estimate arises because the phase point $\tau_3$ (at time $t$) is not specified, unlike the point $\tau_2$ in the integral corresponding to Fig.~5b. The position of the collision 4--3 is therefore also not fixed; it may occur anywhere in a cylindrical region with diameter $\sim d$ and axis along $\mathbf p_3$ (shown by the broken lines in Fig.~6). Accordingly, the solid angle subtended by this region at a distance $r_4$ is $\sim d/r_4$, instead of $d^2/r_3^2$ as in the previous case. The integral is therefore of the form $\int \dd r_4/r_4$, and so diverges logarithmically at the upper limit. Cutting off the integral at some distance $\Lambda$, we obtain a contribution to the function
 % Source PDF 88
 \origpage{79}%
 \begin{figure}[htbp]
@@ -1521,10 +1521,10 @@ Let us consider a four-body collision of the kind shown in Fig.~6. We leave as t
 \end{figure}
 $f^{(2)}$ which contains the large logarithm $\log(\Lambda/d)$. This logarithm appears correspondingly in the correction to the transport coefficients, which is proportional not to $(Nd^3)^2$ but to $(Nd^3)^2 \log(\Lambda/d)$.
 
-The presence of divergent terms signifies that the four-body collisions cannot be treated separately from those of all higher orders (five-body, etc.). For the divergence shows that large $r_4$ are important, but even when $r_4 \sim l$ particle 4 can collide with some particle 5, and so on. The way to remove the divergence is thus clear: in the expression for $f^{(2)}(t, \tau_1, \tau_2)$ we must take account of terms relating to collisions of all orders, retaining in each order the most rapidly divergent integrals. Such a summation can be carried out, and has a foreseeable result: the arbitrarily large parameter $\Lambda$ in the logarithm is replaced by the order of magnitude of the mean free path, $l \sim l/Nd^2$.\fn{See K. Kawasaki and I. Oppenheim, \emph{Physical Review} 139, A1763, 1965.}
+The presence of divergent terms signifies that the four-body collisions cannot be treated separately from those of all higher orders (five-body, etc.). For the divergence shows that large $r_4$ are important, but even when $r_4 \sim l$ particle 4 can collide with some particle 5, and so on. The way to remove the divergence is thus clear: in the expression for $f^{(2)}(t, \tau_1, \tau_2)$ we must take account of terms relating to collisions of all orders, retaining in each order the most rapidly divergent integrals. Such a summation can be carried out, and has a foreseeable result: the arbitrarily large parameter $\Lambda$ in the logarithm is replaced by the order of magnitude of the mean free path, $l \sim 1/Nd^2$.\fn{See K. Kawasaki and I. Oppenheim, \emph{Physical Review} 139, A1763, 1965.}
 
 Thus the expansion of the transport coefficients has the form
-\[\kappa = \kappa_0[1 + \alpha_1 Nd^3 + \alpha_2 (Nd^3)^2 \log(l/Nd^3) + \dots],\tag{18.3}\]
+\[\kappa = \kappa_0[1 + \alpha_1 Nd^3 + \alpha_2 (Nd^3)^2 \log(1/Nd^3) + \dots],\tag{18.3}\]
 and similarly for $\eta$.
 
 \section{Fluctuations of the distribution function in an equilibrium gas}
